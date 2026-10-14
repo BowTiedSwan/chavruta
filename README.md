@@ -91,14 +91,39 @@ chavruta/sefaria/            export client + cache, refs, schema walking, text c
 chavruta/subset.py           link selection and needed sections
 chavruta/build.py            every row built in memory, warnings aggregated
 chavruta/load_kg.py          CLI + the one-transaction write
+chavruta/migrate.py          applies db/migrations/*.sql not yet recorded
+chavruta/embed.py            resumable, hash-checked embeddings into kg.embeddings
 chavruta/eval/ground_truth.py   ein mishpat / mesorat hashas eval sets from the loaded edges
+chavruta/eval/retrieval.py   fts / vector / rrf scored on those sets
+tests/fake_embeddings.py     lexical stand-in for an /embeddings endpoint (tests only)
 ```
+
+## Step 2: embeddings and retrieval eval
+
+Add `EMBED_API_KEY=` to `.env` (mordiem by default; any OpenAI-compatible endpoint with a
+1024-d model works via `EMBED_BASE_URL` / `EMBED_MODEL`), then:
+
+```bash
+.venv/bin/python -m chavruta.migrate                 # existing databases: adds migration 002
+.venv/bin/python -m chavruta.embed --dry-run         # 33,428 English segments, ~3.8M tokens
+.venv/bin/python -m chavruta.embed --work Berakhot --category Halakhah   # just what ein mishpat needs
+.venv/bin/python -m chavruta.embed                   # everything else; resumable, exit 2 = out of credit
+.venv/bin/python -m chavruta.eval.retrieval          # fts / vector / rrf on both eval sets (~6 min)
+```
+
+Embedding is resumable and hash-checked: re-running skips segments whose text is unchanged,
+and a reload of `kg.*` never discards vectors. `--field he_plain` embeds the Hebrew/Aramaic
+into the same space (bge-m3 is multilingual) as a separate field.
+
+The eval scopes each task the way a user would: ein mishpat searches Halakhah works only;
+mesorat hashas searches Talmud, Mishnah, Tosefta and Midrash base texts, excluding the
+query's own amud. Vector search is exact (index scan disabled) so filters cannot starve
+the candidate list. Results land in `eval/results/`.
 
 ## Next
 
-1. `chavruta.embed`: bge-m3 (1024-d) into `kg.embeddings`, resumable, hash-checked.
-2. MCP server (FastMCP + REST shim, from morpheus-comms): `hybrid_search`, `get_segment`,
+1. MCP server (FastMCP + REST shim, from morpheus-comms): `hybrid_search`, `get_segment`,
    `get_passage`, `search_nodes`, `passage_graph` (nnn-mcp `buildGraph`: hub collapsing,
    deterministic truncation), every response stamped with the dataset version and licenses.
-3. Retrieval eval over `eval/data/*.jsonl`: recall@k for keyword, vector and fused ranking.
-4. The chavruta pipeline writing reviewed claims to `content/`.
+2. The chavruta pipeline writing reviewed claims to `content/`.
+3. Front end (trimmed mor-archive-fe): search, text reader with links, chavruta chat.

@@ -23,6 +23,9 @@ done
 [ -x .venv/bin/python ] || "$PY" -m venv .venv
 .venv/bin/pip install -q -e '.[dev]'
 
+echo "== migrations"
+.venv/bin/python -m chavruta.migrate
+
 echo "== load (first run downloads ~550 MB from the Sefaria export into .cache/)"
 .venv/bin/python -m chavruta.load_kg "$@"
 
