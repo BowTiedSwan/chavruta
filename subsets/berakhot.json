@@ -1,0 +1,54 @@
+{
+  "name": "berakhot",
+  "description": "Bavli Berakhot with Mishnah, Rashi and Tosafot, plus every section that its halakhic-code, Talmudic-parallel, Yerushalmi-parallel and verse-citation links point into.",
+  "seed_works": ["Berakhot", "Mishnah Berakhot", "Rashi on Berakhot", "Tosafot on Berakhot"],
+  "neighborhood": [
+    {"name": "halakhic codes", "link_types": ["ein mishpat / ner mitsvah", "ein mishpat"]},
+    {"name": "talmudic parallels", "link_types": ["mesorat hashas"]},
+    {"name": "yerushalmi parallels", "link_types": ["related passage"]},
+    {"name": "verse citations", "link_types": [""], "categories": ["Tanakh"],
+     "title_categories": [["Tanakh", "Torah"], ["Tanakh", "Prophets"], ["Tanakh", "Writings"]]}
+  ],
+  "max_range_expand": 20,
+  "literal_bold_versions": ["William Davidson Edition - English"],
+  "version_preferences": {
+    "demo": {
+      "en": [
+        "William Davidson Edition - English",
+        "The Contemporary Torah, Jewish Publication Society, 2006",
+        "Tanakh The Holy Scriptures, published by JPS",
+        "The Koren Jerusalem Bible",
+        "The Holy Scriptures A New Translation JPS 1917",
+        "Mishneh Torah, trans. by Eliyahu Touger. Jerusalem, Moznaim Pub. c1986-c2007",
+        "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+        "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+        "Sefaria Community Translation",
+        "Tractate Berakot by A. Cohen, Cambridge University Press, 1921"
+      ],
+      "he": [
+        "William Davidson Edition - Aramaic",
+        "Miqra according to the Masorah",
+        "Torat Emet 363",
+        "Torat Emet 370",
+        "Vilna Edition",
+        "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+        "Wikisource Talmud Bavli"
+      ]
+    },
+    "open": {
+      "en": [
+        "Tractate Berakot by A. Cohen, Cambridge University Press, 1921",
+        "The Holy Scriptures A New Translation JPS 1917",
+        "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+        "Sefaria Community Translation"
+      ],
+      "he": [
+        "Miqra according to the Masorah",
+        "Torat Emet 363",
+        "Torat Emet 370",
+        "Vilna Edition",
+        "Wikisource Talmud Bavli"
+      ]
+    }
+  }
+}
