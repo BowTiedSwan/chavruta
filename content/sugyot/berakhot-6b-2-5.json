@@ -1,0 +1,324 @@
+{
+  "ref": "Berakhot 6b:2-5",
+  "segments": [
+    "Berakhot 6b:2",
+    "Berakhot 6b:3",
+    "Berakhot 6b:4",
+    "Berakhot 6b:5"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:09:08+00:00",
+  "topic": "God's concern for those who miss synagogue prayer, and His anger when a synagogue lacks a quorum of ten (Isaiah 50:10, 50:2)",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 6b:2",
+      "kind": "statement",
+      "speaker": "Rabbi Yitzḥak",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רבין בר רב אדא אמר רבי יצחק כל הרגיל לבא לבית הכנסת ולא בא יום אחד הקדוש ברוך הוא משאיל בו",
+      "quote_en": "Ravin bar Rav Adda said Rabbi Yitzḥak said: One who is accustomed to come to the synagogue and did not come one day, the Holy One, Blessed be He, asks about him",
+      "summary": "Ravin bar Rav Adda reports Rabbi Yitzḥak's teaching: when someone who regularly comes to the synagogue misses a day, God asks after him.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 6b:2",
+      "kind": "verse",
+      "speaker": "Rabbi Yitzḥak",
+      "speaker_era": "amora",
+      "quote_aramaic": "שנאמר מי בכם ירא ה׳ שמע בקול עבדו אשר הלך חשכים ואין נגה לו",
+      "quote_en": "“Who among you fears the Lord? Who hears the voice of His servant? Though he walks in darkness and has no light,",
+      "summary": "Gives a verse as the source for the teaching: God asks who among those who fear Him walks in darkness with no light.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [
+        "Isaiah 50:10"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 6b:3",
+      "kind": "statement",
+      "speaker": "Rabbi Yitzḥak",
+      "speaker_era": "amora",
+      "quote_aramaic": "אם לדבר מצוה הלך נוגה לו ואם לדבר הרשות הלך אין נוגה לו",
+      "quote_en": "If it is for a matter a mitzva that he went there is light for him, But if it is for an optional matter, that he went there is no light for him",
+      "summary": "Reads the verse's 'no light' as depending on why he was absent: if he left for a mitzva he has light, but if he left for an optional matter he has none.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 6b:4",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "יבטח בשם ה׳ מאי טעמא",
+      "quote_en": "“Let him trust in the name of the Lord.” What is the reason",
+      "summary": "Quotes the end of the verse, 'let him trust in the name of the Lord,' and asks why someone absent for an optional matter is treated so harshly.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 6b:4",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "משום דהוה ליה לבטוח בשם ה׳ ולא בטח",
+      "quote_en": "Because he should have relied on the name of the Lord, and he did not rely",
+      "summary": "Answers that he should have trusted in God, and he did not.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 6b:5",
+      "kind": "statement",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רבי יוחנן בשעה שהקדוש ברוך הוא בא בבית הכנסת ולא מצא בה עשרה מיד הוא כועס",
+      "quote_en": "Rabbi Yoḥanan said: When the Holy One, Blessed be He, enters a synagogue and does not find ten He immediately becomes angry",
+      "summary": "Rabbi Yoḥanan teaches that when God enters a synagogue and does not find ten there, He immediately becomes angry.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 6b:5",
+      "kind": "verse",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "שנאמר מדוע באתי ואין איש קראתי ואין עונה",
+      "quote_en": "“Why, when I came, was there no one? When I called, there was no one to answer…",
+      "summary": "Gives a verse as the source: 'Why, when I came, was there no one; when I called, no one answered.'",
+      "responds_to": [
+        "M6"
+      ],
+      "cites": [
+        "Isaiah 50:2"
+      ],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "How does God respond when a regular synagogue-goer is absent, and why is someone absent for a non-mitzva matter blamed?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "How does God respond when a synagogue lacks a quorum of ten?",
+      "move_ids": [
+        "M6",
+        "M7"
+      ]
+    }
+  ],
+  "disputes": [],
+  "terms": [
+    {
+      "term": "devar mitzva",
+      "kind": "concept",
+      "aramaic": "לדבר מצוה",
+      "meaning_here": "A matter that involves a religious obligation. If a regular attendee misses synagogue to do one, the verse's 'light' still applies to him.",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "term": "devar ha-reshut",
+      "kind": "concept",
+      "aramaic": "לדבר הרשות",
+      "meaning_here": "An optional, non-obligatory matter. If he misses synagogue for one, he 'has no light.'",
+      "move_ids": [
+        "M3",
+        "M4"
+      ]
+    },
+    {
+      "term": "bittaḥon (trust in God)",
+      "kind": "concept",
+      "aramaic": "לבטוח בשם ה׳",
+      "meaning_here": "Relying on God. This is the stam's reason for blaming someone who missed synagogue for an optional matter: he should have trusted in God, and he did not.",
+      "move_ids": [
+        "M4",
+        "M5"
+      ]
+    },
+    {
+      "term": "asara (quorum of ten)",
+      "kind": "concept",
+      "aramaic": "עשרה",
+      "meaning_here": "The ten people a synagogue is expected to have. If God finds fewer than ten, He becomes angry.",
+      "move_ids": [
+        "M6",
+        "M7"
+      ]
+    },
+    {
+      "term": "mai ta'ama",
+      "kind": "formula",
+      "aramaic": "מאי טעמא",
+      "meaning_here": "'What is the reason?' The Gemara uses it to ask why someone absent for an optional matter is treated so harshly.",
+      "move_ids": [
+        "M4"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "Rabbi Yitzḥak's teaching, reported by Ravin bar Rav Adda, rests on Isaiah 50:10 (M2), introduced with 'as it is stated.' He reads the verse's question 'Who among you fears the Lord?' as God asking after someone who usually comes to hear 'the voice of His servant' but is missing. The point comes from reading the verse, not from reasoning, and nothing in the passage challenges it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2",
+        "M1"
+      ],
+      "explanation": "This continues the reading of the same verse (M2). The words 'walks in darkness and has no light' are made to depend on why the person left. If he went for a mitzva, there is light for him. If he went for an optional matter, there is none. So the verse's 'no light' is applied only to the person who left for an optional matter. The passage raises no objection.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M4",
+        "M2",
+        "M3"
+      ],
+      "explanation": "The Gemara asks (M4) why the person who left for an optional matter is treated so harshly. It answers from the next words of the verse, 'Let him trust in the name of the Lord.' It reads them as describing what he should have done: he should have trusted in the name of the Lord, and he did not. The verse's own wording explains the blame given in M3. This is verse exegesis, supported by the plain reasoning that he failed to trust. The question is fully answered and nothing is left open.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M7"
+      ],
+      "explanation": "Rabbi Yoḥanan bases his teaching on Isaiah 50:2 (M7), 'Why, when I came, was there no one? When I called, there was no one to answer.' He reads God's 'coming' as God entering a synagogue, and 'no one to answer' as there not being ten present. He reads the verse's rebuking tone as God's anger. The point comes from reading the verse, and the passage does not challenge it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "The passage gives two related aggadic teachings about attending the synagogue, each based on a verse from Isaiah 50. Ravin bar Rav Adda reports in the name of Rabbi Yitzḥak that when someone who regularly comes to the synagogue misses a day, the Holy One, Blessed be He, asks after him. The source is Isaiah 50:10, \"Who among you fears the Lord… though he walks in darkness and has no light.\" The verse's \"light\" then depends on why he was absent: he has light if he went for a mitzva, and none if he went for an optional matter. The Gemara's anonymous voice (stam) quotes the verse's last words, \"Let him trust in the name of the Lord,\" and asks \"what is the reason.\" It answers that he should have trusted in God and did not, so the verse itself explains why the absentee is blamed. Separately, Rabbi Yoḥanan teaches from Isaiah 50:2 (\"Why, when I came, was there no one? When I called, there was no one to answer\") that God is immediately angry when He enters a synagogue and does not find ten. Neither teaching is challenged. There is no dispute between them, and the passage ends without leaving any objection open.",
+    "open_questions": [
+      "What exactly does the stam's question 'what is the reason' (M4) ask? It could ask why the person absent for an optional matter has no light. It could also ask why the verse adds 'let him trust in the name of the Lord.' Or it could ask what that clause has to do with the absentee. The answer in M5 fits more than one of these.",
+      "What did the absentee fail to trust God about? The passage does not say. Possibly about his livelihood or the optional business that kept him away, but that is filling in what the text leaves out.",
+      "Does someone who is not a regular attender fall under Rabbi Yitzḥak's teaching at all? The statement is limited to 'one who is accustomed to come,' and the passage does not discuss anyone else.",
+      "Does Rabbi Yoḥanan's teaching about the missing ten connect to Rabbi Yitzḥak's teaching about the individual absentee, for example as an increase in severity? The passage puts them next to each other without stating a link."
+    ],
+    "reading_notes": [
+      "M3 (the mitzva versus optional-matter distinction) is credited to Rabbi Yitzḥak as a continuation of his reading of the verse. The text could also be read as the Gemara's anonymous voice extending it. Who said it depends on where one marks the end of the quoted statement.",
+      "The verse says 'walks in darkness and has no light' without any condition. Splitting it into 'light for him' (for a mitzva) and 'no light for him' (for an optional matter) is exegesis that reshapes what the verse plainly says. The analysis treats this as a derasha and not as the plain meaning.",
+      "M4 and M5 are taken as the stam explaining why the person absent for an optional matter is blamed. That reading depends on connecting the quoted clause 'Let him trust in the name of the Lord' to the optional-matter case in M3.",
+      "In M6, the word 'ten' is understood as a prayer quorum, and the verse's 'no one to answer' is taken to mean the lack of ten. The passage itself does not explain how 'no one' (literally 'no man') becomes the specific number ten. That link is part of the reconstruction.",
+      "Rabbi Yoḥanan's 'immediately becomes angry' is matched to the rebuking tone of 'Why, when I came…'. Reading that tone as anger is an interpretation of how the verse works as a proof-text.",
+      "All four inferences are marked as valid by the passage's own rules only in the sense that the Gemara raises no objection to them. They are aggadic readings, not halakhic derivations, and nothing here should be taken as a practical ruling."
+    ]
+  },
+  "verification": {
+    "moves": 7,
+    "verified": 7,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 3891,
+        "output": 2526,
+        "calls": 1,
+        "seconds": 28.8
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 5662,
+        "output": 722,
+        "calls": 1,
+        "seconds": 7.2
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 5132,
+        "output": 1069,
+        "calls": 1,
+        "seconds": 11.4
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 4142,
+        "output": 1599,
+        "calls": 1,
+        "seconds": 20.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 7,
+    "verified_moves": 7,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 0,
+    "inferences": 4,
+    "tokens_in": 18827,
+    "tokens_out": 5916,
+    "calls": 4,
+    "seconds": 61.1
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

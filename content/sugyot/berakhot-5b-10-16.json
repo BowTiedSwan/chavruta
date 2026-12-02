@@ -1,0 +1,327 @@
+{
+  "ref": "Berakhot 5b:10-16",
+  "segments": [
+    "Berakhot 5b:10",
+    "Berakhot 5b:11",
+    "Berakhot 5b:12",
+    "Berakhot 5b:13",
+    "Berakhot 5b:14",
+    "Berakhot 5b:15",
+    "Berakhot 5b:16"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:07:07+00:00",
+  "topic": "Stories of sages visiting sick colleagues, refusing suffering and its reward, and healing them by taking their hand; why a healer cannot heal himself",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 5b:10",
+      "kind": "story",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "רבי חייא בר אבא חלש על לגביה רבי יוחנן אמר ליה חביבין עליך יסורין",
+      "quote_en": "Is your suffering dear to you?",
+      "summary": "Rabbi Hiyya bar Abba falls ill; Rabbi Yohanan asks if his suffering is dear to him. He says he wants neither the suffering nor its reward, and Rabbi Yohanan takes his hand and raises him up.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 5b:11",
+      "kind": "story",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "רבי יוחנן חלש על לגביה רבי חנינא",
+      "quote_en": "Rabbi Yoḥanan fell ill. Rabbi Ḥanina entered to him",
+      "summary": "The same exchange happens again, but now Rabbi Yohanan is the one who is ill, and Rabbi Hanina raises him up.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 5b:12",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אמאי לוקים רבי יוחנן לנפשיה",
+      "quote_en": "Why let Rabbi Yoḥanan stand himself up.",
+      "summary": "The Gemara asks why Rabbi Yohanan, who healed his student, did not raise himself up.",
+      "responds_to": [
+        "M1",
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 5b:13",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אין חבוש מתיר עצמו מבית האסורים",
+      "quote_en": "A prisoner cannot free himself from prison,",
+      "summary": "It answers with a maxim: a prisoner cannot free himself from prison, so a sick person needs someone else to heal him.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 5b:14",
+      "kind": "story",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "רבי אלעזר חלש על לגביה רבי יוחנן חזא דהוה קא גני בבית אפל גלייה לדרעיה ונפל נהורא",
+      "quote_en": "Rabbi Elazar, fell ill. Rabbi Yoḥanan entered saw that he was lying in a dark room.",
+      "summary": "Rabbi Elazar falls ill; Rabbi Yohanan visits him in a dark room, uncovers his arm so that light fills the room, and sees Rabbi Elazar crying.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 5b:14",
+      "kind": "statement",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "אי משום תורה דלא אפשת שנינו אחד המרבה ואחד הממעיט ובלבד שיכוין לבו לשמים",
+      "quote_en": "If because you did not study much Torah we learned: One who brings a substantial and one who brings a meager as long as he directs his heart toward Heaven.",
+      "summary": "Rabbi Yohanan guesses at reasons for the crying and answers each one: too little Torah study (he cites the teaching that bringing much or little counts equally if one's heart is directed to Heaven), lack of livelihood (not everyone merits two tables), or children who died (he shows the bone of his own tenth son).",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [
+        "we learned (One who brings a substantial and one who brings a meager...)"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 5b:15",
+      "kind": "story",
+      "speaker": "Rabbi Elazar",
+      "speaker_era": "amora",
+      "quote_aramaic": "להאי שופרא דבלי בעפרא קא בכינא",
+      "quote_en": "I am crying over this beauty that will decompose in the earth,",
+      "summary": "Rabbi Elazar says he is crying over the beauty that will decay in the earth; Rabbi Yohanan agrees this is surely worth crying over, and both of them weep.",
+      "responds_to": [
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 5b:16",
+      "kind": "story",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אדהכי והכי אמר ליה חביבין עליך יסורין אמר ליה לא הן ולא שכרן",
+      "quote_en": "Meanwhile, said to him: Is your suffering dear to you? said to him: neither nor its reward.",
+      "summary": "Meanwhile the same exchange takes place: Rabbi Elazar refuses both the suffering and its reward, and Rabbi Yohanan takes his hand and raises him up.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Stories of sages who refuse suffering and its reward and are healed when a visitor takes their hand",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M5",
+        "M8"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "Why did Rabbi Yohanan, who healed others, need Rabbi Hanina to heal him?",
+      "move_ids": [
+        "M3",
+        "M4"
+      ]
+    },
+    {
+      "id": "T3",
+      "question": "Why was Rabbi Elazar crying, and how did Rabbi Yohanan comfort him?",
+      "move_ids": [
+        "M6",
+        "M7"
+      ]
+    }
+  ],
+  "disputes": [],
+  "terms": [
+    {
+      "term": "yissurin",
+      "kind": "concept",
+      "aramaic": "חביבין עליך יסורין",
+      "meaning_here": "Suffering or afflictions. The visitor asks whether the sick sage holds his afflictions dear, meaning whether he accepts them willingly. This question comes before each healing.",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M8"
+      ]
+    },
+    {
+      "term": "lo hen ve-lo sekharan",
+      "kind": "concept",
+      "aramaic": "לא הן ולא שכרן",
+      "meaning_here": "\"Neither them nor their reward.\" The sick sage turns down both the suffering and the reward attached to it. In each story this answer comes right before the visitor takes his hand and raises him up.",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M8"
+      ]
+    },
+    {
+      "term": "ein chavush matir atzmo mi-beit ha-asurim",
+      "kind": "concept",
+      "aramaic": "אין חבוש מתיר עצמו מבית האסורים",
+      "meaning_here": "\"A prisoner cannot free himself from prison.\" The Gemara uses this maxim to explain why Rabbi Yohanan, who healed others, needed someone else to heal him.",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "term": "echad ha-marbeh ve-echad ha-mamit",
+      "kind": "concept",
+      "aramaic": "אחד המרבה ואחד הממעיט ובלבד שיכוין לבו לשמים",
+      "meaning_here": "\"One who brings much and one who brings little are equal, as long as he directs his heart toward Heaven.\" Rabbi Yohanan quotes this as something \"we learned\" (shaninu) to comfort Rabbi Elazar if he was crying over how little Torah he had studied.",
+      "move_ids": [
+        "M6"
+      ]
+    },
+    {
+      "term": "shtei shulchanot",
+      "kind": "concept",
+      "aramaic": "לא כל אדם זוכה לשתי שלחנות",
+      "meaning_here": "\"Two tables.\" Not every person merits both; the passage pairs this with Rabbi Elazar's possible lack of livelihood. Rabbi Yohanan offers it as comfort if he was crying over poverty.",
+      "move_ids": [
+        "M6"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M4",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M3",
+        "M1",
+        "M2"
+      ],
+      "explanation": "The question (M3) asks why Rabbi Yohanan, who healed Rabbi Hiyya bar Abba (M1), needed Rabbi Hanina to heal him (M2). The anonymous Gemara answers with a common maxim introduced by 'they say' (אמרי): 'A prisoner cannot free himself from prison.' No verse or tannaitic source is cited. The answer is reasoning by analogy: the sick person is like a prisoner, so he needs someone else to release him. The answer removes the difficulty, and nothing in the passage challenges it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M5"
+      ],
+      "explanation": "Rabbi Yohanan tries to comfort the weeping Rabbi Elazar by guessing at the reasons for his tears and answering each one. For the first guess, too little Torah study, he quotes a teaching introduced by 'we learned' (שנינו): one who brings much and one who brings little are equal, as long as he directs his heart toward Heaven. He applies this to the amount of Torah studied. His other two answers are reasoning: not everyone merits two tables, and his own tenth son's bone shows that such loss comes to great people too. Rabbi Elazar's reply (M7) shows that none of these guesses was the real reason for his crying. M7 does not reject the consolations themselves, so the inference is not contested.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "The passage tells three linked stories of sages visiting sick colleagues. Each time the visitor asks, \"Is your suffering dear to you?\" The sick man answers that he wants neither the suffering nor its reward, and the visitor takes his hand and raises him up. Rabbi Yohanan heals Rabbi Hiyya bar Abba, Rabbi Hanina heals Rabbi Yohanan, and Rabbi Yohanan heals Rabbi Elazar. The Gemara's one analytic move asks why Rabbi Yohanan did not raise himself up, since he had healed someone else. It answers with the maxim that a prisoner cannot free himself from prison, and nothing in the passage challenges this answer. In the third story Rabbi Yohanan first tries to comfort the weeping Rabbi Elazar by guessing why he is crying. He guesses too little Torah study (answered with a teaching that much and little are equal if one's heart is directed to Heaven), lack of livelihood, and lost children. Rabbi Elazar says he is crying over beauty that will decay in the earth. Rabbi Yohanan agrees this is worth crying over, they weep together, and the healing follows. There is no dispute between named positions; the passage is narrative with one question and answer.",
+    "open_questions": [
+      "Why does the healing depend on the sick man refusing both the suffering and its reward? Is the refusal what makes the healing possible, or only a step in the exchange?",
+      "What does taking the hand do: is it a physical act, a symbolic act, or the means by which the 'prisoner' is freed?",
+      "Does the prisoner maxim mean healing must always come from another person, or does it only explain this case?",
+      "Whose beauty is meant by 'this beauty that will decompose in the earth': Rabbi Yohanan's (tied to the light from his uncovered arm), Rabbi Elazar's own, or human beauty in general?",
+      "None of Rabbi Yohanan's three guesses turns out to be the reason for the crying. Does the passage still endorse those consolations, or do they mainly set up Rabbi Elazar's answer?",
+      "Rabbi Elazar's answer does not reject the consolations, yet the narrative does not say whether they still apply to him."
+    ],
+    "reading_notes": [
+      "The English quote for M3 ('Why let Rabbi Yoḥanan stand himself up') is an awkward literal rendering. The question is read here as 'why did Rabbi Yohanan not raise himself up.' Describing Rabbi Hiyya bar Abba as Rabbi Yohanan's 'student' in the M3 summary may come from the explanatory gloss, not from the literal text.",
+      "The inference for M4 says the maxim is introduced by 'they say' (amrei). That word is not part of the quoted span, so the attribution to a popular saying rests on the upstream analysis.",
+      "M6 groups three separate consolations into one move, but only the Torah-study consolation (citing 'we learned') falls inside the quoted span. The 'two tables' and 'bone of the tenth son' details come from the summary and are not checked against the quote.",
+      "Treating the sick man as a 'prisoner' (M4) is an interpretive analogy. The passage gives the maxim without spelling out how it applies.",
+      "In M8 the speakers appear only as 'said to him'. Identifying Rabbi Yohanan as the questioner and healer comes from the story's context.",
+      "Classifying M6 as an inference 'from an authoritative source' depends on reading 'we learned' (shaninu) as introducing a tannaitic teaching. The passage does not say where that teaching comes from.",
+      "Uncovering the arm and the light filling the room (M5) is read here as a narrative detail. Linking it to the 'beauty' in M7 is a reasonable reading but is not stated."
+    ]
+  },
+  "verification": {
+    "moves": 8,
+    "verified": 8,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 5028,
+        "output": 2572,
+        "calls": 1,
+        "seconds": 21.0
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 7073,
+        "output": 1135,
+        "calls": 1,
+        "seconds": 10.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 6543,
+        "output": 814,
+        "calls": 1,
+        "seconds": 8.1
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 4145,
+        "output": 1676,
+        "calls": 1,
+        "seconds": 17.4
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 8,
+    "verified_moves": 8,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 0,
+    "inferences": 2,
+    "tokens_in": 22789,
+    "tokens_out": 6197,
+    "calls": 4,
+    "seconds": 48.9
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "ref": "Berakhot 4b:23-26",
+  "segments": [
+    "Berakhot 4b:23",
+    "Berakhot 4b:24",
+    "Berakhot 4b:25",
+    "Berakhot 4b:26"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:04:47+00:00",
+  "topic": "The relative speed of angels' flight: Michael in one flight versus Gabriel in two, and a baraita ranking Michael, Gabriel, Elijah and the Angel of Death",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 4b:23",
+      "kind": "statement",
+      "speaker": "Rabbi Elazar bar Avina",
+      "speaker_era": "amora",
+      "quote_aramaic": "גדול מה שנאמר במיכאל יותר ממה שנאמר בגבריאל",
+      "quote_en": "What was said about Michael is greater than what was said about Gabriel.",
+      "summary": "Rabbi Elazar bar Avina claims that scripture describes Michael in greater terms than Gabriel.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 4b:23",
+      "kind": "verse",
+      "speaker": "Rabbi Elazar bar Avina",
+      "speaker_era": "amora",
+      "quote_aramaic": "דאילו במיכאל כתיב ויעף אלי אחד מן השרפים ואילו גבי גבריאל כתיב והאיש גבריאל אשר ראיתי בחזון בתחלה מעף ביעף",
+      "quote_en": "As about Michael, it is written: “And one of the seraphim flew to me”",
+      "summary": "He supports his claim by contrasting the single verb of flight used for the seraph (Michael) with the doubled expression used for Gabriel.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [
+        "Isaiah 6:6",
+        "Daniel 9:21"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 4b:24",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מאי משמע דהאי אחד מיכאל הוא",
+      "quote_en": "From where is it inferred that the one is Michael?",
+      "summary": "The Gemara asks how we know that the 'one of the seraphim' in Isaiah is Michael.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 4b:25",
+      "kind": "answer",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "אתיא אחד אחד כתיב הכא ויעף אלי אחד מן השרפים וכתיב התם והנה מיכאל אחד (מן) השרים הראשונים בא לעזרני",
+      "quote_en": "This is derived one and one.",
+      "summary": "Rabbi Yoḥanan identifies the seraph as Michael through a verbal analogy on the word 'one', which Daniel uses of Michael.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [
+        "Isaiah 6:6",
+        "Daniel 10:13"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 4b:26",
+      "kind": "baraita",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "תנא מיכאל באחת גבריאל בשתים אליהו בארבע ומלאך המות בשמנה ובשעת המגפה באחת",
+      "quote_en": "It was taught Michael, in one Gabriel, in two Elijah in four and the Angel of Death, in eight",
+      "summary": "A tannaitic teaching ranks how many flights each takes: Michael one, Gabriel two, Elijah four, the Angel of Death eight, but only one during a plague.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Is Michael described in greater terms than Gabriel, and what is the ranking of flight speeds?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M5"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "How do we know that the seraph in Isaiah 6:6 is Michael?",
+      "move_ids": [
+        "M3",
+        "M4"
+      ]
+    }
+  ],
+  "disputes": [],
+  "terms": [
+    {
+      "term": "atya echad echad (gezera shava)",
+      "kind": "formula",
+      "aramaic": "אתיא אחד אחד",
+      "meaning_here": "A derivation by verbal analogy. The word 'one' (echad) in Isaiah 6:6 is linked to 'one' in Daniel 10:13, where it refers to Michael, so the seraph in Isaiah is identified as Michael.",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "term": "mai mashma",
+      "kind": "formula",
+      "aramaic": "מאי משמע",
+      "meaning_here": "The Gemara asks for the textual source of an inference that was taken for granted, here that the 'one of the seraphim' is Michael.",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "term": "muaf biaf",
+      "kind": "concept",
+      "aramaic": "מעף ביעף",
+      "meaning_here": "The doubled expression of flight used of Gabriel in Daniel 9:21. Rabbi Elazar bar Avina contrasts it with the single verb used of the seraph, and the baraita's 'Gabriel in two' fits that reading.",
+      "move_ids": [
+        "M2",
+        "M5"
+      ]
+    },
+    {
+      "term": "malakh ha-mavet / bish'at ha-magefa",
+      "kind": "concept",
+      "aramaic": "ומלאך המות בשמנה ובשעת המגפה באחת",
+      "meaning_here": "In the baraita's ranking, the Angel of Death normally arrives in eight flights, but during a plague he arrives in one.",
+      "move_ids": [
+        "M5"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "Rabbi Elazar bar Avina reads two verses side by side. Isaiah 6:6 uses a single verb of flight, \"vaya'af\", for the seraph. Daniel 9:21 uses a doubled form, \"mu'af bi'af\", for Gabriel. From this wording he concludes that what scripture says of Michael is greater. The argument works only if the seraph is Michael. The Gemara asks how we know that (M3), and Rabbi Yoḥanan answers it (M4). Because the passage answers the objection, the inference stands.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "gezeirah_shavah",
+      "premise_move_ids": [
+        "M3",
+        "M2"
+      ],
+      "explanation": "Rabbi Yoḥanan answers M3 with a verbal analogy (\"atya echad echad\"). The word \"one\" (echad) appears in Isaiah 6:6, \"one of the seraphim\", and in Daniel 10:13, \"Michael, one of the chief ministers\". Because Daniel names Michael with \"echad\", the \"one\" of the seraphim in Isaiah is identified as Michael. This is the standard form of the method: the same word in two verses carries the identification from one to the other. No move in the passage challenges it, and it supplies the premise M1 needs.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "The baraita (\"tanna\") gives a scale of how many flights each takes: Michael one, Gabriel two, Elijah four, the Angel of Death eight, and only one during a plague. It confirms M1's ranking of Michael above Gabriel and extends it to others. The passage cites it as received teaching and gives no verses for the counts of Elijah or the Angel of Death. Nothing in the passage questions it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "The passage asks whether scripture describes Michael in greater terms than Gabriel. Rabbi Elazar bar Avina says it does. He compares the single verb of flight used for \"one of the seraphim\" in Isaiah 6:6 with the doubled expression \"mu'af bi'af\" used for Gabriel in Daniel 9:21. The Gemara asks how we know that the seraph is Michael. Rabbi Yoḥanan answers with a verbal analogy on the word \"one\" (echad): Daniel 10:13 calls Michael \"one of the chief ministers,\" so the \"one\" of the seraphim is Michael. A baraita then gives a scale of flights: Michael in one, Gabriel in two, Elijah in four, the Angel of Death in eight, but in one during a plague. No dispute is recorded. The challenge is answered, Rabbi Elazar bar Avina's comparison stands, and the baraita supports it and extends the ranking to others.",
+    "open_questions": [
+      "What is the basis for giving Elijah four flights and the Angel of Death eight? The passage cites no verses for these counts.",
+      "Why is the Angel of Death's speed during a plague one flight, equal to Michael's? The baraita states this without explanation.",
+      "Does the baraita's \"one\" and \"two\" depend on Rabbi Elazar bar Avina's reading of the verses, or is it an independent tradition that happens to agree with it?",
+      "Does \"greater\" in Rabbi Elazar bar Avina's statement mean only speed, or a wider ranking in status, with speed as its sign?"
+    ],
+    "reading_notes": [
+      "The step from \"greater\" in Rabbi Elazar bar Avina's statement to \"faster\" is a reconstruction. His words compare only what is \"said\" about each angel. Reading it as speed depends on taking the single verb against the doubled verb as one flight against two, and on the baraita that follows.",
+      "The quote_en for M2 covers only the Isaiah half of the contrast, so the English for the Gabriel half (\"mu'af bi'af\") is not quoted from the literal translation. That this phrase means two flights, or a weary or repeated flight, is the analysis's reading.",
+      "The baraita itself says only \"in one ... in two ... in four ... in eight.\" That the unit counted is flights comes from context and from the translation, not from an explicit noun in the quoted words.",
+      "In the analysis, M5 \"responds to\" M1 and the inference treats M1 as a premise of the baraita. This is a structural judgement. The text gives no explicit link, and a tannaitic teaching is not logically derived from an amora's statement. It is better read as corroborating M1.",
+      "The quote of Daniel 10:13 in M4 contains a bracketed (מן). This suggests a textual variant or emendation in the version of the verse the Gemara quotes.",
+      "Rabbi Yoḥanan's analogy joins \"one of the seraphim\" with \"one of the chief ministers\" (sarim). Whether the shared word \"one\" is enough to identify a seraph with one of the sarim is accepted by the passage, not argued for."
+    ]
+  },
+  "verification": {
+    "moves": 5,
+    "verified": 5,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 3952,
+        "output": 1377,
+        "calls": 1,
+        "seconds": 10.7
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 5248,
+        "output": 708,
+        "calls": 1,
+        "seconds": 6.8
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 4718,
+        "output": 1024,
+        "calls": 1,
+        "seconds": 10.4
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 3574,
+        "output": 1420,
+        "calls": 1,
+        "seconds": 16.6
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 5,
+    "verified_moves": 5,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 0,
+    "inferences": 3,
+    "tokens_in": 17492,
+    "tokens_out": 4529,
+    "calls": 4,
+    "seconds": 37.7
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

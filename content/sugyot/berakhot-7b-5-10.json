@@ -1,0 +1,457 @@
+{
+  "ref": "Berakhot 7b:5-10",
+  "segments": [
+    "Berakhot 7b:5",
+    "Berakhot 7b:6",
+    "Berakhot 7b:7",
+    "Berakhot 7b:8",
+    "Berakhot 7b:9",
+    "Berakhot 7b:10"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:13:24+00:00",
+  "topic": "Aggadic teachings about Leah's thanksgiving and the meanings of the names Reuben and Ruth, ending with a derivation that a name affects a person's life",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 7b:5",
+      "kind": "statement",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "ואמר רבי יוחנן משום רבי שמעון בן יוחי מיום שברא הקדוש ברוך הוא את עולמו",
+      "quote_en": "And Rabbi Yoḥanan said in the name of Rabbi Shimon ben Yoḥai",
+      "summary": "Rabbi Yoḥanan, citing Rabbi Shimon ben Yoḥai, says that from creation no one thanked God until Leah did.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 7b:5",
+      "kind": "verse",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "שנאמר הפעם אודה את ה׳",
+      "quote_en": "‘This time I will give thanks to God,’",
+      "summary": "Leah's words at Judah's birth are cited as the proof text that she thanked God.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [
+        "Genesis 29:35"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 7b:6",
+      "kind": "statement",
+      "speaker": "Rabbi Elazar",
+      "speaker_era": "amora",
+      "quote_aramaic": "ראובן אמר רבי אלעזר אמרה לאה ראו מה בין בני לבן חמי",
+      "quote_en": "Rabbi Elazar said: Leah said: See [re’u] the difference between my son [beni] and the son of my father-in-law",
+      "summary": "Rabbi Elazar reads the name Reuben as Leah's 'see the difference between my son and my father-in-law's son' (Esau).",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 7b:6",
+      "kind": "verse",
+      "speaker": "Rabbi Elazar",
+      "speaker_era": "amora",
+      "quote_aramaic": "דכתיב וימכר את בכרתו ליעקב",
+      "quote_en": "“And he sold his birthright to Jacob”",
+      "summary": "A verse showing that Esau sold his birthright willingly.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [
+        "Genesis 25:33"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 7b:6",
+      "kind": "verse",
+      "speaker": "Rabbi Elazar",
+      "speaker_era": "amora",
+      "quote_aramaic": "חזו מה כתיב ביה וישטם עשו את יעקב",
+      "quote_en": "“And Esau hated Jacob”",
+      "summary": "Even so, Esau hated Jacob.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [
+        "Genesis 27:41"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 7b:7",
+      "kind": "verse",
+      "speaker": "Rabbi Elazar",
+      "speaker_era": "amora",
+      "quote_aramaic": "וכתיב ויאמר הכי קרא שמו יעקב ויעקבני זה פעמים",
+      "quote_en": "“And he said, ‘Is he not rightly named Jacob, for he has supplanted me twice?",
+      "summary": "Another verse shows Esau resenting Jacob, counting the birthright among his grievances.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [
+        "Genesis 27:36"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 7b:8",
+      "kind": "statement",
+      "speaker": "Rabbi Elazar",
+      "speaker_era": "amora",
+      "quote_aramaic": "ואילו בני אף על גב דעל כרחיה שקליה יוסף לבכירותיה מניה",
+      "quote_en": "While my son, even though Joseph took his birthright from him by force",
+      "summary": "The contrast: Reuben lost his birthright to Joseph against his will.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 7b:8",
+      "kind": "verse",
+      "speaker": "Rabbi Elazar",
+      "speaker_era": "amora",
+      "quote_aramaic": "דכתיב ובחללו יצועי אביו נתנה בכרתו לבני יוסף",
+      "quote_en": "but, since he defiled his father’s bed, his birthright was given to the sons of Joseph",
+      "summary": "A verse showing that Reuben's birthright went to Joseph's sons.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [
+        "I Chronicles 5:1"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 7b:8",
+      "kind": "verse",
+      "speaker": "Rabbi Elazar",
+      "speaker_era": "amora",
+      "quote_aramaic": "אפילו הכי לא אקנא ביה דכתיב וישמע ראובן ויצלהו מידם",
+      "quote_en": "Nevertheless, he was not jealous of him, as it is written “And Reuben heard and he saved him from their hands,",
+      "summary": "Reuben was not jealous and even saved Joseph, which completes the contrast with Esau.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [
+        "Genesis 37:21"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 7b:9",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "רות מאי רות",
+      "quote_en": "What is Ruth?",
+      "summary": "The Gemara asks what the name Ruth means.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 7b:9",
+      "kind": "answer",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רבי יוחנן שזכתה ויצא ממנה דוד שריוהו להקדוש ברוך הוא בשירות ותשבחות",
+      "quote_en": "Rabbi Yoḥanan said: That she had the privilege that David, who inundated the Holy One, Blessed be He, with songs and praises, would descend from her.",
+      "summary": "Rabbi Yoḥanan explains that the name points to David, her descendant, who 'saturated' God with songs and praises.",
+      "responds_to": [
+        "M10"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M12",
+      "segment_ref": "Berakhot 7b:10",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מנא לן דשמא גרים",
+      "quote_en": "From where do we that the name affects",
+      "summary": "The Gemara asks for the source of the idea, assumed by these readings, that a name affects one's life.",
+      "responds_to": [
+        "M3",
+        "M11"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M13",
+      "segment_ref": "Berakhot 7b:10",
+      "kind": "answer",
+      "speaker": "Rabbi Eliezer",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רבי אליעזר דאמר קרא לכו חזו מפעלות ה׳ אשר שם שמות בארץ אל תקרי שמות אלא שמות",
+      "quote_en": "Rabbi Eliezer said the verse says: “Go, see the works of the Lord, who has made desolations [shamot] upon the earth” Do not read shamot, rather shemot, names.",
+      "summary": "Rabbi Eliezer rereads 'shamot' (desolations) as 'shemot' (names), so that names are among God's works on earth.",
+      "responds_to": [
+        "M12"
+      ],
+      "cites": [
+        "Psalms 46:9"
+      ],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Who first thanked God?",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "What does the name Reuben mean?",
+      "move_ids": [
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ]
+    },
+    {
+      "id": "T3",
+      "question": "What does the name Ruth mean?",
+      "move_ids": [
+        "M10",
+        "M11"
+      ]
+    },
+    {
+      "id": "T4",
+      "question": "Where do we learn that a name affects one's life?",
+      "move_ids": [
+        "M12",
+        "M13"
+      ]
+    }
+  ],
+  "disputes": [],
+  "terms": [
+    {
+      "term": "shema garim",
+      "kind": "concept",
+      "aramaic": "דשמא גרים",
+      "meaning_here": "The idea that a person's name affects or foreshadows their life. The name readings of Reuben and Ruth assume it, and the Gemara asks for its source.",
+      "move_ids": [
+        "M12",
+        "M13"
+      ]
+    },
+    {
+      "term": "bekhorah",
+      "kind": "concept",
+      "aramaic": "בכירותיה",
+      "meaning_here": "The firstborn's birthright. Rabbi Elazar's contrast depends on it: Esau sold his birthright willingly and still hated Jacob, while Reuben lost his by force and was not jealous of Joseph.",
+      "move_ids": [
+        "M4",
+        "M6",
+        "M7",
+        "M8"
+      ]
+    },
+    {
+      "term": "hoda'ah",
+      "kind": "concept",
+      "aramaic": "שהודה",
+      "meaning_here": "Giving thanks to God. Rabbi Yoḥanan, citing Rabbi Shimon ben Yoḥai, says Leah was the first person to do it.",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "term": "al tikrei",
+      "kind": "formula",
+      "aramaic": "אל תקרי",
+      "meaning_here": "'Do not read X but Y': a reading technique that changes the vowels of a word. Here Rabbi Eliezer reads 'shamot' (desolations) as 'shemot' (names) to find a source for the idea that a name affects one's life.",
+      "move_ids": [
+        "M13"
+      ]
+    },
+    {
+      "term": "mena lan",
+      "kind": "formula",
+      "aramaic": "מנא לן",
+      "meaning_here": "'From where do we know?': a request for the scriptural source of a principle that has been assumed.",
+      "move_ids": [
+        "M12"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "Rabbi Yoḥanan, citing Rabbi Shimon ben Yoḥai, claims Leah was the first person since creation to thank God. He bases this on the verse in M2, 'This time I will give thanks to God.' The derivation appears to lean on the word 'this time' (ha-pa'am), read as marking something new. The passage does not spell out that step. It is ordinary verse exegesis, and no move in the passage objects to it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M4",
+        "M5",
+        "M6"
+      ],
+      "explanation": "Rabbi Elazar splits the name Reuben into re'u ('see') and beni ('my son'). He reads it as Leah saying 'see the difference between my son and my father-in-law's son,' meaning Esau. The verses that fill in the Esau side are M4: he sold his birthright of his own will. M5: he still hated Jacob. M6: he counted being supplanted among his grievances. The Reuben side is completed in M7. This is wordplay on a name supported by verses, and no move in the passage challenges it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M3",
+        "M8",
+        "M9"
+      ],
+      "explanation": "This completes the contrast Rabbi Elazar opened in M3. Reuben lost his birthright to Joseph against his will, shown from I Chronicles 5:1 (M8). Even so, he was not jealous, shown by his rescue of Joseph in Genesis 37:21 (M9). The point comes from putting several verses side by side to fill in the meaning of the name. Nothing in the passage objects.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M11",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M10"
+      ],
+      "explanation": "This answers the question 'What is Ruth?' (M10). Rabbi Yoḥanan links the name to her descendant David, who 'inundated' God with songs and praises. The link between the name Rut and the word for inundating (riva) is spelled out only in Steinsaltz's gloss. In the Aramaic, the connection rests on the sound of the word שריוהו. It is wordplay on a name, and the passage accepts it without objection.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M13",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M12"
+      ],
+      "explanation": "This answers M12, which asks for a source that a name affects one's life. Rabbi Eliezer uses an 'al tikrei' rereading of Psalms 46:9: read shamot ('desolations') as shemot ('names'). Names thus become among 'the works of the Lord upon the earth.' This is the accepted 'do not read X but Y' method, and the passage accepts the answer without objection. It also serves as the underlying basis for the name readings in M3 and M11.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "This passage is a short run of aggadic teachings, not a legal debate. Rabbi Yoḥanan, citing Rabbi Shimon ben Yoḥai, says that no one thanked God from the time of creation until Leah, who said \"This time I will give thanks to God\" (Genesis 29:35). Rabbi Elazar reads the name Reuben as Leah's \"see the difference between my son and my father-in-law's son.\" Esau sold his birthright willingly and still hated Jacob. Reuben lost his birthright to Joseph against his will and was still not jealous, and even saved him. To the anonymous question \"What is Ruth?\", Rabbi Yoḥanan answers that she was privileged to have David descend from her, who poured songs and praises out to God. The Gemara then asks where we learn that a name affects a person's life. Rabbi Eliezer answers by rereading \"shamot\" (desolations) in Psalms 46:9 as \"shemot\" (names), and the passage ends there without objection. No move challenges another, so there is no standing dispute to resolve.",
+    "open_questions": [
+      "What in Genesis 29:35 makes Leah the first to give thanks? The phrase \"this time\" (ha-pa'am) is the likely hook, but the passage never states the step.",
+      "Is \"first since creation\" a historical claim, or praise of a new kind of thanksgiving? The passage does not say.",
+      "Does Rabbi Eliezer's teaching that a name affects one's life apply back to the Reuben and Ruth readings? Or is it a separate point attached afterward? The upstream analysis treats it as their basis, which is a reconstruction.",
+      "Who names the child and when does the name take effect: Leah prophetically, or the name working by itself? The passage does not say."
+    ],
+    "reading_notes": [
+      "The link between the name Rut and \"inundate/saturate\" (riva) comes only from Steinsaltz's explanatory gloss. In the Aramaic it rests on the sound of the word שריוהו. It should not be credited to Rabbi Yoḥanan as an explicit etymology.",
+      "The literal English of the question in M12 is defective (\"From where do we that the name affects\"). It is read here as \"from where do we derive that a name affects [one's life]\". The words \"one's life\" are an interpretive addition.",
+      "The speaker of M13 is given as Rabbi Eliezer, while the Reuben reading is by Rabbi Elazar. The two names are easily confused in manuscripts and translations, so the attribution depends on the text used.",
+      "In M3, Rabbi Elazar's reading assumes that \"my father-in-law's son\" means Esau. The upstream analysis fills that in, and the verses in M4 to M6 support it.",
+      "The order of the Reuben contrast (Esau's willing sale vs. his hatred; Reuben's forced loss vs. his lack of jealousy) is reconstructed by grouping verses that the passage sets side by side.",
+      "The upstream analysis labels Psalms 46:9 an \"al tikrei\" reading (\"do not read X but Y\") because of its wording (\"do not read shamot, rather shemot\"). This is a reinterpretation for teaching purposes, not a claim about the verse's plain meaning.",
+      "M1 is listed as a statement and M2 as its proof verse. The quoted span for M1 holds only the opening words of the claim. Its full content (no one thanked God until Leah) is paraphrased in the summary."
+    ]
+  },
+  "verification": {
+    "moves": 13,
+    "verified": 13,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 4728,
+        "output": 3582,
+        "calls": 1,
+        "seconds": 32.0
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 7620,
+        "output": 784,
+        "calls": 1,
+        "seconds": 9.6
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 7090,
+        "output": 1338,
+        "calls": 1,
+        "seconds": 13.2
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 5536,
+        "output": 1502,
+        "calls": 1,
+        "seconds": 16.0
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 13,
+    "verified_moves": 13,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 0,
+    "inferences": 5,
+    "tokens_in": 24974,
+    "tokens_out": 7206,
+    "calls": 4,
+    "seconds": 61.3
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

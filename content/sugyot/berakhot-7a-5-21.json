@@ -1,0 +1,868 @@
+{
+  "ref": "Berakhot 7a:5-21",
+  "segments": [
+    "Berakhot 7a:5",
+    "Berakhot 7a:6",
+    "Berakhot 7a:7",
+    "Berakhot 7a:8",
+    "Berakhot 7a:9",
+    "Berakhot 7a:10",
+    "Berakhot 7a:11",
+    "Berakhot 7a:12",
+    "Berakhot 7a:13",
+    "Berakhot 7a:14",
+    "Berakhot 7a:15",
+    "Berakhot 7a:16",
+    "Berakhot 7a:17",
+    "Berakhot 7a:18",
+    "Berakhot 7a:19",
+    "Berakhot 7a:20",
+    "Berakhot 7a:21"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:12:23+00:00",
+  "topic": "Not placating someone in anger, God's momentary daily anger, Balaam's knowledge of that moment, and why one should not curse even the wicked",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 7a:5",
+      "kind": "statement",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "ואמר רבי יוחנן משום רבי יוסי מנין שאין מרצין לו לאדם בשעת כעסו",
+      "quote_en": "And Rabbi Yoḥanan said in the name of Rabbi Yosei",
+      "summary": "Rabbi Yoḥanan, in the name of Rabbi Yosei, asks where we learn that one should not try to placate a person while he is angry.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 7a:5",
+      "kind": "verse",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "דכתיב פני ילכו והנחתי לך",
+      "quote_en": "As it is written, “My face will go, and I will give you rest”",
+      "summary": "He derives it from Exodus 33:14, which he reads as God telling Moses to wait until His face of wrath passes before He grants the request.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [
+        "Exodus 33:14"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 7a:6",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ומי איכא רתחא קמיה דקודשא בריך הוא",
+      "quote_en": "And is there anger before the Holy One, Blessed be He?",
+      "summary": "The Gemara asks whether anger can be attributed to God at all.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 7a:7",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אין דתניא",
+      "quote_en": "Yes, as it was taught",
+      "summary": "The Gemara answers yes and brings a baraita as its proof.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [
+        "a baraita"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 7a:7",
+      "kind": "baraita",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "ואל זועם בכל יום",
+      "quote_en": "God is furious every day”",
+      "summary": "The baraita cites Psalms 7:12, that God is angry every day.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [
+        "Psalms 7:12"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 7a:8",
+      "kind": "baraita",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "וכמה זעמו רגע וכמה רגע אחד מחמשת רבוא ושמונת אלפים ושמנה מאות ושמנים ושמנה בשעה",
+      "quote_en": "How much His anger a moment. And how is a moment? One fifty-eight thousand, eight hundred and eighty-eighth of an hour",
+      "summary": "The baraita goes on to say that God's anger lasts a moment, 1/58,888 of an hour, and that only Balaam could pinpoint it, citing 'He who knows the knowledge of the Most High.'",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [
+        "Numbers 24:16"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 7a:9",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "השתא דעת בהמתו לא הוה ידע דעת עליון הוה ידע",
+      "quote_en": "Now, did not know the mind of his animal; and he did know the mind of the Most High?",
+      "summary": "The Gemara objects that Balaam did not even understand his own donkey, so he could hardly have known the mind of the Most High.",
+      "responds_to": [
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 7a:10",
+      "kind": "resolution",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אלא מלמד שהיה יודע לכוין אותה שעה שהקדוש ברוך הוא כועס בה",
+      "quote_en": "Rather, this teaches that was able to determine the hour that the Holy One, Blessed be He, is angry.",
+      "summary": "The Gemara narrows the verse: it means only that Balaam could pinpoint the moment of God's anger.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [
+        "Numbers 24:16"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 7a:11",
+      "kind": "support",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "והיינו דאמר להו נביא לישראל עמי זכר נא מה יעץ בלק מלך מואב",
+      "quote_en": "And that is what the prophet said to Israel: “My nation, remember what Balak king of Moab advised,",
+      "summary": "The Gemara supports this with Micah 6:5, the prophet's call to remember Balak's plot.",
+      "responds_to": [
+        "M8"
+      ],
+      "cites": [
+        "Micah 6:5"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 7a:11",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מאי למען דעת צדקות ה׳",
+      "quote_en": "What is “So that you may know the righteous acts of the Lord”?",
+      "summary": "The Gemara asks what 'so that you may know the righteous acts of the Lord' means.",
+      "responds_to": [
+        "M9"
+      ],
+      "cites": [
+        "Micah 6:5"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 7a:12",
+      "kind": "answer",
+      "speaker": "Rabbi Elazar",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רבי אלעזר אמר להם הקדוש ברוך הוא לישראל דעו כמה צדקות עשיתי עמכם שלא כעסתי בימי בלעם הרשע",
+      "quote_en": "Rabbi Elazar said the Holy One, Blessed be He, said to Israel: Know how many acts of kindness I performed on your behalf, that I did not become angry during the days of Balaam the wicked,",
+      "summary": "Rabbi Elazar explains that the righteous act was God not becoming angry at all during Balaam's days; otherwise Israel would have been destroyed.",
+      "responds_to": [
+        "M10"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M12",
+      "segment_ref": "Berakhot 7a:13",
+      "kind": "support",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "והיינו דקאמר ליה בלעם לבלק מה אקב לא קבה אל ומה אזעם לא זעם ה׳",
+      "quote_en": "And that is what Balaam said to Balak: “How can I curse whom God has not cursed? And how can I condemn whom God has not condemned?”",
+      "summary": "Numbers 23:8 supports this: Balaam admits he cannot condemn because God was not angry during those days.",
+      "responds_to": [
+        "M11"
+      ],
+      "cites": [
+        "Numbers 23:8"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M13",
+      "segment_ref": "Berakhot 7a:14",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "וכמה זעמו רגע וכמה רגע",
+      "quote_en": "And how does His anger a moment. And how is a moment?",
+      "summary": "The Gemara asks again how long God's anger lasts and how long a moment is.",
+      "responds_to": [
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M14",
+      "segment_ref": "Berakhot 7a:14",
+      "kind": "answer",
+      "speaker": "Rabbi Avin",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רבי אבין ואיתימא רבי אבינא רגע כמימריה",
+      "quote_en": "Rabbi Avin, and some say Rabbi Avina, said: to say it [rega]",
+      "summary": "Rabbi Avin (or Rabbi Avina) says a moment is as long as it takes to say the word 'rega'. The passage does not reconcile this with the baraita's numerical measure.",
+      "responds_to": [
+        "M13"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M15",
+      "segment_ref": "Berakhot 7a:15",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ומנא לן דרגע רתח",
+      "quote_en": "From where do we is angry for a moment?",
+      "summary": "The Gemara asks for the source that God is angry for only a moment.",
+      "responds_to": [
+        "M13"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M16",
+      "segment_ref": "Berakhot 7a:15",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "שנאמר כי רגע באפו חיים ברצונו",
+      "quote_en": "As it is stated: “His anger is but for a moment, His favor, for a lifetime”",
+      "summary": "The Gemara gives Psalms 30:6 as the source.",
+      "responds_to": [
+        "M15"
+      ],
+      "cites": [
+        "Psalms 30:6"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M17",
+      "segment_ref": "Berakhot 7a:15",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ואי בעית אימא מהכא חבי כמעט רגע עד יעבר זעם",
+      "quote_en": "And if you wish, say from here, “Hide yourself for a brief moment, until the anger passes”",
+      "summary": "As an alternative source, the Gemara offers Isaiah 26:20.",
+      "responds_to": [
+        "M15"
+      ],
+      "cites": [
+        "Isaiah 26:20"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M18",
+      "segment_ref": "Berakhot 7a:16",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ואימת רתח",
+      "quote_en": "When is angry?",
+      "summary": "The Gemara asks when God becomes angry.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M19",
+      "segment_ref": "Berakhot 7a:16",
+      "kind": "answer",
+      "speaker": "Abaye",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר אביי בהנך תלת שעי קמייתא כי חיורא כרבלתא דתרנגולא וקאי אחד כרעא",
+      "quote_en": "Abaye said: During the first three hours when the sun whitens the crest of the rooster and it stands on one leg.",
+      "summary": "Abaye says it is in the first three hours of the day, at the time the rooster's crest whitens and it stands on one leg.",
+      "responds_to": [
+        "M18"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M20",
+      "segment_ref": "Berakhot 7a:17",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "כל שעתא ושעתא נמי קאי הכי",
+      "quote_en": "also stands that way every hour.",
+      "summary": "The Gemara objects that the rooster stands that way every hour, so this is no sign.",
+      "responds_to": [
+        "M19"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M21",
+      "segment_ref": "Berakhot 7a:18",
+      "kind": "resolution",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "כל שעתא אית ביה שורייקי סומקי בההיא שעתא לית ביה שורייקי סומקי",
+      "quote_en": "every hour there are red streaks when there are no red streaks",
+      "summary": "The Gemara distinguishes the cases: at other hours the crest has red streaks, but at the moment of anger it has none.",
+      "responds_to": [
+        "M20"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M22",
+      "segment_ref": "Berakhot 7a:19",
+      "kind": "story",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ההוא מינא דהוה בשבבותיה דרבי יהושע בן לוי הוה קא מצער ליה טובא בקראי",
+      "quote_en": "A certain heretic who was in Rabbi Yehoshua ben Levi’s neighborhood would upset him verses.",
+      "summary": "Story: Rabbi Yehoshua ben Levi used a rooster to watch for the moment of anger so he could curse a heretic who harassed him, but he fell asleep when the moment came.",
+      "responds_to": [
+        "M21"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M23",
+      "segment_ref": "Berakhot 7a:19",
+      "kind": "statement",
+      "speaker": "Rabbi Yehoshua ben Levi",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר שמע מיניה לאו אורח ארעא למעבד הכי ורחמיו על כל מעשיו כתיב",
+      "quote_en": "he said Conclude from that it is not proper conduct to do so, “His mercy is over all His creations” is written",
+      "summary": "He concludes that doing this is improper, citing Psalms 145:9, 'His mercy is over all His creations.'",
+      "responds_to": [
+        "M22"
+      ],
+      "cites": [
+        "Psalms 145:9"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M24",
+      "segment_ref": "Berakhot 7a:20",
+      "kind": "support",
+      "speaker": "Rabbi Yehoshua ben Levi",
+      "speaker_era": "amora",
+      "quote_aramaic": "וכתיב גם ענוש לצדיק לא טוב",
+      "quote_en": "it is written: “Punishment, even for the righteous, is not good”",
+      "summary": "A further verse supports this: Proverbs 17:26, that punishing is not good even for the righteous.",
+      "responds_to": [
+        "M23"
+      ],
+      "cites": [
+        "Proverbs 17:26"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M25",
+      "segment_ref": "Berakhot 7a:21",
+      "kind": "baraita",
+      "speaker": "Rabbi Meir",
+      "speaker_era": "tanna",
+      "quote_aramaic": "תנא משמיה דרבי מאיר בשעה שהחמה זורחת וכל מלכי מזרח ומערב מניחים כתריהם בראשיהם ומשתחוים לחמה מיד כועס הקדוש ברוך הוא:",
+      "quote_en": "it is taught in the name of Rabbi Meir: When the sun rises and the kings of the East and the West place their crowns on their heads and bow down to the sun, the Holy One, Blessed be He, immediately grows angry.",
+      "summary": "A baraita in Rabbi Meir's name says God grows angry when the sun rises and kings bow down to it, which matches the morning hours.",
+      "responds_to": [
+        "M18"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Where do we learn that one should not placate a person while he is angry?",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "Can anger be attributed to God, and how long does it last?",
+      "move_ids": [
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M13",
+        "M14",
+        "M15",
+        "M16",
+        "M17"
+      ]
+    },
+    {
+      "id": "T3",
+      "question": "In what sense did Balaam 'know the knowledge of the Most High', and what did God's restraint in his days mean?",
+      "move_ids": [
+        "M6",
+        "M7",
+        "M8",
+        "M9",
+        "M10",
+        "M11",
+        "M12"
+      ]
+    },
+    {
+      "id": "T4",
+      "question": "When does God become angry, and how is that moment recognized?",
+      "move_ids": [
+        "M18",
+        "M19",
+        "M20",
+        "M21",
+        "M25"
+      ]
+    },
+    {
+      "id": "T5",
+      "question": "Is it proper to use the moment of divine anger to curse the wicked?",
+      "move_ids": [
+        "M22",
+        "M23",
+        "M24"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "How long is the 'moment' (rega) of God's anger?",
+      "positions": [
+        {
+          "holder": "stam",
+          "holder_era": "tanna",
+          "view": "The baraita says a moment is one fifty-eight thousand, eight hundred and eighty-eighth of an hour.",
+          "move_ids": [
+            "M6"
+          ]
+        },
+        {
+          "holder": "Rabbi Avin",
+          "holder_era": "amora",
+          "view": "Rabbi Avin (some say Rabbi Avina) says a moment lasts as long as it takes to say the word 'rega'.",
+          "move_ids": [
+            "M13",
+            "M14"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The passage gives both measures without reconciling them or deciding between them. It goes straight on to find verses for the idea that God's anger lasts only a moment, an idea both views accept.",
+      "resolution_move_ids": [],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "rega",
+      "kind": "concept",
+      "aramaic": "רגע",
+      "meaning_here": "The 'moment' that God's anger lasts. The passage measures it in two ways: as a fraction of an hour, and as the time it takes to say the word.",
+      "move_ids": [
+        "M6",
+        "M13",
+        "M14",
+        "M15",
+        "M16",
+        "M17"
+      ]
+    },
+    {
+      "term": "ein meratzin le-adam bi-sh'at ka'aso",
+      "kind": "concept",
+      "aramaic": "אין מרצין לו לאדם בשעת כעסו",
+      "meaning_here": "The rule that one should not try to placate a person while he is still angry. Rabbi Yoḥanan learns it from Exodus 33:14.",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "term": "rit'cha",
+      "kind": "concept",
+      "aramaic": "רתחא",
+      "meaning_here": "Anger, here God's anger. The passage asks whether anger can be attributed to God at all.",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "term": "da'at elyon",
+      "kind": "concept",
+      "aramaic": "דעת עליון",
+      "meaning_here": "'Knowledge of the Most High' (Numbers 24:16). The Gemara narrows it to mean only that Balaam could pinpoint the moment of God's anger.",
+      "move_ids": [
+        "M6",
+        "M7"
+      ]
+    },
+    {
+      "term": "lav orach ar'a",
+      "kind": "concept",
+      "aramaic": "לאו אורח ארעא",
+      "meaning_here": "'Not proper conduct.' This is Rabbi Yehoshua ben Levi's conclusion about using the moment of divine anger to curse someone.",
+      "move_ids": [
+        "M23"
+      ]
+    },
+    {
+      "term": "i ba'it eima",
+      "kind": "formula",
+      "aramaic": "ואי בעית אימא",
+      "meaning_here": "Introduces a second verse as an alternative source for the idea that God's anger lasts only a moment.",
+      "move_ids": [
+        "M17"
+      ]
+    },
+    {
+      "term": "shema minah",
+      "kind": "formula",
+      "aramaic": "שמע מיניה",
+      "meaning_here": "'Conclude from this.' Rabbi Yehoshua ben Levi draws a lesson from the fact that he fell asleep.",
+      "move_ids": [
+        "M23"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "Rabbi Yoḥanan, in Rabbi Yosei's name, says one should not placate a person while he is angry. He derives this from Exodus 33:14 (M2), reading 'My face will go' as God telling Moses to wait until His face of wrath passes. God's conduct is the model for how people should behave.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M3",
+        "M5"
+      ],
+      "explanation": "M3 asks whether anger can be attributed to God. The Gemara answers 'yes' by citing a baraita (M5), so a tannaitic source settles the question.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "derasha_other",
+      "premise_move_ids": [],
+      "explanation": "The baraita establishes that God is angry every day from the plain words of Psalms 7:12, 'God is furious every day'.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M5"
+      ],
+      "explanation": "The baraita gives the length of God's anger as one moment (1/58,888 of an hour). It says only Balaam could pinpoint that moment, reading Numbers 24:16 ('He who knows the knowledge of the Most High') about him. M7 objects to how broadly this reads the verse, but M8 answers by narrowing it, so the reading stands.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M6"
+      ],
+      "explanation": "The Gemara reasons that Balaam did not even understand his own donkey, so he cannot have known the mind of the Most High. The objection succeeds: M8 opens with 'Rather' (אלא) and narrows the verse instead of rejecting the challenge.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M8",
+      "kind": "ukimta",
+      "premise_move_ids": [
+        "M6",
+        "M7"
+      ],
+      "explanation": "The Gemara limits Numbers 24:16 as the baraita uses it: Balaam's 'knowledge of the Most High' means only that he could pinpoint the hour of God's anger, not full knowledge of God's mind. This answers M7.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M8"
+      ],
+      "explanation": "The Gemara supports M8 with Micah 6:5, the prophet's call to remember Balak's plot. It ties that verse to Balaam's ability to time a curse to God's anger.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M11",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M10",
+        "M8"
+      ],
+      "explanation": "Rabbi Elazar explains 'so that you may know the righteous acts of the Lord' (Micah 6:5, asked about in M10). The righteous act was that God did not become angry at all during Balaam's days, which kept Balaam's curse from taking effect.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M12",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M11"
+      ],
+      "explanation": "Numbers 23:8, 'how can I condemn whom God has not condemned', is read as teaching that God was not angry all those days. This confirms Rabbi Elazar's explanation in M11.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M14",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M13"
+      ],
+      "explanation": "Rabbi Avin (or Rabbi Avina) defines a moment as the time it takes to say the word 'rega'. This is a different measure from the baraita's 1/58,888 of an hour (M6). The passage does not reconcile the two, but no move here rejects Rabbi Avin's definition.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M16",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M15"
+      ],
+      "explanation": "The Gemara learns that God's anger lasts only a moment from Psalms 30:6, 'His anger is but for a moment'.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M17",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M15"
+      ],
+      "explanation": "As an alternative source ('if you wish, say'), the Gemara offers Isaiah 26:20, 'Hide yourself for a brief moment, until the anger passes'.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M19",
+      "kind": "other",
+      "premise_move_ids": [
+        "M18"
+      ],
+      "explanation": "Abaye answers M18 by placing God's anger in the first three hours of the day. He gives an observable sign: the rooster's crest turns white and it stands on one leg. M20 challenges the sign and M21 refines it, so it stands.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M20",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M19"
+      ],
+      "explanation": "The Gemara objects that a rooster stands this way every hour, so the posture cannot mark the moment of anger. The point is accepted, and M21 answers it by adding a further sign.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M21",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M19",
+        "M20"
+      ],
+      "explanation": "The Gemara distinguishes the cases. At other hours the crest has red streaks; at the moment of anger it has none. This saves Abaye's sign.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M23",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M22"
+      ],
+      "explanation": "Rabbi Yehoshua ben Levi fell asleep at the moment he had waited for (story, M22). From this he concludes ('Conclude from that') that cursing this way is improper, and he grounds that in Psalms 145:9, 'His mercy is over all His creations'.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M24",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M23"
+      ],
+      "explanation": "Proverbs 17:26, 'Punishment, even for the righteous, is not good', is added as a second verse supporting the conclusion that one should not bring punishment on others.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M25",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M18"
+      ],
+      "explanation": "A baraita in Rabbi Meir's name gives the time of God's anger: when the sun rises and kings bow down to it. This tannaitic statement answers M18's question about when God is angry.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 7a:5",
+      "target_ref": "Mishneh Torah, Human Dispositions 5:7",
+      "target_work": "Mishneh Torah, Human Dispositions",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "Rabbi Yoḥanan, in the name of Rabbi Yosei, teaches that one should not try to placate a person while he is angry. He learns this from Exodus 33:14, \"My face will go, and I will give you rest\", read as God telling Moses to wait until His anger passes. The Gemara then asks whether anger can be attributed to God at all. It answers yes from a baraita: God is angry every day (Psalms 7:12), but only for a moment, and only Balaam could pinpoint that moment. The Gemara objects that Balaam did not understand even his own donkey. It answers by narrowing the claim to Balaam's ability to time the moment of anger. Rabbi Elazar uses Micah 6:5 and Numbers 23:8 to show that God's kindness lay in not becoming angry at all during Balaam's days. On how long the moment lasts, the baraita gives 1/58,888 of an hour and Rabbi Avin (or Rabbi Avina) says it is as long as it takes to say \"rega\". The passage leaves the two side by side and brings verses showing that the anger lasts only a moment. Abaye places the moment in the first three hours of the day and gives a sign: the rooster's crest turns white, without red streaks, as it stands on one leg. A teaching in Rabbi Meir's name ties the anger to sunrise, when kings bow to the sun. The unit ends with a story about Rabbi Yehoshua ben Levi. He tried to use this moment to curse a heretic who harassed him, fell asleep, and concluded that doing so is improper, since \"His mercy is over all His creations\" and \"Punishment, even for the righteous, is not good.\"",
+    "open_questions": [
+      "Do the baraita's 1/58,888 of an hour and Rabbi Avin's 'as long as it takes to say rega' really disagree? Rabbi Avin may simply be describing the same tiny length in another way. The passage never says, and the record of a standing dispute (D1) depends on reading them as rivals.",
+      "How does the opening teaching (do not placate someone while he is angry) connect to the later material on divine anger? Is the Balaam and timing discussion a tangent prompted by the question 'is there anger before God?', or does it carry the rule further?",
+      "Is Abaye's 'first three hours' meant to fit Rabbi Meir's 'when the sun rises' (one narrowing the other), or are these independent accounts? The passage puts them next to each other without comment.",
+      "Rabbi Yehoshua ben Levi concludes it is 'not proper conduct'. Does that rule out cursing the wicked altogether, or only exploiting the moment of divine anger to do it? The verses he cites (Psalms 145:9, Proverbs 17:26) could support either."
+    ],
+    "reading_notes": [
+      "Reading Exodus 33:14 as 'wait until My face of anger passes' (M2) is an explanation of the verse. It may come from the explanatory gloss rather than Rabbi Yoḥanan's own words. The text only cites the verse.",
+      "M6's summary includes Balaam and Numbers 24:16, but its quoted span covers only the numerical measure. The Balaam part of the baraita is reported, not quoted.",
+      "Some English quotes are fragmentary because they come from the literal translation without its bracketed words (e.g. M14 'to say it [rega]', M15, M18, M20, M21). That makes the exact wording of Rabbi Avin's definition and of the rooster sign depend on the translation.",
+      "M13 repeats the baraita's own question ('and how long is His anger? A moment'). Taking it as a fresh question from the Gemara that opens Rabbi Avin's alternative measure is a structural reading.",
+      "The story's details (watching a rooster, falling asleep at the moment) are carried by the summary of M22 rather than by its quoted span.",
+      "M24 ('and it is written') is attributed to Rabbi Yehoshua ben Levi as continuing his statement. It could instead be the Gemara's anonymous voice adding a second verse.",
+      "M25 is presented as a baraita in Rabbi Meir's name and linked to M18's question. Tying it to Abaye's morning hours is an interpretation.",
+      "Labelling the timing of Balaam's knowledge (M8) an ukimta, and treating M7's objection as one that succeeds because of the word 'Rather' (אלא), are analytical classifications, not the Gemara's own terms.",
+      "The codification link to Mishneh Torah, Human Dispositions 5:7 comes from the upstream artifacts. The passage does not cite it, so it plays no part in this account of how the passage resolves."
+    ]
+  },
+  "verification": {
+    "moves": 25,
+    "verified": 25,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 7058,
+        "output": 6561,
+        "calls": 1,
+        "seconds": 47.2
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 12650,
+        "output": 1501,
+        "calls": 1,
+        "seconds": 21.6
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 12120,
+        "output": 3019,
+        "calls": 1,
+        "seconds": 26.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 10051,
+        "output": 2172,
+        "calls": 1,
+        "seconds": 22.2
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 25,
+    "verified_moves": 25,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 1,
+    "inferences": 18,
+    "tokens_in": 41879,
+    "tokens_out": 13253,
+    "calls": 4,
+    "seconds": 95.9
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

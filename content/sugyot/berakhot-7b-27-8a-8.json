@@ -1,0 +1,837 @@
+{
+  "ref": "Berakhot 7b:27-8a:8",
+  "segments": [
+    "Berakhot 7b:27",
+    "Berakhot 7b:28",
+    "Berakhot 8a:1",
+    "Berakhot 8a:2",
+    "Berakhot 8a:3",
+    "Berakhot 8a:4",
+    "Berakhot 8a:5",
+    "Berakhot 8a:6",
+    "Berakhot 8a:7",
+    "Berakhot 8a:8"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:15:06+00:00",
+  "topic": "The value of communal prayer and synagogue attendance: Rabbi Yitzḥak and Rav Naḥman, verses for the \"time of favor\", synagogue attendance and long life, and Rav Ḥisda on entering two doorways",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 7b:27",
+      "kind": "question",
+      "speaker": "Rabbi Yitzḥak",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר ליה רבי יצחק לרב נחמן מאי טעמא לא אתי מר לבי כנישתא לצלויי",
+      "quote_en": "Rabbi Yitzḥak said to Rav Naḥman: Why did the Master not come to the synagogue to pray?",
+      "summary": "Rabbi Yitzḥak asks Rav Naḥman why he did not come to the synagogue to pray.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 7b:27",
+      "kind": "answer",
+      "speaker": "Rav Naḥman",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר ליה לא יכילנא",
+      "quote_en": "said to him: I was unable",
+      "summary": "Rav Naḥman answers that he was unable to come.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 7b:27",
+      "kind": "statement",
+      "speaker": "Rabbi Yitzḥak",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר ליה לכנפי למר עשרה וליצלי",
+      "quote_en": "said to him: Let the Master gather ten and pray.",
+      "summary": "Rabbi Yitzḥak suggests that Rav Naḥman gather a quorum of ten and pray with them.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 7b:27",
+      "kind": "answer",
+      "speaker": "Rav Naḥman",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר ליה טריחא לי מלתא",
+      "quote_en": "said to him: It is difficult for me",
+      "summary": "Rav Naḥman turns down the suggestion because it would be too much trouble.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 7b:27",
+      "kind": "statement",
+      "speaker": "Rabbi Yitzḥak",
+      "speaker_era": "amora",
+      "quote_aramaic": "ולימא ליה מר לשלוחא דצבורא בעידנא דמצלי צבורא ליתי ולודעיה למר",
+      "quote_en": "The Master should tell the congregation messenger when the congregation is praying to come and inform the Master",
+      "summary": "Rabbi Yitzḥak proposes instead that a messenger tell Rav Naḥman when the congregation is praying, so he can pray at the same time.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 7b:28",
+      "kind": "question",
+      "speaker": "Rav Naḥman",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר ליה מאי כולי האי",
+      "quote_en": "He asked: What is all this",
+      "summary": "Rav Naḥman asks why Rabbi Yitzḥak is going to such lengths.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 7b:28",
+      "kind": "answer",
+      "speaker": "Rabbi Yitzḥak",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר ליה דאמר רבי יוחנן משום רבי שמעון בן יוחי",
+      "quote_en": "said to him: As Rabbi Yoḥanan said in the name of Rabbi Shimon ben Yoḥai:",
+      "summary": "Rabbi Yitzḥak answers by citing a teaching of Rabbi Yoḥanan in the name of Rabbi Shimon ben Yoḥai.",
+      "responds_to": [
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 8a:1",
+      "kind": "statement",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "מאי דכתיב ואני תפלתי לך ה׳ עת רצון אימתי עת רצון בשעה שהצבור מתפללין",
+      "quote_en": "When is a time of favor? at the time when the congregation is praying.",
+      "summary": "Explains the \"time of favor\" in Psalms 69:14 as the time when the congregation is praying.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [
+        "Psalms 69:14"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 8a:2",
+      "kind": "statement",
+      "speaker": "Rabbi Yosei, son of Rabbi Ḥanina",
+      "speaker_era": "amora",
+      "quote_aramaic": "רבי יוסי ברבי חנינא אמר מהכא כה אמר ה׳ בעת רצון עניתיך",
+      "quote_en": "Rabbi Yosei, son of Rabbi Ḥanina, said that from here:",
+      "summary": "Gives another verse, Isaiah 49:8, as the source for the special status of communal prayer.",
+      "responds_to": [
+        "M8"
+      ],
+      "cites": [
+        "Isaiah 49:8"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 8a:3",
+      "kind": "statement",
+      "speaker": "Rabbi Aḥa, son of Rabbi Ḥanina",
+      "speaker_era": "amora",
+      "quote_aramaic": "רבי אחא ברבי חנינא אמר מהכא הן אל כביר ולא ימאס וכתיב פדה בשלום נפשי מקרב לי כי ברבים היו עמדי",
+      "quote_en": "Rabbi Aḥa, son of Rabbi Ḥanina, said from here:",
+      "summary": "Derives the same point from Job 36:5 together with Psalms 55:19, \"for there were many with me.\"",
+      "responds_to": [
+        "M8"
+      ],
+      "cites": [
+        "Job 36:5",
+        "Psalms 55:19"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 8a:4",
+      "kind": "support",
+      "speaker": "Rabbi Natan",
+      "speaker_era": "tanna",
+      "quote_aramaic": "תניא נמי הכי רבי נתן אומר מנין שאין הקדוש ברוך הוא מואס בתפלתן של רבים",
+      "quote_en": "That was also taught Rabbi Natan says: From where do we know that the Holy One, Blessed be He, does not despise the prayer of the masses?",
+      "summary": "A baraita supports Rabbi Aḥa: Rabbi Natan uses the same two verses to show that God does not despise the prayer of the many.",
+      "responds_to": [
+        "M10"
+      ],
+      "cites": [
+        "Job 36:5",
+        "Psalms 55:19"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M12",
+      "segment_ref": "Berakhot 8a:4",
+      "kind": "baraita",
+      "speaker": "Rabbi Natan",
+      "speaker_era": "tanna",
+      "quote_aramaic": "כל העוסק בתורה ובגמילות חסדים ומתפלל עם הצבור מעלה אני עליו כאילו פדאני לי ולבני מבין אומות העולם",
+      "quote_en": "Anyone who engages in Torah and in acts of kindness, and prays with the congregation, I ascribe to him as if he redeemed Me and My children from among the nations of the world.",
+      "summary": "The baraita continues: God credits anyone who studies Torah, does acts of kindness and prays with the congregation as if he redeemed God and Israel from the nations.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M13",
+      "segment_ref": "Berakhot 8a:5",
+      "kind": "statement",
+      "speaker": "Reish Lakish",
+      "speaker_era": "amora",
+      "quote_aramaic": "כל מי שיש לו בית הכנסת בעירו ואינו נכנס שם להתפלל נקרא שכן רע",
+      "quote_en": "One who has a synagogue in his city but does not enter to pray there is called an evil neighbor,",
+      "summary": "Reish Lakish teaches that someone who has a synagogue in his city but does not pray there is called an evil neighbor and brings exile on himself and his children.",
+      "responds_to": [],
+      "cites": [
+        "Jeremiah 12:14"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M14",
+      "segment_ref": "Berakhot 8a:6",
+      "kind": "story",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמרו ליה לרבי יוחנן איכא סבי בבבל תמה ואמר למען ירבו ימיכם וימי בניכם על האדמה כתיב אבל בחוצה לארץ לא",
+      "quote_en": "told Rabbi Yoḥanan there are elders in Babylonia, he was confounded and said:",
+      "summary": "Told that there are elderly people in Babylonia, Rabbi Yoḥanan is puzzled, since Deuteronomy 11:21 promises long life only in the Land of Israel.",
+      "responds_to": [],
+      "cites": [
+        "Deuteronomy 11:21"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M15",
+      "segment_ref": "Berakhot 8a:6",
+      "kind": "resolution",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "כיון דאמרי ליה מקדמי ומחשכי לבי כנישתא אמר היינו דאהני להו",
+      "quote_en": "When they told him go early and go late to the synagogue, he said: That is what was effective for them",
+      "summary": "When told that the Babylonians go to the synagogue early and stay late, Rabbi Yoḥanan concludes that this is what gives them long life.",
+      "responds_to": [
+        "M14"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M16",
+      "segment_ref": "Berakhot 8a:7",
+      "kind": "support",
+      "speaker": "Rabbi Yehoshua ben Levi",
+      "speaker_era": "amora",
+      "quote_aramaic": "דאמר רבי יהושע בן לוי לבניה קדימו וחשיכו ועיילו לבי כנישתא כי היכי דתורכו חיי",
+      "quote_en": "As Rabbi Yehoshua ben Levi said to his sons: Go early and go late and enter the synagogue, so that your lives will be extended.",
+      "summary": "Supports this with Rabbi Yehoshua ben Levi's instruction to his sons to go to the synagogue early and late so that their lives would be extended.",
+      "responds_to": [
+        "M15"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M17",
+      "segment_ref": "Berakhot 8a:7",
+      "kind": "statement",
+      "speaker": "Rabbi Aḥa, son of Rabbi Ḥanina",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רבי אחא ברבי חנינא מאי קרא אשרי אדם שמע לי לשקד על דלתתי יום יום",
+      "quote_en": "Rabbi Aḥa, son of Rabbi Ḥanina, said: what verse",
+      "summary": "Rabbi Aḥa gives Proverbs 8:34–35 as the verse behind this: watching daily at God's gates leads to finding life.",
+      "responds_to": [
+        "M16"
+      ],
+      "cites": [
+        "Proverbs 8:34",
+        "Proverbs 8:35"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M18",
+      "segment_ref": "Berakhot 8a:8",
+      "kind": "statement",
+      "speaker": "Rav Ḥisda",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רב חסדא לעולם יכנס אדם שני פתחים בבית הכנסת",
+      "quote_en": "Rav Ḥisda said: A person should always enter two doorways into the synagogue.",
+      "summary": "Rav Ḥisda teaches that a person should always enter two doorways into the synagogue.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M19",
+      "segment_ref": "Berakhot 8a:8",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "שני פתחים סלקא דעתך",
+      "quote_en": "Does it enter your mind two doorways",
+      "summary": "The Gemara asks how he could literally mean two actual doorways.",
+      "responds_to": [
+        "M18"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M20",
+      "segment_ref": "Berakhot 8a:8",
+      "kind": "resolution",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אלא אימא שיעור שני פתחים ואחר כך יתפלל:",
+      "quote_en": "say one should enter a distance of two doorways and then pray.",
+      "summary": "The Gemara reads Rav Ḥisda's statement as entering the distance of two doorways and then praying.",
+      "responds_to": [
+        "M19"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Why should one go to such lengths to pray at the same time as the congregation?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9",
+        "M10",
+        "M11",
+        "M12"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "What is the duty, and the reward, of praying in the synagogue, including long life outside the Land of Israel?",
+      "move_ids": [
+        "M13",
+        "M14",
+        "M15",
+        "M16",
+        "M17"
+      ]
+    },
+    {
+      "id": "T3",
+      "question": "What does Rav Ḥisda mean by entering two doorways into the synagogue?",
+      "move_ids": [
+        "M18",
+        "M19",
+        "M20"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "Which verse is the source for the special standing of communal prayer (that the time the congregation prays is a time of favor, and that God does not reject the prayer of the many)?",
+      "positions": [
+        {
+          "holder": "Rabbi Yoḥanan",
+          "holder_era": "amora",
+          "view": "In the name of Rabbi Shimon ben Yoḥai, the source is Psalms 69:14, 'my prayer be unto You … in a time of favor'. The time of favor is when the congregation prays.",
+          "move_ids": [
+            "M7",
+            "M8"
+          ]
+        },
+        {
+          "holder": "Rabbi Yosei, son of Rabbi Ḥanina",
+          "holder_era": "amora",
+          "view": "The source is Isaiah 49:8, 'in a time of acceptance I have answered you'.",
+          "move_ids": [
+            "M9"
+          ]
+        },
+        {
+          "holder": "Rabbi Aḥa, son of Rabbi Ḥanina",
+          "holder_era": "amora",
+          "view": "The source is Job 36:5, 'God is mighty, He despises no one', read together with Psalms 55:19, 'for there were many with me'.",
+          "move_ids": [
+            "M10"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The three derivations are listed one after another with 'mehakha' ('from here'). The Gemara does not choose between them. A baraita of Rabbi Natan ('tanya nami hakhi') supports Rabbi Aḥa's pair of verses, but the passage does not reject the other two sources.",
+      "resolution_move_ids": [
+        "M11"
+      ],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "et ratzon",
+      "kind": "concept",
+      "aramaic": "עת רצון",
+      "meaning_here": "A 'time of favor' when prayer is accepted. Here it is identified as the time when the congregation prays.",
+      "move_ids": [
+        "M8",
+        "M9"
+      ]
+    },
+    {
+      "term": "tefillat ha-tzibbur / tefillatan shel rabbim",
+      "kind": "concept",
+      "aramaic": "בתפלתן של רבים",
+      "meaning_here": "The prayer of the many, i.e. communal prayer, which God does not reject.",
+      "move_ids": [
+        "M10",
+        "M11",
+        "M12"
+      ]
+    },
+    {
+      "term": "asara",
+      "kind": "concept",
+      "aramaic": "עשרה",
+      "meaning_here": "A quorum of ten men gathered to pray as a congregation.",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "term": "sheluḥa de-tzibbura",
+      "kind": "concept",
+      "aramaic": "לשלוחא דצבורא",
+      "meaning_here": "A messenger of the congregation who would tell Rav Naḥman when the congregation was praying, so he could pray at the same time.",
+      "move_ids": [
+        "M5"
+      ]
+    },
+    {
+      "term": "shakhen ra",
+      "kind": "concept",
+      "aramaic": "שכן רע",
+      "meaning_here": "An 'evil neighbor': someone who has a synagogue in his city and does not go in to pray there.",
+      "move_ids": [
+        "M13"
+      ]
+    },
+    {
+      "term": "mekadmei u-maḥshikhei",
+      "kind": "concept",
+      "aramaic": "מקדמי ומחשכי",
+      "meaning_here": "Going to the synagogue early in the morning and late in the evening, which the passage credits with lengthening life.",
+      "move_ids": [
+        "M15",
+        "M16"
+      ]
+    },
+    {
+      "term": "shiur shnei petaḥim",
+      "kind": "concept",
+      "aramaic": "שיעור שני פתחים",
+      "meaning_here": "The distance of two doorways that one should go into the synagogue before praying.",
+      "move_ids": [
+        "M20"
+      ]
+    },
+    {
+      "term": "mehakha",
+      "kind": "formula",
+      "aramaic": "מהכא",
+      "meaning_here": "'From here': introduces another sage's alternative scriptural source for the same teaching.",
+      "move_ids": [
+        "M9",
+        "M10"
+      ]
+    },
+    {
+      "term": "tanya nami hakhi",
+      "kind": "formula",
+      "aramaic": "תניא נמי הכי",
+      "meaning_here": "'It was also taught so': brings a baraita (Rabbi Natan) that supports an amora's derivation.",
+      "move_ids": [
+        "M11"
+      ]
+    },
+    {
+      "term": "salka da'atakh … ela eima",
+      "kind": "formula",
+      "aramaic": "סלקא דעתך",
+      "meaning_here": "'Does it enter your mind?': rejects the literal reading of Rav Ḥisda's words, after which 'ela eima' ('rather, say') gives the corrected reading.",
+      "move_ids": [
+        "M19",
+        "M20"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M5",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M4",
+        "M7",
+        "M8"
+      ],
+      "explanation": "Rabbi Yitzḥak's fallback proposal is to have a messenger tell Rav Naḥman when the congregation prays, so he can pray at that moment. When challenged (M6), he grounds it in M7/M8: Rabbi Yoḥanan's teaching in the name of Rabbi Shimon ben Yoḥai that the time the congregation prays is a 'time of favor'. So praying at the same time as the congregation counts for something even when one is not physically with it. The passage accepts this justification.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M6",
+        "M8"
+      ],
+      "explanation": "Rav Naḥman asks 'What is all this?' Rabbi Yitzḥak answers by citing an earlier authority, Rabbi Yoḥanan in the name of Rabbi Shimon ben Yoḥai, whose exegesis follows in M8. The teaching is offered as the basis for his effort, and the passage accepts it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M8",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M7"
+      ],
+      "explanation": "Exegesis of Psalms 69:14. The verse speaks of praying in an 'עת רצון', a time of favor. The question 'when is a time of favor?' is answered by identifying it with the time the congregation prays. This is a definitional reading of a verse term, a standard aggadic derasha.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M8"
+      ],
+      "explanation": "Rabbi Yosei son of Rabbi Ḥanina says the point comes 'from here', Isaiah 49:8: 'in a time of acceptance I have answered you'. It is an alternative proof-text for the same conclusion, presumably taking 'time of acceptance' as communal prayer, as in M8. It offers a different source without disputing the conclusion.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M10",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M8"
+      ],
+      "explanation": "Rabbi Aḥa son of Rabbi Ḥanina joins two verses. Job 36:5 ('God ... will not despise') is paired via 'וכתיב' with Psalms 55:19 ('He has redeemed my soul ... for there were many with me'). Together they show that prayer offered with the many is not rejected and is answered. This is a combined-verse derasha for the same conclusion as M8.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M11",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M10",
+        "M12"
+      ],
+      "explanation": "'תניא נמי הכי': a baraita in Rabbi Natan's name uses the same two verses to show that God does not despise the prayer of the many. The tannaitic source backs Rabbi Aḥa's amoraic derivation.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M12",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M11"
+      ],
+      "explanation": "The baraita goes on to expound Psalms 55:19, 'He has redeemed my soul in peace'. It concludes that God credits whoever engages in Torah and acts of kindness and prays with the congregation as if he redeemed God and His children from the nations. The text gives no step-by-step derivation; the links to Torah and kindness are in the explanatory gloss, not the Gemara. The baraita's conclusion stands unchallenged in the passage.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M13",
+      "kind": "derasha_other",
+      "premise_move_ids": [],
+      "explanation": "Reish Lakish applies Jeremiah 12:14 ('My evil neighbors who touch My inheritance ... I will pluck them up') to someone who has a synagogue in his city but does not enter it to pray. Such a person is called an evil neighbor. He also brings exile on himself and his children, drawn from 'I will pluck them up from off their land'. This applies verse language to a person's conduct.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M15",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M14"
+      ],
+      "explanation": "Rabbi Yoḥanan's puzzle (M14) is that Deuteronomy 11:21 promises long days 'upon the land', which implies not outside it. Hearing that the Babylonians go to the synagogue early and stay late, he reasons that this practice is what works for them. So the long lives come from another cause and do not contradict the verse. The puzzle is resolved, not left standing.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M16",
+      "kind": "other",
+      "premise_move_ids": [
+        "M15"
+      ],
+      "explanation": "Support from an amoraic tradition: Rabbi Yehoshua ben Levi told his sons to go early and late to the synagogue so their lives would be extended. His instruction corroborates Rabbi Yoḥanan's conclusion that synagogue attendance lengthens life. It is an amora's dictum rather than a Mishnah or baraita, so it is classed as 'other'.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M17",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M16"
+      ],
+      "explanation": "Rabbi Aḥa son of Rabbi Ḥanina answers 'what is the verse?' with Proverbs 8:34: 'watching daily at My gates, guarding at My door posts', read as frequent synagogue attendance. He adds 'וכתיב בתריה', the verse that follows (8:35): 'whoso finds Me finds life'. Reading the next verse as the reward ties attendance to long life.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M19",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M18"
+      ],
+      "explanation": "The anonymous Gemara rejects reading Rav Ḥisda literally ('Does it enter your mind two doorways?'), since a literal requirement of two actual doorways is implausible. It is resolved by M20, so it does not leave M18 standing as contested.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M20",
+      "kind": "other",
+      "premise_move_ids": [
+        "M18",
+        "M19"
+      ],
+      "explanation": "A rereading of the statement ('אלא אימא'): Rav Ḥisda's words are reinterpreted as entering a distance of two doorways, and then praying. This removes the objection in M19 by redefining the requirement, not by limiting it to a particular case. The passage ends with this reading accepted.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 8a:1",
+      "target_ref": "Mishneh Torah, Prayer and the Priestly Blessing 8:1",
+      "target_work": "Mishneh Torah, Prayer and the Priestly Blessing",
+      "move_ids": [
+        "M8"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8a:1",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 19",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M8"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8a:1",
+      "target_ref": "Shulchan Arukh, Orach Chayim 90:9",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M8"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8a:1",
+      "target_ref": "Tur, Orach Chayim 90",
+      "target_work": "Tur",
+      "move_ids": [
+        "M8"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8a:5",
+      "target_ref": "Mishneh Torah, Prayer and the Priestly Blessing 8:1",
+      "target_work": "Mishneh Torah, Prayer and the Priestly Blessing",
+      "move_ids": [
+        "M13"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8a:5",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 19",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M13"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8a:5",
+      "target_ref": "Shulchan Arukh, Orach Chayim 90:11",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M13"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8a:5",
+      "target_ref": "Tur, Orach Chayim 90",
+      "target_work": "Tur",
+      "move_ids": [
+        "M13"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8a:8",
+      "target_ref": "Mishneh Torah, Prayer and the Priestly Blessing 8:2",
+      "target_work": "Mishneh Torah, Prayer and the Priestly Blessing",
+      "move_ids": [
+        "M18",
+        "M19",
+        "M20"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8a:8",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 19",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M18",
+        "M19",
+        "M20"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8a:8",
+      "target_ref": "Shulchan Arukh, Orach Chayim 90:20",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M18",
+        "M19",
+        "M20"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8a:8",
+      "target_ref": "Tur, Orach Chayim 90",
+      "target_work": "Tur",
+      "move_ids": [
+        "M18",
+        "M19",
+        "M20"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "The passage asks why communal prayer and going to the synagogue matter so much. Rav Naḥman says he was unable to get to the synagogue. Rabbi Yitzḥak first suggests he gather ten men to pray with him, then that a messenger tell him when the congregation is praying. Asked \"What is all this?\", he cites Rabbi Yoḥanan in the name of Rabbi Shimon ben Yoḥai: the \"time of favor\" in Psalms 69:14 is the time the congregation prays. Rabbi Yosei son of Rabbi Ḥanina gives Isaiah 49:8 as the source instead. Rabbi Aḥa son of Rabbi Ḥanina joins Job 36:5 with Psalms 55:19 (\"for there were many with me\"), and a baraita of Rabbi Natan backs his pair of verses. The Gemara keeps all three sources and does not choose between them. Then come three further teachings. Reish Lakish calls someone who skips his town's synagogue an \"evil neighbor\" (Jeremiah 12:14). Rabbi Yoḥanan, puzzled that Babylonians live long outside the Land, explains it by their going to the synagogue early and late; Rabbi Yehoshua ben Levi's advice to his sons and Rabbi Aḥa's reading of Proverbs 8:34–35 support this. Finally, Rav Ḥisda's \"two doorways\" is reread by the anonymous Gemara as entering \"a distance of two doorways\" before praying, and the passage ends with that reading accepted.",
+    "open_questions": [
+      "The passage never says how Rav Naḥman responded to Rabbi Yitzḥak's justification. Did he accept the messenger plan? The passage gives no answer.",
+      "Does praying at the same moment as the congregation, without being there, fully share in the 'time of favor'? Or is it a lesser substitute for praying with ten? The passage endorses the plan but does not rank it.",
+      "Is D1 really a disagreement or just a list of extra proof-texts? Rabbi Aḥa's verses back a slightly different claim (God does not despise the prayer of the many) than Rabbi Yoḥanan's 'time of favor'. The three sources may not be strictly interchangeable.",
+      "Rabbi Natan's baraita (M12) promises reward for Torah study, acts of kindness and praying with the congregation together. Is each one needed, or does each count on its own? The passage does not say.",
+      "What exactly does 'a distance of two doorways' require? Going well inside the synagogue, or not praying at the entrance? The anonymous Gemara's rereading does not spell it out.",
+      "The reason Rav Naḥman 'was unable' to come is never given in the quoted text."
+    ],
+    "reading_notes": [
+      "D1 is called a 'dispute' mainly for structure. Each sage says 'from here' (mehakha) and offers another source; none disputes the conclusion. The baraita supports Rabbi Aḥa but does not reject the other two sources.",
+      "'Time of favor' (Psalms 69:14) and 'time of acceptance' (Isaiah 49:8) are different English words for the same Hebrew word, ratzon. The two derivations are closer in the original than the English suggests.",
+      "M12 has no responds_to link in the moves. As the inferences note, any step-by-step link between Psalms 55:19 and Torah study or acts of kindness comes from the explanatory gloss, not from Rabbi Natan.",
+      "The quoted text of Reish Lakish's teaching (M13) covers only the phrase 'evil neighbor'. The added claim that he brings exile on himself and his children rests on the summary and inference, said to come from 'I will pluck them up'. That should be checked against the full segment.",
+      "In M17 the quoted text cites only Proverbs 8:34. Pairing it with 8:35 ('whoso finds Me finds life') comes from the inference's report of 'and it is written after it' (וכתיב בתריה), not from the quote itself.",
+      "In M5, 'congregation messenger' translates שלוחא דצבורא. It could mean a messenger sent by the congregation or the prayer leader; the reading matters for who would carry out the plan.",
+      "In M14, סבי is translated 'elders'. In context it means elderly, long-lived people, not office-holders.",
+      "Calling M15 a sevara and M16 'other' (support from an amora) is our classification, not the Gemara's wording.",
+      "The codification entries only show that later works draw on these segments. They are not used here to resolve anything in the passage, and no ruling is implied."
+    ]
+  },
+  "verification": {
+    "moves": 20,
+    "verified": 20,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 6871,
+        "output": 5672,
+        "calls": 1,
+        "seconds": 41.6
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 11648,
+        "output": 1972,
+        "calls": 1,
+        "seconds": 17.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 11118,
+        "output": 3074,
+        "calls": 1,
+        "seconds": 27.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 10391,
+        "output": 2199,
+        "calls": 1,
+        "seconds": 32.4
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 20,
+    "verified_moves": 20,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 1,
+    "inferences": 13,
+    "tokens_in": 40028,
+    "tokens_out": 12917,
+    "calls": 4,
+    "seconds": 101.9
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

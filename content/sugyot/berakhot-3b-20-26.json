@@ -1,0 +1,504 @@
+{
+  "ref": "Berakhot 3b:20-26",
+  "segments": [
+    "Berakhot 3b:20",
+    "Berakhot 3b:21",
+    "Berakhot 3b:22",
+    "Berakhot 3b:23",
+    "Berakhot 3b:24",
+    "Berakhot 3b:25",
+    "Berakhot 3b:26"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:02:29+00:00",
+  "topic": "Whether King David rose at midnight or in the evening, and what the word neshef means",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 3b:20",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ודוד בפלגא דליליא הוה קאי מאורתא הוה קאי דכתיב קדמתי בנשף ואשועה",
+      "quote_en": "Did David rise at midnight? He rose in the evening.",
+      "summary": "The Gemara challenges the claim that David rose at midnight: a verse says he rose at the neshef, which suggests the evening.",
+      "responds_to": [],
+      "cites": [
+        "\"I rose with the neshef and cried\""
+      ],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 3b:20",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "וממאי דהאי נשף אורתא הוא",
+      "quote_en": "And how that this neshef is the evening?",
+      "summary": "The Gemara asks how we know that neshef means evening.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 3b:20",
+      "kind": "support",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "דכתיב בנשף בערב יום באישון לילה ואפלה",
+      "quote_en": "As it is written: “In the neshef, in the evening of the day, in the blackness of night and the darkness”",
+      "summary": "A verse that puts neshef next to evening and night shows that neshef means evening, which backs up the challenge.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [
+        "\"In the neshef, in the evening of the day, in the blackness of night and the darkness\""
+      ],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 3b:21",
+      "kind": "resolution",
+      "speaker": "Rabbi Oshaya",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רב אושעיא אמר רבי אחא הכי קאמר (דוד) מעולם לא עבר עלי חצות לילה בשינה",
+      "quote_en": "Rabbi Oshaya said Rabbi Aḥa said: David said as follows: Midnight never passed me by in my sleep.",
+      "summary": "Rabbi Oshaya, quoting Rabbi Aḥa, settles the contradiction: David meant that he was never asleep when midnight came, so the two verses can both be true.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 3b:22",
+      "kind": "resolution",
+      "speaker": "Rabbi Zeira",
+      "speaker_era": "amora",
+      "quote_aramaic": "רבי זירא אמר עד חצות לילה היה מתנמנם כסוס מכאן ואילך היה מתגבר כארי",
+      "quote_en": "Rabbi Zeira said: Until midnight, would doze like a horse, From on, he would gain the strength of a lion.",
+      "summary": "Rabbi Zeira splits the night in two: before midnight David only dozed lightly like a horse, and from midnight on he was up with the strength of a lion.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 3b:22",
+      "kind": "resolution",
+      "speaker": "Rav Ashi",
+      "speaker_era": "amora",
+      "quote_aramaic": "רב אשי אמר עד חצות לילה היה עוסק בדברי תורה מכאן ואילך בשירות ותשבחות",
+      "quote_en": "Rav Ashi said: Until midnight, he would study Torah, and from on, songs and praise,",
+      "summary": "Rav Ashi splits the night by activity: David studied Torah until midnight and sang songs and praise after it, so he was awake at both times.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 3b:23",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ונשף אורתא הוא הא נשף צפרא הוא דכתיב ויכם דוד מהנשף ועד הערב למחרתם",
+      "quote_en": "Does neshef mean evening? Doesn’t neshef mean morning?",
+      "summary": "The Gemara challenges the idea that neshef means evening, citing a verse where 'from the neshef until the evening' seems to mean from morning until night.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [
+        "\"And David slew them from the neshef until the evening of the next day\""
+      ],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 3b:24",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "לא מאורתא ועד אורתא",
+      "quote_en": "No, from evening until evening.",
+      "summary": "The Gemara answers that the verse means from one evening to the next evening, so neshef can still mean evening.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 3b:25",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אי הכי לכתוב מהנשף ועד הנשף או מהערב ועד הערב",
+      "quote_en": "If so, let be written: From the neshef until the neshef, or from the evening until the evening.",
+      "summary": "The Gemara rejects that answer: if the verse meant evening to evening, it would have used the same word twice, not two different words.",
+      "responds_to": [
+        "M8"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 3b:26",
+      "kind": "resolution",
+      "speaker": "Rava",
+      "speaker_era": "amora",
+      "quote_aramaic": "אלא אמר רבא תרי נשפי הוו נשף ליליא ואתי יממא נשף יממא ואתי ליליא",
+      "quote_en": "Rather, Rava said: There are two neshef,",
+      "summary": "Rava settles the question: there are two times called neshef, when night passes and day comes and when day passes and night comes, so the word can mean either morning or evening.",
+      "responds_to": [
+        "M7",
+        "M9"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Did David rise at midnight or in the evening, given verses that seem to say both?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "Does neshef mean evening or morning?",
+      "move_ids": [
+        "M7",
+        "M8",
+        "M9",
+        "M10"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "How can David have risen at midnight when another verse says he rose at the neshef, understood as evening?",
+      "positions": [
+        {
+          "holder": "Rabbi Oshaya",
+          "holder_era": "amora",
+          "view": "Quoting Rabbi Aḥa: David meant that midnight never passed while he was asleep. Rising at the neshef and being awake at midnight both fit with this.",
+          "move_ids": [
+            "M4"
+          ]
+        },
+        {
+          "holder": "Rabbi Zeira",
+          "holder_era": "amora",
+          "view": "Until midnight David dozed lightly, like a horse. From midnight on he was fully up with the strength of a lion.",
+          "move_ids": [
+            "M5"
+          ]
+        },
+        {
+          "holder": "Rav Ashi",
+          "holder_era": "amora",
+          "view": "Until midnight David studied Torah, and from midnight on he sang songs and praise. So he was awake in both parts of the night.",
+          "move_ids": [
+            "M6"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The passage gives three different answers to the stam's challenge and does not choose between them. Rava later says neshef can also mean morning, which removes the premise of the challenge, but the passage does not link this back to these answers.",
+      "resolution_move_ids": [
+        "M4",
+        "M5",
+        "M6"
+      ],
+      "distinction": "Each answer divides David's night at midnight in a different way: never asleep when midnight came, dozing versus fully awake, or Torah study versus songs and praise. This lets both verses be true."
+    },
+    {
+      "id": "D2",
+      "question": "Does the word neshef mean evening or morning?",
+      "positions": [
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "Neshef means evening. A verse puts neshef next to 'evening of the day' and 'blackness of night', and 'from the neshef until the evening' is read as from one evening to the next.",
+          "move_ids": [
+            "M2",
+            "M3",
+            "M8"
+          ]
+        },
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "Neshef means morning. 'From the neshef until the evening of the next day' must mean from morning to night, since otherwise the verse would have used the same word twice.",
+          "move_ids": [
+            "M7",
+            "M9"
+          ]
+        }
+      ],
+      "status": "reconciled_by_distinction",
+      "resolution": "The 'evening to evening' answer is rejected. The passage ends with Rava: the word can mean either morning or evening, because both are times of passing from one part of the day to the next.",
+      "resolution_move_ids": [
+        "M9",
+        "M10"
+      ],
+      "distinction": "Rava: there are two neshefs. One is when the night passes and the day comes (morning). The other is when the day passes and the night comes (evening)."
+    }
+  ],
+  "terms": [
+    {
+      "term": "neshef",
+      "kind": "concept",
+      "aramaic": "נשף",
+      "meaning_here": "A time of passing from one part of the day to the next. At first the passage takes it to mean evening, then it is challenged as meaning morning. Rava concludes it can mean either: night passing into day, or day passing into night.",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M7",
+        "M8",
+        "M9",
+        "M10"
+      ]
+    },
+    {
+      "term": "chatzot laila",
+      "kind": "concept",
+      "aramaic": "חצות לילה",
+      "meaning_here": "Midnight. The point the amoraim use to divide David's night when they reconcile the verses.",
+      "move_ids": [
+        "M4",
+        "M5",
+        "M6"
+      ]
+    },
+    {
+      "term": "shirot ve-tishbachot",
+      "kind": "concept",
+      "aramaic": "שירות ותשבחות",
+      "meaning_here": "Songs and praise. In Rav Ashi's answer, what David did after midnight, as opposed to Torah study before it.",
+      "move_ids": [
+        "M6"
+      ]
+    },
+    {
+      "term": "mai lav",
+      "kind": "formula",
+      "aramaic": "מאי לאו",
+      "meaning_here": "'Does it not mean…?' It introduces the stam's proposed reading of the verse as 'from morning until night', which supports the challenge that neshef means morning.",
+      "move_ids": [
+        "M7"
+      ]
+    },
+    {
+      "term": "tarei neshfei",
+      "kind": "concept",
+      "aramaic": "תרי נשפי הוו",
+      "meaning_here": "Rava's statement that there are two neshefs. It settles the disagreement over what the word means.",
+      "move_ids": [
+        "M10"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "contradiction_between_sources",
+      "premise_move_ids": [],
+      "explanation": "The Gemara sets the claim that David rose at midnight against Psalms 119:147, \"I rose with the neshef and cried\", which it reads as rising in the evening. That reading of neshef rests on the proof in M3. Rabbi Oshaya, Rabbi Zeira and Rav Ashi (M4–M6) resolve the conflict by distinguishing the times and activities of the night. The objection to neshef meaning evening (M7) is settled by Rava (M10), who allows the evening meaning. So the premise of the contradiction holds, and the contradiction is a fair one that the passage then reconciles.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "The Gemara answers the question of how we know neshef means evening (M2) by citing Proverbs 7:9, where neshef appears next to \"the evening of the day\" and \"the blackness of night\". The meaning is drawn from the words around it. M7 challenges this using I Samuel 30:17. Rava's resolution (M10) keeps evening as one valid meaning, alongside morning, so the proof still stands for the evening sense.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "Rabbi Oshaya, quoting Rabbi Aḥa, reinterprets David's words: \"Midnight never passed me by in my sleep.\" On this reading the midnight verse does not mean David always first got up at midnight, only that he was never asleep when midnight came. That leaves room for him to rise at the neshef. This is reasoning about what the verse means, and it removes the contradiction.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "Rabbi Zeira divides the night. Until midnight David dozed lightly like a horse, and from midnight on he gained the strength of a lion. Each verse then describes a different part of the night, so the two are reconciled by distinguishing times.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "Rav Ashi divides the night by what David was doing: Torah study until midnight, songs and praise after it. David was awake at the neshef and at midnight, and each verse describes a different activity. This reconciles the verses by distinguishing activity and time.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "contradiction_between_sources",
+      "premise_move_ids": [
+        "M3"
+      ],
+      "explanation": "The Gemara sets I Samuel 30:17, \"from the neshef until the evening of the next day\", against the proof in M3. Because neshef is contrasted there with evening, it seems to mean morning. This is a legitimate contradiction between verses. Rava (M10) accepts its point that neshef can mean morning, but does not accept that neshef means only morning.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M8",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M7"
+      ],
+      "explanation": "The Gemara answers that the verse means \"from evening until evening\", which would let neshef keep only the evening meaning. M9 rejects this: if so, the verse would have used the same word twice. The passage never answers that objection. Instead it turns to Rava with \"Rather\" (M10), dropping this answer. M9's objection is left standing.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M8"
+      ],
+      "explanation": "This objection relies on the wording of scripture. If the verse meant evening to evening, it should have said \"from the neshef until the neshef\" or \"from the evening until the evening\", not used two different terms. The passage accepts the objection: M10 opens with \"Rather\" and offers a new resolution.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M10",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M3",
+        "M7",
+        "M9"
+      ],
+      "explanation": "Rava explains the word from its meaning \"to move past\": there are two times called neshef, when night passes and day comes, and when day passes and night comes. So neshef can mean morning, as in I Samuel 30:17, or evening, as in Proverbs 7:9. This answers M9's wording objection and keeps M3's evening reading, which the challenge in M1 relies on. The passage ends with this resolution.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "The Gemara challenges the claim that King David rose at midnight. A verse says he rose \"with the neshef,\" and the anonymous Gemara proves from another verse, where neshef stands next to \"the evening of the day\" and \"the blackness of night,\" that neshef means evening. Three amoraim answer, and each finds room for both times. Rabbi Oshaya, quoting Rabbi Aḥa, says David meant midnight never found him asleep. Rabbi Zeira says David dozed like a horse until midnight and then rose with the strength of a lion. Rav Ashi says David studied Torah until midnight and sang songs and praise after it. The passage leaves all three side by side and does not choose. The Gemara then asks whether neshef really means evening, citing \"from the neshef until the evening of the next day,\" which seems to mean morning. It tries \"from evening until evening,\" then rejects that because the verse would have repeated the same word. The passage ends with Rava: \"there are two neshef,\" one when night passes and day comes, and one when day passes and night comes.",
+    "open_questions": [
+      "Rava says neshef can also mean morning. If so, \"I rose with the neshef\" might mean David rose at dawn, and the first challenge would lose its basis. The passage never goes back to say whether Rava's answer makes the three amoraic answers unnecessary, or whether the evening reading is still assumed.",
+      "Are the answers of Rabbi Oshaya/Rabbi Aḥa, Rabbi Zeira and Rav Ashi truly competing views, or compatible ways of reconciling the verses that are just listed together? The passage does not set them against each other, so calling them a standing dispute (D1) is the analysis's own classification.",
+      "Rabbi Zeira's \"dozing like a horse\" until midnight: does it count as being awake at the neshef in the sense the verse needs? The passage does not say."
+    ],
+    "reading_notes": [
+      "The claim that David rose at midnight, which M1 challenges, comes from earlier in the sugya. It is not among the moves here, so this analysis takes it as given.",
+      "Book and verse numbers (Psalms 119:147, Proverbs 7:9, I Samuel 30:17) appear in the inference explanations. They are the analysis's identifications, not citations the Gemara itself makes.",
+      "M4 belongs to Rabbi Aḥa, passed on by Rabbi Oshaya (\"Rabbi Oshaya said Rabbi Aḥa said\"). Listing Rabbi Oshaya alone as the position holder simplifies this.",
+      "Some quote_en fields are shortened or paraphrased. For example, M1 reads \"Did David rise at midnight? He rose in the evening.\" and M10 stops at \"There are two neshef,\". Rava's full explanation (night passes and day comes, day passes and night comes) appears only in the Aramaic quote and the summaries.",
+      "Explaining Rava through a root meaning of 'to move past' (M10 inference) is interpretation. The text only describes the two transitions.",
+      "M8 (\"from evening until evening\") is marked 'contested'. In fact the passage rejects it outright: M9 objects and M10 begins with \"Rather.\" It is a dropped answer, not a live dispute.",
+      "The M1 inference says the contradiction's premise \"holds\" because of Rava. That overstates it: Rava allows the evening meaning but also opens the morning meaning, which would weaken the original challenge. D1's resolution note admits this tension.",
+      "D2 is better described as reconciled by a distinction (two kinds of neshef) than as a dispute between two anonymous positions. Both 'positions' are steps in the Gemara's own argument, not views held by named sages."
+    ]
+  },
+  "verification": {
+    "moves": 10,
+    "verified": 10,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 4384,
+        "output": 3167,
+        "calls": 1,
+        "seconds": 24.1
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 6708,
+        "output": 1850,
+        "calls": 1,
+        "seconds": 17.1
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 6178,
+        "output": 2206,
+        "calls": 1,
+        "seconds": 20.7
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 6419,
+        "output": 1770,
+        "calls": 1,
+        "seconds": 18.3
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 10,
+    "verified_moves": 10,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 2,
+    "inferences": 9,
+    "tokens_in": 23689,
+    "tokens_out": 8993,
+    "calls": 4,
+    "seconds": 63.1
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

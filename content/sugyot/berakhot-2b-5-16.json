@@ -1,0 +1,1030 @@
+{
+  "ref": "Berakhot 2b:5-16",
+  "segments": [
+    "Berakhot 2b:5",
+    "Berakhot 2b:6",
+    "Berakhot 2b:7",
+    "Berakhot 2b:8",
+    "Berakhot 2b:9",
+    "Berakhot 2b:10",
+    "Berakhot 2b:11",
+    "Berakhot 2b:12",
+    "Berakhot 2b:13",
+    "Berakhot 2b:14",
+    "Berakhot 2b:15",
+    "Berakhot 2b:16"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T16:59:51+00:00",
+  "topic": "The start of the evening Shema: are the poor person's mealtime and the priests' teruma time the same, and if not, which comes later?",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 2b:5",
+      "kind": "mishnah",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "אמר מר משעה שהכהנים נכנסין לאכול בתרומתן",
+      "quote_en": "From the time when the priests enter to partake of their teruma.",
+      "summary": "The Gemara quotes the Mishnah: the evening Shema begins when the priests enter to eat their teruma.",
+      "responds_to": [],
+      "cites": [
+        "the Mishnah"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 2b:5",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ורמינהו מאימתי קורין את שמע בערבין משהעני נכנס לאכול פתו במלח עד שעה שעומד ליפטר מתוך סעודתו",
+      "quote_en": "From when a poor person enters to eat his bread with salt until he rises from his meal.",
+      "summary": "The Gemara sets against the Mishnah a baraita that runs the evening Shema from when a poor person sits down to his bread and salt until he gets up from the meal.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [
+        "baraita"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 2b:6",
+      "kind": "statement",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "סיפא ודאי פליגא אמתניתין",
+      "quote_en": "The latter clause certainly disagrees with our mishna.",
+      "summary": "The Gemara grants that the baraita's ending time clearly disagrees with the Mishnah.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 2b:6",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "רישא מי לימא פליגי אמתניתין",
+      "quote_en": "the first clause shall we say that it disagrees with our mishna?",
+      "summary": "The Gemara asks whether the baraita's starting time also disagrees with the Mishnah.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 2b:7",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "לא עני וכהן חד שיעורא הוא",
+      "quote_en": "No, the poor person and the priest are one time.",
+      "summary": "The Gemara answers that the poor person's time and the priest's time are the same, so the starting clauses do not disagree.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 2b:8",
+      "kind": "challenge",
+      "speaker": "Rabbi Meir",
+      "speaker_era": "tanna",
+      "quote_aramaic": "ורמינהו מאימתי מתחילין לקרות קריאת שמע בערבית משעה שבני אדם נכנסין לאכול פתן בערבי שבתות דברי רבי מאיר",
+      "quote_en": "From when does one begin to recite in the evening? From the time when people enter to eat their bread on Shabbat eve.",
+      "summary": "The Gemara brings another source against this. In it Rabbi Meir starts the evening Shema when people sit down to eat their bread on Shabbat eve.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [
+        "baraita"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 2b:8",
+      "kind": "statement",
+      "speaker": "the Rabbis",
+      "speaker_era": "tanna",
+      "quote_aramaic": "וחכמים אומרים משעה שהכהנים זכאין לאכול בתרומתן סימן לדבר צאת הכוכבים",
+      "quote_en": "the Rabbis say: From the time when the priests are eligible to partake of their teruma, a sign for which is the emergence of the stars.",
+      "summary": "The Rabbis start it when the priests may eat teruma, which is marked by the stars coming out.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 2b:8",
+      "kind": "verse",
+      "speaker": "the Rabbis",
+      "speaker_era": "tanna",
+      "quote_aramaic": "שנאמר ואנחנו עשים במלאכה וחצים מחזיקים ברמחים מעלות השחר עד צאת הכוכבים",
+      "quote_en": "it is stated “And we perform the work, and half of them grasp their spears from dawn until the emergence of the stars”",
+      "summary": "As a hint, not a proof, the Rabbis cite a verse in which work lasts from dawn until the stars come out.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [
+        "Nehemiah 4:15"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 2b:8",
+      "kind": "verse",
+      "speaker": "the Rabbis",
+      "speaker_era": "tanna",
+      "quote_aramaic": "ואומר והיו לנו הלילה משמר והיום מלאכה",
+      "quote_en": "And it says: “That in the night they may be a guard to us, and may labor in the day”",
+      "summary": "The Rabbis add a second verse that sets night as the time for guarding and day as the time for work.",
+      "responds_to": [
+        "M8"
+      ],
+      "cites": [
+        "Nehemiah 4:16"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 2b:9",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מאי ואומר",
+      "quote_en": "What And it says?",
+      "summary": "The Gemara asks why the second verse is needed.",
+      "responds_to": [
+        "M9"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 2b:10",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "וכי תימא מכי ערבא שמשא ליליא הוא ואינהו דמחשכי ומקדמי תא שמע והיו לנו הלילה משמר והיום מלאכה",
+      "quote_en": "As, if you say that night begins when the sun sets, but stayed late and arrived early; Come and hear, “That in the night they may be a guard to us, and may labor in the day,”",
+      "summary": "The first verse alone could mean night starts at sunset and the workers simply stayed late and came early. The second verse calls the working hours 'day', which rules that reading out.",
+      "responds_to": [
+        "M10"
+      ],
+      "cites": [
+        "Nehemiah 4:16"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M12",
+      "segment_ref": "Berakhot 2b:11",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "קא סלקא דעתך דעני ובני אדם חד שעורא הוא ואי אמרת עני וכהן חד שעורא הוא חכמים היינו רבי מאיר",
+      "quote_en": "It might enter your mind poor person people are one time, if you say the poor person’s and the priest are one time, the Rabbis is Rabbi Meir.",
+      "summary": "Suppose the poor person's time equals the time people eat on Shabbat eve. Then if it also equaled the priest's time, the Rabbis would hold the same view as Rabbi Meir, which cannot be.",
+      "responds_to": [
+        "M5",
+        "M6",
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M13",
+      "segment_ref": "Berakhot 2b:12",
+      "kind": "statement",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אלא שמע מינה עני שעורא לחוד וכהן שעורא לחוד",
+      "quote_en": "Rather, learn from this a separate time poor person and a separate time priest.",
+      "summary": "The Gemara tentatively concludes that the poor person's time and the priest's time are different.",
+      "responds_to": [
+        "M12"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M14",
+      "segment_ref": "Berakhot 2b:12",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "לא עני וכהן חד שעורא הוא ועני ובני אדם לאו חד שעורא הוא",
+      "quote_en": "no, poor person and the priest are one time, the poor person and people are not the same.",
+      "summary": "The Gemara rejects that conclusion: the poor person's and priest's times can still be the same if the poor person's time differs from the time people eat.",
+      "responds_to": [
+        "M12",
+        "M13"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M15",
+      "segment_ref": "Berakhot 2b:13",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ועני וכהן חד שעורא הוא ורמינהו מאימתי מתחילין לקרות שמע בערבין",
+      "quote_en": "And is the time of the poor person and the priest the same? raises a contradiction From when does one begin to recite evening",
+      "summary": "The Gemara questions whether the two times are really the same and brings a baraita that lists many opinions.",
+      "responds_to": [
+        "M14"
+      ],
+      "cites": [
+        "baraita"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M16",
+      "segment_ref": "Berakhot 2b:13",
+      "kind": "baraita",
+      "speaker": "Rabbi Eliezer",
+      "speaker_era": "tanna",
+      "quote_aramaic": "משעה שקדש היום בערבי שבתות דברי רבי אליעזר",
+      "quote_en": "From the time when the day becomes sanctified on the eve of Shabbat, this is the statement of Rabbi Eliezer,",
+      "summary": "Rabbi Eliezer starts the evening Shema when the day becomes holy on Shabbat eve.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M17",
+      "segment_ref": "Berakhot 2b:13",
+      "kind": "statement",
+      "speaker": "Rabbi Yehoshua",
+      "speaker_era": "tanna",
+      "quote_aramaic": "רבי יהושע אומר משעה שהכהנים מטוהרים לאכול בתרומתן",
+      "quote_en": "Rabbi Yehoshua, says: From the time when the priests are eligible to partake of their teruma.",
+      "summary": "Rabbi Yehoshua starts it when the priests are pure and may eat teruma.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M18",
+      "segment_ref": "Berakhot 2b:13",
+      "kind": "statement",
+      "speaker": "Rabbi Meir",
+      "speaker_era": "tanna",
+      "quote_aramaic": "רבי מאיר אומר משעה שהכהנים טובלין לאכול בתרומתן",
+      "quote_en": "Rabbi Meir says: from when the priests immerse themselves in order to partake of their teruma.",
+      "summary": "Rabbi Meir starts it when the priests immerse themselves so they can eat teruma.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M19",
+      "segment_ref": "Berakhot 2b:13",
+      "kind": "challenge",
+      "speaker": "Rabbi Yehuda",
+      "speaker_era": "tanna",
+      "quote_aramaic": "אמר לו רבי יהודה והלא כהנים מבעוד יום הם טובלים",
+      "quote_en": "Rabbi Yehuda said to Do the priests not immerse themselves during the day,",
+      "summary": "Rabbi Yehuda objects that priests immerse while it is still day.",
+      "responds_to": [
+        "M18"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M20",
+      "segment_ref": "Berakhot 2b:13",
+      "kind": "statement",
+      "speaker": "Rabbi Ḥanina",
+      "speaker_era": "tanna",
+      "quote_aramaic": "רבי חנינא אומר משעה שעני נכנס לאכול פתו במלח",
+      "quote_en": "Rabbi Ḥanina says when the poor person enters to eat his bread with salt.",
+      "summary": "Rabbi Ḥanina starts it when the poor person sits down to his bread and salt.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M21",
+      "segment_ref": "Berakhot 2b:13",
+      "kind": "statement",
+      "speaker": "Rabbi Aḥai",
+      "speaker_era": "tanna",
+      "quote_aramaic": "רבי אחאי ואמרי לה רבי אחא אומר משעה שרוב בני אדם נכנסין להסב",
+      "quote_en": "Rabbi Aḥai, and some say Rabbi Aḥa, says: From the time when most people enter to recline",
+      "summary": "Rabbi Aḥai (some say Rabbi Aḥa) starts it when most people sit down to recline at their meal.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M22",
+      "segment_ref": "Berakhot 2b:14",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ואי אמרת עני וכהן חד שעורא הוא רבי חנינא היינו רבי יהושע",
+      "quote_en": "if you say the time of the poor person and the priest are one time, Rabbi Ḥanina is Rabbi Yehoshua.",
+      "summary": "If the two times were the same, Rabbi Ḥanina would hold the same view as Rabbi Yehoshua, which cannot be.",
+      "responds_to": [
+        "M14",
+        "M17",
+        "M20"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M23",
+      "segment_ref": "Berakhot 2b:15",
+      "kind": "resolution",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אלא לאו שמע מינה שעורא דעני לחוד ושעורא דכהן לחוד שמע מינה",
+      "quote_en": "Rather, must not conclude from this the time for poor person is separate and the time for priest is separate? conclude from this.",
+      "summary": "The Gemara concludes that the poor person's time and the priest's time are different.",
+      "responds_to": [
+        "M22",
+        "M14"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M24",
+      "segment_ref": "Berakhot 2b:16",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "הי מינייהו מאוחר",
+      "quote_en": "which one is later?",
+      "summary": "The Gemara asks which of the two times is later.",
+      "responds_to": [
+        "M23"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M25",
+      "segment_ref": "Berakhot 2b:16",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מסתברא דעני מאוחר דאי אמרת דעני מוקדם רבי חנינא היינו רבי אליעזר",
+      "quote_en": "it is reasonable the poor person is later. As if you say the poor person is earlier, Rabbi Ḥanina is Rabbi Eliezer.",
+      "summary": "The poor person's time is probably later. If it were earlier, Rabbi Ḥanina would hold the same view as Rabbi Eliezer.",
+      "responds_to": [
+        "M24",
+        "M16",
+        "M20"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M26",
+      "segment_ref": "Berakhot 2b:16",
+      "kind": "resolution",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אלא לאו שמע מינה דעני מאוחר שמע מינה",
+      "quote_en": "Rather, must not conclude from this that the poor person is later? conclude from this.",
+      "summary": "The Gemara concludes that the poor person's time is the later one.",
+      "responds_to": [
+        "M25"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Is the poor person's mealtime the same as the time the priests eat teruma for starting the evening Shema?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M12",
+        "M13",
+        "M14",
+        "M15",
+        "M16",
+        "M17",
+        "M18",
+        "M19",
+        "M20",
+        "M21",
+        "M22",
+        "M23"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "Why does the Tosefta add a second verse ('and it says')?",
+      "move_ids": [
+        "M8",
+        "M9",
+        "M10",
+        "M11"
+      ]
+    },
+    {
+      "id": "T3",
+      "question": "Which is later, the poor person's time or the priest's time?",
+      "move_ids": [
+        "M24",
+        "M25",
+        "M26"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "From when may one begin to recite the evening Shema?",
+      "positions": [
+        {
+          "holder": "stam",
+          "holder_era": "tanna",
+          "view": "The Mishnah: from when the priests enter to eat their teruma.",
+          "move_ids": [
+            "M1"
+          ]
+        },
+        {
+          "holder": "stam",
+          "holder_era": "tanna",
+          "view": "An anonymous baraita: from when a poor person sits down to eat his bread with salt.",
+          "move_ids": [
+            "M2"
+          ]
+        },
+        {
+          "holder": "the Rabbis",
+          "holder_era": "tanna",
+          "view": "From when the priests become eligible to eat teruma. The sign for this is the stars coming out. Verses from Nehemiah are cited as a hint, not as proof.",
+          "move_ids": [
+            "M7",
+            "M8",
+            "M9"
+          ]
+        },
+        {
+          "holder": "Rabbi Meir",
+          "holder_era": "tanna",
+          "view": "In the first baraita: from when people sit down to eat their bread on Shabbat eve. In the second baraita: from when the priests immerse so they can eat teruma.",
+          "move_ids": [
+            "M6",
+            "M18"
+          ]
+        },
+        {
+          "holder": "Rabbi Eliezer",
+          "holder_era": "tanna",
+          "view": "From when the day becomes holy on Shabbat eve.",
+          "move_ids": [
+            "M16"
+          ]
+        },
+        {
+          "holder": "Rabbi Yehoshua",
+          "holder_era": "tanna",
+          "view": "From when the priests are pure and may eat their teruma.",
+          "move_ids": [
+            "M17"
+          ]
+        },
+        {
+          "holder": "Rabbi Ḥanina",
+          "holder_era": "tanna",
+          "view": "From when the poor person sits down to eat his bread with salt.",
+          "move_ids": [
+            "M20"
+          ]
+        },
+        {
+          "holder": "Rabbi Aḥai",
+          "holder_era": "tanna",
+          "view": "From when most people sit down to recline at their meal (some say this is Rabbi Aḥa's view).",
+          "move_ids": [
+            "M21"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The passage does not decide between the tannaim. It uses the list of opinions only to work out how the different time-markers relate to each other.",
+      "resolution_move_ids": [],
+      "distinction": ""
+    },
+    {
+      "id": "D2",
+      "question": "Can the evening Shema start at the moment the priests immerse, as Rabbi Meir says?",
+      "positions": [
+        {
+          "holder": "Rabbi Meir",
+          "holder_era": "tanna",
+          "view": "Yes: from when the priests immerse so they can eat teruma.",
+          "move_ids": [
+            "M18"
+          ]
+        },
+        {
+          "holder": "Rabbi Yehuda",
+          "holder_era": "tanna",
+          "view": "He objects that priests immerse while it is still day, so that moment cannot be the start.",
+          "move_ids": [
+            "M19"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The baraita records Rabbi Yehuda's objection, but no reply from Rabbi Meir is given and the Gemara does not discuss it further.",
+      "resolution_move_ids": [],
+      "distinction": ""
+    },
+    {
+      "id": "D3",
+      "question": "Does the baraita's end time (until the poor person rises from his meal) disagree with the Mishnah?",
+      "positions": [
+        {
+          "holder": "stam",
+          "holder_era": "tanna",
+          "view": "The Mishnah's position, as the Gemara refers to it. The Mishnah's actual end time is not quoted in this passage.",
+          "move_ids": [
+            "M1"
+          ]
+        },
+        {
+          "holder": "stam",
+          "holder_era": "tanna",
+          "view": "The baraita: the time lasts until the poor person rises from his meal.",
+          "move_ids": [
+            "M2"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The Gemara states that the latter clause certainly disagrees with the Mishnah, and leaves that disagreement in place.",
+      "resolution_move_ids": [
+        "M3"
+      ],
+      "distinction": ""
+    },
+    {
+      "id": "D4",
+      "question": "Are the poor person's mealtime and the priests' teruma time the same time?",
+      "positions": [
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "They are the same time, so the opening clause of the baraita matches the Mishnah. After the Rabbis/Rabbi Meir challenge, the Gemara keeps this view by separating the poor person's time from the time people eat on Shabbat eve.",
+          "move_ids": [
+            "M5",
+            "M14"
+          ]
+        },
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "They are separate times. Otherwise the Rabbis would hold the same view as Rabbi Meir, and Rabbi Ḥanina would hold the same view as Rabbi Yehoshua.",
+          "move_ids": [
+            "M12",
+            "M13",
+            "M15",
+            "M22",
+            "M23"
+          ]
+        }
+      ],
+      "status": "resolved",
+      "resolution": "The baraita listing many opinions shows that Rabbi Ḥanina and Rabbi Yehoshua must hold different views. The Gemara therefore concludes ('shema minah') that the poor person's time and the priest's time are separate.",
+      "resolution_move_ids": [
+        "M22",
+        "M23"
+      ],
+      "distinction": ""
+    },
+    {
+      "id": "D5",
+      "question": "Which time is later, the poor person's or the priest's?",
+      "positions": [
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "Rejected possibility: the poor person's time is earlier. Then Rabbi Ḥanina would hold the same view as Rabbi Eliezer.",
+          "move_ids": [
+            "M25"
+          ]
+        },
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "The poor person's time is later. This is called the reasonable reading (mistabra).",
+          "move_ids": [
+            "M25",
+            "M26"
+          ]
+        }
+      ],
+      "status": "resolved",
+      "resolution": "The Gemara concludes ('shema minah') that the poor person's time is the later one.",
+      "resolution_move_ids": [
+        "M26"
+      ],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "teruma",
+      "kind": "concept",
+      "aramaic": "תרומתן",
+      "meaning_here": "The priestly portion that priests may eat only once they are ritually pure. The time they may eat it serves as the Mishnah's marker for the start of the evening Shema.",
+      "move_ids": [
+        "M1",
+        "M7",
+        "M17",
+        "M18"
+      ]
+    },
+    {
+      "term": "tzeit hakokhavim",
+      "kind": "concept",
+      "aramaic": "צאת הכוכבים",
+      "meaning_here": "The stars coming out. The Rabbis give it as the sign that priests may eat teruma, and so as the start of night.",
+      "move_ids": [
+        "M7",
+        "M8"
+      ]
+    },
+    {
+      "term": "tevila",
+      "kind": "concept",
+      "aramaic": "טובלין",
+      "meaning_here": "The priests' immersion before eating teruma. Rabbi Meir uses it as his marker; Rabbi Yehuda objects that it takes place while it is still day.",
+      "move_ids": [
+        "M18",
+        "M19"
+      ]
+    },
+    {
+      "term": "kiddush hayom",
+      "kind": "concept",
+      "aramaic": "שקדש היום",
+      "meaning_here": "The day becoming holy on Shabbat eve. This is Rabbi Eliezer's early marker for the evening Shema.",
+      "move_ids": [
+        "M16",
+        "M25"
+      ]
+    },
+    {
+      "term": "shiura",
+      "kind": "concept",
+      "aramaic": "שעורא",
+      "meaning_here": "A set point in time. The Gemara asks whether the poor person's, the priest's and people's mealtimes are one point in time or different ones.",
+      "move_ids": [
+        "M12",
+        "M13",
+        "M14",
+        "M22",
+        "M23"
+      ]
+    },
+    {
+      "term": "zekher ladavar",
+      "kind": "formula",
+      "aramaic": "זכר לדבר",
+      "meaning_here": "An allusion to the matter rather than a proof. This is how the Nehemiah verses are introduced.",
+      "move_ids": [
+        "M8",
+        "M9"
+      ]
+    },
+    {
+      "term": "ve-omer",
+      "kind": "formula",
+      "aramaic": "מאי ואומר",
+      "meaning_here": "The Gemara asks why a second verse ('and it says') is added. The answer shows that the first verse alone left room for another reading.",
+      "move_ids": [
+        "M10",
+        "M11"
+      ]
+    },
+    {
+      "term": "rami'nhu",
+      "kind": "formula",
+      "aramaic": "ורמינהו",
+      "meaning_here": "The Gemara raises a contradiction by setting one tannaitic source against another.",
+      "move_ids": [
+        "M2",
+        "M6",
+        "M15"
+      ]
+    },
+    {
+      "term": "hainu",
+      "kind": "formula",
+      "aramaic": "היינו",
+      "meaning_here": "'X is the same as Y.' The argument rejects any reading that would make two listed tannaim hold the same view.",
+      "move_ids": [
+        "M12",
+        "M22",
+        "M25"
+      ]
+    },
+    {
+      "term": "shema minah",
+      "kind": "formula",
+      "aramaic": "שמע מינה",
+      "meaning_here": "'Learn from this.' It draws a conclusion from the argument: tentatively in M13, and as a confirmed conclusion in M23 and M26.",
+      "move_ids": [
+        "M13",
+        "M23",
+        "M26"
+      ]
+    },
+    {
+      "term": "mistabra",
+      "kind": "formula",
+      "aramaic": "מסתברא",
+      "meaning_here": "'It is reasonable.' It introduces the reasoned claim that the poor person's time is the later one.",
+      "move_ids": [
+        "M25"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M2",
+      "kind": "contradiction_between_sources",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "The Gemara sets a baraita (from when a poor person sits down to his bread with salt until he rises from his meal) against the Mishnah's starting time (when the priests enter to eat teruma). The point of the challenge is that two tannaitic sources appear to give different times for the evening Shema.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M1",
+        "M2"
+      ],
+      "explanation": "The Gemara reasons that the baraita's ending time, when the poor person rises from his meal, cannot match the Mishnah's ending time. So the final clauses certainly disagree. Nothing in the passage questions this.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M4",
+        "M1",
+        "M2"
+      ],
+      "explanation": "The Gemara removes the apparent clash between the opening clauses by proposing that the poor person's mealtime and the priests' teruma time are one and the same. This is a reconciliation by identity, not a standing dispute. The identity is later refuted by M22, and the passage concludes in M23 that the two times are separate. That rejection stands.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "contradiction_between_sources",
+      "premise_move_ids": [
+        "M5"
+      ],
+      "explanation": "The Gemara brings a second baraita against M5. In it Rabbi Meir (people eating on Shabbat eve) and the Rabbis (when the priests may eat teruma) disagree. The challenge is spelled out in M12.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M11",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M8",
+        "M9",
+        "M10"
+      ],
+      "explanation": "The second verse is read to close a gap in the first. The first verse alone could mean that night begins at sunset and the workers simply stayed late and came early. The second verse calls the working period 'day', which ties nightfall to the emergence of the stars. This works within the Rabbis' own framing of the verses as an allusion rather than a proof.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M12",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M5",
+        "M6",
+        "M7"
+      ],
+      "explanation": "This is a reductio based on the rule that two tannaitic positions presented as a dispute cannot be identical. It assumes the poor person's time equals the time people eat. If the poor person's time also equaled the priest's time, the Rabbis would hold the same view as Rabbi Meir, which cannot be.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M13",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M12"
+      ],
+      "explanation": "From the reductio in M12, the Gemara tentatively infers that the poor person's time and the priest's time are separate. M14 attacks the hidden premise that the poor person and ordinary people eat at the same time, and the passage never restores that premise. The conclusion is reached again in M23, but by a different route through M22.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M14",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M12",
+        "M13"
+      ],
+      "explanation": "The Gemara rejects the assumption that the poor person and ordinary people eat at the same time, which keeps the poor person's time and the priest's time identical. Its central claim, that those two times are the same, is then refuted by M22. M23 concludes they are separate, and that refutation stands.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M15",
+      "kind": "contradiction_between_sources",
+      "premise_move_ids": [
+        "M14"
+      ],
+      "explanation": "The Gemara challenges the claim that the poor person's time and the priest's time are the same by bringing a baraita that lists many tannaitic opinions (M16-M21). The specific argument comes in M22.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M19",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M18"
+      ],
+      "explanation": "Rabbi Yehuda objects to Rabbi Meir from how priests actually purify themselves. They immerse while it is still day, so the time of immersion cannot be called night. The baraita records no reply, and the passage does not take this up.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M22",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M14",
+        "M17",
+        "M20"
+      ],
+      "explanation": "This is the same reductio as M12, using the rule that listed positions cannot be identical. If the poor person's time and the priest's time were the same, Rabbi Ḥanina would hold the same view as Rabbi Yehoshua. That is impossible, since the baraita lists them separately.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M23",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M22",
+        "M14"
+      ],
+      "explanation": "From the reductio in M22, the Gemara concludes that the poor person's time and the priest's time are separate. No objection is raised, and the Gemara confirms it with 'conclude from this.'",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M25",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M24",
+        "M16",
+        "M20",
+        "M23"
+      ],
+      "explanation": "This is another non-identity reductio. If the poor person's time came before the priest's time, Rabbi Ḥanina's position would collapse into Rabbi Eliezer's. So the poor person's time is reasonably the later one.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M26",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M25"
+      ],
+      "explanation": "The Gemara confirms the reasoning of M25 with 'conclude from this': the poor person's time is the later one. No objection follows in the passage.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "The passage asks whether the Mishnah's start time for the evening Shema, when the priests enter to eat their teruma, is the same moment as a baraita's start time, when a poor person sits down to his bread with salt. The Gemara grants that the two sources' end times clearly disagree. It first argues that the start times match, because the poor person's time and the priest's time are one. A second baraita, where Rabbi Meir (people eating on Shabbat eve) is set against the Rabbis (priests eligible for teruma, marked by the stars coming out), challenges that claim. The Gemara deflects the challenge by separating the poor person's time from the time ordinary people eat. A third baraita lists many tannaitic opinions. In it Rabbi Ḥanina (the poor person) and Rabbi Yehoshua (the priests are pure for teruma) are counted as separate positions, so the Gemara concludes that the poor person's time and the priest's time are different. It then asks which is later. If the poor person's time were earlier, Rabbi Ḥanina's view would collapse into Rabbi Eliezer's (sanctification of the day on Shabbat eve), so the Gemara concludes that the poor person's time is later. The tannaitic dispute over when the evening Shema begins is left undecided. The passage only works out how the time markers relate to each other.",
+    "open_questions": [
+      "The deflection in M14 (the poor person and ordinary people eat at different times) is never refuted directly. M22 overturns the identity of the poor person's and the priest's times using a different baraita. So does the first baraita's challenge (M12) leave any lasting result, or was it only resolved by the later argument?",
+      "In the first baraita Rabbi Meir sets the start when people eat on Shabbat eve (M6). In the multi-opinion baraita he sets it when the priests immerse (M18). The passage does not reconcile these two attributions.",
+      "Rabbi Yehuda objects that priests immerse while it is still day (M19). No reply from Rabbi Meir is recorded and the Gemara does not take the objection up. How Rabbi Meir would answer is left open.",
+      "The 'which is later' argument (M25) assumes Rabbi Eliezer's moment (the day becoming holy on Shabbat eve) comes before the priest's time. The passage does not spell this ordering out, and it is never said exactly where the poor person's time falls after the priest's.",
+      "Rabbi Aḥai's (or Rabbi Aḥa's) position, when most people sit down to recline, plays no part in the Gemara's reasoning. Where it falls relative to the poor person's time and the priest's time is not addressed.",
+      "The Mishnah's own end time is not quoted here. So exactly how the baraita's end time 'certainly disagrees' with it (M3) cannot be reconstructed from this passage alone."
+    ],
+    "reading_notes": [
+      "Every reductio in the passage (M12, M22, M25) depends on the same unstated rule: two positions recorded as distinct in a tannaitic source cannot mean the same thing. The analysis treats this as the Gemara's working rule. The text never states it.",
+      "M1 is labelled 'mishnah', but its words (אמר מר...) are the Gemara quoting the Mishnah. The Gemara's anonymous voice is the speaker, and the Mishnah is the source cited.",
+      "M6 is credited to Rabbi Meir as a 'challenge'. Strictly, the challenge is the Gemara's anonymous voice bringing a baraita (ורמינהו), and Rabbi Meir's view is only the content being cited.",
+      "Thread T2 calls the source of the verses the 'Tosefta'. The passage only presents it as a baraita (ורמינהו), so that label is brought in from outside the passage.",
+      "That the Nehemiah verses are a hint rather than a proof is inferred from the phrase סימן לדבר ('a sign for the matter'). Any further point about how much weight the verses carry comes from interpretation, not from the words of the text.",
+      "M11's reading, that the workers 'stayed late and arrived early', so the second verse is needed to show the working period counted as day, relies on the compressed Aramaic ואינהו דמחשכי ומקדמי. The full explanation of this step leans on the explanatory gloss rather than the literal text.",
+      "The literal quote_en fields for M12, M15 and M22 are fragmentary ('poor person people are one time'). Words that are only implied, such as 'the same as' or 'would be identical to', are supplied in the summaries.",
+      "Rabbi Ḥanina and Rabbi Aḥai are classed as tannaim because they appear in a baraita. The passage does not say anything further about their identity.",
+      "D4 sets two anonymous Gemara positions side by side. These are stages in a single dialectic, not two parties in a real dispute: the identity view is a provisional proposal that is later withdrawn."
+    ]
+  },
+  "verification": {
+    "moves": 26,
+    "verified": 26,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 7045,
+        "output": 7630,
+        "calls": 1,
+        "seconds": 55.4
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 12826,
+        "output": 3842,
+        "calls": 1,
+        "seconds": 32.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 12296,
+        "output": 2743,
+        "calls": 1,
+        "seconds": 25.2
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 11412,
+        "output": 2170,
+        "calls": 1,
+        "seconds": 22.6
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 26,
+    "verified_moves": 26,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 5,
+    "inferences": 14,
+    "tokens_in": 43579,
+    "tokens_out": 16385,
+    "calls": 4,
+    "seconds": 110.5
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

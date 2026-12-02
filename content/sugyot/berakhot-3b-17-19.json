@@ -1,0 +1,311 @@
+{
+  "ref": "Berakhot 3b:17-19",
+  "segments": [
+    "Berakhot 3b:17",
+    "Berakhot 3b:18",
+    "Berakhot 3b:19"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:01:26+00:00",
+  "topic": "Speaking in the presence of the dead: only of matters relating to the deceased, and two versions of Rabbi Abba bar Kahana's view on its scope",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 3b:17",
+      "kind": "statement",
+      "speaker": "Rabbi Yehoshua ben Levi",
+      "speaker_era": "amora",
+      "quote_aramaic": "אין אומרין בפני המת אלא דבריו של מת",
+      "quote_en": "Before the dead, one may speak only of matters relating to the dead",
+      "summary": "Rabbi Yehoshua ben Levi rules that in the presence of a dead person, one may speak only of matters concerning the dead. The ruling comes down through Rabbi Zerika and Rabbi Ami.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 3b:18",
+      "kind": "statement",
+      "speaker": "Rabbi Abba bar Kahana",
+      "speaker_era": "amora",
+      "quote_aramaic": "לא אמרן אלא בדברי תורה אבל מילי דעלמא לית לן בה",
+      "quote_en": "was only said with regard to matters of Torah.",
+      "summary": "In the first version, Rabbi Abba bar Kahana limits the restriction to Torah matters and says that ordinary talk is not a problem.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 3b:19",
+      "kind": "statement",
+      "speaker": "Rabbi Abba bar Kahana",
+      "speaker_era": "amora",
+      "quote_aramaic": "[אפילו] בדברי תורה וכל שכן מילי דעלמא:",
+      "quote_en": "even with regard to matters of Torah, and all the more so with regard to other matters.",
+      "summary": "In an alternative version ('others say'), Rabbi Abba bar Kahana says the restriction applies even to Torah matters, and all the more so to ordinary talk. This reverses the scope given in the first version.",
+      "responds_to": [
+        "M1",
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "What may be spoken in the presence of the dead, and does the restriction cover Torah matters, ordinary talk, or both?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "Does the restriction on speaking in the presence of the dead (other than about the dead) cover only Torah matters, or Torah matters and ordinary talk alike?",
+      "positions": [
+        {
+          "holder": "Rabbi Abba bar Kahana (first version)",
+          "holder_era": "amora",
+          "view": "The restriction covers only Torah matters. Ordinary talk in the presence of the dead is not a problem.",
+          "move_ids": [
+            "M2"
+          ]
+        },
+        {
+          "holder": "Rabbi Abba bar Kahana (version of 'others say')",
+          "holder_era": "amora",
+          "view": "The restriction covers even Torah matters, and ordinary talk all the more so (kol shekhen).",
+          "move_ids": [
+            "M3"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The passage gives two conflicting traditions of what Rabbi Abba bar Kahana said, the second introduced by 'others say' (ika de'amrei). The disagreement is about how his words were handed down, not between two different sages. The passage does not decide which version is correct.",
+      "resolution_move_ids": [
+        "M2",
+        "M3"
+      ],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "bifnei ha-met",
+      "kind": "concept",
+      "aramaic": "בפני המת",
+      "meaning_here": "In the presence of a dead person (before burial). This is the setting in which speech is restricted.",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "term": "divrei torah",
+      "kind": "concept",
+      "aramaic": "דברי תורה",
+      "meaning_here": "Matters of Torah. The versions disagree over whether the restriction is limited to these or merely includes them.",
+      "move_ids": [
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "term": "milei de'alma",
+      "kind": "concept",
+      "aramaic": "מילי דעלמא",
+      "meaning_here": "Ordinary, worldly talk. The first version permits it in the presence of the dead; the second version forbids it all the more so.",
+      "move_ids": [
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "term": "lo amran ela",
+      "kind": "formula",
+      "aramaic": "לא אמרן אלא",
+      "meaning_here": "'We said this only...': a formula that sets the scope of a prior ruling. Here it frames Rabbi Abba bar Kahana's qualification of Rabbi Yehoshua ben Levi.",
+      "move_ids": [
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "term": "ika de'amrei",
+      "kind": "formula",
+      "aramaic": "ואיכא דאמרי",
+      "meaning_here": "'Others say': introduces a different tradition of the same sage's statement, which here reverses the scope.",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "term": "kol shekhen",
+      "kind": "formula",
+      "aramaic": "וכל שכן",
+      "meaning_here": "'All the more so': an a fortiori step. If even Torah talk is restricted, ordinary talk certainly is.",
+      "move_ids": [
+        "M3"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "other",
+      "premise_move_ids": [],
+      "explanation": "Rabbi Yehoshua ben Levi's ruling, passed down through Rabbi Zerika and Rabbi Ami, is stated outright with no derivation. The text gives no verse and no reason for it. The reason about contempt for the dead person comes from the Steinsaltz gloss, not from the sage. Within the passage it works as a received amoraic ruling that the later moves interpret. No move questions it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M2",
+      "kind": "ukimta",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "The first version of Rabbi Abba bar Kahana's statement narrows Rabbi Yehoshua ben Levi's ruling. 'This was said only regarding words of Torah; ordinary talk is no problem for us.' The general wording of M1 is limited to one case, Torah matters, and ordinary talk is left permitted. This is a legitimate way to restrict a statement's scope. M3 does not refute this reading. It is a second report of what Rabbi Abba bar Kahana said, introduced with 'others say'. The passage records both versions and does not decide between them.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "kal_vachomer",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "The alternative version ('others say') reads M1 as covering even Torah matters. It then reasons a fortiori with an explicit 'kol she-ken' (all the more so): if even Torah talk is restricted before the dead, ordinary talk certainly is. The Torah case is the lenient source and ordinary talk is the stricter case being derived. The point that Torah study is commanded and ordinary talk is not comes from the gloss, not the text. The conclusion only extends the same restriction to ordinary talk and imposes nothing stricter than the source, so dayo places no real limit on it. As a minimal a fortiori it holds by its own rules. It stands next to M2 as a competing tradition, and the passage leaves the two unresolved.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": false
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 3b:17",
+      "target_ref": "Mishneh Torah, Mourning 13:9",
+      "target_work": "Mishneh Torah, Mourning",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 3b:17",
+      "target_ref": "Sefer Mitzvot Gadol, Rabbinic Commandments, Laws of Mourning 1",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 3b:17",
+      "target_ref": "Shulchan Arukh, Yoreh De'ah 344:16",
+      "target_work": "Shulchan Arukh, Yoreh De'ah",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 3b:17",
+      "target_ref": "Tur, Yoreh De'ah 344",
+      "target_work": "Tur",
+      "move_ids": [
+        "M1"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "The passage asks what may be said in the presence of a dead person. Rabbi Yehoshua ben Levi, through Rabbi Zerika and Rabbi Ami, rules that in that setting one may speak only of matters relating to the dead. Two reports follow of how Rabbi Abba bar Kahana understood the reach of that ruling. In the first, the restriction applies only to words of Torah and ordinary talk is no problem. In the second, introduced by 'others say', it applies even to words of Torah and all the more so to ordinary talk. The disagreement is over which transmission of one amora's statement is accurate, not between two sages. The passage records both versions and does not decide between them, so the dispute stands.",
+    "open_questions": [
+      "What counts as 'matters relating to the dead'? Within the passage it is unclear whether this means eulogy, the arrangements for burial, or anything about the deceased.",
+      "In the first version, why would Torah matters be restricted while ordinary talk is allowed? The passage gives no reason, and any rationale, such as contempt for the dead person, comes from the gloss rather than the sages.",
+      "Does 'before the dead' mean only in the physical presence of the body, or a wider setting? The passage does not define the space.",
+      "In the second version, Torah matters are restricted 'even' though they seem the more worthy kind of speech. Is that because Torah study highlights the dead person's inability to perform commandments? The text does not say, and this reasoning belongs to commentary, not to the passage.",
+      "Both versions report a single statement by Rabbi Abba bar Kahana, and the passage leaves open which report is reliable. Nothing in the text favours either one."
+    ],
+    "reading_notes": [
+      "The quote_aramaic for M3 opens with a bracketed word, [אפילו] ('even'). The brackets may mark an editorial addition or a textual variant. The second version's force depends on that 'even', so the reading partly rests on the bracketed text.",
+      "The quote_en for M2 ('was only said with regard to matters of Torah') gives only part of the clause. The permission for ordinary talk ('ordinary talk is no problem for us') comes from the Aramaic span and is rendered in the summary.",
+      "The reason about contempt for the dead person, and the point that Torah study is commanded while ordinary talk is not, come from Steinsaltz's gloss. They are not attributed to Rabbi Yehoshua ben Levi or Rabbi Abba bar Kahana.",
+      "Calling M2 an ukimta, a narrowing of the general ruling to Torah matters, is an analytical label. The text simply says 'this was said only regarding'.",
+      "Calling M3 a kal va-chomer rests on the explicit 'kol shekhen' (all the more so). The inference record describes the direction of the argument confusingly. In substance it says: if even Torah talk, which might be thought more permissible, is restricted, ordinary talk is restricted all the more. Because the conclusion only extends the same restriction, the question of dayo (that a derived case cannot be stricter than its source) does not really arise.",
+      "The two versions give opposite scopes, but they share the premise that M1's restriction covers some kind of speech beyond talk about the deceased. They differ only over whether ordinary talk is included.",
+      "The codification links to later works were supplied upstream. They were not used to resolve the dispute, and nothing here implies a halakhic ruling."
+    ]
+  },
+  "verification": {
+    "moves": 3,
+    "verified": 3,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 3371,
+        "output": 1323,
+        "calls": 1,
+        "seconds": 11.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 4121,
+        "output": 1298,
+        "calls": 1,
+        "seconds": 11.7
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 3591,
+        "output": 1394,
+        "calls": 1,
+        "seconds": 14.8
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 3755,
+        "output": 1459,
+        "calls": 1,
+        "seconds": 15.1
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 3,
+    "verified_moves": 3,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 1,
+    "inferences": 3,
+    "tokens_in": 14838,
+    "tokens_out": 5474,
+    "calls": 4,
+    "seconds": 41.4
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

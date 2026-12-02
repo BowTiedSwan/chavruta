@@ -1,0 +1,623 @@
+{
+  "ref": "Berakhot 6a:7-16",
+  "segments": [
+    "Berakhot 6a:7",
+    "Berakhot 6a:8",
+    "Berakhot 6a:9",
+    "Berakhot 6a:10",
+    "Berakhot 6a:11",
+    "Berakhot 6a:12",
+    "Berakhot 6a:13",
+    "Berakhot 6a:14",
+    "Berakhot 6a:15",
+    "Berakhot 6a:16"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:08:43+00:00",
+  "topic": "Prayer in the synagogue and the presence of the Shekhina with groups of ten, three, two and one, and why each number has to be stated",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 6a:7",
+      "kind": "baraita",
+      "speaker": "Abba Binyamin",
+      "speaker_era": "tanna",
+      "quote_aramaic": "אבא בנימין אומר אין תפלה של אדם נשמעת אלא בבית הכנסת",
+      "quote_en": "Abba Binyamin said: One’s prayer is only heard in a synagogue",
+      "summary": "A baraita records Abba Binyamin's teaching that a person's prayer is heard only in a synagogue.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 6a:7",
+      "kind": "verse",
+      "speaker": "Abba Binyamin",
+      "speaker_era": "tanna",
+      "quote_aramaic": "שנאמר לשמע אל הרנה ואל התפלה במקום רנה שם תהא תפלה",
+      "quote_en": "as it is stated to listen to the song and the prayer in a place of song, there prayer should be",
+      "summary": "He supports this with a verse pairing song and prayer: prayer belongs where there is song.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [
+        "\"to listen to the song and the prayer\""
+      ],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 6a:8",
+      "kind": "statement",
+      "speaker": "Ravin bar Rav Adda",
+      "speaker_era": "amora",
+      "quote_aramaic": "מנין שהקדוש ברוך הוא מצוי בבית הכנסת שנאמר אלהים נצב בעדת אל",
+      "quote_en": "From where that the Holy One, Blessed be He, is located in a synagogue?",
+      "summary": "Ravin bar Rav Adda, citing Rabbi Yitzḥak, derives from the verse 'God stands in the congregation of God' that God is present in the synagogue.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [
+        "\"God stands in the congregation of God\""
+      ],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 6a:9",
+      "kind": "statement",
+      "speaker": "Ravin bar Rav Adda",
+      "speaker_era": "amora",
+      "quote_aramaic": "ומנין לעשרה שמתפללין ששכינה עמהם שנאמר אלהים נצב בעדת אל",
+      "quote_en": "And from where ten people who pray, the Divine Presence is with them?",
+      "summary": "Continuing his statement, he derives from the same verse that the Shekhina is with ten people who pray.",
+      "responds_to": [],
+      "cites": [
+        "\"God stands in the congregation of God\""
+      ],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 6a:10",
+      "kind": "statement",
+      "speaker": "Ravin bar Rav Adda",
+      "speaker_era": "amora",
+      "quote_aramaic": "ומנין לשלשה שיושבין בדין ששכינה עמהם שנאמר בקרב אלהים ישפט",
+      "quote_en": "From where that three who sit in judgment, the Divine Presence is with them?",
+      "summary": "He derives from 'in the midst of the judges He judges' that the Shekhina is with three who sit in judgment.",
+      "responds_to": [],
+      "cites": [
+        "\"In the midst of the judges He judges\""
+      ],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 6a:11",
+      "kind": "statement",
+      "speaker": "Ravin bar Rav Adda",
+      "speaker_era": "amora",
+      "quote_aramaic": "ומנין לשנים שיושבין ועוסקין בתורה ששכינה עמהם שנאמר אז נדברו יראי ה׳ איש אל רעהו ויקשב ה׳ וגו׳",
+      "quote_en": "From where that two who sit and engage in Torah the Divine Presence is with them?",
+      "summary": "He derives from the verse 'Then they that feared the Lord spoke one with the other' that the Shekhina is with two who study Torah together.",
+      "responds_to": [],
+      "cites": [
+        "\"Then they that feared the Lord spoke one with the other, and the Lord listened\""
+      ],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 6a:12",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מאי ולחשבי שמו",
+      "quote_en": "What “And that think upon His name”?",
+      "summary": "The Gemara asks what the phrase 'and that think upon His name', from that verse, means.",
+      "responds_to": [
+        "M6"
+      ],
+      "cites": [
+        "\"And that think upon His name\""
+      ],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 6a:12",
+      "kind": "answer",
+      "speaker": "Rav Ashi",
+      "speaker_era": "amora",
+      "quote_aramaic": "חשב אדם לעשות מצוה ונאנס ולא עשאה מעלה עליו הכתוב כאילו עשאה",
+      "quote_en": "a person intended to perform a mitzva, but due to beyond control, he did not perform it, the verse ascribes him as if he performed",
+      "summary": "Rav Ashi explains that someone who intended to do a mitzva but was prevented by circumstances beyond his control is credited by the verse as if he had done it.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 6a:13",
+      "kind": "statement",
+      "speaker": "Ravin bar Rav Adda",
+      "speaker_era": "amora",
+      "quote_aramaic": "ומנין שאפילו אחד שיושב ועוסק בתורה ששכינה עמו שנאמר בכל המקום אשר אזכיר את שמי אבוא אליך וברכתיך",
+      "quote_en": "And from where that when even one who sits and engages in Torah the Divine Presence is with him?",
+      "summary": "He derives from 'in every place where I cause My Name to be mentioned I will come to you' that the Shekhina is with even one person who studies Torah.",
+      "responds_to": [],
+      "cites": [
+        "\"In every place where I cause My Name to be mentioned, I will come to you and bless you\""
+      ],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 6a:14",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "וכי מאחר דאפילו חד תרי מבעיא",
+      "quote_en": "Since even one was it necessary two",
+      "summary": "The Gemara asks: if the Shekhina rests even on one, why was it necessary to state the case of two?",
+      "responds_to": [
+        "M6",
+        "M9"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 6a:14",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "תרי מכתבן מלייהו בספר הזכרונות חד לא מכתבן מליה בספר הזכרונות",
+      "quote_en": "Two their words are written in the book of remembrance, a single words are not written in a book of remembrance.",
+      "summary": "It answers that the Torah words of two are written in the book of remembrance, but those of one person are not.",
+      "responds_to": [
+        "M10"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M12",
+      "segment_ref": "Berakhot 6a:15",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "וכי מאחר דאפילו תרי תלתא מבעיא",
+      "quote_en": "Since even two necessary three?",
+      "summary": "The Gemara asks: if the Shekhina rests even on two, why was it necessary to state the case of three?",
+      "responds_to": [
+        "M5",
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M13",
+      "segment_ref": "Berakhot 6a:15",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מהו דתימא דינא שלמא בעלמא הוא ולא אתיא שכינה קמשמע לן דדינא נמי היינו תורה",
+      "quote_en": "lest you say that judgment is merely to peace and the Divine Presence does not come teaches us that judgment is also Torah.",
+      "summary": "It answers that one might have thought judging only keeps the peace and does not bring the Shekhina, so the case of three teaches that judging is also Torah.",
+      "responds_to": [
+        "M12"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M14",
+      "segment_ref": "Berakhot 6a:16",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "וכי מאחר דאפילו תלתא עשרה מבעיא",
+      "quote_en": "Since even three, necessary ten?",
+      "summary": "The Gemara asks: if the Shekhina rests even on three, why was it necessary to state the case of ten?",
+      "responds_to": [
+        "M4",
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M15",
+      "segment_ref": "Berakhot 6a:16",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "עשרה קדמה שכינה ואתיא תלתא עד דיתבי",
+      "quote_en": "The Divine Presence arrives before a group of ten, three until they sit",
+      "summary": "It answers by distinguishing timing: the Shekhina arrives before a group of ten, but comes to three judges only once they sit.",
+      "responds_to": [
+        "M14"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Where is prayer heard, and how do we know God is present in the synagogue?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "Which groups (ten, three, two, one) have the Shekhina with them, and from which verses?",
+      "move_ids": [
+        "M4",
+        "M5",
+        "M6",
+        "M9"
+      ]
+    },
+    {
+      "id": "T3",
+      "question": "What does 'and that think upon His name' mean?",
+      "move_ids": [
+        "M7",
+        "M8"
+      ]
+    },
+    {
+      "id": "T4",
+      "question": "If the Shekhina rests even on one, why must each larger number be stated?",
+      "move_ids": [
+        "M10",
+        "M11",
+        "M12",
+        "M13",
+        "M14",
+        "M15"
+      ]
+    }
+  ],
+  "disputes": [],
+  "terms": [
+    {
+      "term": "Shekhina",
+      "kind": "concept",
+      "aramaic": "ששכינה עמהם",
+      "meaning_here": "The Divine Presence. The passage asks which gatherings, from ten people down to a single person, have it present among them.",
+      "move_ids": [
+        "M4",
+        "M5",
+        "M6",
+        "M9",
+        "M13",
+        "M15"
+      ]
+    },
+    {
+      "term": "beit hakeneset",
+      "kind": "concept",
+      "aramaic": "בבית הכנסת",
+      "meaning_here": "The synagogue. Abba Binyamin teaches that prayer is heard there, and Rabbi Yitzḥak teaches that God is found there.",
+      "move_ids": [
+        "M1",
+        "M3"
+      ]
+    },
+    {
+      "term": "asara shemitpalelin",
+      "kind": "concept",
+      "aramaic": "לעשרה שמתפללין",
+      "meaning_here": "Ten people praying together, a congregation (eda). The Shekhina is with them, and it arrives before they do.",
+      "move_ids": [
+        "M4",
+        "M15"
+      ]
+    },
+    {
+      "term": "yoshvin badin",
+      "kind": "concept",
+      "aramaic": "שיושבין בדין",
+      "meaning_here": "Three people sitting as a court. The Shekhina is with them, but only once they sit.",
+      "move_ids": [
+        "M5",
+        "M15"
+      ]
+    },
+    {
+      "term": "ones / ke'ilu asa'ah",
+      "kind": "concept",
+      "aramaic": "מעלה עליו הכתוב כאילו עשאה",
+      "meaning_here": "Someone who intended to do a mitzva but was prevented by circumstances beyond his control (נאנס) is credited as if he had done it.",
+      "move_ids": [
+        "M8"
+      ]
+    },
+    {
+      "term": "sefer hazikhronot",
+      "kind": "concept",
+      "aramaic": "בספר הזכרונות",
+      "meaning_here": "The book of remembrance. The Torah words of two who study together are written in it; those of one person studying alone are not. This is why the case of two has to be stated separately.",
+      "move_ids": [
+        "M11"
+      ]
+    },
+    {
+      "term": "dina shelama",
+      "kind": "concept",
+      "aramaic": "דינא שלמא בעלמא הוא",
+      "meaning_here": "The possible view that judging only keeps social peace. The Gemara rejects it: judging is also Torah (דדינא נמי היינו תורה).",
+      "move_ids": [
+        "M13"
+      ]
+    },
+    {
+      "term": "kadma Shekhina",
+      "kind": "concept",
+      "aramaic": "עשרה קדמה שכינה ואתיא",
+      "meaning_here": "The Shekhina arrives before a group of ten, but comes to three judges only once they sit. This difference in timing is why the case of ten has to be stated separately.",
+      "move_ids": [
+        "M15"
+      ]
+    },
+    {
+      "term": "vekhi me'ahar ... mibaya",
+      "kind": "formula",
+      "aramaic": "וכי מאחר דאפילו חד תרי מבעיא",
+      "meaning_here": "The Gemara's redundancy question: if the smaller case is already stated, why state the larger one? It is asked three times, each time answered with a difference between the cases.",
+      "move_ids": [
+        "M10",
+        "M12",
+        "M14"
+      ]
+    },
+    {
+      "term": "mahu detema ... ka mashma lan",
+      "kind": "formula",
+      "aramaic": "קמשמע לן",
+      "meaning_here": "'Lest you say … it teaches us.' This formula explains why the case of three is needed: to teach that judging is also Torah.",
+      "move_ids": [
+        "M13"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "Abba Binyamin's baraita bases its claim (prayer is heard only in a synagogue) on a verse (M2) that places 'song' (rinah) next to 'prayer' (tefillah). He reads the pairing as saying where prayer belongs: 'in a place of song, there prayer should be.' This is exegesis of how the verse puts the words together, not one of the formal hermeneutical rules. Nothing in the passage challenges it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "Ravin bar Rav Adda, citing Rabbi Yitzḥak, takes 'God stands in the congregation of God' and reads 'congregation of God' as the synagogue. That gives God's presence there, which supports Abba Binyamin's teaching (M1). This is a verse derivation, and nothing in the passage challenges it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "derasha_other",
+      "premise_move_ids": [],
+      "explanation": "The same verse, 'God stands in the congregation of God,' is used to show that the Shekhina is with ten who pray. The Gemara's own words do not say why 'congregation' means ten; that a congregation has at least ten comes from the explanatory gloss. The derivation itself goes unchallenged. The later question about why ten must be stated (M14) is answered by M15, so it does not make this inference contested.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "derasha_other",
+      "premise_move_ids": [],
+      "explanation": "From the second half of the verse, 'in the midst of the judges He judges,' Ravin bar Rav Adda derives that the Shekhina is with three who sit in judgment. The questions about why this case is needed (M12, M14) are answered by M13 and M15, so they do not make the derivation contested.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "derasha_other",
+      "premise_move_ids": [],
+      "explanation": "From 'Then they that feared the Lord spoke one with the other, and the Lord listened,' he derives that the Shekhina is with two who study Torah together. 'One with the other' implies a pair, and their speaking is read as Torah study. The question in M10 is answered by M11.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M8",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M7",
+        "M6"
+      ],
+      "explanation": "Rav Ashi explains the phrase 'and that think upon His name' (asked about in M7). He reads 'thinking' as intending to do a mitzva: someone who meant to do one but was prevented by circumstances beyond his control is credited as if he had done it. This explains a word in the verse, and the passage leaves it unchallenged.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "derasha_other",
+      "premise_move_ids": [],
+      "explanation": "From 'In every place where I cause My Name to be mentioned, I will come to you and bless you,' he derives that the Shekhina is with even one person studying Torah. 'You' is singular. This derivation is the starting point for the Gemara's follow-up questions (M10, M12, M14), which take it as given rather than reject it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M11",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M10",
+        "M6",
+        "M9"
+      ],
+      "explanation": "This answers the question of why two needs its own verse when even one has the Shekhina (M10). The Gemara draws a distinction: the Torah words of two are written in the book of remembrance, while those of one are not. This builds on the phrase 'book of remembrance' in the Malachi verse cited in M6, which speaks of a plural group. The distinction lets both derivations (M6, M9) stand, and nothing challenges the answer.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M13",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M12",
+        "M5",
+        "M6"
+      ],
+      "explanation": "This answers the question of why three needs to be stated when even two have the Shekhina (M12). The Gemara uses a 'lest you say' argument: one might have thought judging only keeps the peace, is not Torah, and so does not bring the Shekhina. The verse about three teaches that judging is also Torah. This is reasoning about why the statement is needed, and nothing challenges it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M15",
+      "kind": "other",
+      "premise_move_ids": [
+        "M14",
+        "M4",
+        "M5"
+      ],
+      "explanation": "This answers the question of why ten needs to be stated when even three have the Shekhina (M14). The Gemara distinguishes by timing: the Shekhina arrives before a group of ten, but comes to three only once they sit. The Aramaic gives no basis for this. Tying it to 'stands in the congregation' versus 'in the midst of the judges He judges' comes from the explanatory gloss, not from the Gemara. The distinction lets both derivations (M4, M5) stand and is not challenged.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 6a:7",
+      "target_ref": "Mishneh Torah, Prayer and the Priestly Blessing 8:1",
+      "target_work": "Mishneh Torah, Prayer and the Priestly Blessing",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 6a:7",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 19",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 6a:7",
+      "target_ref": "Shulchan Arukh, Orach Chayim 90:9",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 6a:7",
+      "target_ref": "Tur, Orach Chayim 90",
+      "target_work": "Tur",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "The passage opens with a baraita in which Abba Binyamin teaches that a person's prayer is heard only in a synagogue. He bases this on a verse that pairs song with prayer: where there is song, there prayer belongs. Ravin bar Rav Adda, citing Rabbi Yitzḥak, supports this by deriving from 'God stands in the congregation of God' that God is present in the synagogue. He then goes on to derive from verses that the Shekhina is with ten who pray, three who sit in judgment, two who study Torah, and even one who studies Torah. Along the way Rav Ashi reads 'and that think upon His name' to mean that someone who intended to do a mitzva but was prevented by circumstances beyond his control is credited as if he had done it. The Gemara then asks why each larger number has to be stated if the Shekhina is present even with fewer. It answers each question with a distinction: the words of two are written in the book of remembrance and those of one are not; judging counts as Torah and is not only keeping the peace; and the Shekhina arrives before a group of ten but comes to three only once they sit. No dispute stays open. All the derivations stand, and each one is given its own reason for being stated.",
+    "open_questions": [
+      "Abba Binyamin says prayer is heard 'only' in a synagogue, yet the passage later says the Shekhina is with even one person studying Torah. Does the passage treat this as a tension? It never raises the point, and the 'why state each number' questions deal only with the groups of ten, three, two and one.",
+      "The Gemara does not say why 'congregation' (edah) in the verse means ten. That figure is taken from the explanatory gloss, not from the Gemara's own words.",
+      "The timing distinction for ten and three (the Shekhina arrives before ten, but comes to three only once they sit) is given in the Aramaic without a source. Linking it to the wording of the verse comes from the gloss.",
+      "The Gemara never asks why one needs to be stated, or why two need to be stated once three are covered. It argues only in one direction: why each larger number is needed given the smaller one.",
+      "Does the 'book of remembrance' distinction for two depend on the plural wording of the Malachi verse, or on a separate idea about learning in company? The Gemara does not say."
+    ],
+    "reading_notes": [
+      "The derivations are attributed to Ravin bar Rav Adda (citing Rabbi Yitzḥak) as one continuous statement. The questions asking why each number must be stated are the Gemara's anonymous voice (stam), not his.",
+      "The literal English renderings given as quotes are fragmentary (e.g., 'Since even two necessary three?'). The full sense of each question and answer comes from the Aramaic structure and from the summaries, which are interpretive.",
+      "Some phrases are interpretive glosses on the translation: 'in a place of song, there prayer should be' reads the pairing of song (rinah) and prayer (tefillah) in the verse as saying where prayer belongs, and 'judgment is merely to peace' is understood to mean that judging only keeps the peace and is not Torah.",
+      "Which verse half applies to which group (the first half of the Psalms verse for ten, the second half for three) follows the move summaries. The passage's own words do not spell out how the verse is divided.",
+      "The codification links (Mishneh Torah, the Sefer Mitzvot Gadol, the Tur, the Shulchan Arukh) are taken from the upstream artifacts. This analysis does not draw any ruling from them.",
+      "Classifying the inferences as derasha (verse derivation), sevara (reasoning) or other is an analytic choice. Calling M15 'other' reflects the fact that the Gemara gives no stated basis for it."
+    ]
+  },
+  "verification": {
+    "moves": 15,
+    "verified": 15,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 5524,
+        "output": 4509,
+        "calls": 1,
+        "seconds": 33.2
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 9064,
+        "output": 1873,
+        "calls": 1,
+        "seconds": 18.1
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 8534,
+        "output": 2320,
+        "calls": 1,
+        "seconds": 21.2
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 7334,
+        "output": 1310,
+        "calls": 1,
+        "seconds": 13.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 15,
+    "verified_moves": 15,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 0,
+    "inferences": 10,
+    "tokens_in": 30456,
+    "tokens_out": 10012,
+    "calls": 4,
+    "seconds": 68.3
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

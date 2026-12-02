@@ -1,0 +1,612 @@
+{
+  "ref": "Berakhot 12b:23-13a:3",
+  "segments": [
+    "Berakhot 12b:23",
+    "Berakhot 12b:24",
+    "Berakhot 12b:25",
+    "Berakhot 12b:26",
+    "Berakhot 12b:27",
+    "Berakhot 12b:28",
+    "Berakhot 13a:1",
+    "Berakhot 13a:2",
+    "Berakhot 13a:3"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:29:37+00:00",
+  "topic": "Whether the exodus from Egypt is mentioned at night, and whether it will still be mentioned in the messianic era (Ben Zoma vs. the Sages on \"all the days of your life\")",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 12b:23",
+      "kind": "mishnah",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "מזכירין יציאת מצרים בלילות",
+      "quote_en": "The exodus from Egypt is mentioned at night",
+      "summary": "The Mishnah's anonymous voice states that the exodus from Egypt is mentioned at night.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 12b:23",
+      "kind": "statement",
+      "speaker": "Rabbi Elazar ben Azarya",
+      "speaker_era": "tanna",
+      "quote_aramaic": "אמר רבי אלעזר בן עזריה הרי אני כבן שבעים שנה ולא זכיתי שתאמר יציאת מצרים בלילות עד שדרשה בן זומא",
+      "quote_en": "Rabbi Elazar ben Azarya said: I am approximately seventy years old, and I was never privileged the exodus from Egypt mentioned at night, until Ben Zoma interpreted it homiletically",
+      "summary": "Rabbi Elazar ben Azarya says that he never succeeded in having the nighttime mention of the exodus established until Ben Zoma derived it from a verse.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 12b:24",
+      "kind": "verse",
+      "speaker": "Ben Zoma",
+      "speaker_era": "tanna",
+      "quote_aramaic": "שנאמר למען תזכר את יום צאתך מארץ מצרים כל ימי חייך",
+      "quote_en": "as it is stated: “That you may remember the day you went out of the land of Egypt all the days of your life”",
+      "summary": "Ben Zoma cites the verse commanding that the exodus be remembered all the days of one's life.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [
+        "Deuteronomy 16:3"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 12b:24",
+      "kind": "statement",
+      "speaker": "Ben Zoma",
+      "speaker_era": "tanna",
+      "quote_aramaic": "ימי חייך הימים כל ימי חייך הלילות",
+      "quote_en": "The days of your life, All the days of your life,",
+      "summary": "Ben Zoma reads 'the days of your life' as daytime and the extra word 'all' as adding the nights.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 12b:25",
+      "kind": "statement",
+      "speaker": "the Rabbis",
+      "speaker_era": "tanna",
+      "quote_aramaic": "וחכמים אומרים ימי חייך העולם הזה כל להביא לימות המשיח",
+      "quote_en": "And the Rabbis, say: The days of your life, this world, all to include the days of the Messiah.",
+      "summary": "The Rabbis read the word 'all' differently: 'the days of your life' means this world, and 'all' adds the messianic era.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 12b:26",
+      "kind": "challenge",
+      "speaker": "Ben Zoma",
+      "speaker_era": "tanna",
+      "quote_aramaic": "תניא אמר להם בן זומא לחכמים וכי מזכירין יציאת מצרים לימות המשיח",
+      "quote_en": "it was taught Ben Zoma said to the Sages: And is the exodus from Egypt mentioned in the days of the Messiah?",
+      "summary": "In a baraita, Ben Zoma challenges the Sages by asking whether the exodus will be mentioned at all in the messianic era.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 12b:26",
+      "kind": "verse",
+      "speaker": "Ben Zoma",
+      "speaker_era": "tanna",
+      "quote_aramaic": "והלא כבר נאמר הנה ימים באים נאם ה׳ ולא יאמרו עוד חי ה׳ אשר העלה את בני ישראל מארץ מצרים",
+      "quote_en": "Was it not already said “Behold, days are coming, says the Lord, that they will no longer say: The Lord lives Who brought up the children of Israel out of the Land of Egypt.",
+      "summary": "Ben Zoma supports his challenge with Jeremiah's prophecy that people will no longer invoke the exodus but the ingathering from the north and from all lands.",
+      "responds_to": [
+        "M6"
+      ],
+      "cites": [
+        "Jeremiah 23:7–8"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 12b:27",
+      "kind": "answer",
+      "speaker": "the Sages",
+      "speaker_era": "tanna",
+      "quote_aramaic": "לא שתעקר יציאת מצרים ממקומה אלא שתהא שעבוד מלכיות עיקר ויציאת מצרים טפל לו",
+      "quote_en": "not that the exodus from Egypt will be uprooted from its place Rather, the subjugation of the kingdoms will be primary and the exodus from Egypt will be secondary.",
+      "summary": "The Sages answer that the exodus will not be erased; redemption from the subjugation of the kingdoms will be primary and the exodus secondary.",
+      "responds_to": [
+        "M6",
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 12b:28",
+      "kind": "support",
+      "speaker": "the Sages",
+      "speaker_era": "tanna",
+      "quote_aramaic": "כיוצא בו אתה אומר לא יקרא שמך עוד יעקב כי אם ישראל יהיה שמך",
+      "quote_en": "On a similar you say: “Your name shall no longer be called Jacob; rather, Israel will be your name”",
+      "summary": "The Sages offer a parallel: the verse saying Jacob will no longer be called Jacob.",
+      "responds_to": [
+        "M8"
+      ],
+      "cites": [
+        "Genesis 35:10"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 13a:1",
+      "kind": "statement",
+      "speaker": "the Sages",
+      "speaker_era": "tanna",
+      "quote_aramaic": "לא שיעקר יעקב ממקומו אלא ישראל עיקר ויעקב טפל לו",
+      "quote_en": "not that Jacob will be uprooted from its place, but that Israel primary to which Jacob secondary,",
+      "summary": "They explain the parallel: the name Jacob is not uprooted; 'Israel' becomes primary and 'Jacob' secondary.",
+      "responds_to": [
+        "M9"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 13a:1",
+      "kind": "support",
+      "speaker": "the Sages",
+      "speaker_era": "tanna",
+      "quote_aramaic": "וכן הוא אומר אל תזכרו ראשנות וקדמניות אל תתבננו",
+      "quote_en": "And it also says “Do not remember the former events, and do not ponder things of old”",
+      "summary": "Further support comes from Isaiah's call not to remember the former events or ponder things of old.",
+      "responds_to": [
+        "M8"
+      ],
+      "cites": [
+        "Isaiah 43:18"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M12",
+      "segment_ref": "Berakhot 13a:1",
+      "kind": "statement",
+      "speaker": "the Sages",
+      "speaker_era": "tanna",
+      "quote_aramaic": "אל תזכרו ראשנות זה שעבוד מלכיות וקדמניות אל תתבננו זו יציאת מצרים",
+      "quote_en": "“Do not remember the former events,” that is the subjugation to the kingdoms, and “do not ponder things of old,” that is the exodus from Egypt,",
+      "summary": "The verse is interpreted: 'former events' means the subjugation to the kingdoms, and 'things of old' means the exodus.",
+      "responds_to": [
+        "M11"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M13",
+      "segment_ref": "Berakhot 13a:2",
+      "kind": "baraita",
+      "speaker": "Rav Yosef",
+      "speaker_era": "amora",
+      "quote_aramaic": "הנני עשה חדשה עתה תצמח תני רב יוסף זו מלחמת גוג ומגוג",
+      "quote_en": "“Behold, I will do new things, now it will spring forth” Rav Yosef taught This refers to the war of Gog and Magog,",
+      "summary": "Rav Yosef teaches a baraita that the 'new things' of the next verse refer to the war of Gog and Magog.",
+      "responds_to": [
+        "M12"
+      ],
+      "cites": [
+        "Isaiah 43:19"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M14",
+      "segment_ref": "Berakhot 13a:3",
+      "kind": "support",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "משל למה הדבר דומה לאדם שהיה מהלך בדרך ופגע בו זאב וניצל ממנו",
+      "quote_en": "a parable: To what is this comparable? To a person who was walking along the way and a wolf accosted him and he survived it,",
+      "summary": "A parable about a man who escapes a wolf, then a lion, then a snake, and tells only the latest story, shows that later troubles push earlier ones into the background for Israel.",
+      "responds_to": [
+        "M8",
+        "M13"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Is the exodus from Egypt mentioned at night, and how does 'all the days of your life' teach this?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "Will the exodus from Egypt still be mentioned in the messianic era, given Jeremiah's prophecy?",
+      "move_ids": [
+        "M6",
+        "M7",
+        "M8",
+        "M9",
+        "M10",
+        "M11",
+        "M12",
+        "M13",
+        "M14"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "What does the extra word 'all' in 'all the days of your life' (Deuteronomy 16:3) add to the duty to remember the exodus?",
+      "positions": [
+        {
+          "holder": "Ben Zoma",
+          "holder_era": "tanna",
+          "view": "'The days of your life' means the daytime. 'All' adds the nights, so the exodus is mentioned at night.",
+          "move_ids": [
+            "M3",
+            "M4"
+          ]
+        },
+        {
+          "holder": "the Rabbis",
+          "holder_era": "tanna",
+          "view": "'The days of your life' means this world. 'All' adds the days of the Messiah.",
+          "move_ids": [
+            "M5"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The Mishnah sets the two readings side by side and does not decide between them. Rabbi Elazar ben Azarya's statement shows that he accepted Ben Zoma's derivation for night. The baraita in the Gemara then moves to the Rabbis' reading about the messianic era (D2), but it never rules on how the verse should be read.",
+      "resolution_move_ids": [],
+      "distinction": ""
+    },
+    {
+      "id": "D2",
+      "question": "Will the exodus from Egypt still be mentioned in the days of the Messiah, given Jeremiah's prophecy that 'they will no longer say: The Lord lives Who brought up… out of Egypt'?",
+      "positions": [
+        {
+          "holder": "Ben Zoma",
+          "holder_era": "tanna",
+          "view": "Jeremiah 23:7–8 shows that people will no longer mention the exodus in the messianic era. So 'all' cannot mean the days of the Messiah.",
+          "move_ids": [
+            "M6",
+            "M7"
+          ]
+        },
+        {
+          "holder": "the Sages",
+          "holder_era": "tanna",
+          "view": "The exodus will not be uprooted from its place. Redemption from the subjugation of the kingdoms will become primary and the exodus secondary. The Sages compare this to the names Jacob and Israel and cite Isaiah 43:18 as support.",
+          "move_ids": [
+            "M8",
+            "M9",
+            "M10",
+            "M11",
+            "M12"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The Sages' reply gets the last word in the baraita, and no rebuttal follows. Their primary/secondary reading is then built up with Rav Yosef's teaching on Gog and Magog and the parable of the wolf, lion and snake: later troubles make earlier ones be forgotten. The passage does not state outright which side is right.",
+      "resolution_move_ids": [
+        "M8",
+        "M13",
+        "M14"
+      ],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "yetziat Mitzrayim",
+      "kind": "concept",
+      "aramaic": "יציאת מצרים",
+      "meaning_here": "The exodus from Egypt. The duty is to mention it, here at night next to the Shema, and the question is whether that still applies in the messianic era.",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M6",
+        "M8",
+        "M12"
+      ]
+    },
+    {
+      "term": "kol (inclusive)",
+      "kind": "concept",
+      "aramaic": "כל להביא לימות המשיח",
+      "meaning_here": "Reading the extra word 'all' as adding something beyond the plain meaning. For Ben Zoma it adds the nights; for the Rabbis it adds the messianic era.",
+      "move_ids": [
+        "M4",
+        "M5"
+      ]
+    },
+    {
+      "term": "yemot haMashiach",
+      "kind": "concept",
+      "aramaic": "ימות המשיח",
+      "meaning_here": "The messianic era. The Rabbis say 'all' includes it.",
+      "move_ids": [
+        "M5",
+        "M6"
+      ]
+    },
+    {
+      "term": "shi'abud malkhuyot",
+      "kind": "concept",
+      "aramaic": "שעבוד מלכיות",
+      "meaning_here": "Subjugation to the kingdoms (the later exiles). Redemption from it will overshadow the exodus.",
+      "move_ids": [
+        "M8",
+        "M12"
+      ]
+    },
+    {
+      "term": "ikar ve-tafel",
+      "kind": "concept",
+      "aramaic": "ישראל עיקר ויעקב טפל לו",
+      "meaning_here": "Primary and secondary. The older item is pushed into second place but not uprooted. The Sages use this to answer Ben Zoma.",
+      "move_ids": [
+        "M8",
+        "M10"
+      ]
+    },
+    {
+      "term": "milchemet Gog uMagog",
+      "kind": "concept",
+      "aramaic": "מלחמת גוג ומגוג",
+      "meaning_here": "The future war of Gog and Magog. Rav Yosef reads the 'new things' of Isaiah 43:19 as referring to it.",
+      "move_ids": [
+        "M13"
+      ]
+    },
+    {
+      "term": "kayotze bo atah omer",
+      "kind": "formula",
+      "aramaic": "כיוצא בו אתה אומר",
+      "meaning_here": "Brings in a parallel verse (the renaming of Jacob) to show that 'no longer' is not absolute.",
+      "move_ids": [
+        "M9"
+      ]
+    },
+    {
+      "term": "mashal lema hadavar domeh",
+      "kind": "formula",
+      "aramaic": "משל למה הדבר דומה",
+      "meaning_here": "Introduces the parable of the traveler: later troubles make earlier ones be forgotten.",
+      "move_ids": [
+        "M14"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M2",
+      "kind": "other",
+      "premise_move_ids": [
+        "M1",
+        "M4"
+      ],
+      "explanation": "Rabbi Elazar ben Azarya testifies that the nighttime mention of the exodus was not established as a requirement until Ben Zoma's exegesis. His statement adds no argument of its own. It points ahead to the derasha in M3–M4, which serves as the proof.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M3"
+      ],
+      "explanation": "Ben Zoma uses the word 'all' (kol) in Deuteronomy 16:3 to widen the verse. 'The days of your life' covers daytime, and 'all' adds the nights. This is a standard exegetical move that treats an extra word as adding to the scope. However, the Rabbis (M5) read the same 'all' as adding the messianic era instead, and the passage never settles which reading is right. Ben Zoma's use of the word therefore stays disputed.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M3"
+      ],
+      "explanation": "The Rabbis apply the same reading of 'all' to a different dimension. 'The days of your life' means this world, and 'all' adds the days of the Messiah. Ben Zoma challenges this reading in M6–M7, and the Sages answer him in M8–M14. Because the objection is answered, it does not stand against the reading.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "contradiction_between_sources",
+      "premise_move_ids": [
+        "M5",
+        "M7"
+      ],
+      "explanation": "Ben Zoma sets the Rabbis' reading, under which the exodus is mentioned in the messianic era, against Jeremiah 23:7–8. That verse says that in days to come people will no longer invoke the exodus. As a challenge this is well-formed. The Sages resolve it in M8.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M8",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M6",
+        "M7"
+      ],
+      "explanation": "The Sages resolve the contradiction by narrowing the meaning of 'they will no longer say'. It does not mean the exodus will be dropped entirely. It means the exodus will become secondary to redemption from the kingdoms, which will be primary. Read this way, Jeremiah and the Rabbis' reading of 'all' no longer conflict. The passage supports this resolution with M9–M14.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M10",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M9",
+        "M8"
+      ],
+      "explanation": "The Sages argue from a parallel use of the same wording (kayotze bo). In Genesis 35:10, 'your name shall no longer be called Jacob' cannot mean the name Jacob is abolished. The passage itself says only that 'Israel' becomes primary and 'Jacob' secondary. By analogy, 'no longer' in Jeremiah also means 'secondary'. This is an argument from parallel wording, not a formal hekesh.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M12",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M11",
+        "M8"
+      ],
+      "explanation": "The Sages read the two parts of Isaiah 43:18 as two separate past events. 'Former events' is the subjugation to the kingdoms, and 'things of old' is the exodus. Each later redemption pushes the earlier ones into the background, which supports the claim that the exodus becomes secondary.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M13",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M12"
+      ],
+      "explanation": "Rav Yosef teaches a baraita that the 'new things' in Isaiah 43:19 refer to the war of Gog and Magog. This carries the pattern of later events overshadowing earlier ones forward into the future.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M14",
+      "kind": "other",
+      "premise_move_ids": [
+        "M8",
+        "M12",
+        "M13"
+      ],
+      "explanation": "The anonymous Gemara gives a parable (mashal). A man escapes a wolf, then a lion, then a snake, and each time he goes on telling only the latest story. In the same way, later troubles and rescues make Israel forget the earlier ones. The parable illustrates the 'primary and secondary' resolution; it is an argument by analogy, not a legal derivation.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 12b:23",
+      "target_ref": "Mishneh Torah, Reading the Shema 1:3",
+      "target_work": "Mishneh Torah, Reading the Shema",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "The passage asks whether the exodus from Egypt is mentioned at night. It also asks whether the exodus will still be mentioned in the messianic era. The Mishnah's anonymous voice says the exodus is mentioned at night. Rabbi Elazar ben Azarya says this was not established until Ben Zoma derived it from Deuteronomy 16:3. Ben Zoma reads \"the days of your life\" as the daytime and \"all\" as adding the nights. The Rabbis read \"the days of your life\" as this world and \"all\" as adding the days of the Messiah. The Mishnah does not decide between the two readings. In a baraita, Ben Zoma challenges the Sages with Jeremiah 23:7–8, which says people will no longer invoke the exodus. The Sages answer that the exodus will not be uprooted; it will become secondary to redemption from the subjugation of the kingdoms. They support this with the names Jacob and Israel and with Isaiah 43:18. Rav Yosef's teaching on Gog and Magog and the parable of the wolf build on this answer, and no rebuttal follows. The passage does not say outright which reading of \"all\" is correct.",
+    "open_questions": [
+      "Ben Zoma's reading of \"all\" (M4) is marked \"contested\", while the Rabbis' reading (M5) is marked \"yes\". The Sages answered Ben Zoma's objection, but nothing in the passage refutes Ben Zoma's own derivation. Is this difference justified, or should both readings get the same status?",
+      "Does the Sages' answer (M8) also accept Ben Zoma's point about the nights, or does it only defend the messianic-era reading? The passage never says whether the Rabbis agree that the exodus is mentioned at night on other grounds.",
+      "How exactly does Rav Yosef's Gog and Magog teaching (M13) connect to the Sages' answer? It may add a later event that will overshadow both the kingdoms and the exodus, or it may just explain the next verse. The supplied moves do not make this clear.",
+      "The parable (M14) has a wolf, a lion and a snake, but the quoted span shows only the wolf. Which event each animal stands for, and whether the parable spells this out, cannot be checked from the artifacts.",
+      "Rabbi Elazar ben Azarya's statement (M2) is treated as accepting Ben Zoma's derivation. Is it really an endorsement, or does it just report how the night-time practice came to be justified?"
+    ],
+    "reading_notes": [
+      "Translation of M2: the quote_en is garbled (\"I was never privileged the exodus from Egypt mentioned at night\"). The phrase \"lo zakhiti\" can mean \"I did not succeed in proving\" or \"I was not privileged to\". The choice affects whether Rabbi Elazar ben Azarya is describing a failed argument of his own or a gap in the tradition. \"Ke-ven shiv'im shana\" (\"like a seventy-year-old\") is rendered \"approximately seventy\", which is an interpretive choice.",
+      "The quote_en for M4 and M10 is truncated or awkward (\"The days of your life, All the days of your life,\"; \"Israel primary to which Jacob secondary\"). The day/night reading of Ben Zoma's statement comes from the move summary, not from the English quote.",
+      "The same Hebrew word (chakhamim) is rendered \"the Rabbis\" in M5 and \"the Sages\" in M6–M12. The artifacts treat them as the same party, and this note does too. Nothing in the text marks them as different groups.",
+      "Attribution: M14 (the parable) is assigned to the anonymous Gemara (stam). Whether it continues the baraita or is a separate anonymous addition cannot be confirmed from the artifacts. M13 is tagged as a baraita taught by Rav Yosef, an amora; \"tani Rav Yosef\" signals a tannaitic teaching that he passed on, not a ruling of his own.",
+      "Calling the D2 resolution \"stands\" is an interpretation. The Sages get the last word and the later material builds on their view, but the passage never explicitly rejects Ben Zoma's objection.",
+      "In M12, matching \"former events\" to the subjugation to the kingdoms and \"things of old\" to the exodus is the Sages' own reading as given in the quote. The idea that each later redemption pushes earlier ones into the background is the analysis's reconstruction.",
+      "A codification target (Mishneh Torah, Reading the Shema 1:3) is listed upstream. It is noted here only as a reference and is not used to settle either dispute or to imply any ruling."
+    ]
+  },
+  "verification": {
+    "moves": 14,
+    "verified": 14,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 5761,
+        "output": 4859,
+        "calls": 1,
+        "seconds": 43.3
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 9227,
+        "output": 2238,
+        "calls": 1,
+        "seconds": 20.1
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 8697,
+        "output": 2198,
+        "calls": 1,
+        "seconds": 22.3
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 7609,
+        "output": 2148,
+        "calls": 1,
+        "seconds": 21.2
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 14,
+    "verified_moves": 14,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 2,
+    "inferences": 9,
+    "tokens_in": 31294,
+    "tokens_out": 11443,
+    "calls": 4,
+    "seconds": 86.8
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

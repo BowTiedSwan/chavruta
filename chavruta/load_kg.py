@@ -2,12 +2,14 @@
 
     python -m chavruta.load_kg --subset subsets/berakhot.json [--license-policy demo|open]
                                [--dry-run] [--report report.json] [--refresh]
-                               [--allow-history-loss] [--database-url URL]
+                               [--allow-history-loss] [--content DIR | --no-claims]
+                               [--database-url URL]
 
 One transaction (the nnn-mcp load-kg pattern): check that no reviewed claim would
 disappear, delete every kg.* table except kg.embeddings, insert with COPY, verify row
 counts, record a kg.dataset_versions row. Any failure rolls back and the previous load
-stays live.
+stays live. Chavruta traces in content/sugyot are built into claims in the same load
+(see chavruta.claims), so a reload keeps them.
 """
 
 from __future__ import annotations
@@ -36,7 +38,7 @@ TABLES: list[tuple[str, list[str]]] = [
     ("nodes", ["id", "type", "label", "work", "degree", "attrs"]),
     ("node_aliases", ["node_id", "alias", "lang"]),
     ("claims", ["id", "subject_id", "predicate", "object_id", "sources", "quote", "confidence", "extracted_by",
-                "reviewed_by", "reviewed_at", "notes"]),
+                "reviewed_by", "reviewed_at", "notes", "attrs"]),
     ("edges", ["subject_id", "predicate", "object_id", "origin", "claim_id", "attrs"]),
 ]
 JSON_COLS = {"attrs"}
@@ -88,6 +90,21 @@ def write(conn, rows: Rows, meta: dict, allow_history_loss: bool = False) -> Non
         )
 
 
+def add_claims(rows: Rows, content: Path | None = None) -> None:
+    """Append the chavruta layer built from content/sugyot (raises on stale or bad traces)."""
+    from chavruta.claims import DEFAULT_CONTENT, build_claims, load_term_map, read_traces
+    content = content or DEFAULT_CONTENT
+    traces = read_traces(content)
+    if not traces:
+        return
+    cr = build_claims(traces, {s["ref"]: s for s in rows.segments}, {n["id"] for n in rows.nodes},
+                      load_term_map(content))
+    for t in ("nodes", "node_aliases", "claims", "edges"):
+        getattr(rows, t).extend(getattr(cr, t))
+    rows.warnings.extend(cr.warnings.rows())
+    rows.stats["chavruta"] = dict(cr.stats)
+
+
 def summarize(rows: Rows) -> str:
     s = rows.stats
     lines = ["", "rows: " + ", ".join(f"{k} {v}" for k, v in rows.counts().items())]
@@ -95,6 +112,8 @@ def summarize(rows: Rows) -> str:
     lines.append("edges by origin: " + json.dumps(s.get("edges_by_origin", {})))
     lines.append("Sefaria edges by predicate: " + json.dumps(s.get("sefaria_edges_by_predicate", {})))
     lines.append("links kept by rule: " + json.dumps(s.get("links_kept_by_rule", {})))
+    if s.get("chavruta"):
+        lines.append("chavruta claims: " + json.dumps(s["chavruta"]))
     lines.append("")
     lines.append("seed works:")
     seeds = {w["title"] for w in rows.works if w["is_seed"]}
@@ -124,12 +143,16 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--report", help="write stats, warnings and version choices to this JSON file")
     ap.add_argument("--refresh", action="store_true", help="ignore the download cache")
     ap.add_argument("--allow-history-loss", action="store_true")
+    ap.add_argument("--content", type=Path, help="chavruta traces to load as claims (default content/sugyot)")
+    ap.add_argument("--no-claims", action="store_true", help="load the Sefaria rows only")
     a = ap.parse_args(argv)
 
     t0 = time.time()
     subset = Subset.load(a.subset)
     export = Export(config.cache_dir(), refresh=a.refresh)
     rows = build(export, subset, a.license_policy)
+    if not a.no_claims:
+        add_claims(rows, a.content)
     print(summarize(rows))
     if a.report:
         Path(a.report).write_text(json.dumps(

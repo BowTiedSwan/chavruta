@@ -1,0 +1,493 @@
+{
+  "ref": "Berakhot 8a:16-24",
+  "segments": [
+    "Berakhot 8a:16",
+    "Berakhot 8a:17",
+    "Berakhot 8a:18",
+    "Berakhot 8a:19",
+    "Berakhot 8a:20",
+    "Berakhot 8a:21",
+    "Berakhot 8a:22",
+    "Berakhot 8a:23",
+    "Berakhot 8a:24"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:15:15+00:00",
+  "topic": "Rav Ḥisda's and Ulla's teachings on the special standing of halakhic study over synagogues, on people who live off their own labor, and on living where one's teacher lives",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 8a:16",
+      "kind": "question",
+      "speaker": "Rava",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר ליה רבא לרפרם בר פפא לימא לן מר מהני מילי מעלייתא",
+      "quote_en": "Let the Master say to us some of those outstanding statements",
+      "summary": "Rava asks Rafram bar Pappa to repeat the statements he reported in Rav Ḥisda's name about matters of the synagogue.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 8a:17",
+      "kind": "answer",
+      "speaker": "Rav Ḥisda",
+      "speaker_era": "amora",
+      "quote_aramaic": "הכי אמר רב חסדא מאי דכתיב אהב ה׳ שערי ציון מכל משכנות יעקב",
+      "quote_en": "the Lord loves the gates distinguished [metzuyanim] through halakha more than the synagogues and study halls",
+      "summary": "Rafram reports Rav Ḥisda's reading of the verse: God loves the gates distinguished through halakha more than synagogues and study halls.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [
+        "Psalms 87:2"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 8a:18",
+      "kind": "support",
+      "speaker": "Rabbi Ḥiyya bar Ami",
+      "speaker_era": "amora",
+      "quote_aramaic": "והיינו דאמר רבי חייא בר אמי משמיה דעולא",
+      "quote_en": "the Holy One, Blessed be He, has only in His world only the four cubits of halakha",
+      "summary": "Ulla's teaching, reported by Rabbi Ḥiyya bar Ami, is brought in to support Rav Ḥisda: since the Temple was destroyed, God has nothing in His world except the four cubits of halakha.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 8a:19",
+      "kind": "support",
+      "speaker": "Abaye",
+      "speaker_era": "amora",
+      "quote_aramaic": "ואמר אביי מריש הוה גריסנא בגו ביתא ומצלינא בבי כנישתא",
+      "quote_en": "At first I studied in the house and prayed in the synagogue.",
+      "summary": "Abaye says that after hearing Ulla's teaching he changed his practice and prayed only where he studied.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 8a:20",
+      "kind": "story",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "רבי אמי ורבי אסי אף על גב דהוו להו תליסר בי כנישתא בטבריא",
+      "quote_en": "they would only pray between the pillars where they studied",
+      "summary": "Rabbi Ami and Rabbi Asi had thirteen synagogues in Tiberias, yet they prayed only between the pillars where they studied.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 8a:21",
+      "kind": "statement",
+      "speaker": "Rabbi Ḥiyya bar Ami",
+      "speaker_era": "amora",
+      "quote_aramaic": "גדול הנהנה מיגיעו יותר מירא שמים",
+      "quote_en": "One who benefits from his hard labor is greater than a God-fearing",
+      "summary": "In Ulla's name: someone who lives off his own labor is greater than a God-fearing person, because the verse about the laborer adds 'and it is good for you', which is read as a reward in the World-to-Come.",
+      "responds_to": [],
+      "cites": [
+        "Happy is the man who fears the Lord",
+        "By the labor of your hands you will live; you are happy and it is good for you"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 8a:22",
+      "kind": "statement",
+      "speaker": "Rabbi Ḥiyya bar Ami",
+      "speaker_era": "amora",
+      "quote_aramaic": "לעולם ידור אדם במקום רבו שכל זמן ששמעי בן גרא קיים לא נשא שלמה את בת פרעה",
+      "quote_en": "One should always live in the place where his teacher",
+      "summary": "In Ulla's name: a person should always live where his teacher lives, since Solomon did not marry Pharaoh's daughter while Shimi ben Gera was alive.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 8a:23",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "והתניא אל ידור",
+      "quote_en": "should not live",
+      "summary": "The Gemara objects with a baraita saying that a person should not live where his teacher lives.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [
+        "baraita"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 8a:24",
+      "kind": "resolution",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "לא קשיא הא דכייף ליה הא דלא כייף ליה",
+      "quote_en": "This is not difficult.",
+      "summary": "The Gemara resolves the contradiction by distinguishing cases: the student should live near his teacher if he defers to him, and should not if he does not.",
+      "responds_to": [
+        "M7",
+        "M8"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "How does a place of halakhic study rank against synagogues, and where should one pray?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "Is someone who lives off his own labor greater than a God-fearing person?",
+      "move_ids": [
+        "M6"
+      ]
+    },
+    {
+      "id": "T3",
+      "question": "Should a student live in the same place as his teacher?",
+      "move_ids": [
+        "M7",
+        "M8",
+        "M9"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "Should a student live in the same place as his teacher?",
+      "positions": [
+        {
+          "holder": "Rabbi Ḥiyya bar Ami",
+          "holder_era": "amora",
+          "view": "In Ulla's name: a person should always live where his teacher lives. The proof is that Solomon did not marry Pharaoh's daughter while Shimi ben Gera was alive.",
+          "move_ids": [
+            "M7"
+          ]
+        },
+        {
+          "holder": "stam",
+          "holder_era": "tanna",
+          "view": "An anonymous baraita says a person should not live where his teacher lives.",
+          "move_ids": [
+            "M8"
+          ]
+        }
+      ],
+      "status": "reconciled_by_distinction",
+      "resolution": "The Gemara says 'this is not difficult' and treats the two sources as dealing with different students. Each one holds in its own case.",
+      "resolution_move_ids": [
+        "M9"
+      ],
+      "distinction": "Ulla's teaching applies to a student who defers to his teacher (דכייף ליה). The baraita applies to a student who does not defer to him (דלא כייף ליה)."
+    }
+  ],
+  "terms": [
+    {
+      "term": "arba amot shel halakha",
+      "kind": "concept",
+      "aramaic": "ארבע אמות של הלכה",
+      "meaning_here": "The 'four cubits' where halakha is studied. Since the Temple was destroyed, God has nothing else in His world. Abaye, and Rabbi Ami and Rabbi Asi, act on this by praying only where they study.",
+      "move_ids": [
+        "M3",
+        "M4",
+        "M5"
+      ]
+    },
+    {
+      "term": "metzuyanim ba-halakha",
+      "kind": "concept",
+      "aramaic": "המצויינים בהלכה",
+      "meaning_here": "Rav Ḥisda reads 'Zion' (ציון) in Psalms 87:2 as 'distinguished' (מצויינים): gates distinguished through halakha, which God loves more than synagogues and study halls.",
+      "move_ids": [
+        "M2"
+      ]
+    },
+    {
+      "term": "nehene migi'o",
+      "kind": "concept",
+      "aramaic": "הנהנה מיגיעו",
+      "meaning_here": "Someone who lives off his own labor. Ulla, reported by Rabbi Ḥiyya bar Ami, says such a person is greater than a God-fearing person.",
+      "move_ids": [
+        "M6"
+      ]
+    },
+    {
+      "term": "yerei shamayim",
+      "kind": "concept",
+      "aramaic": "ירא שמים",
+      "meaning_here": "A God-fearing person. The verse about him says only 'happy' and not 'it is good for you', which is read as referring to the World-to-Come.",
+      "move_ids": [
+        "M6"
+      ]
+    },
+    {
+      "term": "dirah bimkom rabbo",
+      "kind": "concept",
+      "aramaic": "ידור אדם במקום רבו",
+      "meaning_here": "Whether a student should live in the same place as his teacher.",
+      "move_ids": [
+        "M7",
+        "M8",
+        "M9"
+      ]
+    },
+    {
+      "term": "kayif leih",
+      "kind": "concept",
+      "aramaic": "דכייף ליה",
+      "meaning_here": "Defers to (his teacher). This is the condition the Gemara uses to separate the two cases.",
+      "move_ids": [
+        "M9"
+      ]
+    },
+    {
+      "term": "la kashya",
+      "kind": "formula",
+      "aramaic": "לא קשיא",
+      "meaning_here": "'This is not difficult.' It introduces the distinction between cases that resolves the contradiction with the baraita.",
+      "move_ids": [
+        "M9"
+      ]
+    },
+    {
+      "term": "veheinu",
+      "kind": "formula",
+      "aramaic": "והיינו דאמר",
+      "meaning_here": "'And this is what X said.' It brings Ulla's teaching in as support for Rav Ḥisda's reading.",
+      "move_ids": [
+        "M3"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M2",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "Rav Ḥisda reads Psalms 87:2 through wordplay: 'Tziyyon' (Zion) is read as 'metzuyanim' (distinguished). The verse's comparison, 'gates of Zion' over 'all the dwellings of Jacob', becomes gates distinguished through halakha being loved more than synagogues and study halls. This is ordinary aggadic exegesis by sound-play, and it works by the standards of such derashot.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "other",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "The Gemara introduces Ulla's teaching with 'והיינו' ('and this is what...'), which presents it as a parallel statement expressing the same idea, not as a source that settles the question. Ulla's teaching, reported by Rabbi Ḥiyya bar Ami, is that since the Temple was destroyed God has in His world only the four cubits of halakha. That matches Rav Ḥisda's point that the place of halakhic study ranks highest. It is corroboration from another amora's teaching, not a Mishnah or baraita.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M3"
+      ],
+      "explanation": "Abaye reasons from Ulla's teaching to a change in practice. If God's presence in the world is found only in the four cubits of halakha, then prayer belongs where one studies and not in a separate synagogue. So he moved from praying in the synagogue to praying only where he studied. The story of Rabbi Ami and Rabbi Asi (M5) follows the same practice but is a story, not an inference. The passage raises no objection.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "derasha_other",
+      "premise_move_ids": [],
+      "explanation": "The derivation compares two verses. Psalms 112:1 says only 'Happy is the man who fears the Lord'. Psalms 128:2 says of the one who lives by his labor 'you are happy and it is good for you'. 'Happy' is read as this world and 'it is good for you' as the World-to-Come. Since the second phrase appears only about the laborer, he is ranked greater. The inference rests on a phrase that is present in one verse and missing from the other, and the passage does not challenge it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "derasha_other",
+      "premise_move_ids": [],
+      "explanation": "Ulla draws a general rule, that one should always live where one's teacher lives, from a biblical precedent: while Shimi ben Gera was alive, Solomon did not marry Pharaoh's daughter. Two points come only from the explanatory gloss, not from the Gemara: that Shimi was Solomon's teacher, and that the inference rests on the order of the chapters in I Kings. The baraita in M8 challenges this rule, but M9 resolves the challenge, so the inference is not left contested.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M8",
+      "kind": "contradiction_between_sources",
+      "premise_move_ids": [
+        "M7"
+      ],
+      "explanation": "The Gemara sets a baraita ('one should not live...') against Ulla's amoraic rule that one should always live in the teacher's place. The two directly contradict each other, and a tannaitic source generally outranks an amora, so this is a real difficulty. It is answered in M9.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "ukimta",
+      "premise_move_ids": [
+        "M7",
+        "M8"
+      ],
+      "explanation": "The Gemara answers 'לא קשיא' ('it is not difficult') and assigns each source to a different case. Ulla's rule covers a student who defers to his teacher (דכייף ליה). The baraita covers a student who does not (דלא כייף ליה). Restricting each source to its own case removes the contradiction without rejecting either, so this is a distinction between cases and not a standing dispute.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 8a:19",
+      "target_ref": "Mishneh Torah, Prayer and the Priestly Blessing 8:3",
+      "target_work": "Mishneh Torah, Prayer and the Priestly Blessing",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8a:19",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 19",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8a:19",
+      "target_ref": "Shulchan Arukh, Orach Chayim 90:18",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8a:19",
+      "target_ref": "Tur, Orach Chayim 90",
+      "target_work": "Tur",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8a:21",
+      "target_ref": "Mishneh Torah, Torah Study 3:11",
+      "target_work": "Mishneh Torah, Torah Study",
+      "move_ids": [
+        "M6"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "The passage collects teachings that Rafram bar Pappa reports in Rav Ḥisda's name at Rava's request, along with teachings Rabbi Ḥiyya bar Ami reports in Ulla's name. Rav Ḥisda reads Psalms 87:2 by wordplay: God loves the gates distinguished (metzuyanim) through halakha more than synagogues and study halls. The Gemara pairs this with Ulla's teaching that since the Temple was destroyed, God has only the four cubits of halakha in His world. Abaye says he changed his practice because of it and prayed only where he studied, and Rabbi Ami and Rabbi Asi did the same despite Tiberias's thirteen synagogues. Ulla also ranks someone who lives off his own labor above a God-fearing person, based on the added phrase 'and it is good for you'. He also teaches that one should always live where one's teacher lives. A baraita says the opposite, and the Gemara reconciles the two by distinguishing cases rather than leaving a dispute: a student who defers to his teacher should live near him, and one who does not defer should not.",
+    "open_questions": [
+      "Does Rav Ḥisda's ranking of 'gates distinguished through halakha' over study halls as well as synagogues mean a place of halakhic decision ranks above a place of ordinary study? The passage does not say what sets the two apart.",
+      "Ulla's 'four cubits of halakha' teaching is introduced with 'והיינו' as a parallel. Does it state Rav Ḥisda's claim in broader terms (all of God's presence in the world) or in the same terms?",
+      "Abaye and Rabbi Ami and Rabbi Asi pray where they study. Is this presented as a model for everyone, or only for people whose study place has the standing of 'four cubits of halakha'? The passage does not limit it.",
+      "The labor teaching (M6) stands alone, and nothing in the passage challenges it. Does 'God-fearing person' here describe someone supported by others, so that the contrast is with dependence and not with piety itself? The passage does not say.",
+      "In the resolution (M9), what counts as 'deferring' (כייף) to the teacher, and why would living nearby harm a student who does not defer? The passage gives only the bare distinction."
+    ],
+    "reading_notes": [
+      "The M2 move is labeled with Rav Ḥisda as speaker, but in the passage Rafram bar Pappa is speaking and reporting Rav Ḥisda's teaching in answer to Rava. Likewise, M3, M6 and M7 are labeled with Rabbi Ḥiyya bar Ami, but each teaching is Ulla's, transmitted by Rabbi Ḥiyya bar Ami.",
+      "The reading of 'Tziyyon' as 'metzuyanim' appears in brackets in the M2 English, which suggests a translator's addition. The wordplay itself is a reconstruction that belongs to the derasha, not a plain translation of the verse.",
+      "The M3 English ('has only in His world only the four cubits of halakha') is an awkward literal rendering. The upstream artifacts call M3 corroboration and not proof, which rests on how 'והיינו' is read.",
+      "The M6 derivation reads 'happy' as this world and 'it is good for you' as the World-to-Come. Its citations are verse phrases, and the upstream inference identifies them as Psalms 112:1 and 128:2. The comparison depends on reading the extra phrase as an extra reward.",
+      "Two points in the Shimi ben Gera proof (M7) come from the explanatory gloss and not from the Gemara: that Shimi was Solomon's teacher, and that the proof depends on the order of the chapters in I Kings. They should not be attributed to Ulla.",
+      "The baraita in M8 is anonymous, and its speaker is recorded as stam with a tannaitic era. The claim that it carries more weight than the amoraic rule is an analytic assumption, though the Gemara does treat it as a real difficulty.",
+      "The codification links (to Maimonides, Sefer Mitzvot Gadol, the Tur and the Shulchan Arukh) are upstream metadata. They are not used here to explain the passage, and no ruling is implied."
+    ]
+  },
+  "verification": {
+    "moves": 9,
+    "verified": 9,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 5560,
+        "output": 3019,
+        "calls": 1,
+        "seconds": 27.1
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 7674,
+        "output": 1539,
+        "calls": 1,
+        "seconds": 13.1
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 7144,
+        "output": 1960,
+        "calls": 1,
+        "seconds": 18.3
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 5914,
+        "output": 1864,
+        "calls": 1,
+        "seconds": 18.2
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 9,
+    "verified_moves": 9,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 1,
+    "inferences": 7,
+    "tokens_in": 26292,
+    "tokens_out": 8382,
+    "calls": 4,
+    "seconds": 63.6
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

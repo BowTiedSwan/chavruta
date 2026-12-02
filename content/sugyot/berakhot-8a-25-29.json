@@ -1,0 +1,403 @@
+{
+  "ref": "Berakhot 8a:25-29",
+  "segments": [
+    "Berakhot 8a:25",
+    "Berakhot 8a:26",
+    "Berakhot 8a:27",
+    "Berakhot 8a:28",
+    "Berakhot 8a:29"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:15:49+00:00",
+  "topic": "Leaving the synagogue during the Torah reading as \"forsaking the Lord,\" and what counts as permitted departure or inattention",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 8a:25",
+      "kind": "verse",
+      "speaker": "Rabbi Ami",
+      "speaker_era": "amora",
+      "quote_aramaic": "מאי דכתיב ועוזבי ה׳ יכלו",
+      "quote_en": "What is that which is written: “They who forsake the Lord will perish”",
+      "summary": "Rabbi Ami, as transmitted by Rabbi Menaḥem and then Rav Huna bar Yehuda, quotes the verse about those who forsake the Lord and asks what it refers to.",
+      "responds_to": [],
+      "cites": [
+        "Isaiah 1:28"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 8a:25",
+      "kind": "statement",
+      "speaker": "Rabbi Ami",
+      "speaker_era": "amora",
+      "quote_aramaic": "זה המניח ספר תורה ויוצא",
+      "quote_en": "This refers to one who abandons the Torah and leaves",
+      "summary": "Rabbi Ami applies the verse to someone who leaves the Torah scroll and walks out.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 8a:26",
+      "kind": "story",
+      "speaker": "Rabbi Abbahu",
+      "speaker_era": "amora",
+      "quote_aramaic": "רבי אבהו נפיק בין גברא לגברא",
+      "quote_en": "Rabbi Abbahu would go out between person and the person",
+      "summary": "A report that Rabbi Abbahu would leave between one reader and the next, showing that leaving at that point is not covered by Rabbi Ami's statement.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 8a:27",
+      "kind": "question",
+      "speaker": "Rav Pappa",
+      "speaker_era": "amora",
+      "quote_aramaic": "בעי רב פפא בין פסוקא לפסוקא מהו",
+      "quote_en": "Rav Pappa raised a dilemma: What is between verse and verse?",
+      "summary": "Rav Pappa asks whether it is also allowed to leave between one verse and the next.",
+      "responds_to": [
+        "M2",
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 8a:28",
+      "kind": "teiku",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "תיקו",
+      "quote_en": "stands",
+      "summary": "The Gemara leaves Rav Pappa's dilemma unresolved.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 8a:29",
+      "kind": "story",
+      "speaker": "Rav Sheshet",
+      "speaker_era": "amora",
+      "quote_aramaic": "רב ששת מהדר אפיה וגריס אמר אנן בדידן ואינהו בדידהו",
+      "quote_en": "Rav Sheshet would turn his face and study. he said: We are in ours, and they are in theirs,",
+      "summary": "A report that Rav Sheshet turned away during the reading to study, explaining that he was busy with his own learning while the others were busy with theirs.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "What does \"they who forsake the Lord\" refer to, and when is leaving during the Torah reading allowed?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "Is turning away from the Torah reading to study one's own learning a form of forsaking it?",
+      "move_ids": [
+        "M6"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "Does Rabbi Ami's statement, that leaving the Torah scroll fits the verse 'They who forsake the Lord will perish', also cover leaving between one reader and the next?",
+      "positions": [
+        {
+          "holder": "Rabbi Ami",
+          "holder_era": "amora",
+          "view": "Someone who leaves the Torah scroll and walks out is described by the verse 'They who forsake the Lord will perish.'",
+          "move_ids": [
+            "M1",
+            "M2"
+          ]
+        },
+        {
+          "holder": "Rabbi Abbahu",
+          "holder_era": "amora",
+          "view": "His practice: he would go out between one reader and the next.",
+          "move_ids": [
+            "M3"
+          ]
+        }
+      ],
+      "status": "reconciled_by_distinction",
+      "resolution": "The passage sets Rabbi Abbahu's practice next to Rabbi Ami's statement, which limits the statement so that leaving between readers is outside it. Rav Pappa's question about leaving between verses gets no answer: teiku.",
+      "resolution_move_ids": [
+        "M3",
+        "M4",
+        "M5"
+      ],
+      "distinction": "The conflict is only apparent. Rabbi Ami's statement is about leaving while the Torah is being read. Rabbi Abbahu's practice shows that leaving between one reader and the next is not included. Rav Pappa then asks whether a break between one verse and the next counts the same way, and that question is left as teiku."
+    },
+    {
+      "id": "D2",
+      "question": "Does turning away from the Torah reading to study one's own learning count as forsaking the Torah, as in Rabbi Ami's statement?",
+      "positions": [
+        {
+          "holder": "Rabbi Ami",
+          "holder_era": "amora",
+          "view": "Someone who leaves the Torah scroll fits the verse about those who forsake the Lord.",
+          "move_ids": [
+            "M2"
+          ]
+        },
+        {
+          "holder": "Rav Sheshet",
+          "holder_era": "amora",
+          "view": "He would turn his face away and study during the reading, explaining: 'We are in ours, and they are in theirs.'",
+          "move_ids": [
+            "M6"
+          ]
+        }
+      ],
+      "status": "reconciled_by_distinction",
+      "resolution": "The passage reports Rav Sheshet's practice along with his own explanation and does not challenge it.",
+      "resolution_move_ids": [
+        "M6"
+      ],
+      "distinction": "Rav Sheshet gives the distinction himself. He was busy with his own learning ('we are in ours'), while the others were busy with theirs. The passage does not set his turning away against Rabbi Ami's statement."
+    }
+  ],
+  "terms": [
+    {
+      "term": "ha-meniach sefer Torah ve-yotze",
+      "kind": "concept",
+      "aramaic": "המניח ספר תורה ויוצא",
+      "meaning_here": "Leaving the Torah scroll and walking out. Rabbi Ami applies the verse 'They who forsake the Lord will perish' to this.",
+      "move_ids": [
+        "M2"
+      ]
+    },
+    {
+      "term": "bein gavra le-gavra",
+      "kind": "concept",
+      "aramaic": "בין גברא לגברא",
+      "meaning_here": "The break between one person reading the Torah and the next. This is when Rabbi Abbahu would go out.",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "term": "bein pesuka le-pesuka",
+      "kind": "concept",
+      "aramaic": "בין פסוקא לפסוקא",
+      "meaning_here": "The break between one verse and the next. Rav Pappa asks whether leaving at this point is treated like leaving between readers.",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "term": "anan bedidan ve-inhu bedidhu",
+      "kind": "concept",
+      "aramaic": "אנן בדידן ואינהו בדידהו",
+      "meaning_here": "'We are in ours, and they are in theirs.' Rav Sheshet's explanation that he was busy with his own study while the others were busy with the reading.",
+      "move_ids": [
+        "M6"
+      ]
+    },
+    {
+      "term": "teiku",
+      "kind": "formula",
+      "aramaic": "תיקו",
+      "meaning_here": "The dilemma stays unresolved. Rav Pappa's question about leaving between verses gets no answer.",
+      "move_ids": [
+        "M5"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M2",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "Rabbi Ami (as transmitted by Rabbi Menaḥem and Rav Huna bar Yehuda) reads the verse 'They who forsake the Lord will perish' (Isaiah 1:28, cited in M1) as referring to one who leaves the Torah scroll and goes out ('zeh ha-maniaḥ sefer Torah ve-yotze'). He gets a concrete case from the general phrase 'forsake the Lord'. This is verse exegesis, not one of the formal hermeneutic rules. No move in the passage rejects the reading. The two stories only mark its limits. Rabbi Abbahu leaves between one reader and the next (M3). Rav Sheshet turns away to study and says 'we are in ours, and they are in theirs' (M6). Both take Rabbi Ami's application as given and show what falls outside it. Rav Pappa's dilemma about leaving between verses (M4) is left unresolved as teiku (M5). That dilemma concerns how far the rule reaches, not whether it is valid. The explanations that the scroll is closed between readers and that Rav Sheshet's study keeps him from being one who forsakes the Lord come from the explanatory gloss, not from the sages themselves.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 8a:25",
+      "target_ref": "Mishneh Torah, Prayer and the Priestly Blessing 12:9",
+      "target_work": "Mishneh Torah, Prayer and the Priestly Blessing",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8a:25",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 19",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8a:25",
+      "target_ref": "Shulchan Arukh, Orach Chayim 146:1",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8a:25",
+      "target_ref": "Tur, Orach Chayim 146",
+      "target_work": "Tur",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8a:26",
+      "target_ref": "Mishneh Torah, Prayer and the Priestly Blessing 12:9",
+      "target_work": "Mishneh Torah, Prayer and the Priestly Blessing",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8a:26",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 19",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8a:26",
+      "target_ref": "Shulchan Arukh, Orach Chayim 146:1",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8a:26",
+      "target_ref": "Tur, Orach Chayim 146",
+      "target_work": "Tur",
+      "move_ids": [
+        "M3"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "The passage asks what Isaiah 1:28, \"They who forsake the Lord will perish,\" refers to. Rabbi Ami's teaching comes down through Rabbi Menaḥem and Rav Huna bar Yehuda. He applies the verse to someone who leaves the Torah scroll and walks out during the reading. Two practices then mark where this stops. Rabbi Abbahu would go out between one reader and the next. Rav Sheshet would turn his face away and study, explaining \"we are in ours, and they are in theirs.\" The passage does not dispute either practice, so it treats them as limits on Rabbi Ami's statement and does not set them against it. Rav Pappa asks whether leaving between one verse and the next is also allowed. The passage leaves his question unresolved (teiku).",
+    "open_questions": [
+      "Rav Pappa's question about leaving between verses is left as teiku. Does a break between verses work like a break between readers, or like leaving in the middle of the reading?",
+      "Does Rav Sheshet's reason for turning away to study apply to anyone, or does it depend on who he was or how he was studying? The passage does not say.",
+      "Does Rabbi Ami's statement require actually leaving the room, or would being inattentive while staying put also count? Rav Sheshet's case suggests attention alone may not be the issue, but the passage does not say so outright.",
+      "Why does the passage set Rabbi Abbahu's practice against Rabbi Ami's statement without comment? Is it a limit the Gemara agrees with, or just a report of what Rabbi Abbahu did?"
+    ],
+    "reading_notes": [
+      "The upstream analysis lists D1 and D2 as disputes, but they are better read as limits on Rabbi Ami's statement. No sage in the passage argues against him. The connection between Rabbi Abbahu's practice and Rabbi Ami's statement comes from the passage placing them side by side. Neither sage refers to the other.",
+      "M3's literal translation reads \"between person and the person.\" Taking this to mean between one person called up to read and the next comes from the context and the explanatory gloss. The literal text does not say it.",
+      "The explanation that leaving between readers is allowed because the scroll is closed or the reading has paused comes from the explanatory gloss, not from Rabbi Abbahu or the Gemara. The same goes for any claim that Rav Sheshet's study keeps him from counting as one who forsakes the Lord.",
+      "\"We are in ours, and they are in theirs\" is short and can be read more than one way. It could mean 'we are busy with our study and they with their listening.' It could also be a more general claim that one kind of Torah engagement can stand in for another. The translation's wording shapes how this is read.",
+      "Rabbi Ami's saying, \"one who abandons the Torah and leaves,\" can be read as one act, leaving the scroll by walking out, or as two conditions. If both abandoning and leaving are required, that may explain why turning away without leaving the room (Rav Sheshet) is not covered. This connection is interpretive.",
+      "The codification links (Mishneh Torah, Sefer Mitzvot Gadol, Tur, Shulchan Arukh) come from the upstream metadata. They are not used here to settle anything in the passage."
+    ]
+  },
+  "verification": {
+    "moves": 6,
+    "verified": 6,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 3510,
+        "output": 1743,
+        "calls": 1,
+        "seconds": 14.4
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 4798,
+        "output": 1932,
+        "calls": 1,
+        "seconds": 17.2
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 4268,
+        "output": 640,
+        "calls": 1,
+        "seconds": 7.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 4803,
+        "output": 1161,
+        "calls": 1,
+        "seconds": 11.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 6,
+    "verified_moves": 6,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 2,
+    "inferences": 1,
+    "tokens_in": 17379,
+    "tokens_out": 5476,
+    "calls": 4,
+    "seconds": 43.4
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

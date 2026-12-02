@@ -1,0 +1,330 @@
+{
+  "ref": "Berakhot 7a:34-36",
+  "segments": [
+    "Berakhot 7a:34",
+    "Berakhot 7a:35",
+    "Berakhot 7a:36"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:11:52+00:00",
+  "topic": "God never retracts a promise of good, even a conditional one, proven from the promise to make Moses into a great nation",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 7a:34",
+      "kind": "statement",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "ואמר רבי יוחנן משום רבי יוסי כל דבור ודבור שיצא מפי הקדוש ברוך הוא לטובה אפילו על תנאי לא חזר בו",
+      "quote_en": "Rabbi Yoḥanan said in the name of Rabbi Yosei",
+      "summary": "Rabbi Yoḥanan, in Rabbi Yosei's name, says that God never retracted any promise of good He made, even a conditional one.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 7a:35",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מנא לן",
+      "quote_en": "From where do we",
+      "summary": "The Gemara asks for the source of Rabbi Yoḥanan's principle.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 7a:35",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ממשה רבינו שנאמר הרף ממני ואשמידם וגו׳ ואעשה אותך לגוי עצום",
+      "quote_en": "from Moses our teacher, said: “Leave Me alone; I will destroy them",
+      "summary": "The source is God's promise to Moses that He would make a mighty nation from him, given together with the decree to destroy Israel.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [
+        "Deuteronomy 9:14"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 7a:35",
+      "kind": "support",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אוקמה בזרעיה שנאמר בני משה גרשום ואליעזר ויהיו בני אליעזר רחביה הראש",
+      "quote_en": "The sons of Moses: Gershom and Eliezer",
+      "summary": "Moses' prayer got the decree cancelled, yet the promise was still kept through his descendants, since Chronicles says Reḥaviya's sons were very many.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [
+        "I Chronicles 23:15–17"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 7a:36",
+      "kind": "support",
+      "speaker": "Rav Yosef",
+      "speaker_era": "amora",
+      "quote_aramaic": "ותני רב יוסף למעלה מששים רבוא",
+      "quote_en": "And Rav Yosef taught",
+      "summary": "Rav Yosef teaches that the 'many' descendants of Reḥaviya numbered more than 600,000, so the promise was fulfilled in full.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 7a:36",
+      "kind": "support",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אתיא רביה רביה כתיב הכא רבו למעלה וכתיב התם ובני ישראל פרו וישרצו וירבו",
+      "quote_en": "It is written here “Were very many.”",
+      "summary": "The figure comes from a verbal analogy between the word 'many' said of Reḥaviya's sons and the same word said of the Israelites in Egypt.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [
+        "I Chronicles 23:17",
+        "Exodus 1:7"
+      ],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "What is the source that God fulfills even a conditional promise of good, and how was the promise to Moses kept?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6"
+      ]
+    }
+  ],
+  "disputes": [],
+  "terms": [
+    {
+      "term": "al tenai",
+      "kind": "concept",
+      "aramaic": "על תנאי",
+      "meaning_here": "A conditional divine statement. Rabbi Yoḥanan's principle is that even a promise of good made on a condition is not taken back.",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "term": "letovah",
+      "kind": "concept",
+      "aramaic": "לטובה",
+      "meaning_here": "A divine statement promising good, as opposed to a decree of harm. The principle covers only promises of this kind.",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "term": "lo chazar bo",
+      "kind": "concept",
+      "aramaic": "לא חזר בו",
+      "meaning_here": "God did not take back the promise. A promise of good is always fulfilled in the end.",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "term": "batla",
+      "kind": "concept",
+      "aramaic": "ובטלה",
+      "meaning_here": "Moses' prayer cancelled the decree to destroy Israel. The promise to make a nation from him, given along with that decree, was still kept.",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "term": "shishim ribo",
+      "kind": "concept",
+      "aramaic": "ששים רבוא",
+      "meaning_here": "600,000, the number of Israelites in the wilderness. Moses' descendants through Reḥaviya grew beyond it, which fulfilled the promise of a nation 'mightier than they'.",
+      "move_ids": [
+        "M5",
+        "M6"
+      ]
+    },
+    {
+      "term": "atya (gezera shava)",
+      "kind": "formula",
+      "aramaic": "אתיא רביה רביה",
+      "meaning_here": "A verbal analogy. The word 'many' said of Reḥaviya's sons and of the Israelites in Egypt gives the number of Reḥaviya's descendants.",
+      "move_ids": [
+        "M6"
+      ]
+    },
+    {
+      "term": "mena lan",
+      "kind": "formula",
+      "aramaic": "מנא לן",
+      "meaning_here": "The Gemara asks for the scriptural source of Rabbi Yoḥanan's principle.",
+      "move_ids": [
+        "M2"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M3",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2",
+        "M1"
+      ],
+      "explanation": "The Gemara answers its own question (M2) about the source for Rabbi Yoḥanan's principle (M1) by reading Deuteronomy 9:14. In that verse, the promise to make a mighty nation from Moses comes together with the decree to destroy Israel. The text then says that Moses prayed and the matter was nullified. Even so, the promise of good still stood. This is verse exegesis applied to a case that matches the principle: a promise of good that was tied to a decree that was later cancelled, which the principle calls a conditional promise. By the passage's own method the derivation holds, and nothing in the passage objects to it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M3"
+      ],
+      "explanation": "To show that the promise from M3 was actually kept through Moses' descendants, the Gemara cites I Chronicles 23:15–17: Eliezer's son Reḥaviya had sons who 'were very many.' This is exegesis of a verse used as proof that the promise was fulfilled. The passage raises no objection.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M4"
+      ],
+      "explanation": "Rav Yosef teaches ('tanei', which marks a tannaitic teaching) that the 'many' in the Chronicles verse means more than 600,000. This sets the size of Reḥaviya's descendants, so the promise of a nation mightier than Israel was fulfilled in full. The passage brings it as a teaching, and the derivation for it follows in M6.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "gezeirah_shavah",
+      "premise_move_ids": [
+        "M5"
+      ],
+      "explanation": "The figure in Rav Yosef's teaching is grounded in a verbal analogy ('atya rabbu rabbu'). The word 'rabbu' ('were very many,' I Chronicles 23:17) is linked to 'vayirbu' in Exodus 1:7, which describes the Israelites in Egypt. The quantity understood in the Exodus verse is carried over to Reḥaviya's descendants. The text itself states only the link between the two words and the conclusion 'more than 600,000.' The step that the Israelites in Egypt numbered 600,000 comes from Steinsaltz's explanatory gloss, not from the Gemara. The analogy is applied in the standard way, and the passage raises no objection.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 7a:34",
+      "target_ref": "Mishneh Torah, Foundations of the Torah 10:4",
+      "target_work": "Mishneh Torah, Foundations of the Torah",
+      "move_ids": [
+        "M1"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "Rabbi Yoḥanan, citing Rabbi Yosei, says that God never takes back a promise of good, even one given on a condition. The anonymous Gemara asks for the source and finds it in Moses. In Deuteronomy 9:14, God's promise to make Moses into a mighty nation came together with the decree to destroy Israel. Moses' prayer got the decree cancelled, but the promise to him still stood. The Gemara shows that it was kept through his descendants: I Chronicles 23:15–17 says the sons of Reḥaviya, Moses' grandson through Eliezer, \"were very many.\" Rav Yosef teaches that they numbered more than 600,000, and the Gemara supports this with a verbal analogy (gezeirah shavah) between \"rabbu\" in Chronicles and \"vayirbu\" said of the Israelites in Egypt (Exodus 1:7). No one disputes the principle. The passage ends with the principle proven and the promise shown to be fully kept.",
+    "open_questions": [
+      "Why does the Gemara call the promise to Moses 'conditional'? It could depend on Moses leaving God alone (\"Leave Me alone\"), or on the decree against Israel being carried out. The passage doesn't spell this out.",
+      "Does the principle cover only promises God makes directly ('every word that came from the mouth of the Holy One'), or also promises given through prophets? The passage proves it only from a promise God made directly to Moses.",
+      "The verse promises a nation 'mightier and more numerous' than Israel. Does 'more than 600,000' meet that standard against the Israelites' own count? The passage doesn't take up the comparison.",
+      "Why is the promise fulfilled through Reḥaviya's line alone, and not through Gershom's descendants or through Moses' offspring as a whole?",
+      "The artifacts link M1 to a later codification, Mishneh Torah, Foundations of the Torah 10:4. What that code says is not part of this passage, so this analysis does not discuss it."
+    ],
+    "reading_notes": [
+      "The step that the Israelites in Egypt numbered 600,000 comes from Steinsaltz's explanatory gloss, not from the Gemara. The text itself gives only the analogy 'rabbu / vayirbu' and the conclusion 'more than 600,000.' That missing step should not be attributed to Rav Yosef or to the stam.",
+      "The word 'lemaala' appears in both 'rabbu lemaala' ('were very many', literally 'upward') and Rav Yosef's 'lemaala mi-shishim ribo' ('more than 600,000'). This looks like a deliberate play on words, but that is our reading, not something the passage says.",
+      "The upstream inference says 'tanei' marks a tannaitic teaching, yet Rav Yosef is listed as an amora. The likely meaning is that Rav Yosef is passing on a baraita. Whether the teaching is his own or one he received depends on how 'tanei' is read.",
+      "For M1, the stored English quote covers only the attribution ('Rabbi Yoḥanan said in the name of Rabbi Yosei'). The rendering of 'le-tovah afilu al tenai lo hazar bo' as 'never retracted a promise of good, even a conditional one' comes from the summary, not from a checked quote.",
+      "The opening words 'Leave Me alone' (hereph mimeni) match the wording of Deuteronomy 9:14, which is how the upstream citation identifies the verse. The parallel account in Exodus is not cited in the passage, so this analysis doesn't rely on it.",
+      "The detail that Moses' prayer cancelled the decree is part of the Gemara's argument as summarised in M4. Calling the promise 'conditional' because it was tied to that cancelled decree is part of the upstream reconstruction (inference on M3)."
+    ]
+  },
+  "verification": {
+    "moves": 6,
+    "verified": 6,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 3813,
+        "output": 2260,
+        "calls": 1,
+        "seconds": 18.4
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 5175,
+        "output": 1036,
+        "calls": 1,
+        "seconds": 10.3
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 4645,
+        "output": 1424,
+        "calls": 1,
+        "seconds": 14.3
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 3918,
+        "output": 1920,
+        "calls": 1,
+        "seconds": 19.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 6,
+    "verified_moves": 6,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 0,
+    "inferences": 4,
+    "tokens_in": 17551,
+    "tokens_out": 6640,
+    "calls": 4,
+    "seconds": 52.2
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

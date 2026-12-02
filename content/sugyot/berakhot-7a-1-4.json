@@ -1,0 +1,300 @@
+{
+  "ref": "Berakhot 7a:1-4",
+  "segments": [
+    "Berakhot 7a:1",
+    "Berakhot 7a:2",
+    "Berakhot 7a:3",
+    "Berakhot 7a:4"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:10:59+00:00",
+  "topic": "God's own prayer: the proof that God prays, what He prays, and Rabbi Yishmael ben Elisha's blessing of God in the Holy of Holies",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 7a:1",
+      "kind": "statement",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רבי יוחנן משום רבי יוסי מנין שהקדוש ברוך הוא מתפלל",
+      "quote_en": "Rabbi Yoḥanan said in the name of Rabbi Yosei: From where that the Holy One, Blessed be He, prays?",
+      "summary": "Rabbi Yoḥanan, quoting Rabbi Yosei, says that God prays and asks for the scriptural source.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 7a:1",
+      "kind": "verse",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "והביאותים אל הר קדשי ושמחתים בבית תפלתי תפלתם לא נאמר אלא תפלתי",
+      "quote_en": "“I will bring them to My holy mountain, and make them joyful in the house of My prayer” does not say their prayer, but rather, “ My prayer”",
+      "summary": "The proof comes from the verse's wording: it says 'My prayer', not 'their prayer', which shows that God prays.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [
+        "Isaiah 56:7"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 7a:2",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מאי מצלי",
+      "quote_en": "What does pray?",
+      "summary": "The Gemara asks what God's prayer says.",
+      "responds_to": [
+        "M1",
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 7a:3",
+      "kind": "answer",
+      "speaker": "Rav Zutra bar Tovia",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רב זוטרא בר טוביה אמר רב יהי רצון מלפני שיכבשו רחמי את כעסי",
+      "quote_en": "Rav Zutra bar Tovia said Rav said: May it be My will that My mercy will overcome My anger",
+      "summary": "Rav Zutra bar Tovia, in Rav's name, gives the wording of God's prayer: that His mercy should overcome His anger and prevail over His other attributes, and that He should treat His children mercifully, going beyond the letter of the law.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 7a:4",
+      "kind": "story",
+      "speaker": "Rabbi Yishmael ben Elisha",
+      "speaker_era": "tanna",
+      "quote_aramaic": "תניא אמר רבי ישמעאל בן אלישע פעם אחת נכנסתי להקטיר קטורת לפני ולפנים",
+      "quote_en": "Rabbi Yishmael ben Elisha, Once, I entered the innermost sanctum, to offer incense",
+      "summary": "A baraita tells that Rabbi Yishmael ben Elisha saw Akatriel Ya in the innermost sanctum. Asked to bless God, he used the same words as the prayer Rav gave as God's prayer, and God nodded his acceptance.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 7a:4",
+      "kind": "statement",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "וקמשמע לן שלא תהא ברכת הדיוט קלה בעיניך",
+      "quote_en": "teaches us that you should not take the blessing of an ordinary person lightly.",
+      "summary": "The Gemara draws the lesson from the story: an ordinary person's blessing should not be taken lightly.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "How do we know that God prays?",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "What does God's prayer say?",
+      "move_ids": [
+        "M3",
+        "M4",
+        "M5"
+      ]
+    },
+    {
+      "id": "T3",
+      "question": "What does the story of Rabbi Yishmael ben Elisha teach?",
+      "move_ids": [
+        "M6"
+      ]
+    }
+  ],
+  "disputes": [],
+  "terms": [
+    {
+      "term": "lifnim mi-shurat ha-din",
+      "kind": "concept",
+      "aramaic": "לפנים משורת הדין",
+      "meaning_here": "Going beyond the strict letter of the law. Here God's prayer asks that He treat Israel more leniently than strict judgment would require.",
+      "move_ids": [
+        "M4",
+        "M5"
+      ]
+    },
+    {
+      "term": "middat rachamim",
+      "kind": "concept",
+      "aramaic": "במדת רחמים",
+      "meaning_here": "The attribute of mercy. In God's prayer it is asked to overcome His anger and prevail over His other attributes in how He deals with His children.",
+      "move_ids": [
+        "M4",
+        "M5"
+      ]
+    },
+    {
+      "term": "birkat hedyot",
+      "kind": "concept",
+      "aramaic": "ברכת הדיוט",
+      "meaning_here": "The blessing of an ordinary person. The Gemara learns from the story of Rabbi Yishmael ben Elisha that such a blessing should not be taken lightly.",
+      "move_ids": [
+        "M6"
+      ]
+    },
+    {
+      "term": "lifnai ve-lifnim",
+      "kind": "concept",
+      "aramaic": "לפני ולפנים",
+      "meaning_here": "The innermost sanctum (the Holy of Holies). Rabbi Yishmael ben Elisha entered it to offer incense.",
+      "move_ids": [
+        "M5"
+      ]
+    },
+    {
+      "term": "ka mashma lan",
+      "kind": "formula",
+      "aramaic": "וקמשמע לן",
+      "meaning_here": "\"It teaches us\": introduces the lesson the Gemara draws from the baraita's story.",
+      "move_ids": [
+        "M6"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "Rabbi Yoḥanan, in Rabbi Yosei's name, holds that God prays and derives it from the exact wording of Isaiah 56:7. The verse says 'the house of My prayer' (תפלתי), not 'their prayer' (תפלתם). Reading the possessive as meaning the prayer is God's own is an exegesis that turns on a single word, not one of the named hermeneutical rules. No move in the passage challenges it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "other",
+      "premise_move_ids": [
+        "M3"
+      ],
+      "explanation": "Rav Zutra bar Tovia answers the Gemara's question 'What does He pray?' by passing on Rav's wording of God's prayer: that His mercy overcome His anger and prevail over His attributes, and that He treat His children mercifully and go beyond the letter of the law. The text gives no verse or reasoning for this wording. It rests on an amoraic tradition handed down by name. The baraita in M5 then supports it, because Rabbi Yishmael ben Elisha uses the same words when God asks him for a blessing. No move objects to it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M5"
+      ],
+      "explanation": "The Gemara's anonymous voice draws a lesson from the baraita: God asked Rabbi Yishmael for a blessing and accepted it with a nod, so an ordinary person's blessing should not be taken lightly. The Aramaic gives only the conclusion ('קמשמע לן'). The 'all the more so' wording that makes it read like a kal vachomer comes from Steinsaltz's gloss, not from the Gemara. So it is classified here as reasoning from the story, not as a formal kal vachomer. Nothing in the passage disputes it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "The passage asks whether God prays, and if He does, what His prayer says. Rabbi Yoḥanan, quoting Rabbi Yosei, derives that God prays from the wording of Isaiah 56:7. The verse says \"the house of My prayer\" (תפלתי), not \"their prayer\". The Gemara then asks what God prays. Rav Zutra bar Tovia, in Rav's name, answers with the wording \"May it be My will that My mercy will overcome My anger\", followed by further requests that God's mercy prevail and that He deal with His children beyond the letter of the law. A baraita backs this up. Rabbi Yishmael ben Elisha, offering incense in the innermost sanctum, is asked by Akatriel Ya to bless Him, uses the same words, and the blessing is accepted. The Gemara's anonymous voice closes with the lesson that an ordinary person's blessing should not be taken lightly. No move in the passage is disputed. Each step builds on the one before: a verse proves the claim, a tradition gives the content, a story supports it, and a lesson is drawn.",
+    "open_questions": [
+      "If God's prayer is addressed to Himself (\"May it be My will\"), to whom is it really directed? The passage raises this but does not answer it.",
+      "Rabbi Yishmael ben Elisha is offering incense in the innermost sanctum, so he is acting as high priest. Why does the lesson call him an 'ordinary person' (הדיוט)? Is he ordinary only compared with God, or does the lesson cover any person at all?",
+      "The tradition in Rav's name and the blessing in the baraita use the same words. Does the passage mean the baraita is the source of Rav's wording, or only independent support for it?",
+      "How does the house-of-prayer verse (Isaiah 56:7) connect to the content of the prayer, which is mercy over anger? The passage does not link them explicitly."
+    ],
+    "reading_notes": [
+      "Rabbi Yoḥanan states the first move in the name of Rabbi Yosei. The underlying tradition may therefore be tannaitic even though the speaker is listed as an amora.",
+      "Only the opening clause of Rav's prayer ('that My mercy will overcome My anger') is quoted. The rest of the content in the summaries (mercy prevailing over the other attributes, going beyond the letter of the law) may come from the fuller segment or from the gloss. It should not be read as verified wording of Rav's tradition without checking the en_literal.",
+      "The proof from Isaiah 56:7 depends on reading the possessive 'My prayer' as God praying, rather than the prayer that belongs to Him or is offered to Him. That is an interpretive choice built on one word.",
+      "The detail that God nodded to accept the blessing, and the name 'Akatriel Ya', come from the summaries of the baraita, not from a quoted span. How the nod is translated and understood shapes the lesson drawn in the last move.",
+      "The closing lesson is classified as reasoning from the story, not as a kal vachomer (an argument from the lesser to the greater). The 'all the more so' wording comes from Steinsaltz's gloss, not from the Gemara, which only gives the conclusion (קמשמע לן)."
+    ]
+  },
+  "verification": {
+    "moves": 6,
+    "verified": 6,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 4216,
+        "output": 2417,
+        "calls": 1,
+        "seconds": 20.0
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 5744,
+        "output": 802,
+        "calls": 1,
+        "seconds": 6.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 5214,
+        "output": 988,
+        "calls": 1,
+        "seconds": 9.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 3778,
+        "output": 1438,
+        "calls": 1,
+        "seconds": 18.2
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 6,
+    "verified_moves": 6,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 0,
+    "inferences": 3,
+    "tokens_in": 18952,
+    "tokens_out": 5645,
+    "calls": 4,
+    "seconds": 48.0
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

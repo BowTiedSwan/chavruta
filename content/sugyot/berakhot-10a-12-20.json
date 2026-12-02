@@ -1,0 +1,567 @@
+{
+  "ref": "Berakhot 10a:12-20",
+  "segments": [
+    "Berakhot 10a:12",
+    "Berakhot 10a:13",
+    "Berakhot 10a:14",
+    "Berakhot 10a:15",
+    "Berakhot 10a:16",
+    "Berakhot 10a:17",
+    "Berakhot 10a:18",
+    "Berakhot 10a:19",
+    "Berakhot 10a:20"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:21:26+00:00",
+  "topic": "Rabbi Yoḥanan, citing Rabbi Shimon ben Yoḥai, reads Proverbs 31:26 as being about David, who lived through five \"worlds\" and said a song in each. The Gemara then explains two of the verses he cites.",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 10a:12",
+      "kind": "question",
+      "speaker": "Rabbi Yohanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רבי יוחנן משום רבי שמעון בן יוחי מאי דכתיב פיה פתחה בחכמה ותורת חסד על לשונה",
+      "quote_en": "Rabbi Yoḥanan said in the name of Rabbi Shimon ben Yoḥai: What is that which is written: “She opens her mouth with wisdom, and the teaching of loving-kindness is on her tongue”",
+      "summary": "Speaking in the name of Rabbi Shimon ben Yoḥai, Rabbi Yoḥanan quotes the verse and asks whom Solomon meant by it.",
+      "responds_to": [],
+      "cites": [
+        "She opens her mouth with wisdom, and the teaching of loving-kindness is on her tongue"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 10a:12",
+      "kind": "answer",
+      "speaker": "Rabbi Yohanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "לא אמרו אלא כנגד דוד אביו שדר בחמשה עולמים ואמר שירה",
+      "quote_en": "He said this about none other than his father, David, who resided in five worlds and said a song",
+      "summary": "He answers that Solomon meant his father David, who lived in five worlds and said a song in each.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 10a:13",
+      "kind": "statement",
+      "speaker": "Rabbi Yohanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "דר במעי אמו ואמר שירה שנאמר ברכי נפשי את ה׳ וכל קרבי את שם קדשו",
+      "quote_en": "He resided in his mother’s womb, and said a song",
+      "summary": "First world: in his mother's womb, David said 'all that is within me bless His holy name'.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [
+        "Bless the Lord, O my soul and all that is within me bless His holy name"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 10a:14",
+      "kind": "statement",
+      "speaker": "Rabbi Yohanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "יצא לאויר העולם ונסתכל בכוכבים ומזלות ואמר שירה",
+      "quote_en": "He emerged into the atmosphere of the world, looked upon the stars and constellations and said a song",
+      "summary": "Second world: once born, David looked at the stars and constellations and called on God's angels and hosts to bless Him.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [
+        "Bless the Lord, His angels, mighty in strength, that fulfill His word"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 10a:15",
+      "kind": "statement",
+      "speaker": "Rabbi Yohanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "ינק משדי אמו ונסתכל בדדיה ואמר שירה שנאמר ברכי נפשי את ה׳ ואל תשכחי כל גמוליו",
+      "quote_en": "He nursed from his mother’s breast, and he looked upon her bosom and said a song",
+      "summary": "Third world: while nursing, David looked at his mother's breasts and said 'do not forget all His benefits'.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [
+        "Bless the Lord, O my soul, and do not forget all His benefits"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 10a:16",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מאי כל גמוליו",
+      "quote_en": "what is all His benefits?",
+      "summary": "The Gemara asks what 'all His benefits' refers to.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 10a:16",
+      "kind": "answer",
+      "speaker": "Rabbi Abbahu",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רבי אבהו שעשה לה דדים במקום בינה",
+      "quote_en": "Rabbi Abbahu said: placed her breasts the place of understanding.",
+      "summary": "Rabbi Abbahu answers that God placed the mother's breasts at the place of understanding.",
+      "responds_to": [
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 10a:17",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "טעמא מאי",
+      "quote_en": "What is the reason",
+      "summary": "The Gemara asks why the breasts were placed there.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 10a:17",
+      "kind": "answer",
+      "speaker": "Rav Yehuda",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רב יהודה כדי שלא יסתכל במקום ערוה",
+      "quote_en": "Rav Yehuda said: So that would not look upon the place of nakedness.",
+      "summary": "Rav Yehuda says the reason is so that the nursing child would not look at the place of nakedness.",
+      "responds_to": [
+        "M8"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 10a:17",
+      "kind": "answer",
+      "speaker": "Rav Mattana",
+      "speaker_era": "amora",
+      "quote_aramaic": "רב מתנא אמר כדי שלא יינק ממקום הטנופת",
+      "quote_en": "Rav Mattana said: So that would not nurse from a place of uncleanliness.",
+      "summary": "Rav Mattana gives a different reason: so that the child would not nurse from a place of uncleanliness.",
+      "responds_to": [
+        "M8"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 10a:18",
+      "kind": "statement",
+      "speaker": "Rabbi Yohanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "ראה במפלתן של רשעים ואמר שירה שנאמר יתמו חטאים מן הארץ ורשעים עוד אינם",
+      "quote_en": "He witnessed the downfall of the wicked and he said a song",
+      "summary": "Fourth world: when David saw the downfall of the wicked, he said a song.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [
+        "Let sinners cease from the earth, and let the wicked be no more. Bless the Lord, O my soul, Halleluya"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M12",
+      "segment_ref": "Berakhot 10a:19",
+      "kind": "statement",
+      "speaker": "Rabbi Yohanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "נסתכל ביום המיתה ואמר שירה שנאמר ברכי נפשי את ה׳ ה׳ אלהי גדלת מאד",
+      "quote_en": "looked upon the day of death and said a song",
+      "summary": "Fifth world: when David looked toward the day of death, he said 'Bless the Lord, O my soul. Lord my God, You are very great'.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [
+        "Bless the Lord, O my soul. Lord my God, You are very great; You are clothed in glory and majesty"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M13",
+      "segment_ref": "Berakhot 10a:20",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מאי משמע דעל יום המיתה נאמר",
+      "quote_en": "From where is it inferred this was stated with regard to the day of death?",
+      "summary": "The Gemara asks how we know that this verse refers to the day of death.",
+      "responds_to": [
+        "M12"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M14",
+      "segment_ref": "Berakhot 10a:20",
+      "kind": "answer",
+      "speaker": "Rabba bar Rav Sheila",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רבה בר רב שילא מסיפא דעניינא דכתיב תסתיר פניך יבהלון תסף רוחם יגועון",
+      "quote_en": "from the end of the matter, it is written: “You hide Your face, they vanish; You gather Your breath, they perish",
+      "summary": "Rabba bar Rav Sheila derives it from the end of the same passage, which speaks of God gathering their breath so that they perish.",
+      "responds_to": [
+        "M13"
+      ],
+      "cites": [
+        "You hide Your face, they vanish; You gather Your breath, they perish"
+      ],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Whom does Proverbs 31:26 refer to, and what are David's five worlds and his songs in each?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M11",
+        "M12"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "What does 'all His benefits' mean, and why did God place the breasts where they are?",
+      "move_ids": [
+        "M6",
+        "M7",
+        "M8",
+        "M9",
+        "M10"
+      ]
+    },
+    {
+      "id": "T3",
+      "question": "How do we know that the fifth song refers to the day of death?",
+      "move_ids": [
+        "M13",
+        "M14"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "Why did God place the mother's breasts at the place of understanding (near the heart) rather than elsewhere?",
+      "positions": [
+        {
+          "holder": "Rav Yehuda",
+          "holder_era": "amora",
+          "view": "So that the nursing child would not look at the place of nakedness.",
+          "move_ids": [
+            "M9"
+          ]
+        },
+        {
+          "holder": "Rav Mattana",
+          "holder_era": "amora",
+          "view": "So that the child would not nurse from a place of uncleanliness.",
+          "move_ids": [
+            "M10"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The Gemara gives both reasons one after the other and does not choose between them. It does not say whether they are opposed or could both be true, and the passage moves straight on to the fourth world.",
+      "resolution_move_ids": [],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "chamisha olamim",
+      "kind": "concept",
+      "aramaic": "בחמשה עולמים",
+      "meaning_here": "The five 'worlds', meaning stages or settings of David's life: the womb, birth, nursing, seeing the downfall of the wicked, and the day of death. In each he said a song.",
+      "move_ids": [
+        "M2"
+      ]
+    },
+    {
+      "term": "amar shira",
+      "kind": "concept",
+      "aramaic": "ואמר שירה",
+      "meaning_here": "He said a song of praise. At each stage David answered with a 'Bless the Lord' verse from Psalms 103–104.",
+      "move_ids": [
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M11",
+        "M12"
+      ]
+    },
+    {
+      "term": "makom bina",
+      "kind": "concept",
+      "aramaic": "במקום בינה",
+      "meaning_here": "The place of understanding, i.e., the chest near the heart. Rabbi Abbahu says this is where God placed the breasts, and he gives it as the meaning of 'all His benefits'.",
+      "move_ids": [
+        "M7"
+      ]
+    },
+    {
+      "term": "makom erva",
+      "kind": "concept",
+      "aramaic": "במקום ערוה",
+      "meaning_here": "The place of nakedness. Rav Yehuda's reason is that the nursing child should not look at it.",
+      "move_ids": [
+        "M9"
+      ]
+    },
+    {
+      "term": "makom ha-tinofet",
+      "kind": "concept",
+      "aramaic": "ממקום הטנופת",
+      "meaning_here": "A place of uncleanliness. Rav Mattana's reason is that the child should not nurse from it.",
+      "move_ids": [
+        "M10"
+      ]
+    },
+    {
+      "term": "mai mashma",
+      "kind": "formula",
+      "aramaic": "מאי משמע",
+      "meaning_here": "Asks how the text shows that a verse has a certain reference. Here: how do we know the verse is about the day of death?",
+      "move_ids": [
+        "M13"
+      ]
+    },
+    {
+      "term": "mi-seifa de-inyana",
+      "kind": "formula",
+      "aramaic": "מסיפא דעניינא",
+      "meaning_here": "From the end of the passage. Rabba bar Rav Sheila uses later verses in the same psalm to fix what the opening verse refers to.",
+      "move_ids": [
+        "M14"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M2",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "Rabbi Yohanan, citing Rabbi Shimon ben Yohai, reads Proverbs 31:26 ('She opens her mouth with wisdom') as Solomon's description of his father David. He backs the reading with David's song in each of five worlds, which M3, M4, M5, M11 and M12 then set out. This is a non-literal reading of a verse. Nothing in the passage challenges it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "First world. The words 'all that is within me' (kol keravai) in Psalms 103:1 are tied to David's time in his mother's womb. The text only places the verse beside the stage of life. The idea that the verse thanks God for the womb comes from the gloss.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "Second world. Psalms 103:20-22 calls on God's angels and hosts to bless Him. The passage links this to David being born and looking at the stars and constellations, reading 'hosts' as the heavenly bodies he saw.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "Third world. Psalms 103:2 ('do not forget all His benefits', gemulav) is tied to David nursing and looking at his mother's breasts. The text only places the verse beside the nursing stage. The word-link between gemulav and weaning (gemulei) comes from the gloss, not from the Gemara.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M5",
+        "M6"
+      ],
+      "explanation": "The Gemara asks (M6) what 'all His benefits' refers to. Rabbi Abbahu says it is the specific kindness of placing the breasts at 'the place of understanding'. This gives the verse a concrete meaning that fits the nursing stage. The identification of that place as the heart comes from the gloss.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M7",
+        "M8"
+      ],
+      "explanation": "Rav Yehuda gives a reason for the placement in M7: so that the nursing child will not look at the place of nakedness. This is reasoning about God's purpose, not verse exegesis. Rav Mattana (M10) gives a different reason, but he does not reject this one, and the passage leaves both reasons standing.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M10",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M7",
+        "M8"
+      ],
+      "explanation": "Rav Mattana gives another reason for the placement: so that the child will not nurse from a place of uncleanliness. This also reasons about purpose. It stands next to Rav Yehuda's reason (M9) as an alternative explanation, not as a refutation.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M11",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "Fourth world. Psalms 104:35 ('Let sinners cease from the earth... Bless the Lord, O my soul') is tied to David seeing the downfall of the wicked. The verse's own wording fits that stage.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M12",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "Fifth world. Psalms 104:1 ('Bless the Lord, O my soul... You are very great') is tied to David looking toward the day of death. The verse does not mention death, so the Gemara asks for a source (M13). Rabba bar Rav Sheila supplies one (M14), so the inference is not left contested.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M14",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M12",
+        "M13"
+      ],
+      "explanation": "Rabba bar Rav Sheila supports M12 by reading the opening verse of the psalm in light of the end of the same passage (seifa de-inyana). That passage speaks of God gathering their breath so that they perish (Psalms 104:29). The contextual reading answers the question in M13.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "Rabbi Yohanan, speaking in the name of Rabbi Shimon ben Yohai, asks whom Proverbs 31:26 (\"She opens her mouth with wisdom...\") is about. He answers that Solomon said it about his father David, who lived in five \"worlds\" and said a song in each. The five are the womb, being born and seeing the stars, nursing, seeing the downfall of the wicked, and looking toward the day of death. Each is tied to a verse from Psalms 103–104. The Gemara stops to explain two of these. For \"all His benefits,\" Rabbi Abbahu says God placed the breasts at the place of understanding. Rav Yehuda and Rav Mattana then give two different reasons for that placement: the child should not look at the place of nakedness, or the child should not nurse from a place of uncleanliness. The Gemara records both reasons and does not choose between them. When the Gemara asks how the fifth song refers to the day of death, Rabba bar Rav Sheila answers from the end of the same passage: \"You gather Your breath, they perish.\" Nothing in the passage challenges the five-worlds reading.",
+    "open_questions": [
+      "Are Rav Yehuda's and Rav Mattana's reasons truly opposed, or can both be true at once? The passage just lists them one after the other and moves on.",
+      "How exactly does each Psalms verse fit its stage of life? The text puts each verse next to a stage, but it does not explain the link for the womb, birth and nursing songs.",
+      "Does Rabba bar Rav Sheila's appeal to the end of the passage also support the order of the five worlds, or only the fifth? Some verses come from Psalms 103 and some from 104, and the order of the stages does not follow the order of the verses.",
+      "Why is Proverbs 31:26, a verse about the woman of valor, read as being about David? The passage says so but gives no reason for reading a feminine subject as David."
+    ],
+    "reading_notes": [
+      "Saying that 'place of understanding' (makom binah) means the heart is the explanatory gloss, not Rabbi Abbahu. His words name only 'the place of understanding'.",
+      "The word-link between gemulav ('His benefits') and weaning comes from the gloss. The Gemara itself only places the verse next to the nursing stage.",
+      "The literal translation of the dispute leaves the subject out ('So that would not look...'). Reading the subject as the nursing child is an interpretation, though the context makes it likely.",
+      "Reading the second world's 'angels' and 'hosts' as the stars and constellations David saw is an interpretation. The text only places the verse next to that stage.",
+      "This analysis classes the five-worlds readings as exegesis of verses beyond their plain sense (derasha) and the two reasons for the breasts' placement as reasoning (sevara). These labels are analytical categories, not the Gemara's own terms.",
+      "Calling D1 a standing dispute rests on the Gemara giving no decision. Treating the two reasons as alternatives rather than opposing views is also interpretive."
+    ]
+  },
+  "verification": {
+    "moves": 14,
+    "verified": 14,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 5298,
+        "output": 4179,
+        "calls": 1,
+        "seconds": 30.8
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 8578,
+        "output": 1262,
+        "calls": 1,
+        "seconds": 11.3
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 8048,
+        "output": 2078,
+        "calls": 1,
+        "seconds": 18.6
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 6787,
+        "output": 1085,
+        "calls": 1,
+        "seconds": 11.0
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 14,
+    "verified_moves": 14,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 1,
+    "inferences": 10,
+    "tokens_in": 28711,
+    "tokens_out": 8604,
+    "calls": 4,
+    "seconds": 60.4
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

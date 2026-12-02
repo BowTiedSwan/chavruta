@@ -1,0 +1,325 @@
+{
+  "ref": "Berakhot 6a:2-6",
+  "segments": [
+    "Berakhot 6a:2",
+    "Berakhot 6a:3",
+    "Berakhot 6a:4",
+    "Berakhot 6a:5",
+    "Berakhot 6a:6"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:08:07+00:00",
+  "topic": "How many demons there are, how they affect people, and ways to detect or see them",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 6a:2",
+      "kind": "baraita",
+      "speaker": "Abba Binyamin",
+      "speaker_era": "tanna",
+      "quote_aramaic": "תניא אבא בנימין אומר אלמלי נתנה רשות לעין לראות אין כל בריה יכולה לעמוד מפני המזיקין",
+      "quote_en": "If the eye was given permission to see, no creature would be able to withstand the demons",
+      "summary": "A baraita quotes Abba Binyamin: if people could see the demons, no one could withstand them.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 6a:3",
+      "kind": "support",
+      "speaker": "Abaye",
+      "speaker_era": "amora",
+      "quote_aramaic": "אינהו נפישי מינן וקיימי עלן כי כסלא לאוגיא",
+      "quote_en": "They are more numerous than we and they stand over us like mounds of earth surrounding a pit.",
+      "summary": "Abaye backs up the claim that demons are everywhere: they outnumber humans and surround us like earth piled around a pit.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 6a:4",
+      "kind": "support",
+      "speaker": "Rav Huna",
+      "speaker_era": "amora",
+      "quote_aramaic": "כל חד וחד מינן אלפא משמאליה ורבבתא מימיניה",
+      "quote_en": "Each and every one of us has a thousand to his left and ten thousand to his right.",
+      "summary": "Rav Huna gives a number: each person has a thousand demons on his left and ten thousand on his right.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 6a:5",
+      "kind": "statement",
+      "speaker": "Rava",
+      "speaker_era": "amora",
+      "quote_aramaic": "האי דוחקא דהוי בכלה מנייהו",
+      "quote_en": "The crowding at the kalla, is from",
+      "summary": "Rava blames the demons for everyday problems: crowding at the kalla gathering, tired knees, worn-out clothes of the Sages and aching feet.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 6a:6",
+      "kind": "statement",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "האי מאן דבעי למידע להו לייתי קיטמא נהילא ונהדר אפורייה ובצפרא חזי כי כרעי דתרנגולא",
+      "quote_en": "One who seeks to know should place fine ashes around his bed",
+      "summary": "The Gemara gives a way to learn that demons are present: spread fine ashes around the bed, and in the morning marks like chickens' footprints appear.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 6a:6",
+      "kind": "statement",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "האי מאן דבעי למחזינהו ליתי שלייתא דשונרתא אוכמתא בת אוכמתא",
+      "quote_en": "One who seeks to see them should take the afterbirth of a firstborn female black cat",
+      "summary": "The Gemara gives a way to see demons: put the burnt, ground afterbirth of a firstborn black cat (itself born to a firstborn black cat) in the eyes, then keep the rest in a sealed iron tube to avoid harm.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 6a:6",
+      "kind": "story",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "רב ביבי בר אביי עבד הכי חזא ואתזק בעו רבנן רחמי עליה ואתסי:",
+      "quote_en": "Rav Beivai bar Abaye performed this saw and was harmed.",
+      "summary": "Rav Beivai bar Abaye followed the procedure, saw the demons and was harmed, and he was healed only after the Sages prayed for him.",
+      "responds_to": [
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "How many demons are there, and how do they affect people?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "How can a person detect or see demons, and what risk does that carry?",
+      "move_ids": [
+        "M5",
+        "M6",
+        "M7"
+      ]
+    }
+  ],
+  "disputes": [],
+  "terms": [
+    {
+      "term": "mazikin",
+      "kind": "concept",
+      "aramaic": "המזיקין",
+      "meaning_here": "Demons, harmful unseen beings. People cannot see them, and the passage holds that they are many and that they surround people.",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4"
+      ]
+    },
+    {
+      "term": "kalla",
+      "kind": "concept",
+      "aramaic": "בכלה",
+      "meaning_here": "A large public gathering for Torah study. Rava blames the crowding felt there on the demons.",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "term": "gushpanka",
+      "kind": "concept",
+      "aramaic": "בגושפנקא",
+      "meaning_here": "A seal or signet. Here it is an iron seal used to close the tube that holds the ashes, so the demons cannot steal them.",
+      "move_ids": [
+        "M6"
+      ]
+    },
+    {
+      "term": "ba'u rachamei",
+      "kind": "concept",
+      "aramaic": "בעו רבנן רחמי",
+      "meaning_here": "The Sages asked for divine mercy on Rav Beivai bar Abaye after the demons harmed him, and through this he was healed.",
+      "move_ids": [
+        "M7"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "other",
+      "premise_move_ids": [],
+      "explanation": "The Gemara introduces Abba Binyamin's statement as a tannaitic tradition with 'תניא'. The statement does not derive its claim from a verse or other source in the passage. It states, without argument, that if the eye could see demons no creature could withstand them. In this passage it is the starting point that the amoraic statements build on.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M2",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "Abaye backs up M1 with his own claim and an image. Demons outnumber people and surround them like mounds of earth around a pit. This explains why seeing them would be unbearable. He cites no verse or source, and no move in the passage challenges him.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "Rav Huna puts a number on M1's claim: a thousand demons on each person's left and ten thousand on the right. The Aramaic gives no source. The reference to Psalms 91:7 comes from Steinsaltz's gloss, not from Rav Huna, so this is not counted as verse exegesis. No move in the passage challenges him.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "Rava blames the demons for problems that seem to have no ordinary cause: crowding at the kalla, tired knees, worn-out clothes of the Sages and aching feet. He starts from M1's premise that demons are everywhere and assigns these effects to them. He cites no source, and no move in the passage challenges him.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "other",
+      "premise_move_ids": [],
+      "explanation": "The Gemara's anonymous voice gives a practical test for whether demons are present: ashes spread around the bed show marks like chickens' footprints in the morning. The point rests on a test that can be observed, not on scripture or reasoning from a source. No move in the passage challenges it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "other",
+      "premise_move_ids": [
+        "M7"
+      ],
+      "explanation": "The Gemara's anonymous voice gives a procedure for seeing demons: the burnt, ground afterbirth of a firstborn black cat born to a firstborn black cat, kept sealed in an iron tube to prevent harm. The story in M7 confirms that the procedure works, since Rav Beivai bar Abaye saw the demons. It also shows the danger, since he was harmed and healed only through the Sages' prayer. M7 does not reject the procedure. It supports M6's warning and the earlier claim in M1 that seeing demons is dangerous.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "The passage asks how many demons there are, how they affect people and whether a person can detect or see them. A baraita in the name of Abba Binyamin opens the discussion: if the eye were allowed to see the demons, no creature could withstand them. Three amoraim build on that claim without disagreeing. Abaye says demons outnumber us and surround us like mounds of earth around a pit. Rav Huna says each person has a thousand on his left and ten thousand on his right. Rava blames them for everyday problems such as crowding at the kalla, tired knees, the Sages' worn-out clothes and aching feet. The Gemara's anonymous voice then gives two procedures: ashes around the bed to detect demons, and the burnt afterbirth of a firstborn black cat to see them. It closes with the story of Rav Beivai bar Abaye, who saw them, was harmed and was healed through the Sages' prayer. There is no dispute in the passage. It ends by confirming Abba Binyamin's warning in practice: the procedure works, but seeing demons is dangerous.",
+    "open_questions": [
+      "Do the amoraic statements (Abaye, Rav Huna, Rava) actually respond to Abba Binyamin's baraita, or do they simply sit next to it as separate traditions on the same subject? The 'responds_to' links are an editorial reconstruction.",
+      "The number Rav Huna gives (a thousand on the left, ten thousand on the right) is not clearly reconciled with Abaye's less specific image of mounds around a pit. Are they two ways of saying the same thing, or separate traditions?",
+      "Does the passage endorse the procedure for seeing demons, or does the story of Rav Beivai bar Abaye mainly serve to warn people against using it?",
+      "Does Rav Beivai bar Abaye's story show that the safeguard (keeping the rest sealed in an iron tube) was not followed, or that harm comes from seeing demons no matter what precautions are taken?"
+    ],
+    "reading_notes": [
+      "The inference record for M6 lists M7 as a premise. That runs backwards: M7 (the story) responds to M6 (the procedure), as the moves list itself records. The story confirms the procedure and shows its danger. It is not a premise for it.",
+      "The link between M3 and Psalms 91:7 comes only from Steinsaltz's gloss. Rav Huna cites no verse, so his statement is treated as his own claim, not as interpretation of a verse.",
+      "Rava's quote_en ('The crowding at the kalla, is from') is cut off in the literal translation. The list of other effects in the summary (knees, clothing, feet) comes from the rest of the segment as summarized, not from the quoted span.",
+      "The meaning of Abaye's image 'like mounds of earth surrounding a pit' depends on the translation. The analysis takes it to mean that demons encircle and press on people.",
+      "'Kalla' refers to the scholars' public study gatherings. That identification comes from translation and gloss conventions, not from the quoted words.",
+      "In Abba Binyamin's statement, 'permission' to see suggests that a divine limit stops people from seeing demons. That is an interpretive reading of the word 'reshut'.",
+      "The details of the cat procedure (burnt and ground, a firstborn born to a firstborn, sealed in an iron tube) are taken from the move summaries. Only the opening of the procedure is quoted directly.",
+      "Calling the moves 'support' rather than independent statements is an analytic judgment. No move in the passage challenges another."
+    ]
+  },
+  "verification": {
+    "moves": 7,
+    "verified": 7,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 4159,
+        "output": 2150,
+        "calls": 1,
+        "seconds": 17.0
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 5772,
+        "output": 652,
+        "calls": 1,
+        "seconds": 7.0
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 5242,
+        "output": 1422,
+        "calls": 1,
+        "seconds": 13.2
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 4183,
+        "output": 1562,
+        "calls": 1,
+        "seconds": 16.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 7,
+    "verified_moves": 7,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 0,
+    "inferences": 6,
+    "tokens_in": 19356,
+    "tokens_out": 5786,
+    "calls": 4,
+    "seconds": 47.2
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

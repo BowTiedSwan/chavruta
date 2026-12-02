@@ -1,0 +1,440 @@
+{
+  "ref": "Berakhot 3a:12-14",
+  "segments": [
+    "Berakhot 3a:12",
+    "Berakhot 3a:13",
+    "Berakhot 3a:14"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:00:45+00:00",
+  "topic": "Rabbi Yosei meets Elijah in a ruin in Jerusalem: what he learned about praying on the road, and the Heavenly voice mourning the Temple's destruction",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 3a:12",
+      "kind": "story",
+      "speaker": "Rabbi Yosei",
+      "speaker_era": "tanna",
+      "quote_aramaic": "תניא אמר רבי יוסי פעם אחת הייתי מהלך בדרך ונכנסתי לחורבה אחת מחורבות ירושלים להתפלל",
+      "quote_en": "I was once walking along the road",
+      "summary": "A baraita: Rabbi Yosei tells how he went into a ruin in Jerusalem to pray, while Elijah guarded the entrance and waited for him to finish.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 3a:12",
+      "kind": "question",
+      "speaker": "Elijah",
+      "speaker_era": "unknown",
+      "quote_aramaic": "בני מפני מה נכנסת לחורבה זו",
+      "quote_en": "My son, why did you enter this ruin?",
+      "summary": "Elijah asks Rabbi Yosei why he went into the ruin.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 3a:12",
+      "kind": "answer",
+      "speaker": "Rabbi Yosei",
+      "speaker_era": "tanna",
+      "quote_aramaic": "אמרתי לו להתפלל",
+      "quote_en": "I said to him: to pray.",
+      "summary": "Rabbi Yosei answers that he went in to pray.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 3a:12",
+      "kind": "challenge",
+      "speaker": "Elijah",
+      "speaker_era": "unknown",
+      "quote_aramaic": "היה לך להתפלל בדרך",
+      "quote_en": "You should have prayed on the road.",
+      "summary": "Elijah objects that Rabbi Yosei should have prayed on the road instead of going into the ruin.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 3a:12",
+      "kind": "answer",
+      "speaker": "Rabbi Yosei",
+      "speaker_era": "tanna",
+      "quote_aramaic": "מתירא הייתי שמא יפסיקו בי עוברי דרכים",
+      "quote_en": "I was afraid that I might be interrupted by travelers",
+      "summary": "Rabbi Yosei explains that he was afraid passing travelers would interrupt his prayer on the road.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 3a:12",
+      "kind": "resolution",
+      "speaker": "Elijah",
+      "speaker_era": "unknown",
+      "quote_aramaic": "היה לך להתפלל תפלה קצרה",
+      "quote_en": "You should have recited the abbreviated prayer",
+      "summary": "Elijah replies that the fear of interruption is solved by reciting the abbreviated prayer on the road.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 3a:13",
+      "kind": "statement",
+      "speaker": "Rabbi Yosei",
+      "speaker_era": "tanna",
+      "quote_aramaic": "באותה שעה למדתי ממנו שלשה דברים למדתי שאין נכנסין לחורבה",
+      "quote_en": "I learned from him three things",
+      "summary": "Rabbi Yosei sums up three lessons from the exchange: one does not enter a ruin, one may pray on the road, and one who prays on the road recites an abbreviated prayer.",
+      "responds_to": [
+        "M2",
+        "M4",
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 3a:14",
+      "kind": "question",
+      "speaker": "Elijah",
+      "speaker_era": "unknown",
+      "quote_aramaic": "ואמר לי בני מה קול שמעת בחורבה זו",
+      "quote_en": "What voice did you hear in that ruin?",
+      "summary": "Elijah asks Rabbi Yosei what voice he heard inside the ruin.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 3a:14",
+      "kind": "answer",
+      "speaker": "Rabbi Yosei",
+      "speaker_era": "tanna",
+      "quote_aramaic": "שמעתי בת קול שמנהמת כיונה ואומרת אוי לבנים שבעונותיהם החרבתי את ביתי",
+      "quote_en": "I heard a Heavenly voice, cooing like a dove",
+      "summary": "Rabbi Yosei reports hearing a Heavenly voice mourning that because of the children's sins God destroyed His house and exiled them.",
+      "responds_to": [
+        "M8"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 3a:14",
+      "kind": "statement",
+      "speaker": "Elijah",
+      "speaker_era": "unknown",
+      "quote_aramaic": "חייך וחיי ראשך לא שעה זו בלבד אומרת כך אלא בכל יום ויום שלש פעמים אומרת כך",
+      "quote_en": "it cries out three times each and every day",
+      "summary": "Elijah adds that the voice cries out this way not only at that moment but three times every day.",
+      "responds_to": [
+        "M9"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 3a:14",
+      "kind": "statement",
+      "speaker": "Elijah",
+      "speaker_era": "unknown",
+      "quote_aramaic": "בשעה שישראל נכנסין לבתי כנסיות ולבתי מדרשות ועונין יהא שמיה הגדול מבורך",
+      "quote_en": "Happy is the king who is thus praised in his house.",
+      "summary": "Elijah adds that when Israel answers 'May His great name be blessed' in synagogues and study halls, God shakes His head and grieves over the father who exiled his children and the children exiled from their father's table.",
+      "responds_to": [
+        "M10"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Should Rabbi Yosei have gone into a ruin to pray, and how should one pray while traveling?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "What did Rabbi Yosei hear in the ruin, and what does it show about God's grief over the destruction and exile?",
+      "move_ids": [
+        "M8",
+        "M9",
+        "M10",
+        "M11"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "Should a traveler who fears being interrupted on the road go into a ruin to pray, or pray on the road itself?",
+      "positions": [
+        {
+          "holder": "Rabbi Yosei",
+          "holder_era": "tanna",
+          "view": "He went into a ruin to pray because he feared travelers would interrupt him on the road.",
+          "move_ids": [
+            "M1",
+            "M3",
+            "M5"
+          ]
+        },
+        {
+          "holder": "Elijah",
+          "holder_era": "unknown",
+          "view": "One should not go into a ruin. Pray on the road, and if interruption is a worry, recite the abbreviated prayer.",
+          "move_ids": [
+            "M2",
+            "M4",
+            "M6"
+          ]
+        }
+      ],
+      "status": "resolved",
+      "resolution": "Rabbi Yosei accepts what Elijah told him. He states the three lessons he learned: one does not go into a ruin, one may pray on the road, and one who prays on the road recites the abbreviated prayer.",
+      "resolution_move_ids": [
+        "M6",
+        "M7"
+      ],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "churvah",
+      "kind": "concept",
+      "aramaic": "לחורבה",
+      "meaning_here": "An abandoned, ruined building. Rabbi Yosei learns from the exchange with Elijah that one does not go into one.",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M7",
+        "M8"
+      ]
+    },
+    {
+      "term": "tefillah ketzarah",
+      "kind": "concept",
+      "aramaic": "תפלה קצרה",
+      "meaning_here": "The abbreviated prayer. Elijah names it as the fix for a traveler who fears being interrupted on the road.",
+      "move_ids": [
+        "M6",
+        "M7"
+      ]
+    },
+    {
+      "term": "tefillah ba-derekh",
+      "kind": "concept",
+      "aramaic": "מתפללין בדרך",
+      "meaning_here": "Praying on the road while traveling. The passage allows it, without needing to enter a building.",
+      "move_ids": [
+        "M4",
+        "M7"
+      ]
+    },
+    {
+      "term": "bat kol",
+      "kind": "concept",
+      "aramaic": "בת קול",
+      "meaning_here": "A Heavenly voice. Rabbi Yosei heard one in the ruin, cooing like a dove and mourning the destruction and the exile.",
+      "move_ids": [
+        "M9",
+        "M10"
+      ]
+    },
+    {
+      "term": "yehei shemei ha-gadol mevorakh",
+      "kind": "concept",
+      "aramaic": "יהא שמיה הגדול מבורך",
+      "meaning_here": "The response 'May His great name be blessed,' which Israel answers in synagogues and study halls. When they say it, God shakes His head and grieves over the exile.",
+      "move_ids": [
+        "M11"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M4",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M1",
+        "M3"
+      ],
+      "explanation": "Elijah objects to Rabbi Yosei going into the ruin (M1, M3). His point is that prayer on the road was an available alternative, so there was no need to enter the ruin. He gives no verse or source for this. It is a practical instruction from an authoritative figure. Rabbi Yosei later accepts it in M7.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M4"
+      ],
+      "explanation": "Rabbi Yosei defends himself with a practical argument. Praying on the road risks interruption by passing travelers, so a sheltered place was preferable. He does not reject Elijah's premise that one may pray on the road. He only gives a reason to avoid doing so. Elijah answers the objection in M6.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M4",
+        "M5"
+      ],
+      "explanation": "Elijah removes the worry about interruption by pointing to the abbreviated prayer. A short prayer can be said on the road with little risk of interruption, so the reason for entering the ruin falls away. The point rests on practical reasoning about an existing form of prayer, not on a derasha. The passage leaves it unchallenged, and Rabbi Yosei accepts it in M7.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "other",
+      "premise_move_ids": [
+        "M2",
+        "M4",
+        "M5",
+        "M6"
+      ],
+      "explanation": "Rabbi Yosei draws three rules from Elijah's words in the exchange. (1) One does not enter a ruin: this is implied by Elijah's question and objection (M2, M4). (2) One may pray on the road: this is stated in M4. (3) One who prays on the road recites an abbreviated prayer: this is stated in M6. The method is learning from a teacher's statements and their implications (למדתי ממנו), so the rules rest on Elijah's authority. They are not derived from a verse or from a Mishnah or baraita. No move in the passage disputes them.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 3a:14",
+      "target_ref": "Tur, Orach Chayim 56",
+      "target_work": "Tur",
+      "move_ids": [
+        "M8",
+        "M9",
+        "M10",
+        "M11"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "A baraita has Rabbi Yosei tell how, while travelling, he went into a ruin in Jerusalem to pray, while Elijah guarded the entrance. Elijah asks why he went into the ruin and says he should have prayed on the road. Rabbi Yosei answers that he was afraid passing travelers would interrupt him. Elijah replies that he should then have said the abbreviated prayer. Rabbi Yosei accepts this and sums up three lessons: one does not enter a ruin, one may pray on the road, and one who prays on the road says the abbreviated prayer. A second exchange moves from practice to theology. Rabbi Yosei reports a Heavenly voice, cooing like a dove, mourning that God destroyed His house and exiled His children because of their sins. Elijah adds that the voice cries this way three times every day, and that God grieves when Israel answers 'May His great name be blessed' in synagogues and study halls.",
+    "open_questions": [
+      "Elijah's question in M2 and his objection in M4 imply that one should not enter a ruin, but the passage as given has no stated reason for that rule. Rabbi Yosei states it as a lesson without explaining it.",
+      "The passage does not say what the 'abbreviated prayer' (תפלה קצרה) contains. It only names it as the answer to the fear of being interrupted.",
+      "The passage does not say whether 'three times each and every day' (M10) refers to the three daily prayer times or to something else.",
+      "M11 joins the communal response 'May His great name be blessed' to God's grief and to the line 'Happy is the king who is thus praised in his house'. Is this praise and lament at once? Does Israel's praise comfort God or increase His mourning? The passage does not say.",
+      "How do the two threads connect? The ruin where Rabbi Yosei prayed is also the place where he hears the voice mourning the destroyed house. The passage puts them side by side without saying how they relate."
+    ],
+    "reading_notes": [
+      "Calling D1 a 'dispute' is an interpretive label. Rabbi Yosei states no rule of his own. He describes what he did and his reason for it, and Elijah corrects him as a teacher would. The passage settles the matter by Rabbi Yosei's acceptance in M7, not by weighing two halakhic opinions against each other.",
+      "M7 lists three lessons, but its quoted span covers only the first ('that one does not enter a ruin'). The other two are paraphrased in the summary. The analysis also derives them from Elijah's words: the ban on entering a ruin is inferred from M2 and M4, while 'one may pray on the road' and 'the abbreviated prayer' are tied to M4 and M6. That mapping is a reconstruction.",
+      "In M11, quote_en ('Happy is the king who is thus praised in his house') and quote_aramaic (the clause about entering synagogues and answering 'May His great name be blessed') appear to come from different parts of the segment. They do not translate each other.",
+      "Elijah's era is marked 'unknown'. The story assumes his authority, and the inferences treat his instructions as authoritative without a verse or other source. That authority is the passage's own framing, not something argued in the text.",
+      "Several renderings depend on the translation: 'cooing like a dove' for מנהמת כיונה, 'children' for בנים (Israel as God's children), and 'house' for ביתי (taken as the Temple).",
+      "The inferences list M5 among the premises of M7, but M7's responds_to omits M5. This is a small inconsistency in the upstream structure, not in the passage.",
+      "The codification link (Tur, Orach Chayim 56) applies only to the Heavenly-voice thread (M8–M11). It is recorded upstream, and this analysis does not assess it."
+    ]
+  },
+  "verification": {
+    "moves": 11,
+    "verified": 11,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 4633,
+        "output": 3073,
+        "calls": 1,
+        "seconds": 22.3
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 6935,
+        "output": 1280,
+        "calls": 1,
+        "seconds": 12.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 6405,
+        "output": 1315,
+        "calls": 1,
+        "seconds": 13.1
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 5059,
+        "output": 1691,
+        "calls": 1,
+        "seconds": 18.2
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 11,
+    "verified_moves": 11,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 1,
+    "inferences": 4,
+    "tokens_in": 23032,
+    "tokens_out": 7359,
+    "calls": 4,
+    "seconds": 53.6
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

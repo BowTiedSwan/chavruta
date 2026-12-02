@@ -1,0 +1,613 @@
+{
+  "ref": "Berakhot 9a:29-9b:7",
+  "segments": [
+    "Berakhot 9a:29",
+    "Berakhot 9b:1",
+    "Berakhot 9b:2",
+    "Berakhot 9b:3",
+    "Berakhot 9b:4",
+    "Berakhot 9b:5",
+    "Berakhot 9b:6",
+    "Berakhot 9b:7"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:19:18+00:00",
+  "topic": "Aggadic midrash on the Exodus: the request to borrow Egyptian vessels, how the spoils were taken, and the meaning of 'I will be that I will be'",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 9a:29",
+      "kind": "verse",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "דבר נא באזני העם וגו׳",
+      "quote_en": "“Speak, please [na] in the ears of the people,",
+      "summary": "Cites Exodus 11:2, where God uses the word 'na' (please) when telling Moses to have Israel borrow vessels.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 9a:29",
+      "kind": "statement",
+      "speaker": "the school of Rabbi Yannai",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמרי דבי רבי ינאי אין נא אלא לשון בקשה",
+      "quote_en": "the school of Rabbi Yannai said: Please na] is nothing more than an expression of supplication.",
+      "summary": "The school of Rabbi Yannai says 'na' expresses a plea: God begged Moses to ask Israel to borrow the vessels so that Abraham could not say only the enslavement part of the promise was kept.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 9b:1",
+      "kind": "statement",
+      "speaker": "the school of Rabbi Yannai",
+      "speaker_era": "amora",
+      "quote_aramaic": "ועבדום וענו אתם קיים בהם ואחרי כן יצאו ברכש גדול לא קיים בהם",
+      "quote_en": "",
+      "summary": "Continues the explanation: the reason for the plea was that God had promised both enslavement and leaving with great possessions, and both parts had to be kept.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 9b:2",
+      "kind": "statement",
+      "speaker": "the school of Rabbi Yannai",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמרו לו ולואי שנצא בעצמנו",
+      "quote_en": "If only we could get out ourselves.",
+      "summary": "Israel answered that they only wished to get out themselves, which explains why God had to plead with them.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 9b:2",
+      "kind": "support",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "משל לאדם שהיה חבוש בבית האסורים",
+      "quote_en": "a parable to one who was incarcerated in prison,",
+      "summary": "A parable of a prisoner who would rather be freed today with nothing than tomorrow with much money illustrates Israel's attitude.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 9b:3",
+      "kind": "statement",
+      "speaker": "Rabbi Ami",
+      "speaker_era": "amora",
+      "quote_aramaic": "וישאלום אמר רבי אמי מלמד שהשאילום בעל כרחם",
+      "quote_en": "Rabbi Ami said: This teaches that gave them what they requested against their will.",
+      "summary": "Rabbi Ami reads 'and they gave them what they requested' (Exodus 12:36) as meaning the vessels were given against someone's will.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 9b:3",
+      "kind": "statement",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "איכא דאמרי בעל כרחם דמצרים ואיכא דאמרי בעל כרחם דישראל",
+      "quote_en": "Some say against the will of the Egyptians, and some say against the will of Israel.",
+      "summary": "Two opinions are given on whose will was overridden: the Egyptians' or Israel's.",
+      "responds_to": [
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 9b:4",
+      "kind": "support",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מאן דאמר בעל כרחם דמצרים דכתיב ונות בית תחלק שלל",
+      "quote_en": "The one who said against the will of the Egyptians as it is written: “And she who tarries at home divides the spoils”",
+      "summary": "The view that it was against the Egyptians' will is supported by Psalms 68:13, which calls the goods 'spoils'.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 9b:4",
+      "kind": "support",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מאן דאמר בעל כרחם דישראל משום משוי",
+      "quote_en": "The one who said against the will of Israel, because of the load",
+      "summary": "The view that it was against Israel's will explains that Israel did not want the heavy load.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 9b:5",
+      "kind": "statement",
+      "speaker": "Rabbi Ami",
+      "speaker_era": "amora",
+      "quote_aramaic": "וינצלו את מצרים אמר רבי אמי מלמד שעשאוה כמצודה שאין בה דגן",
+      "quote_en": "And they emptied Egypt, Rabbi Ami said: they made like a trap in which there is no grain",
+      "summary": "Rabbi Ami reads 'they emptied Egypt' as meaning Israel left Egypt like a trap with no grain for bait.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 9b:5",
+      "kind": "statement",
+      "speaker": "Reish Lakish",
+      "speaker_era": "amora",
+      "quote_aramaic": "וריש לקיש אמר עשאוה כמצולה שאין בה דגים",
+      "quote_en": "Reish Lakish said: They made like an abyss without fish.",
+      "summary": "Reish Lakish offers another image: Israel left Egypt like a deep sea with no fish.",
+      "responds_to": [
+        "M10"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M12",
+      "segment_ref": "Berakhot 9b:6",
+      "kind": "verse",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אהיה אשר אהיה",
+      "quote_en": "‘I will be that I will be,’",
+      "summary": "Cites the divine name 'I will be that I will be' from Exodus 3:14.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M13",
+      "segment_ref": "Berakhot 9b:6",
+      "kind": "statement",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אני הייתי עמכם בשעבוד זה ואני אהיה עמכם בשעבוד מלכיות",
+      "quote_en": "I was with you in this enslavement, and I will be with you in the enslavement of the kingdoms",
+      "summary": "Explains the doubled name: God told Moses to say He was with Israel in this enslavement and will be with them when they are enslaved by the kingdoms.",
+      "responds_to": [
+        "M12"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M14",
+      "segment_ref": "Berakhot 9b:7",
+      "kind": "challenge",
+      "speaker": "Moses",
+      "speaker_era": "unknown",
+      "quote_aramaic": "אמר לפניו רבונו של עולם דיה לצרה בשעתה",
+      "quote_en": "Master of the Universe, it is enough the suffering at its time.",
+      "summary": "Moses objects that each trouble is enough when it comes, so there is no need to tell Israel about future suffering.",
+      "responds_to": [
+        "M13"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M15",
+      "segment_ref": "Berakhot 9b:7",
+      "kind": "resolution",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אמר לו הקדוש ברוך הוא לך אמור להם אהיה שלחני אליכם",
+      "quote_en": "The Holy One, Blessed be He, said to him: Go and tell “I will be has sent me to you.”",
+      "summary": "God agrees and tells Moses to say only 'I will be has sent me to you', which explains why the name appears once in the message to Israel.",
+      "responds_to": [
+        "M14"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Why does God say 'please' when telling Israel to borrow the Egyptians' vessels?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "Whose will was overridden when the Egyptians gave Israel what they asked for?",
+      "move_ids": [
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ]
+    },
+    {
+      "id": "T3",
+      "question": "What does 'and they emptied Egypt' mean?",
+      "move_ids": [
+        "M10",
+        "M11"
+      ]
+    },
+    {
+      "id": "T4",
+      "question": "What does 'I will be that I will be' mean, and why is Israel told only 'I will be has sent me'?",
+      "move_ids": [
+        "M12",
+        "M13",
+        "M14",
+        "M15"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "When Rabbi Ami says the Egyptians gave Israel what they asked for 'against their will', whose will was overridden?",
+      "positions": [
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "The first unnamed view ('some say'): it was against the Egyptians' will. Its support is Psalms 68:13, which calls what Israel took 'spoils'.",
+          "move_ids": [
+            "M7",
+            "M8"
+          ]
+        },
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "The second unnamed view ('and some say'): it was against Israel's will, because they did not want to carry the heavy load.",
+          "move_ids": [
+            "M7",
+            "M9"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The Gemara gives each view's support and does not decide between them.",
+      "resolution_move_ids": [],
+      "distinction": ""
+    },
+    {
+      "id": "D2",
+      "question": "What image explains 'and they emptied Egypt' (Exodus 12:36)?",
+      "positions": [
+        {
+          "holder": "Rabbi Ami",
+          "holder_era": "amora",
+          "view": "Israel left Egypt like a trap with no grain in it for bait.",
+          "move_ids": [
+            "M10"
+          ]
+        },
+        {
+          "holder": "Reish Lakish",
+          "holder_era": "amora",
+          "view": "Israel left Egypt like a deep sea with no fish in it.",
+          "move_ids": [
+            "M11"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "Both readings are given side by side. The passage does not decide between them, and they may differ only in the image they use.",
+      "resolution_move_ids": [],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "lashon bakasha",
+      "kind": "concept",
+      "aramaic": "אין נא אלא לשון בקשה",
+      "meaning_here": "The word 'na' always means a request or plea. Here that shows God was pleading with Moses, and through him with Israel, to borrow the vessels.",
+      "move_ids": [
+        "M2"
+      ]
+    },
+    {
+      "term": "rekhush gadol",
+      "kind": "concept",
+      "aramaic": "ואחרי כן יצאו ברכש גדול",
+      "meaning_here": "The 'great possessions' God promised Abraham at the Covenant between the Pieces. God had to keep this part of the promise as well as the part about enslavement.",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "term": "be'al korcham",
+      "kind": "concept",
+      "aramaic": "בעל כרחם",
+      "meaning_here": "'Against their will': Rabbi Ami's reading of 'and they gave them what they requested'. Whose will is meant is the subject of dispute D1.",
+      "move_ids": [
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ]
+    },
+    {
+      "term": "ika de'amri",
+      "kind": "formula",
+      "aramaic": "איכא דאמרי",
+      "meaning_here": "'Some say': introduces the two unnamed opinions on whose will was overridden.",
+      "move_ids": [
+        "M7"
+      ]
+    },
+    {
+      "term": "mashal",
+      "kind": "formula",
+      "aramaic": "משל לאדם",
+      "meaning_here": "A parable, here the prisoner, used to show why Israel would rather leave at once with nothing.",
+      "move_ids": [
+        "M5"
+      ]
+    },
+    {
+      "term": "shibud malkhuyot",
+      "kind": "concept",
+      "aramaic": "בשעבוד מלכיות",
+      "meaning_here": "The future enslavement of Israel by the kingdoms. The second 'I will be' in the divine name points to it.",
+      "move_ids": [
+        "M13"
+      ]
+    },
+    {
+      "term": "dayah letzarah bishatah",
+      "kind": "concept",
+      "aramaic": "דיה לצרה בשעתה",
+      "meaning_here": "Moses' point that each trouble is enough when it comes, so Israel should not be told now about suffering still to come.",
+      "move_ids": [
+        "M14"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M2",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "The school of Rabbi Yannai reads the word 'na' in Exodus 11:2 by its meaning as a word of request ('ein na ela lashon bakasha'). From this they conclude that God was pleading with Moses, and through him with Israel, to borrow the vessels. This is standard verse exegesis based on what a word means.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "This gives the reason for the plea. God's covenant promise to Abraham had two parts: 'and they will be enslaved and afflicted' and 'and afterward they will leave with great possessions'. If only the enslavement part were fulfilled, Abraham could object. The point is drawn by reasoning about keeping a promise, and the passage lets it stand.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "other",
+      "premise_move_ids": [
+        "M2",
+        "M3"
+      ],
+      "explanation": "This is an aggadic expansion in which Israel answers, 'If only we could get out ourselves.' It explains why a plea was needed: Israel did not want the wealth and only wanted to leave. It is narrative elaboration rather than a formal inference, and the passage accepts it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "other",
+      "premise_move_ids": [
+        "M4"
+      ],
+      "explanation": "This is a parable (mashal). A prisoner would rather be freed today with nothing than tomorrow with much money. The story shows that Israel's preference to leave at once was reasonable. It illustrates M4 rather than deriving a new point.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "derasha_other",
+      "premise_move_ids": [],
+      "explanation": "Rabbi Ami reads 'vayashilum' in Exodus 12:36 ('they gave them what they requested') as teaching that the giving was against someone's will ('shehishilum be'al korcham'). This is verse exegesis built on the verb.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "other",
+      "premise_move_ids": [
+        "M6"
+      ],
+      "explanation": "The anonymous voice of the Gemara (stam) reports two readings of 'against their will' in Rabbi Ami's teaching: against the Egyptians' will or against Israel's will. This sets out a dispute without deciding it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M8",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M7"
+      ],
+      "explanation": "The view that it was against the Egyptians' will is supported by Psalms 68:13, 'she who tarries at home divides the spoils'. Calling the goods 'spoils' (shalal) implies they were taken from an unwilling party. M9 offers a different view but does not reject this proof. The dispute stays unresolved, with each side having its own support.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M7"
+      ],
+      "explanation": "The view that it was against Israel's will rests on practical reasoning. Israel did not want the vessels because of the burden of carrying them ('mishum mashui'). This fits M4, where Israel only wanted to get out themselves.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M10",
+      "kind": "derasha_other",
+      "premise_move_ids": [],
+      "explanation": "Rabbi Ami reads 'vaynatzlu et Mitzrayim' ('they emptied Egypt') through a play on words. Israel made Egypt like a 'metzudah' (trap) with no grain for bait, meaning it was completely emptied.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M11",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M10"
+      ],
+      "explanation": "Reish Lakish reads the same word as 'metzulah', a deep sea with no fish. This is an alternative image for the same emptying, not a rejection of Rabbi Ami's reading. Both stand.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M13",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M12"
+      ],
+      "explanation": "The repeated 'ehyeh' ('I will be') in Exodus 3:14 is read as two promises of God's presence: 'I was with you in this enslavement, and I will be with you in the enslavement of the kingdoms.' This is exegesis based on the doubled wording.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M14",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M13"
+      ],
+      "explanation": "Moses objects on the basis of reasoning: 'it is enough the suffering at its time.' There is no point burdening Israel now with news of future troubles. He questions whether the message should be told to Israel, not whether the reading of the doubled name is correct.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M15",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M12",
+        "M13",
+        "M14"
+      ],
+      "explanation": "God accepts Moses' objection and tells him to say only 'ehyeh has sent me to you'. This explains why the second half of the verse uses the single name: the doubled name holds the full meaning, while the message to Israel leaves out the future enslavement. The resolution settles M14 and keeps M13's reading.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "The passage is a chain of aggadic readings of the Exodus story, not a legal discussion. The school of Rabbi Yannai reads the 'na' of Exodus 11:2 as a word of pleading. On this reading God begged that Israel borrow the Egyptians' vessels, so that both halves of the promise to Abraham would be kept: the enslavement and the leaving with great possessions. Israel's reply, 'If only we could get out ourselves', is backed by a parable about a prisoner. Rabbi Ami reads 'and they gave them what they requested' as 'against their will'. The Gemara then reports two unnamed views on whose will that was. One says the Egyptians', supported by the word 'spoils' in Psalms 68:13. The other says Israel's, because of the heavy load. The Gemara leaves both standing, and it also leaves standing two images for 'they emptied Egypt': Rabbi Ami's trap with no grain and Reish Lakish's deep sea with no fish. Last, 'I will be that I will be' is read as God's presence in this enslavement and in the later enslavement by the kingdoms. Moses objects that each trouble is enough when it comes, and God agrees that Israel is told only 'I will be has sent me to you'. That exchange is the only part of the passage settled by an explicit response.",
+    "open_questions": [
+      "Does the second view in D1 ('against the will of Israel') fit with the school of Rabbi Yannai's account that Israel had to be pleaded with? Is the passage linking the two threads on purpose, or are they separate traditions placed side by side?",
+      "Do Rabbi Ami's 'trap with no grain' and Reish Lakish's 'deep sea with no fish' really disagree, for example about what was emptied or how completely? Or are they two images for the same idea? The artifacts leave this open.",
+      "Who is speaking in M13–M15? The exchange between God and Moses is told in the Gemara's own voice. It is not clear whether a named sage stands behind it, or whether it continues an earlier attributed statement.",
+      "In M15, God's acceptance is presented as explaining why Exodus 3:14 uses the single name 'I will be' in the message to Israel. Is that link stated in the text, or is it the analyst's reconstruction?",
+      "How far does the school of Rabbi Yannai's statement go? Do M3 and M4 belong to it, or does the Gemara's narrative take over at some point?"
+    ],
+    "reading_notes": []
+  },
+  "verification": {
+    "moves": 15,
+    "verified": 15,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 10826,
+        "output": 8912,
+        "calls": 2,
+        "seconds": 67.9
+      },
+      "attempts": 2,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 8612,
+        "output": 1585,
+        "calls": 1,
+        "seconds": 14.6
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 8082,
+        "output": 2690,
+        "calls": 1,
+        "seconds": 25.6
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 7350,
+        "output": 1889,
+        "calls": 1,
+        "seconds": 21.6
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 15,
+    "verified_moves": 15,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 2,
+    "inferences": 13,
+    "tokens_in": 34870,
+    "tokens_out": 15076,
+    "calls": 5,
+    "seconds": 115.1
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

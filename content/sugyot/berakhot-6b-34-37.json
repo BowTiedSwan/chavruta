@@ -1,0 +1,428 @@
+{
+  "ref": "Berakhot 6b:34-37",
+  "segments": [
+    "Berakhot 6b:34",
+    "Berakhot 6b:35",
+    "Berakhot 6b:36",
+    "Berakhot 6b:37"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:10:47+00:00",
+  "topic": "Rav Huna's teachings via Rabbi Ḥelbo on fear of Heaven and greeting others, with interpretations of \"for this is all of man\"",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 6b:34",
+      "kind": "statement",
+      "speaker": "Rav Huna",
+      "speaker_era": "amora",
+      "quote_aramaic": "כל אדם שיש בו יראת שמים דבריו נשמעין",
+      "quote_en": "Any person who has the fear of Heaven, his words are heeded",
+      "summary": "Rav Huna (transmitted by Rabbi Ḥelbo) teaches that the words of one who fears Heaven are heeded.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 6b:34",
+      "kind": "verse",
+      "speaker": "Rav Huna",
+      "speaker_era": "amora",
+      "quote_aramaic": "שנאמר סוף דבר הכל נשמע את האלהים ירא וגו׳",
+      "quote_en": "as it is stated: “The end of the matter, all having been heard: Fear God,",
+      "summary": "Supports the teaching with Ecclesiastes 12:13, which links being heard with fearing God.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [
+        "Ecclesiastes 12:13"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 6b:35",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מאי כי זה כל האדם",
+      "quote_en": "What is “for this is all of man”?",
+      "summary": "The Gemara asks what the verse's ending, 'for this is all of man', means.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 6b:35",
+      "kind": "answer",
+      "speaker": "Rabbi Elazar",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר הקדוש ברוך הוא כל העולם כלו לא נברא אלא בשביל זה",
+      "quote_en": "The Holy One, Blessed be He, said The entire world was created only for this",
+      "summary": "Rabbi Elazar explains that God says the entire world was created only for such a God-fearing person.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 6b:36",
+      "kind": "answer",
+      "speaker": "Rabbi Abba bar Kahana",
+      "speaker_era": "amora",
+      "quote_aramaic": "שקול זה כנגד כל העולם כולו",
+      "quote_en": "this is equivalent to the entire world",
+      "summary": "Rabbi Abba bar Kahana explains that such a person is equal in worth to the entire world.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 6b:36",
+      "kind": "answer",
+      "speaker": "Rabbi Shimon ben Azzai",
+      "speaker_era": "tanna",
+      "quote_aramaic": "כל העולם כולו לא נברא אלא לצוות לזה",
+      "quote_en": "the entire world was created as companions for him",
+      "summary": "Rabbi Shimon ben Azzai (some say ben Zoma) explains that the whole world was created to be companions for such a person.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 6b:37",
+      "kind": "statement",
+      "speaker": "Rav Huna",
+      "speaker_era": "amora",
+      "quote_aramaic": "כל שיודע בחברו שהוא רגיל ליתן לו שלום יקדים לו שלום",
+      "quote_en": "One who is aware that another is accustomed to greet him he greet him first",
+      "summary": "Rav Huna (transmitted by Rabbi Ḥelbo) teaches that one who knows another usually greets him should greet that person first.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 6b:37",
+      "kind": "verse",
+      "speaker": "Rav Huna",
+      "speaker_era": "amora",
+      "quote_aramaic": "שנאמר בקש שלום ורדפהו",
+      "quote_en": "as it is stated: “Seek peace and pursue it”",
+      "summary": "Supports greeting first with Psalms 34:15, 'Seek peace and pursue it'.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [
+        "Psalms 34:15"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 6b:37",
+      "kind": "statement",
+      "speaker": "Rav Huna",
+      "speaker_era": "amora",
+      "quote_aramaic": "ואם נתן לו ולא החזיר נקרא גזלן",
+      "quote_en": "If extended greeting to him and he did not respond, he is called a robber",
+      "summary": "Adds that one who does not return a greeting is called a robber.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 6b:37",
+      "kind": "verse",
+      "speaker": "Rav Huna",
+      "speaker_era": "amora",
+      "quote_aramaic": "שנאמר ואתם בערתם הכרם גזלת העני בבתיכם",
+      "quote_en": "as it is stated: “It is you who have eaten up the vineyard, the spoils of the poor is in your houses”",
+      "summary": "Supports calling him a robber with Isaiah 3:14, about the spoils of the poor.",
+      "responds_to": [
+        "M9"
+      ],
+      "cites": [
+        "Isaiah 3:14"
+      ],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Whose words are heeded, and what does 'for this is all of man' mean?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "What is required when greeting others, and what does it mean to fail to return a greeting?",
+      "move_ids": [
+        "M7",
+        "M8",
+        "M9",
+        "M10"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "What does 'for this is all of man' (Ecclesiastes 12:13) mean about the person who fears God?",
+      "positions": [
+        {
+          "holder": "Rabbi Elazar",
+          "holder_era": "amora",
+          "view": "God says the entire world was created only for this person.",
+          "move_ids": [
+            "M4"
+          ]
+        },
+        {
+          "holder": "Rabbi Abba bar Kahana",
+          "holder_era": "amora",
+          "view": "This person is equal in worth to the entire world.",
+          "move_ids": [
+            "M5"
+          ]
+        },
+        {
+          "holder": "Rabbi Shimon ben Azzai",
+          "holder_era": "tanna",
+          "view": "The entire world was created as companions for this person. Some attribute this view to Rabbi Shimon ben Zoma instead.",
+          "move_ids": [
+            "M6"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The Gemara lists the three explanations one after another and does not choose between them.",
+      "resolution_move_ids": [],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "yirat shamayim",
+      "kind": "concept",
+      "aramaic": "יראת שמים",
+      "meaning_here": "Fear of Heaven. The quality that makes a person's words heeded, according to Rav Huna.",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "term": "hakdamat shalom",
+      "kind": "concept",
+      "aramaic": "יקדים לו שלום",
+      "meaning_here": "Greeting another person first. This applies when one knows that the other person usually greets him.",
+      "move_ids": [
+        "M7",
+        "M8"
+      ]
+    },
+    {
+      "term": "gazlan",
+      "kind": "concept",
+      "aramaic": "גזלן",
+      "meaning_here": "A robber. The passage applies this label to someone who does not return a greeting.",
+      "move_ids": [
+        "M9"
+      ]
+    },
+    {
+      "term": "gezelat he'ani",
+      "kind": "concept",
+      "aramaic": "גזלת העני",
+      "meaning_here": "The spoils of the poor (Isaiah 3:14). This is the verse cited to show that failing to return a greeting counts as robbery.",
+      "move_ids": [
+        "M10"
+      ]
+    },
+    {
+      "term": "ve'amri lah",
+      "kind": "formula",
+      "aramaic": "ואמרי לה",
+      "meaning_here": "'And some say': introduces another tradition about who said the third explanation (ben Azzai or ben Zoma).",
+      "move_ids": [
+        "M6"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "Rav Huna, as transmitted by Rabbi Ḥelbo, bases his teaching on Ecclesiastes 12:13 (M2). He reads 'all having been heard' (הכל נשמע) together with 'Fear God': the one who fears God is the one who is heard. This is a reading of the verse's wording, not one of the formal hermeneutic rules. No move in the passage objects to it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2",
+        "M3"
+      ],
+      "explanation": "This answers the Gemara's question (M3) about the phrase 'for this is all of man' in the verse cited in M2. Rabbi Elazar reads 'this' (זה) as pointing to the God-fearing person, and 'all of man' as saying the whole world was created only for him. He presents it as a statement by the Holy One. M5 and M6 give other readings of the same phrase. Nothing in the passage rejects this one, so the three readings stand side by side.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2",
+        "M3"
+      ],
+      "explanation": "This is a second answer to M3. Rabbi Abba bar Kahana reads 'this is all of man' as saying the God-fearing person is equal in worth to the entire world. It reads the same words of the verse (M2) in a different way from M4. The passage does not choose between them or reject either.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2",
+        "M3"
+      ],
+      "explanation": "This is a third answer to M3. Rabbi Shimon ben Azzai (some say ben Zoma) reads 'all of man' as saying the whole world was created to be companions for this person (לצוות לזה). It is another reading of the verse in M2, and no move in the passage challenges it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M8"
+      ],
+      "explanation": "Rav Huna supports the rule that one should greet first from Psalms 34:15 (M8), 'Seek peace and pursue it'. The point drawn is that 'pursue' (ורדפהו) asks for more than returning a greeting: one should take the first step. That fits the case of someone known to greet regularly. The verse is used as support for a behavioural rule, and nothing in the passage contests it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M10",
+        "M7"
+      ],
+      "explanation": "Rav Huna supports calling someone who does not return a greeting a 'robber' from Isaiah 3:14 (M10), 'the spoils of the poor (גזלת העני) is in your houses'. The Gemara itself only cites the verse and does not explain how it applies. The idea that a poor person's only possession is his dignity, so that ignoring his greeting robs him, comes from the explanatory gloss, not from Rav Huna. The verse is used as support, and no move in the passage objects.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "The passage passes on two teachings of Rav Huna through Rabbi Ḥelbo. In the first, Rav Huna says that the words of anyone who has fear of Heaven are heeded. He grounds this in Ecclesiastes 12:13, which places \"all having been heard\" next to \"Fear God.\" The Gemara then asks what the verse's ending, \"for this is all of man,\" means, and gives three readings. Rabbi Elazar says the entire world was created only for the God-fearing person. Rabbi Abba bar Kahana says that person is equal in worth to the whole world. Rabbi Shimon ben Azzai (some say ben Zoma) says the world was created to be companions for him. The passage lists these readings without choosing between them, so all three stand. In the second teaching, Rav Huna says that if you know someone usually greets you, you should greet him first, citing \"Seek peace and pursue it\" (Psalms 34:15). He adds that a person who does not return a greeting is called a robber, citing \"the spoils of the poor is in your houses\" (Isaiah 3:14).",
+    "open_questions": [
+      "Are the three readings of 'for this is all of man' meant to exclude one another, or does the Gemara simply collect them side by side?",
+      "Does the greeting rule apply only when you know the other person regularly greets you, or does 'Seek peace and pursue it' suggest a broader duty to greet first?",
+      "Does the 'robber' label apply to anyone who fails to return a greeting, or does the verse's reference to 'the poor' narrow it to certain people?",
+      "Does the passage mean to connect the two teachings of Rav Huna through Rabbi Ḥelbo by theme, or are they placed together only because they share a transmitter?"
+    ],
+    "reading_notes": [
+      "The link between 'heard' (נשמע) and 'Fear God' in Ecclesiastes 12:13 is a reconstruction. Rav Huna only cites the verse and does not spell out how he reads its wording.",
+      "The three readings of 'for this is all of man' are recorded as a dispute that stands. They may be meant as alternative explanations that fit together rather than as positions that contradict each other. The passage does not say which.",
+      "The translation of לצוות לזה as 'as companions for him' is a matter of translation. It could also be read as 'to accompany' or 'to be joined to' this person, and the different renderings put the emphasis in slightly different places.",
+      "Nothing in the passage explains why the phrase 'pursue it' requires taking the initiative in greeting. That reasoning is an interpretation, not something the Gemara states.",
+      "The Gemara does not explain why someone who fails to return a greeting is a 'robber.' The idea that a poor person's only possession is his dignity comes from the explanatory gloss, not from Rav Huna.",
+      "Rabbi Shimon ben Azzai is classed here as a tanna, while the other two interpreters are amoraim. The passage itself does not comment on this mix of eras, and the 'some say ben Zoma' variant leaves the attribution unsettled."
+    ]
+  },
+  "verification": {
+    "moves": 10,
+    "verified": 10,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 3948,
+        "output": 2001,
+        "calls": 1,
+        "seconds": 14.8
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 5996,
+        "output": 1106,
+        "calls": 1,
+        "seconds": 9.7
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 5466,
+        "output": 1343,
+        "calls": 1,
+        "seconds": 12.6
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 5101,
+        "output": 1090,
+        "calls": 1,
+        "seconds": 10.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 10,
+    "verified_moves": 10,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 1,
+    "inferences": 6,
+    "tokens_in": 20511,
+    "tokens_out": 5540,
+    "calls": 4,
+    "seconds": 37.9
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

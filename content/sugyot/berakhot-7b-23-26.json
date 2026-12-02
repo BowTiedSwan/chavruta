@@ -1,0 +1,338 @@
+{
+  "ref": "Berakhot 7b:23-26",
+  "segments": [
+    "Berakhot 7b:23",
+    "Berakhot 7b:24",
+    "Berakhot 7b:25",
+    "Berakhot 7b:26"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:14:06+00:00",
+  "topic": "Two teachings of Rabbi Shimon ben Yoḥai, passed on by Rabbi Yoḥanan: a fixed place for prayer, with Rav Huna's contradiction about the verse's wording, and serving Torah being greater than studying it",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 7b:23",
+      "kind": "statement",
+      "speaker": "Rabbi Shimon ben Yoḥai",
+      "speaker_era": "tanna",
+      "quote_aramaic": "כל הקובע מקום לתפלתו אויביו נופלים תחתיו",
+      "quote_en": "one who sets a fixed place for his prayer, his enemies fall beneath him",
+      "summary": "Rabbi Yoḥanan passes on in Rabbi Shimon ben Yoḥai's name that a person who sets a fixed place for his prayer will see his enemies fall beneath him.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 7b:23",
+      "kind": "verse",
+      "speaker": "Rabbi Shimon ben Yoḥai",
+      "speaker_era": "tanna",
+      "quote_aramaic": "ושמתי מקום לעמי לישראל ונטעתיו ושכן תחתיו ולא ירגז עוד ולא יסיפו בני עולה לענותו",
+      "quote_en": "And I will appoint a place for My nation, Israel, and I will plant them, that they may dwell in their own place.",
+      "summary": "He supports this with a verse that links God appointing a 'place' to Israel being freed from the affliction of the wicked.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [
+        "And I will appoint a place for My nation, Israel"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 7b:24",
+      "kind": "challenge",
+      "speaker": "Rav Huna",
+      "speaker_era": "amora",
+      "quote_aramaic": "רב הונא רמי כתיב לענותו וכתיב לכלותו",
+      "quote_en": "Rav Huna raised a contradiction: : “To afflict them,” : “To destroy them.”",
+      "summary": "Rav Huna points out a contradiction: one version of the verse says 'to afflict them' and another says 'to destroy them'.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [
+        "To afflict them",
+        "To destroy them"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 7b:25",
+      "kind": "resolution",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "בתחילה לענותו ולבסוף לכלותו:",
+      "quote_en": "to afflict them, and, ultimately, destroy them",
+      "summary": "The contradiction is resolved by time: the enemies first mean to afflict them and in the end to destroy them, so both wordings are right.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 7b:26",
+      "kind": "statement",
+      "speaker": "Rabbi Shimon ben Yoḥai",
+      "speaker_era": "tanna",
+      "quote_aramaic": "גדולה שמושה של תורה יותר מלמודה",
+      "quote_en": "Service of Torah is greater than its study",
+      "summary": "Rabbi Yoḥanan passes on in Rabbi Shimon ben Yoḥai's name that serving Torah is greater than studying it.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 7b:26",
+      "kind": "verse",
+      "speaker": "Rabbi Shimon ben Yoḥai",
+      "speaker_era": "tanna",
+      "quote_aramaic": "פה אלישע בן שפט אשר יצק מים על ידי אליהו",
+      "quote_en": "Here is Elisha son of Shafat, who poured water over Elijah’s hands",
+      "summary": "He cites the verse that praises Elisha as the one who poured water over Elijah's hands.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [
+        "Here is Elisha son of Shafat, who poured water over Elijah’s hands"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 7b:26",
+      "kind": "support",
+      "speaker": "Rabbi Shimon ben Yoḥai",
+      "speaker_era": "tanna",
+      "quote_aramaic": "למד לא נאמר אלא יצק מלמד שגדולה שמושה יותר מלמודה:",
+      "quote_en": "does not say he learned rather he poured teaches the service of Torah is greater than its study.",
+      "summary": "He draws the lesson from the verse's wording: it says 'poured', not 'learned', so service is greater than study.",
+      "responds_to": [
+        "M5",
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Why does setting a fixed place for prayer matter, and how does the verse it rests on fit with its parallel?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "Is serving Torah greater than studying it?",
+      "move_ids": [
+        "M5",
+        "M6",
+        "M7"
+      ]
+    }
+  ],
+  "disputes": [],
+  "terms": [
+    {
+      "term": "kove'a makom litefilato",
+      "kind": "concept",
+      "aramaic": "הקובע מקום לתפלתו",
+      "meaning_here": "Setting a fixed place for one's prayer. Rabbi Shimon ben Yoḥai links it to the verse's promise that God will appoint a 'place' for Israel, and says that one who does this will see his enemies fall beneath him.",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "term": "shimusha shel Torah",
+      "kind": "concept",
+      "aramaic": "שמושה של תורה",
+      "meaning_here": "Serving Torah, shown by Elisha pouring water over Elijah's hands. Rabbi Shimon ben Yoḥai ranks it above studying Torah (לימודה).",
+      "move_ids": [
+        "M5",
+        "M6",
+        "M7"
+      ]
+    },
+    {
+      "term": "rami",
+      "kind": "formula",
+      "aramaic": "רמי",
+      "meaning_here": "'Raised a contradiction.' Rav Huna sets two parallel verses against each other: one says 'to afflict them' and the other says 'to destroy them'.",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "term": "batechila ... ulvasof",
+      "kind": "formula",
+      "aramaic": "בתחילה לענותו ולבסוף לכלותו",
+      "meaning_here": "'At first ... and in the end.' The passage resolves the contradiction by time: the enemies first mean to afflict Israel and in the end to destroy them, so both wordings are right.",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "term": "lo ne'emar ela",
+      "kind": "formula",
+      "aramaic": "לא נאמר אלא",
+      "meaning_here": "'It does not say X, rather Y.' The lesson is drawn from the verse's choice of words: it says 'poured', not 'learned'.",
+      "move_ids": [
+        "M7"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "Rabbi Shimon ben Yoḥai's teaching, passed on by Rabbi Yoḥanan, rests on reading the verse in M2. The verse's 'I will appoint a place (makom) for My nation' is read as being about a fixed place for prayer. The verse's promise that the children of wickedness will no longer afflict them becomes 'his enemies fall beneath him.' This is ordinary verse exegesis built on the shared word 'place,' and nothing in the passage questions it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "contradiction_between_sources",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "Rav Huna sets two wordings of the same verse against each other: 'it is written: to afflict them (le'anoto), and it is written: to destroy them (lechaloto).' The aramaic only says 'it is written … and it is written.' Steinsaltz's gloss names the second source as I Chronicles. Pointing out a mismatch between parallel verses is a standard way to raise a contradiction. M4 answers it, so it is not left standing as an objection.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M3",
+        "M2"
+      ],
+      "explanation": "The anonymous voice of the Gemara reconciles the two wordings by time: 'at first to afflict them, and ultimately to destroy them.' Each verse describes a different stage of the enemies' intent, so both are correct. This is reasoning that distinguishes the cases by time. It does not leave a standing dispute between the verses.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M6"
+      ],
+      "explanation": "The lesson comes from how the verse in M6 is worded. The verse could have praised Elisha by saying he 'learned' from Elijah. Instead it says he 'poured' water over Elijah's hands. From this the teaching concludes that serving Torah is greater than studying it. This is a standard 'it does not say X but Y' reading, and nothing in the passage challenges it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M6",
+        "M7"
+      ],
+      "explanation": "The statement that 'service of Torah is greater than its study' is the conclusion that M7 draws from the verse in M6. So M5 rests on the same verse exegesis. Nothing in the passage questions it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "Rabbi Yoḥanan passes on two teachings in Rabbi Shimon ben Yoḥai's name. In the first, a person who sets a fixed place for his prayer will see his enemies fall beneath him. The source is the verse \"I will appoint a place for My nation, Israel,\" which ends with the promise that the children of wickedness will no longer afflict them. Rav Huna points out that the verse's wording differs from a parallel version: one says \"to afflict them,\" the other \"to destroy them.\" The Gemara's anonymous voice resolves this by time: at first the enemies afflict, and in the end they destroy. That keeps both wordings, so no dispute is left standing. In the second teaching, serving Torah is greater than studying it. The source is the verse praising Elisha as the one \"who poured water over Elijah's hands\": it says \"poured,\" not \"learned.\" Neither teaching is challenged on its substance. The only objection, Rav Huna's, is aimed at the verse's wording, not at the teaching itself.",
+    "open_questions": [
+      "Is Rav Huna's contradiction meant to undercut Rabbi Shimon ben Yoḥai's reading at all, or is it a separate point about the text that the passage files next to it? The resolution in M4 leaves the fixed-place teaching untouched either way.",
+      "How exactly does the derasha get from 'place' and 'no longer afflict them' to 'his enemies fall beneath him'? The artifacts describe the link as the shared word 'place' but do not show which part of the verse produces 'beneath him'.",
+      "In M4, does 'at first to afflict, ultimately to destroy' describe what the enemies intend, or what would actually happen without God's protection? The artifacts frame it as intent, but the bare Aramaic does not settle this.",
+      "What does 'service' (shimush) of Torah mean concretely? The verse shows personal attendance on a teacher (pouring water). The passage does not say whether this extends beyond attending a sage."
+    ],
+    "reading_notes": [
+      "The verses and their readings are credited to Rabbi Shimon ben Yoḥai as Rabbi Yoḥanan passed them on. It is possible that part of the scriptural support was added by the transmitter or the editor. The artifacts treat it all as Rabbi Shimon ben Yoḥai's.",
+      "Identifying the second source of 'to destroy them' as I Chronicles comes from Steinsaltz's gloss. Rav Huna's words say only 'it is written … and it is written.'",
+      "The quote_en for M2 ('that they may dwell in their own place') stops before the verse's final clause about not being afflicted. The derasha depends on that clause, which appears in the Aramaic span.",
+      "The quote_en for M3 includes stray colons where glossed material seems to have been removed. M4's English ('to afflict them, and, ultimately, destroy them') is a compressed rendering. Both translations should be checked against en_literal.",
+      "The inference links between M5 and M7 run in a circle. M7 responds to M5, while M5 is listed as resting on M7. In substance there is one derasha (M6–M7) with its conclusion stated first (M5).",
+      "Calling M4 a time-based distinction rather than a standing dispute follows the passage's own resolution. It is not a ruling on which verse governs.",
+      "Nothing in this analysis decides any practice regarding a fixed place for prayer."
+    ]
+  },
+  "verification": {
+    "moves": 7,
+    "verified": 7,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 3882,
+        "output": 2389,
+        "calls": 1,
+        "seconds": 19.2
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 5570,
+        "output": 1216,
+        "calls": 1,
+        "seconds": 12.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 5040,
+        "output": 1247,
+        "calls": 1,
+        "seconds": 12.1
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 4221,
+        "output": 1660,
+        "calls": 1,
+        "seconds": 17.6
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 7,
+    "verified_moves": 7,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 0,
+    "inferences": 5,
+    "tokens_in": 18713,
+    "tokens_out": 6512,
+    "calls": 4,
+    "seconds": 49.4
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

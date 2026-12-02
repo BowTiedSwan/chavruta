@@ -1,0 +1,347 @@
+{
+  "ref": "Berakhot 5b:25-6a:1",
+  "segments": [
+    "Berakhot 5b:25",
+    "Berakhot 5b:26",
+    "Berakhot 5b:27",
+    "Berakhot 6a:1"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:07:51+00:00",
+  "topic": "Abba Binyamin on someone who finishes praying and leaves his companion alone, and the reward for one who waits",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 5b:25",
+      "kind": "baraita",
+      "speaker": "Abba Binyamin",
+      "speaker_era": "tanna",
+      "quote_aramaic": "שנים שנכנסו להתפלל וקדם אחד מהם להתפלל ולא המתין את חברו ויצא טורפין לו תפלתו בפניו",
+      "quote_en": "If two enter in order to pray, and one began praying before and did not wait for the other and left his prayer is thrown back in his face.",
+      "summary": "Abba Binyamin teaches that if one of two people who came to pray together finishes first and leaves without waiting, his prayer is thrown back in his face.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 5b:25",
+      "kind": "verse",
+      "speaker": "Abba Binyamin",
+      "speaker_era": "tanna",
+      "quote_aramaic": "שנאמר טרף נפשו באפו הלמענך תעזב ארץ",
+      "quote_en": "“You who throw your soul in your face, for your sake will the earth be forsaken?",
+      "summary": "He supports the penalty with a verse from Job whose wording about throwing one's soul in one's face matches it.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [
+        "Job 18:4"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 5b:26",
+      "kind": "statement",
+      "speaker": "Abba Binyamin",
+      "speaker_era": "tanna",
+      "quote_aramaic": "ולא עוד אלא שגורם לשכינה שתסתלק מישראל",
+      "quote_en": "Not only that, but it causes the Divine Presence to remove itself from Israel,",
+      "summary": "The baraita goes further: such conduct makes the Divine Presence depart from Israel.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 5b:26",
+      "kind": "verse",
+      "speaker": "Abba Binyamin",
+      "speaker_era": "tanna",
+      "quote_aramaic": "שנאמר ויעתק צור ממקמו ואין צור אלא הקדוש ברוך הוא שנאמר צור ילדך תשי",
+      "quote_en": "as it is stated “The Rock will be moved from its place.” And Rock means nothing other than the Holy One, Blessed be He, as it is stated: “Of the Rock that gave birth to you, you have been unmindful,",
+      "summary": "Proves this from the rest of the Job verse, 'the Rock will be moved from its place', and uses Deuteronomy 32:18 to show that 'Rock' means God.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [
+        "Job 18:4",
+        "Deuteronomy 32:18"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 5b:27",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "unknown",
+      "quote_aramaic": "ואם המתין לו מה שכרו",
+      "quote_en": "And if he waits for him",
+      "summary": "Asks the opposite case: what reward does someone get if he does wait for his companion?",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 6a:1",
+      "kind": "answer",
+      "speaker": "Rabbi Yosei, son of Rabbi Ḥanina",
+      "speaker_era": "amora",
+      "quote_aramaic": "זוכה לברכות הללו שנאמר לוא הקשבת למצותי ויהי כנהר שלומך וצדקתך כגלי הים",
+      "quote_en": "merits the following blessings, as it is stated: “If only you had listened to My mitzvot then your peace would be as a river,",
+      "summary": "Rabbi Yosei, son of Rabbi Ḥanina, answers that whoever waits earns the blessings listed in Isaiah 48:18–19: peace like a river, righteousness like the waves, and many descendants.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [
+        "Isaiah 48:18-19"
+      ],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "What is the punishment for finishing prayer and leaving one's companion alone?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "What is the reward for waiting for one's companion to finish praying?",
+      "move_ids": [
+        "M5",
+        "M6"
+      ]
+    }
+  ],
+  "disputes": [],
+  "terms": [
+    {
+      "term": "toreფin lo tefillato befanav",
+      "kind": "concept",
+      "aramaic": "טורפין לו תפלתו בפניו",
+      "meaning_here": "His prayer is thrown back in his face, meaning it is rejected. This is the penalty for someone who finishes praying and leaves his companion alone.",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "term": "Shekhinah",
+      "kind": "concept",
+      "aramaic": "שכינה",
+      "meaning_here": "The Divine Presence. Leaving one's companion alone at prayer makes it depart from Israel.",
+      "move_ids": [
+        "M3",
+        "M4"
+      ]
+    },
+    {
+      "term": "hamtanah la-chaver",
+      "kind": "concept",
+      "aramaic": "המתין את חברו",
+      "meaning_here": "Waiting for one's companion to finish praying instead of leaving him alone. This is the behavior the passage condemns when it is missing and rewards when it is done.",
+      "move_ids": [
+        "M1",
+        "M5",
+        "M6"
+      ]
+    },
+    {
+      "term": "lo od ela",
+      "kind": "formula",
+      "aramaic": "ולא עוד אלא",
+      "meaning_here": "\"Not only that, but\": a formula that adds a more serious consequence, here the departure of the Divine Presence, on top of the prayer being rejected.",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "term": "ein ... ela",
+      "kind": "formula",
+      "aramaic": "ואין צור אלא הקדוש ברוך הוא",
+      "meaning_here": "A defining formula, \"X means nothing other than Y\". Here it shows that \"Rock\" refers to God, using Deuteronomy 32:18 as proof.",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "term": "mah sekharo",
+      "kind": "formula",
+      "aramaic": "מה שכרו",
+      "meaning_here": "\"What is his reward?\": a question about the reverse case, asking what reward goes to someone who does wait.",
+      "move_ids": [
+        "M5"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "Abba Binyamin bases the penalty, 'his prayer is thrown back in his face' (טורפין לו תפלתו בפניו), on the wording of Job 18:4, 'You who throw your soul in your face' (טרף נפשו באפו). The derivation is a verbal exegesis. The verse's root טרף and its image of being thrown in one's face are carried over to the person's prayer. The verse (M2) is the input; the baraita's ruling is what is derived from it. No move in the passage challenges this reading.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M1",
+        "M4"
+      ],
+      "explanation": "The baraita makes a further claim ('not only that') that such conduct makes the Divine Presence depart from Israel. It derives this from the second half of the same verse, 'the Rock will be moved from its place' (Job 18:4). It then uses Deuteronomy 32:18, 'the Rock that gave birth to you', to show that 'Rock' means nothing other than the Holy One, Blessed be He. So the derivation has two steps. First, one verse fixes what a term refers to. Second, that meaning is applied to the verse already used for M1. The passage does not question either step.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M5"
+      ],
+      "explanation": "M5 asks what reward someone earns for waiting. Rabbi Yosei, son of Rabbi Ḥanina, answers that he 'merits the following blessings' and cites Isaiah 48:18–19: peace like a river, righteousness like the waves of the sea, and descendants like the sand. The literal text gives no explanation of why 'listening to My mitzvot' refers to waiting for one's companion. The explanation through the words mitzva and tzevet ('group') comes from the explanatory gloss (Talmidei Rabbeinu Yona), not from the sage. In this passage, the inference is simply that the verse is applied to the person who waits. No move challenges it, and it closes the thread.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 5b:25",
+      "target_ref": "Mishneh Torah, Prayer and the Priestly Blessing 9:11",
+      "target_work": "Mishneh Torah, Prayer and the Priestly Blessing",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 5b:25",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 19",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 5b:25",
+      "target_ref": "Shulchan Arukh, Orach Chayim 90:15",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 5b:25",
+      "target_ref": "Tur, Orach Chayim 90",
+      "target_work": "Tur",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "The passage asks what happens when two people come to pray together and one of them finishes and leaves without waiting for the other. Abba Binyamin's baraita says that this person's prayer is \"thrown back in his face.\" It bases this on the wording of Job 18:4, \"You who throw your soul in your face.\" It then adds that such conduct makes the Divine Presence depart from Israel. This comes from the second half of the same verse, \"the Rock will be moved from its place,\" and Deuteronomy 32:18 is used to show that \"Rock\" means the Holy One, Blessed be He. An anonymous question then asks about the opposite case: what reward does someone get who does wait? Rabbi Yosei, son of Rabbi Ḥanina, answers that he earns the blessings of Isaiah 48:18–19: peace like a river, righteousness like the waves of the sea, and many descendants. No one objects to any step, so the passage simply sets the punishment beside the reward and ends with Rabbi Yosei's answer.",
+    "open_questions": [
+      "Why would 'listening to My mitzvot' (Isaiah 48:18) refer specifically to waiting for one's companion? Rabbi Yosei, son of Rabbi Ḥanina, gives no reason in the literal text. The link through the words mitzva and tzevet ('group') comes from the explanatory gloss, not from him.",
+      "Is the baraita's concern about leaving a companion alone in a particular place or at a particular time (for example, a lone person left in danger)? Or is it about walking out on shared prayer in general? The passage does not say what situation it has in mind.",
+      "Is the anonymous question 'And if he waits for him' still part of Abba Binyamin's baraita, or is it the Gemara's own anonymous voice? The answer comes from an amora (a later sage), which suggests the Gemara is now speaking. But the upstream record leaves the speaker's era as 'unknown.'",
+      "How exactly does the second claim, that the Divine Presence departs from Israel, relate to the first, that the prayer is thrown back? Is it a heavier version of the same penalty or a separate result? The words 'not only that' suggest a step up but do not say what kind."
+    ],
+    "reading_notes": [
+      "The phrase 'his prayer is thrown back in his face' translates טורפין לו תפלתו בפניו. The baraita's whole derivation depends on the root טרף matching the טרף in Job 18:4. An English reader cannot see this word-play, so the derivation counts as verbal exegesis only because of the original wording.",
+      "The literal translation says one 'began praying before' the other (קדם אחד מהם להתפלל), while the summaries describe him as finishing first and leaving. Treating the fault as finishing early and walking out, rather than starting early, is an interpretation. It rests on the words 'and did not wait... and left.'",
+      "Reading 'Rock' (צור) as God depends on bringing in Deuteronomy 32:18. That step is in the text itself ('Rock means nothing other than the Holy One, Blessed be He'). Identifying the moved Rock with the departure of the Divine Presence from Israel is the baraita's own application, not ours.",
+      "The supplied English for Rabbi Yosei's proof stops at 'peace... as a river.' The further blessings (righteousness like waves, descendants like sand) come from the cited range Isaiah 48:18–19 and the Aramaic quote. Treating the whole list as the reward depends on how far the quotation is meant to reach.",
+      "The codification entries (Mishneh Torah, Sefer Mitzvot Gadol, Tur, Shulchan Arukh) are only cross-references from the upstream data. This analysis does not use them to state a ruling."
+    ]
+  },
+  "verification": {
+    "moves": 6,
+    "verified": 6,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 4065,
+        "output": 1841,
+        "calls": 1,
+        "seconds": 16.1
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 5600,
+        "output": 852,
+        "calls": 1,
+        "seconds": 8.4
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 5070,
+        "output": 1116,
+        "calls": 1,
+        "seconds": 11.4
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 4209,
+        "output": 1639,
+        "calls": 1,
+        "seconds": 17.0
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 6,
+    "verified_moves": 6,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 0,
+    "inferences": 3,
+    "tokens_in": 18944,
+    "tokens_out": 5448,
+    "calls": 4,
+    "seconds": 44.5
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

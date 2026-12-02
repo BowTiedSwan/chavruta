@@ -1,0 +1,500 @@
+{
+  "ref": "Berakhot 12a:23-12b:1",
+  "segments": [
+    "Berakhot 12a:23",
+    "Berakhot 12a:24",
+    "Berakhot 12a:25",
+    "Berakhot 12a:26",
+    "Berakhot 12a:27",
+    "Berakhot 12a:28",
+    "Berakhot 12b:1"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:27:25+00:00",
+  "topic": "Rav's rulings, via Rabba bar Ḥinnana Sava, on saying emet veyatziv / emet ve'emuna, and on when to bow and straighten up during the blessings of prayer",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 12a:23",
+      "kind": "statement",
+      "speaker": "Rabba bar Ḥinnana Sava",
+      "speaker_era": "amora",
+      "quote_aramaic": "כל שלא אמר אמת ויציב שחרית ואמת ואמונה ערבית לא יצא ידי חובתו",
+      "quote_en": "One who did not recite: True and Firm [emet veyatziv] in the morning prayer, and: True and Trustworthy [emet ve’emuna] in the evening prayer, he did not fulfill his obligation.",
+      "summary": "In Rav's name: anyone who leaves out 'emet veyatziv' in the morning or 'emet ve'emuna' in the evening has not fulfilled his obligation.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 12a:23",
+      "kind": "verse",
+      "speaker": "Rabba bar Ḥinnana Sava",
+      "speaker_era": "amora",
+      "quote_aramaic": "שנאמר להגיד בבקר חסדך ואמונתך בלילות",
+      "quote_en": "as it is stated: “To declare Your kindness in the morning and Your faith in the nights”",
+      "summary": "A verse is brought for the ruling: kindness is declared in the morning and faith at night, matching the different wording for morning and evening.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [
+        "“To declare Your kindness in the morning and Your faith in the nights”"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 12a:24",
+      "kind": "statement",
+      "speaker": "Rabba bar Ḥinnana Sava",
+      "speaker_era": "amora",
+      "quote_aramaic": "המתפלל כשהוא כורע כורע בברוך וכשהוא זוקף זוקף בשם",
+      "quote_en": "One who is praying, when he bows he bows when Blessed, and when he stands upright, he stands upright when he says name.",
+      "summary": "In Rav's name: a person praying bows at the word 'Blessed' and straightens up at God's name.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 12a:25",
+      "kind": "question",
+      "speaker": "Shmuel",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר שמואל מאי טעמא דרב",
+      "quote_en": "Shmuel, said: What is Rav’s reason",
+      "summary": "Shmuel asks what Rav's reason is for straightening up at God's name.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 12a:25",
+      "kind": "answer",
+      "speaker": "Shmuel",
+      "speaker_era": "amora",
+      "quote_aramaic": "דכתיב ה׳ זוקף כפופים",
+      "quote_en": "As it is written: “The Lord, who raises the bowed”",
+      "summary": "Shmuel gives the reason as the verse 'The Lord, who raises the bowed': the bowed are raised at the Lord's name.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [
+        "“The Lord, who raises the bowed”"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 12a:26",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מתיבי מפני שמי נחת הוא",
+      "quote_en": "raises an objection “And he was afraid before My name”",
+      "summary": "The Gemara objects from the verse 'And he was afraid before My name', which suggests a person should be humbled, not upright, at God's name.",
+      "responds_to": [
+        "M3",
+        "M5"
+      ],
+      "cites": [
+        "“And he was afraid before My name”"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 12a:27",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מי כתיב בשמי מפני שמי כתיב",
+      "quote_en": "Is it written: At My name? Before My name, is written,",
+      "summary": "The objection is answered by reading the verse closely: it says 'before My name', not 'at My name', so the humbling comes before the name (at 'Blessed'). This fits Rav's ruling.",
+      "responds_to": [
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 12a:28",
+      "kind": "support",
+      "speaker": "Shmuel",
+      "speaker_era": "amora",
+      "quote_aramaic": "תא ואימא לך מלתא מעלייתא דאמר אבוך הכי אמר אבוך כשהוא כורע כורע בברוך כשהוא זוקף זוקף בשם",
+      "quote_en": "come and I will tell you a great saying that your father said.",
+      "summary": "Shmuel tells Rav's son Ḥiyya the same teaching in his father's name, calling it a great saying. This confirms the ruling attributed to Rav.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 12b:1",
+      "kind": "story",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "רב ששת כי כרע כרע כחיזרא כי קא זקיף זקיף כחיויא",
+      "quote_en": "When Rav Sheshet bowed he bowed like a cane, When he stood upright he stood upright like a snake,",
+      "summary": "The Gemara reports how Rav Sheshet bowed and straightened up: he bowed like a cane and rose like a snake.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Do 'emet veyatziv' in the morning and 'emet ve'emuna' in the evening have to be said to fulfill the obligation, and what is the source?",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "At what points in a blessing does a person bow and straighten up, and why, and how did sages actually bow?",
+      "move_ids": [
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "Should one be upright at the mention of God's name when bowing in prayer, or humbled before it?",
+      "positions": [
+        {
+          "holder": "Rav",
+          "holder_era": "amora",
+          "view": "As transmitted by Rabba bar Ḥinnana Sava and explained by Shmuel: one bows at 'Blessed' and straightens up at God's name, because 'The Lord raises the bowed'.",
+          "move_ids": [
+            "M3",
+            "M4",
+            "M5",
+            "M8"
+          ]
+        },
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "Objection: the verse 'And he was afraid before My name' suggests one should be humbled, not upright, at God's name.",
+          "move_ids": [
+            "M6"
+          ]
+        }
+      ],
+      "status": "reconciled_by_distinction",
+      "resolution": "The objection is answered by a close reading of the verse, and Rav's teaching stands. Shmuel then repeats it to Rav's son as a great saying.",
+      "resolution_move_ids": [
+        "M7",
+        "M8"
+      ],
+      "distinction": "The verse says 'before My name' (mipnei shemi), not 'at My name' (bishmi). The humbling comes before the name, at the word 'Blessed', and one is upright at the name itself."
+    }
+  ],
+  "terms": [
+    {
+      "term": "emet veyatziv",
+      "kind": "concept",
+      "aramaic": "אמת ויציב",
+      "meaning_here": "Opening words of the morning blessing after Shema. Per Rav, saying them is required to fulfill the obligation; they correspond to 'Your kindness in the morning'.",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "term": "emet ve'emuna",
+      "kind": "concept",
+      "aramaic": "אמת ואמונה",
+      "meaning_here": "Opening words of the evening blessing after Shema. They correspond to 'Your faith in the nights'.",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "term": "lo yatza yedei chovato",
+      "kind": "concept",
+      "aramaic": "לא יצא ידי חובתו",
+      "meaning_here": "He has not fulfilled his obligation: the result of leaving out the required wording.",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "term": "kore'a / zokef",
+      "kind": "concept",
+      "aramaic": "כשהוא כורע כורע בברוך וכשהוא זוקף זוקף בשם",
+      "meaning_here": "Bowing and straightening up during prayer: one bows at 'Blessed' and straightens up at God's name.",
+      "move_ids": [
+        "M3",
+        "M8",
+        "M9"
+      ]
+    },
+    {
+      "term": "matvei",
+      "kind": "formula",
+      "aramaic": "מתיבי",
+      "meaning_here": "Introduces an objection, here from a verse against Rav's practice.",
+      "move_ids": [
+        "M6"
+      ]
+    },
+    {
+      "term": "mi ketiv",
+      "kind": "formula",
+      "aramaic": "מי כתיב בשמי מפני שמי כתיב",
+      "meaning_here": "A rhetorical close reading of the verse's wording ('is it written X? Y is written') that removes the objection.",
+      "move_ids": [
+        "M7"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "Rabba bar Ḥinnana Sava, citing Rav, rules that a person who leaves out 'emet veyatziv' in the morning or 'emet ve'emuna' in the evening has not fulfilled his obligation. He supports this with the verse introduced by 'as it is stated' (M2), 'To declare Your kindness in the morning and Your faith in the nights'. The verse links the morning to kindness and the night to faith, which matches the different wording required at each time. The verse is read as a source for the ruling and nothing in the passage challenges this.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M3",
+        "M4"
+      ],
+      "explanation": "Shmuel answers his own question (M4) about the reason for Rav's ruling (M3) with the verse 'The Lord, who raises the bowed'. The verse puts the divine name next to raising the bowed, and this is taken as the source for straightening up at God's name. The objection in M6 is answered in M7, so the reading stands.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M3",
+        "M5"
+      ],
+      "explanation": "The anonymous Gemara objects from the verse 'And he was afraid before My name'. It reads the verse as requiring a person to be humbled at God's name, which would conflict with straightening up at the name (M3, M5). M7 rejects this reading: the verse says 'before My name', not 'at My name'. That rebuttal stands, so the passage treats the objection's reading as mistaken.",
+      "valid_by_its_own_rules": "no",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M6"
+      ],
+      "explanation": "The answer rests on a precise reading of the wording. The verse says 'before My name' (mipnei shemi), not 'at My name' (bishmi). So the humbling happens before the name is said, at the word 'Blessed', and straightening up at the name is still allowed. This settles the objection, Rav's ruling stands, and nothing in the passage questions this answer.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M8",
+      "kind": "other",
+      "premise_move_ids": [
+        "M3"
+      ],
+      "explanation": "Shmuel passes on Rav's teaching to Rav's son Ḥiyya in his father's name and calls it a great saying. This confirms the ruling attributed to Rav in M3 through a report of what Rav taught, without a new derivation. No move in the passage challenges it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 12a:23",
+      "target_ref": "Mishneh Torah, Reading the Shema 1:7",
+      "target_work": "Mishneh Torah, Reading the Shema",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 12a:23",
+      "target_ref": "Shulchan Arukh, Orach Chayim 66:10",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 12a:23",
+      "target_ref": "Tur, Orach Chayim 66",
+      "target_work": "Tur",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 12a:24",
+      "target_ref": "Mishneh Torah, Prayer and the Priestly Blessing 5:10",
+      "target_work": "Mishneh Torah, Prayer and the Priestly Blessing",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 12a:24",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 19",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 12a:24",
+      "target_ref": "Shulchan Arukh, Orach Chayim 113:7",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 12a:24",
+      "target_ref": "Tur, Orach Chayim 113",
+      "target_work": "Tur",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 12b:1",
+      "target_ref": "Mishneh Torah, Prayer and the Priestly Blessing 5:12",
+      "target_work": "Mishneh Torah, Prayer and the Priestly Blessing",
+      "move_ids": [
+        "M9"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 12b:1",
+      "target_ref": "Shulchan Arukh, Orach Chayim 113:6",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M9"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 12b:1",
+      "target_ref": "Tur, Orach Chayim 113",
+      "target_work": "Tur",
+      "move_ids": [
+        "M9"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "The passage gives two rulings that Rabba bar Ḥinnana Sava transmits in Rav's name. First, anyone who does not say 'emet veyatziv' in the morning and 'emet ve'emuna' in the evening has not fulfilled his obligation. The source is the verse 'To declare Your kindness in the morning and Your faith in the nights', and nothing in the passage challenges this. Second, a person praying bows at 'Blessed' and straightens up at God's name. Shmuel explains this with 'The Lord, who raises the bowed'. The anonymous Gemara objects from 'And he was afraid before My name', which seems to call for humility at the name itself. The objection is answered by a distinction in wording: the verse says 'before My name' (mipnei shemi), not 'at My name' (bishmi). So the humbling comes before the name, at 'Blessed', and one stands upright at the name. Rav's teaching stands, Shmuel repeats it to Rav's son as 'a great saying', and the passage ends with a report of how Rav Sheshet bowed ('like a cane') and rose ('like a snake').",
+    "open_questions": [
+      "Why does the morning wording 'emet veyatziv' match 'kindness' (ḥasdekha) in the verse? The evening wording 'emet ve'emuna' shares the word 'emuna' with the verse, but no such word links the morning wording to it. The passage does not say whether the verse supports the morning half by more than the simple contrast between morning and night.",
+      "What does 'did not fulfill his obligation' (lo yatza yedei ḥovato) cover in M1? It could mean the obligation of the Shema blessings, of prayer as a whole, or of mentioning a particular theme. The passage does not say.",
+      "Shmuel himself asks for Rav's reason and then answers it (M4-M5). Why does he frame it as a question, and why does he later pass the teaching to Rav's son as something new to him (M8)? The passage does not explain how the two scenes relate.",
+      "The passage does not explain what the cane and snake images in Rav Sheshet's practice (M9) mean, or how the practice relates to Rav's rule about bowing at 'Blessed' and rising at the name. The story has no explicit link to the earlier discussion (responds_to is empty).",
+      "Which blessings and which parts of prayer the bowing rule (M3) applies to is not stated in the material supplied."
+    ],
+    "reading_notes": [
+      "The chain of transmission (Rabba bar Ḥinnana Sava in Rav's name) comes from the upstream move summaries. Both rulings are treated here as Rav's teaching passed on by Rabba bar Ḥinnana Sava, not as Rabba bar Ḥinnana Sava's own view.",
+      "Calling D1 a dispute is a matter of framing. It is really an objection that the Gemara reconciles by a distinction in wording (mipnei shemi vs. bishmi), not a lasting disagreement between sages. The 'stam' position is only the voice of an objection that is then rejected.",
+      "Marking M6 as 'not valid by its own rules' means only that the passage rejects the objection's reading of the verse. It does not mean the objection was badly formed as an argument.",
+      "The answer in M7 relies on the gap between 'before' (mipnei) and 'at' (b-). Reading 'before' in time, as 'just ahead of the name', is an interpretation. Mipnei can also mean 'because of' or 'in the presence of', and the distinction only works if it is read in time.",
+      "Translation-dependent: the literal rendering of the verb in 'And he was afraid before My name' (niḥat) as 'was afraid' affects how strong the objection seems. A sense like 'was humbled' or 'was broken' would tie it more closely to bowing.",
+      "Who says what in M8 (Shmuel speaking to Rav's son Ḥiyya) comes from the upstream summary. The quoted literal span only says 'your father', so the son's identity rests on the move analysis.",
+      "The cane and snake images in M9 are kept as the text gives them. Any reading of how they describe bowing and rising, for example all at once versus gradually, would be added interpretation, not something the text says.",
+      "M2 and M5 are classed as 'derasha_other': verses brought as support or source. The passage does not say whether they are meant as strict proofs or as supporting allusions.",
+      "The codification entries are listed as given upstream. They are not used here to settle any question, and the analysis implies no ruling."
+    ]
+  },
+  "verification": {
+    "moves": 9,
+    "verified": 9,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 4311,
+        "output": 2863,
+        "calls": 1,
+        "seconds": 22.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 6455,
+        "output": 1462,
+        "calls": 1,
+        "seconds": 12.8
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 5925,
+        "output": 1499,
+        "calls": 1,
+        "seconds": 14.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 5912,
+        "output": 2222,
+        "calls": 1,
+        "seconds": 23.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 9,
+    "verified_moves": 9,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 1,
+    "inferences": 5,
+    "tokens_in": 22603,
+    "tokens_out": 8046,
+    "calls": 4,
+    "seconds": 61.3
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

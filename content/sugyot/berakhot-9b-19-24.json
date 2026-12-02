@@ -1,0 +1,428 @@
+{
+  "ref": "Berakhot 9b:19-24",
+  "segments": [
+    "Berakhot 9b:19",
+    "Berakhot 9b:20",
+    "Berakhot 9b:21",
+    "Berakhot 9b:22",
+    "Berakhot 9b:23",
+    "Berakhot 9b:24"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:19:20+00:00",
+  "topic": "How redemption can directly precede prayer when \"Lord, open my lips\" is said before the Amida",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 9b:19",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "היכי מצי סמיך והא אמר רבי יוחנן",
+      "quote_en": "How is one able to juxtapose redemption and prayer?",
+      "summary": "The Gemara asks how redemption can directly precede prayer when Rabbi Yoḥanan's teaching puts a verse between them.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 9b:19",
+      "kind": "statement",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "בתחלה הוא אומר ה׳ שפתי תפתח ולבסוף הוא אומר יהיו לרצון אמרי פי וגו׳",
+      "quote_en": "At the beginning one says: “Lord, open my lips, and at the end “May the words of my mouth be acceptable",
+      "summary": "Rabbi Yoḥanan teaches that prayer opens with \"Lord, open my lips\" and closes with \"May the words of my mouth be acceptable\". The challenge in M1 relies on this teaching.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [
+        "Lord, open my lips",
+        "May the words of my mouth be acceptable"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 9b:20",
+      "kind": "answer",
+      "speaker": "Rabbi Elazar",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רבי אלעזר תהא בתפלה של ערבית",
+      "quote_en": "Rabbi Elazar said: Let this in the evening prayer",
+      "summary": "Rabbi Elazar limits the opening verse to the evening prayer, so it does not interrupt in the morning.",
+      "responds_to": [
+        "M1",
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 9b:21",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "והא אמר רבי יוחנן איזהו בן העולם הבא זהו הסומך גאולה של ערבית לתפלה של ערבית",
+      "quote_en": "Didn’t Rabbi Yoḥanan say: Who is worthy of the World-to-Come? He who juxtaposes redemption of the evening prayer to the evening prayer.",
+      "summary": "The Gemara objects that Rabbi Yoḥanan also requires redemption to directly precede the evening prayer, so the evening prayer cannot be the exception.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 9b:22",
+      "kind": "answer",
+      "speaker": "Rabbi Elazar",
+      "speaker_era": "amora",
+      "quote_aramaic": "אלא אמר רבי אלעזר תהא בתפלת המנחה",
+      "quote_en": "Rather, Rabbi Elazar said: Let this the afternoon prayer.",
+      "summary": "Rabbi Elazar revises his answer and limits the verse to the afternoon prayer, where redemption does not need to directly precede prayer.",
+      "responds_to": [
+        "M4",
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 9b:23",
+      "kind": "answer",
+      "speaker": "Rav Ashi",
+      "speaker_era": "amora",
+      "quote_aramaic": "רב אשי אמר אפילו תימא אכולהו וכיון דקבעוה רבנן בתפלה כתפלה אריכתא דמיא",
+      "quote_en": "Rav Ashi said Even if you say all Since the Sages instituted it is considered as an extended prayer;",
+      "summary": "Rav Ashi allows the verse before every prayer: because the Sages instituted it, it counts as part of an extended prayer and is not an interruption.",
+      "responds_to": [
+        "M1",
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 9b:24",
+      "kind": "support",
+      "speaker": "Rav Ashi",
+      "speaker_era": "amora",
+      "quote_aramaic": "דאי לא תימא הכי ערבית היכי מצי סמיך והא בעי למימר השכיבנו",
+      "quote_en": "As if you do not say so, how does one juxtapose the evening prayer? Mustn’t one recite: Help us lie down [hashkivenu]",
+      "summary": "Rav Ashi supports his answer with a parallel: Hashkivenu, which the Sages instituted, counts as an extended blessing of redemption in the evening. In the same way, the opening verse counts as an extended prayer.",
+      "responds_to": [
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "How can redemption directly precede prayer if \"Lord, open my lips\" is recited in between?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "Rabbi Yoḥanan says \"Lord, open my lips\" is recited at the start of prayer, and redemption must directly precede prayer. Before which prayers is the verse said?",
+      "positions": [
+        {
+          "holder": "Rabbi Elazar",
+          "holder_era": "amora",
+          "view": "The verse is said only before the afternoon prayer, where redemption does not need to directly precede prayer. He first suggested the evening prayer, but dropped that after the objection about the evening prayer.",
+          "move_ids": [
+            "M3",
+            "M5"
+          ]
+        },
+        {
+          "holder": "Rav Ashi",
+          "holder_era": "amora",
+          "view": "The verse can be said before every prayer. The Sages instituted it, so it counts as part of an extended prayer and does not interrupt. Hashkivenu works the same way: it counts as an extended blessing of redemption.",
+          "move_ids": [
+            "M6",
+            "M7"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The passage gives both answers and does not decide between them. Rav Ashi's answer ends the passage, along with his parallel from Hashkivenu.",
+      "resolution_move_ids": [
+        "M5",
+        "M6",
+        "M7"
+      ],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "semikhat geulah li-tefillah",
+      "kind": "concept",
+      "aramaic": "הסומך גאולה של ערבית לתפלה של ערבית",
+      "meaning_here": "Joining the blessing of redemption directly to the prayer, with nothing in between. The challenges assume this requirement.",
+      "move_ids": [
+        "M1",
+        "M4"
+      ]
+    },
+    {
+      "term": "ben ha-olam ha-ba",
+      "kind": "concept",
+      "aramaic": "בן העולם הבא",
+      "meaning_here": "One worthy of the World-to-Come. Rabbi Yoḥanan describes in these terms the person who joins evening redemption to the evening prayer.",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "term": "tefillah arikhta",
+      "kind": "concept",
+      "aramaic": "כתפלה אריכתא דמיא",
+      "meaning_here": "'An extended prayer': because the Sages instituted the verse, it counts as part of the prayer itself and is not an interruption.",
+      "move_ids": [
+        "M6",
+        "M7"
+      ]
+    },
+    {
+      "term": "geulah arikhta",
+      "kind": "concept",
+      "aramaic": "כגאולה אריכתא דמיא",
+      "meaning_here": "'An extended redemption': because the Sages instituted Hashkivenu, it counts as part of the redemption blessing.",
+      "move_ids": [
+        "M7"
+      ]
+    },
+    {
+      "term": "Hashkivenu",
+      "kind": "concept",
+      "aramaic": "השכיבנו",
+      "meaning_here": "The 'Help us lie down' blessing said after redemption in the evening. Rav Ashi uses it as his parallel.",
+      "move_ids": [
+        "M7"
+      ]
+    },
+    {
+      "term": "afilu teima",
+      "kind": "formula",
+      "aramaic": "אפילו תימא",
+      "meaning_here": "'Even if you say': Rav Ashi keeps the broadest reading of Rabbi Yoḥanan, that the verse is said before all prayers, and still answers the difficulty.",
+      "move_ids": [
+        "M6"
+      ]
+    },
+    {
+      "term": "de-i lo teima hakhi",
+      "kind": "formula",
+      "aramaic": "דאי לא תימא הכי",
+      "meaning_here": "'For if you do not say so': Rav Ashi supports his principle by showing that without it, the accepted evening practice would also be a problem.",
+      "move_ids": [
+        "M7"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "contradiction_between_sources",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "The Gemara sets the requirement that redemption directly precede prayer against Rabbi Yoḥanan's teaching (M2) that \"Lord, open my lips\" is said at the start of prayer. Read together, the verse seems to interrupt between redemption and prayer. The passage does not quote the juxtaposition requirement here; the challenge assumes it from context. The challenge is sound on its own terms: both answers that follow (M3/M5 and M6) accept it as a real difficulty.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "ukimta",
+      "premise_move_ids": [
+        "M1",
+        "M2"
+      ],
+      "explanation": "Rabbi Elazar removes the conflict by limiting Rabbi Yoḥanan's teaching to the evening prayer, so it would not apply in the morning. This is a restriction of a source to a particular case. M4 rejects it by citing Rabbi Yoḥanan's own teaching that evening redemption must also directly precede the evening prayer. The passage leaves that objection standing: Rabbi Elazar drops this answer (\"Rather...\", M5).",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "contradiction_between_sources",
+      "premise_move_ids": [
+        "M3"
+      ],
+      "explanation": "The Gemara sets Rabbi Elazar's proposed limitation (M3) against another teaching of Rabbi Yoḥanan, quoted within this move: whoever juxtaposes evening redemption to the evening prayer is worthy of the World-to-Come. Since the juxtaposition matters in the evening too, the evening cannot be the exception. The objection succeeds: Rabbi Elazar replaces his answer in M5.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "ukimta",
+      "premise_move_ids": [
+        "M1",
+        "M2",
+        "M4"
+      ],
+      "explanation": "Rabbi Elazar now limits the recitation of \"Lord, open my lips\" to the afternoon prayer. The text does not spell out why. On our reconstruction, the afternoon prayer is not preceded by a blessing of redemption that must be joined to it, so the verse interrupts nothing. The passage raises no objection to this limitation.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M1",
+        "M2"
+      ],
+      "explanation": "Rav Ashi keeps Rabbi Yoḥanan's teaching for all the prayers. His reasoning: because the Sages instituted the verse, it counts as part of an extended prayer. Redemption joined to the verse is therefore joined to prayer, and nothing interrupts. The passage does not choose between this answer and Rabbi Elazar's (M5).",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M6",
+        "M4"
+      ],
+      "explanation": "Rav Ashi supports M6 by arguing from an accepted parallel: \"if you do not say so...\" In the evening, Hashkivenu comes between redemption and prayer. Yet the juxtaposition required in M4 still holds, because the Sages instituted Hashkivenu and it counts as an extended blessing of redemption. The same reasoning applies to the instituted opening verse, which counts as an extended prayer. The passage does not challenge this support.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 9b:21",
+      "target_ref": "Mishneh Torah, Prayer and the Priestly Blessing 7:18",
+      "target_work": "Mishneh Torah, Prayer and the Priestly Blessing",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 9b:21",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 19",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 9b:21",
+      "target_ref": "Shulchan Arukh, Orach Chayim 236:2",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 9b:21",
+      "target_ref": "Tur, Orach Chayim 236",
+      "target_work": "Tur",
+      "move_ids": [
+        "M4"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "The Gemara asks how redemption can lead straight into prayer when Rabbi Yoḥanan teaches that prayer opens with the verse \"Lord, open my lips\". The verse seems to come between the two. Rabbi Elazar first says the verse belongs only to the evening prayer. The Gemara rejects this with another teaching of Rabbi Yoḥanan: whoever joins evening redemption to the evening prayer is worthy of the World-to-Come. Rabbi Elazar then says the verse belongs to the afternoon prayer, and no objection is raised. Rav Ashi gives a different answer: the verse may be said before every prayer, because the Sages instituted it and so it counts as part of an \"extended prayer\". He supports this with Hashkivenu, which comes between redemption and the evening prayer without breaking the link. The passage keeps both answers and does not choose between them. Rav Ashi's answer, with its Hashkivenu parallel, comes last.",
+    "open_questions": [
+      "Do Rabbi Elazar's final answer and Rav Ashi's answer actually disagree about practice? Or are they two ways to remove the same difficulty, which the passage simply sets side by side? Rav Ashi's \"even if you say [it applies to] all of them\" suggests he disagrees on scope. But the passage never says which answer to follow.",
+      "Why does the afternoon prayer escape the problem? The passage does not say. The analysis assumes no blessing of redemption comes right before it, but that is our inference, not something the text states.",
+      "Rav Ashi uses the Hashkivenu parallel. Does it also answer the objection in M4, which defeated Rabbi Elazar's evening-prayer answer? Rav Ashi seems to take for granted that joining redemption to prayer in the evening is required. The passage does not spell out how far his principle of an \"extended\" prayer or blessing reaches.",
+      "The codification links point only to segment 9b:21, Rabbi Yoḥanan's teaching on the evening prayer (M4). This passage does not show how later works handled the question of the opening verse."
+    ],
+    "reading_notes": [
+      "The challenge in M1 assumes that redemption must lead straight into prayer, but this passage does not quote that rule at that point. The analysis fills it in from context. The only explicit statement of the rule in the passage is the evening-prayer teaching in M4.",
+      "Some English quotes in the moves are fragments of the literal translation with words missing. Examples: \"Let this in the evening prayer\" (M3) and \"Even if you say all Since the Sages instituted it\" (M6). The fuller meanings in the summaries (\"Let this verse be said in the evening prayer\", \"even if you say it applies to all the prayers\") are our reconstruction and may draw on the explanatory gloss.",
+      "Two phrases are central to Rav Ashi's argument: \"extended prayer\" (תפלה אריכתא) in M6, and \"extended blessing of redemption\" for Hashkivenu in M7. Both depend on translation. The quoted text of M7 asks how the evening prayer can be joined to redemption when Hashkivenu must be said. The exact wording of the step from Hashkivenu to the conclusion is reconstructed in the summary and may lean on the gloss.",
+      "Calling D1 a standing dispute is our interpretation. The two answers are different ways of reconciling sources, not opposing rulings. The passage itself only places Rav Ashi's answer last; it says nothing about which one prevails.",
+      "The labels in the inferences are our analytical categories, not terms the text uses. These include ukimta for Rabbi Elazar's restrictions, sevara for Rav Ashi's argument, and the judgment that M3 is \"contested\". Rabbi Elazar's dropping of his first answer is read from the word \"Rather\" (אלא) in M5."
+    ]
+  },
+  "verification": {
+    "moves": 7,
+    "verified": 7,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 4135,
+        "output": 2201,
+        "calls": 1,
+        "seconds": 17.3
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 5905,
+        "output": 1462,
+        "calls": 1,
+        "seconds": 13.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 5375,
+        "output": 1882,
+        "calls": 1,
+        "seconds": 16.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 5303,
+        "output": 1603,
+        "calls": 1,
+        "seconds": 16.4
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 7,
+    "verified_moves": 7,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 1,
+    "inferences": 6,
+    "tokens_in": 20718,
+    "tokens_out": 7148,
+    "calls": 4,
+    "seconds": 50.6
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

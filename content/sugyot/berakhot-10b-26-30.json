@@ -1,0 +1,419 @@
+{
+  "ref": "Berakhot 10b:26-30",
+  "segments": [
+    "Berakhot 10b:26",
+    "Berakhot 10b:27",
+    "Berakhot 10b:28",
+    "Berakhot 10b:29",
+    "Berakhot 10b:30"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:23:24+00:00",
+  "topic": "Teachings of Rabbi Yosei son of Rabbi Ḥanina in the name of Rabbi Eliezer ben Ya'akov on prayer: praying from a low place, aligning the feet, and not eating before prayer",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 10b:26",
+      "kind": "statement",
+      "speaker": "Rabbi Yosei, son of Rabbi Ḥanina",
+      "speaker_era": "amora",
+      "quote_aramaic": "אל יעמוד אדם במקום גבוה ויתפלל אלא במקום נמוך ויתפלל שנאמר ממעמקים קראתיך ה׳",
+      "quote_en": "A person should not stand in a high place and pray; rather, in a low place and pray",
+      "summary": "In the name of Rabbi Eliezer ben Ya'akov, he rules that one should pray from a low place rather than a high one, citing \"from the depths I called You.\"",
+      "responds_to": [],
+      "cites": [
+        "Rabbi Eliezer ben Ya'akov",
+        "Psalms 130:1"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 10b:27",
+      "kind": "support",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "תניא נמי הכי לא יעמוד אדם לא על גבי כסא ולא על גבי שרפרף",
+      "quote_en": "That was also taught One should neither stand upon a chair nor upon a stool",
+      "summary": "A baraita supports the ruling: one should not pray on a chair, a stool or any high place, because there is no haughtiness before God. It cites two verses about prayer from the depths and the prayer of the poor.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [
+        "Psalms 130:1",
+        "Psalms 102:1"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 10b:28",
+      "kind": "statement",
+      "speaker": "Rabbi Yosei, son of Rabbi Ḥanina",
+      "speaker_era": "amora",
+      "quote_aramaic": "המתפלל צריך שיכוין את רגליו שנאמר ורגליהם רגל ישרה",
+      "quote_en": "When praying, one should align his feet",
+      "summary": "In the name of Rabbi Eliezer ben Ya'akov, he teaches that one who prays should align his feet, based on the verse \"and their feet were a straight foot.\"",
+      "responds_to": [],
+      "cites": [
+        "Rabbi Eliezer ben Ya'akov",
+        "Ezekiel 1:7"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 10b:29",
+      "kind": "statement",
+      "speaker": "Rabbi Yosei, son of Rabbi Ḥanina",
+      "speaker_era": "amora",
+      "quote_aramaic": "מאי דכתיב לא תאכלו על הדם לא תאכלו קודם שתתפללו על דמכם",
+      "quote_en": "You may not eat before you pray for your blood.",
+      "summary": "Through a chain of transmitters, he reads \"You shall not eat with the blood\" as forbidding eating before one has prayed for one's life.",
+      "responds_to": [],
+      "cites": [
+        "Rabbi Eliezer ben Ya'akov",
+        "Leviticus 19:26"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 10b:30",
+      "kind": "statement",
+      "speaker": "Rabbi Yosei, son of Rabbi Ḥanina",
+      "speaker_era": "amora",
+      "quote_aramaic": "כל האוכל ושותה ואחר כך מתפלל עליו הכתוב אומר ואתי השלכת אחרי גוך",
+      "quote_en": "One who eats and drinks and later prays, about him the verse states",
+      "summary": "In an alternative version (\"others say\"), the same chain applies \"you have cast Me behind your back\" to someone who eats and drinks before praying. It rereads \"your back\" as \"your pride\": only after indulging himself does this person accept the kingdom of Heaven.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [
+        "Rabbi Eliezer ben Ya'akov",
+        "I Kings 14:9"
+      ],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "How should a person stand when praying, in terms of height and how the feet are placed?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "May a person eat or drink before praying, and what is the source?",
+      "move_ids": [
+        "M4",
+        "M5"
+      ]
+    }
+  ],
+  "disputes": [],
+  "terms": [
+    {
+      "term": "makom gavoha / makom namukh",
+      "kind": "concept",
+      "aramaic": "במקום גבוה",
+      "meaning_here": "A raised place compared with a low place as the spot where one stands to pray. One should pray from the low place.",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "term": "gavhut lifnei ha-Makom",
+      "kind": "concept",
+      "aramaic": "אין גבהות לפני המקום",
+      "meaning_here": "The baraita's reason: haughtiness has no place before God, so a person who prays should not raise himself up physically.",
+      "move_ids": [
+        "M2"
+      ]
+    },
+    {
+      "term": "kivun ha-raglayim",
+      "kind": "concept",
+      "aramaic": "שיכוין את רגליו",
+      "meaning_here": "Lining up the feet during prayer, based on the angels' \"straight foot\" (Ezekiel 1:7).",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "term": "kabbalat malkhut shamayim",
+      "kind": "concept",
+      "aramaic": "קבל עליו מלכות שמים",
+      "meaning_here": "Accepting the kingdom of Heaven through prayer. Someone who eats first does this only after he has satisfied his own pride.",
+      "move_ids": [
+        "M5"
+      ]
+    },
+    {
+      "term": "tanya nami hakhi",
+      "kind": "formula",
+      "aramaic": "תניא נמי הכי",
+      "meaning_here": "Brings a baraita that supports the amoraic statement before it.",
+      "move_ids": [
+        "M2"
+      ]
+    },
+    {
+      "term": "ika de'amri",
+      "kind": "formula",
+      "aramaic": "איכא דאמרי",
+      "meaning_here": "Introduces a different version of what the same chain of transmitters taught. This version gives another verse and wording for the ban on eating before prayer.",
+      "move_ids": [
+        "M5"
+      ]
+    },
+    {
+      "term": "al tikrei",
+      "kind": "formula",
+      "aramaic": "אל תקרי",
+      "meaning_here": "A rereading of the verse: read \"your pride\" (ge'ekha) in place of \"your back\" (gavekha).",
+      "move_ids": [
+        "M5"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "derasha_other",
+      "premise_move_ids": [],
+      "explanation": "Rabbi Yosei, son of Rabbi Ḥanina, citing Rabbi Eliezer ben Ya'akov, takes a rule of prayer posture from Psalms 130:1, \"I called to You, Lord, from the depths.\" Read literally, \"depths\" becomes a low physical place. The verse is the input and the rule is drawn from it by exegesis. Nothing in the passage challenges it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M2",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "The formula \"That was also taught\" introduces a baraita that confirms the amoraic statement in M1. The tannaitic source widens the ruling to a chair, a stool and any high place, and gives a reason: \"there is no haughtiness before God.\" It cites Psalms 130:1 and adds Psalms 102:1 (\"a prayer for the impoverished\"). Within the baraita the point therefore rests on both a sevara and verse exegesis. Its role in the sugya is to support M1 from an authoritative source.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "derasha_other",
+      "premise_move_ids": [],
+      "explanation": "The rule that one who prays should align his feet comes from Ezekiel 1:7, \"And their feet were a straight foot.\" The text gives only the rule and the verse. The idea that the worshipper models himself on the angels belongs to the explanatory gloss, not to the speaker. The derivation is unchallenged in the passage.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "derasha_other",
+      "premise_move_ids": [],
+      "explanation": "This is a non-literal reading of Leviticus 19:26, \"You shall not eat with [al] the blood.\" The phrase is reread as \"do not eat before you pray for [al] your blood,\" meaning your life. The derasha works by giving the preposition and the noun new meanings, and it is introduced with \"What is that which is written.\" Nothing in the passage questions it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M4"
+      ],
+      "explanation": "An alternative version (\"Others say\") traces the same teaching back through the same chain to a different verse, I Kings 14:9, \"And Me you have cast behind your back.\" It applies the verse to someone who eats and drinks before praying. It uses the al tikri technique, reading gavekha (your back) as ge'ekha (your pride), and adds a statement in God's voice: after becoming arrogant this person accepted the kingdom of Heaven. M5 is a different transmission of the same point as M4, not a refutation of it. No move contests either version.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 10b:26",
+      "target_ref": "Mishneh Torah, Prayer and the Priestly Blessing 5:7",
+      "target_work": "Mishneh Torah, Prayer and the Priestly Blessing",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 10b:26",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 19",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 10b:26",
+      "target_ref": "Shulchan Arukh, Orach Chayim 90:1",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 10b:26",
+      "target_ref": "Tur, Orach Chayim 90",
+      "target_work": "Tur",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 10b:28",
+      "target_ref": "Mishneh Torah, Prayer and the Priestly Blessing 5:4",
+      "target_work": "Mishneh Torah, Prayer and the Priestly Blessing",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 10b:28",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 19",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 10b:28",
+      "target_ref": "Shulchan Arukh, Orach Chayim 95:1",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 10b:28",
+      "target_ref": "Tur, Orach Chayim 95",
+      "target_work": "Tur",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 10b:29",
+      "target_ref": "Mishneh Torah, Prayer and the Priestly Blessing 6:4",
+      "target_work": "Mishneh Torah, Prayer and the Priestly Blessing",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 10b:29",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 19",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 10b:29",
+      "target_ref": "Shulchan Arukh, Orach Chayim 89:3",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 10b:29",
+      "target_ref": "Tur, Orach Chayim 89",
+      "target_work": "Tur",
+      "move_ids": [
+        "M4"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "The passage collects three teachings that Rabbi Yosei, son of Rabbi Ḥanina, gives in the name of Rabbi Eliezer ben Ya'akov about how to prepare for prayer. The first is that one should pray from a low place rather than a high one, based on \"from the depths I called You\" (Psalms 130:1). An anonymous baraita supports it (\"that was also taught\"), extends it to a chair or stool, gives the reason that there is no haughtiness before God, and adds Psalms 102:1. The second teaching is that one who prays should align his feet, based on \"and their feet were a straight foot\" (Ezekiel 1:7). The third is that one may not eat before praying. It is first drawn from Leviticus 19:26 by reading \"do not eat with [al] the blood\" as \"do not eat before praying for [al] your blood.\" An alternative version (\"others say\") draws it instead from I Kings 14:9, \"you have cast Me behind your back,\" which it reads as \"your pride.\" No teaching is challenged, and the two versions of the eating rule are different transmissions of the same point, not a dispute. Each teaching stands as stated, backed by a verse, and the first also by a tannaitic source.",
+    "open_questions": [
+      "Is the low-place rule about physical height only, or is height a stand-in for the inner attitude of humility named in the baraita's reason ('no haughtiness before God')? The passage gives both a verse and a reason without saying which one controls.",
+      "How far does the low-place rule reach? The baraita names a chair, a stool and 'any high place', but the passage does not say how high counts as 'high' or whether any situation is exempt.",
+      "What exactly does 'aligning the feet' mean (feet together, feet parallel, or something else)? The phrase quoted from Ezekiel 1:7 does not settle this by itself.",
+      "Do the two versions of the eating rule (Leviticus 19:26 and I Kings 14:9) differ in scope? The first speaks only of eating, the second of 'eating and drinking'. The passage does not say whether drinking is covered under the first version or whether the difference matters.",
+      "Why does the 'others say' version keep the same chain of transmitters but change the verse? Is this a textual variant of one teaching, or two separate derashot that have been merged?"
+    ],
+    "reading_notes": [
+      "The idea that aligned feet copy the angels in Ezekiel's vision appears to come from the explanatory gloss. The text gives Rabbi Yosei, son of Rabbi Ḥanina, only the rule and the verse, so that reason should not be credited to him or to Rabbi Eliezer ben Ya'akov.",
+      "The Leviticus 19:26 derasha depends on Hebrew wordplay: 'al' is read as 'with' and then as 'for', and 'blood' is read as 'your life'. English translation can only paraphrase this, so the reading leans heavily on the translation and gloss.",
+      "The I Kings 14:9 derasha turns on reading gavekha ('your back') as ge'ekha ('your pride'). Calling this an al tikri, and the line about someone who accepts the kingdom of Heaven only after becoming arrogant (framed in God's voice), may partly reflect the gloss's framing rather than the literal wording. The analysis treats it as part of the derasha, but that is an interpretive call.",
+      "M5 is recorded as 'responding to' M4. Structurally, though, it is a parallel version of the same teaching ('others say'), not a reply. The link only shows that the two belong together.",
+      "The upstream summaries mention a chain of transmitters for the eating teaching, but the artifacts do not name the people in the chain beyond Rabbi Yosei, son of Rabbi Ḥanina, and Rabbi Eliezer ben Ya'akov. No further identification is attempted here.",
+      "How Psalms 102:1 is rendered ('a prayer of the poor' or 'a prayer for the impoverished') changes how strongly it supports the low-place rule. Read as being about the person praying, it reinforces humility; read as being about who the prayer is for, the link is looser.",
+      "The baraita's reason ('no haughtiness before God') belongs to the tannaitic source itself, not to the amoraic statement it supports. The analysis keeps the amora's verse-based rule separate from the baraita's added reasoning.",
+      "The upstream codification entries are listed for reference only. Nothing in this analysis relies on their content, and no halakhic conclusion is drawn."
+    ]
+  },
+  "verification": {
+    "moves": 5,
+    "verified": 5,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 4688,
+        "output": 2427,
+        "calls": 1,
+        "seconds": 19.7
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 6160,
+        "output": 1213,
+        "calls": 1,
+        "seconds": 12.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 5630,
+        "output": 1251,
+        "calls": 1,
+        "seconds": 11.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 5106,
+        "output": 1802,
+        "calls": 1,
+        "seconds": 18.2
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 5,
+    "verified_moves": 5,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 0,
+    "inferences": 5,
+    "tokens_in": 21584,
+    "tokens_out": 6693,
+    "calls": 4,
+    "seconds": 50.9
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

@@ -1,0 +1,632 @@
+{
+  "ref": "Berakhot 8a:9-15",
+  "segments": [
+    "Berakhot 8a:9",
+    "Berakhot 8a:10",
+    "Berakhot 8a:11",
+    "Berakhot 8a:12",
+    "Berakhot 8a:13",
+    "Berakhot 8a:14",
+    "Berakhot 8a:15"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:15:14+00:00",
+  "topic": "The meaning of \"the time of finding\" (le'et metzo) in Psalms 32:6: wife, Torah, death, burial, or lavatory",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 8a:9",
+      "kind": "verse",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "על זאת יתפלל כל חסיד אליך לעת מצא",
+      "quote_en": "For this, let every pious man pray to You in the time of finding",
+      "summary": "The Gemara quotes the verse whose phrase \"the time of finding\" the following sages go on to interpret.",
+      "responds_to": [],
+      "cites": [
+        "Psalms 32:6"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 8a:9",
+      "kind": "statement",
+      "speaker": "Rabbi Ḥanina",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רבי חנינא לעת מצא זו אשה שנאמר מצא אשה מצא טוב",
+      "quote_en": "Rabbi Ḥanina said: The time of finding a wife",
+      "summary": "Rabbi Ḥanina reads \"the time of finding\" as finding a wife, based on \"He who finds a wife finds good.\"",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [
+        "Proverbs 18:22"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 8a:10",
+      "kind": "support",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "במערבא כי נסיב אינש אתתא אמרי ליה הכי מצא או מוצא",
+      "quote_en": "In Eretz Yisrael, when a man married a woman, they would ask him: Matza or motzeh?",
+      "summary": "The Gemara reports a custom from Eretz Yisrael: a new groom was asked \"matza or motzeh,\" pointing either to the verse praising a good wife or to the verse calling woman more bitter than death. This ties the language of \"finding\" to marriage.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [
+        "Proverbs 18:22",
+        "Ecclesiastes 7:26"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 8a:11",
+      "kind": "statement",
+      "speaker": "Rabbi Natan",
+      "speaker_era": "tanna",
+      "quote_aramaic": "רבי נתן אומר לעת מצא זו תורה שנאמר כי מצאי מצא חיים",
+      "quote_en": "Rabbi Natan says: The time of finding Torah",
+      "summary": "Rabbi Natan reads \"the time of finding\" as finding Torah, citing \"He who finds Me finds life.\"",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [
+        "Proverbs 8:35"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 8a:12",
+      "kind": "statement",
+      "speaker": "Rav Naḥman bar Yitzḥak",
+      "speaker_era": "amora",
+      "quote_aramaic": "רב נחמן בר יצחק אמר לעת מצא זו מיתה שנאמר למות תוצאות",
+      "quote_en": "Rav Naḥman bar Yitzḥak said: The time of finding death.",
+      "summary": "Rav Naḥman bar Yitzḥak reads \"the time of finding\" as death, citing the phrase \"issues [totzaot] of death.\"",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [
+        "Psalms 68:21"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 8a:13",
+      "kind": "baraita",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "תניא נמי הכי תשע מאות ושלשה מיני מיתה נבראו בעולם שנאמר למות תוצאות תוצאות בגימטריא הכי הוו",
+      "quote_en": "It was also taught Nine hundred and three types of death were created in the world",
+      "summary": "A baraita backs Rav Naḥman bar Yitzḥak's reading of totzaot as death: 903 kinds of death were created, matching the numerical value of totzaot.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [
+        "Psalms 68:21"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 8a:13",
+      "kind": "statement",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "קשה שבכלן אסכרא ניחא שבכלן נשיקה אסכרא דמיא כחיזרא בגבבא דעמרא דלאחורי נשרא",
+      "quote_en": "the most difficult of is croup [askara], the easiest is kiss",
+      "summary": "The text names croup as the hardest of these deaths and the \"kiss\" as the easiest, and compares croup to a thorn caught in wool and pulled out backwards.",
+      "responds_to": [
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 8a:13",
+      "kind": "statement",
+      "speaker": "Some say",
+      "speaker_era": "unknown",
+      "quote_aramaic": "ואיכא דאמרי כפיטורי בפי ושט נשיקה דמיא כמשחל בניתא מחלבא",
+      "quote_en": "Some say that is like ropes at the entrance to the esophagus, kiss is like drawing a hair from milk.",
+      "summary": "An alternative tradition compares croup to ropes at the entrance of the esophagus; the kiss of death is compared to drawing a hair out of milk.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 8a:14",
+      "kind": "statement",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "רבי יוחנן אמר לעת מצא זו קבורה",
+      "quote_en": "Rabbi Yoḥanan said: The time of finding burial",
+      "summary": "Rabbi Yoḥanan reads \"the time of finding\" as burial.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 8a:14",
+      "kind": "support",
+      "speaker": "Rabbi Ḥanina",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רבי חנינא מאי קרא השמחים אלי גיל ישישו כי ימצאו קבר",
+      "quote_en": "Rabbi Ḥanina said: What verse “Who rejoice in exultation and are glad when they can find a grave”",
+      "summary": "Rabbi Ḥanina supplies a verse for the burial reading: those who \"are glad when they can find a grave.\"",
+      "responds_to": [
+        "M9"
+      ],
+      "cites": [
+        "Job 3:22"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 8a:14",
+      "kind": "support",
+      "speaker": "Rabba bar Rav Sheila",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רבה בר רב שילא היינו דאמרי אינשי ליבעי אינש רחמי אפילו עד זיבולא בתרייתא שלמא",
+      "quote_en": "Rabba bar Rav Sheila said, that is the folk saying: A person should even pray for mercy until the final shovelful is thrown",
+      "summary": "Rabba bar Rav Sheila ties the burial reading to a folk saying that a person should pray for mercy until the final shovelful is thrown.",
+      "responds_to": [
+        "M9"
+      ],
+      "cites": [
+        "folk saying"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M12",
+      "segment_ref": "Berakhot 8a:15",
+      "kind": "statement",
+      "speaker": "Mar Zutra",
+      "speaker_era": "amora",
+      "quote_aramaic": "מר זוטרא אמר לעת מצא זה בית הכסא",
+      "quote_en": "Mar Zutra said: The time of finding a lavatory.",
+      "summary": "Mar Zutra reads \"the time of finding\" as finding a lavatory.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M13",
+      "segment_ref": "Berakhot 8a:15",
+      "kind": "resolution",
+      "speaker": "they in the West",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמרי במערבא הא דמר זוטרא עדיפא מכלהו",
+      "quote_en": "In the West, they say: This of Mar Zutra is preferable to all of them,",
+      "summary": "The sages in the West judge Mar Zutra's reading better than all the others, which closes the passage.",
+      "responds_to": [
+        "M2",
+        "M4",
+        "M5",
+        "M9",
+        "M12"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "What does \"the time of finding\" in Psalms 32:6 refer to?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M9",
+        "M10",
+        "M11",
+        "M12",
+        "M13"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "How many kinds of death are there, and which is the hardest and which the easiest?",
+      "move_ids": [
+        "M6",
+        "M7",
+        "M8"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "What does \"the time of finding\" (le'et metzo) in Psalms 32:6 refer to, the thing a pious person should pray about?",
+      "positions": [
+        {
+          "holder": "Rabbi Ḥanina",
+          "holder_era": "amora",
+          "view": "Finding a wife, based on \"He who finds a wife finds good\" (Proverbs 18:22).",
+          "move_ids": [
+            "M2",
+            "M3"
+          ]
+        },
+        {
+          "holder": "Rabbi Natan",
+          "holder_era": "tanna",
+          "view": "Finding Torah, based on \"He who finds Me finds life.\"",
+          "move_ids": [
+            "M4"
+          ]
+        },
+        {
+          "holder": "Rav Naḥman bar Yitzḥak",
+          "holder_era": "amora",
+          "view": "Death, based on \"issues [totzaot] of death\" (Psalms 68:21). A baraita about the 903 kinds of death supports this reading.",
+          "move_ids": [
+            "M5",
+            "M6"
+          ]
+        },
+        {
+          "holder": "Rabbi Yoḥanan",
+          "holder_era": "amora",
+          "view": "Burial. Rabbi Ḥanina supports this with Job 3:22, and Rabba bar Rav Sheila with a folk saying.",
+          "move_ids": [
+            "M9",
+            "M10",
+            "M11"
+          ]
+        },
+        {
+          "holder": "Mar Zutra",
+          "holder_era": "amora",
+          "view": "Finding a lavatory.",
+          "move_ids": [
+            "M12"
+          ]
+        }
+      ],
+      "status": "resolved",
+      "resolution": "The passage ends with the report that in the West they say Mar Zutra's interpretation is preferable to all the others. The passage does not reject the other readings.",
+      "resolution_move_ids": [
+        "M13"
+      ],
+      "distinction": ""
+    },
+    {
+      "id": "D2",
+      "question": "What is the death by croup (askara) like?",
+      "positions": [
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "It is like a thorn caught in a wool fleece that is pulled out backwards.",
+          "move_ids": [
+            "M7"
+          ]
+        },
+        {
+          "holder": "Some say",
+          "holder_era": "unknown",
+          "view": "It is like ropes at the entrance to the esophagus.",
+          "move_ids": [
+            "M8"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "Both comparisons are recorded and the passage does not choose between them. Both agree that croup is the hardest death and the kiss is the easiest.",
+      "resolution_move_ids": [],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "le'et metzo",
+      "kind": "concept",
+      "aramaic": "לעת מצא",
+      "meaning_here": "\"The time of finding\" in Psalms 32:6. Each sage explains it differently: wife, Torah, death, burial or lavatory.",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M4",
+        "M5",
+        "M9",
+        "M12"
+      ]
+    },
+    {
+      "term": "gimatriya",
+      "kind": "concept",
+      "aramaic": "בגימטריא",
+      "meaning_here": "The numerical value of a word's letters. Here totzaot adds up to 903, the number of kinds of death.",
+      "move_ids": [
+        "M6"
+      ]
+    },
+    {
+      "term": "askara",
+      "kind": "concept",
+      "aramaic": "אסכרא",
+      "meaning_here": "Croup, the hardest of the 903 kinds of death.",
+      "move_ids": [
+        "M7",
+        "M8"
+      ]
+    },
+    {
+      "term": "neshika",
+      "kind": "concept",
+      "aramaic": "נשיקה",
+      "meaning_here": "The \"kiss\" of death, the easiest kind of death, compared to drawing a hair out of milk.",
+      "move_ids": [
+        "M7",
+        "M8"
+      ]
+    },
+    {
+      "term": "tanya nami hakhi",
+      "kind": "formula",
+      "aramaic": "תניא נמי הכי",
+      "meaning_here": "Introduces a baraita that supports Rav Naḥman bar Yitzḥak's reading of the verse as referring to death.",
+      "move_ids": [
+        "M6"
+      ]
+    },
+    {
+      "term": "ika de'amri",
+      "kind": "formula",
+      "aramaic": "ואיכא דאמרי",
+      "meaning_here": "Introduces a second tradition about what croup is like.",
+      "move_ids": [
+        "M8"
+      ]
+    },
+    {
+      "term": "heinu de'amri inshei",
+      "kind": "formula",
+      "aramaic": "היינו דאמרי אינשי",
+      "meaning_here": "Links the burial reading to a common folk saying.",
+      "move_ids": [
+        "M11"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M2",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "Rabbi Ḥanina reads 'the time of finding' (matza) in Psalms 32:6 through the shared verb in Proverbs 18:22, 'He who finds [matza] a wife finds good.' Because the same word appears in both verses, he applies the sense of the second verse to the first. This is a verbal-association reading, not a formal gezeirah shavah. The later preference in M13 for Mar Zutra's reading ranks the readings but does not refute this one.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "other",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "The custom in Eretz Yisrael supports Rabbi Ḥanina's reading. People asking a new groom 'matza or motzeh?', with each word pointing to a verse about a wife (Proverbs 18:22 and Ecclesiastes 7:26), shows that ordinary usage tied the language of 'finding' to marriage. The support comes from usage, not from a strict derivation.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "Rabbi Natan reads 'the time of finding' as Torah, linking it by the shared verb to 'He who finds Me finds life,' a verse he takes to be spoken by Torah.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "Rav Naḥman bar Yitzḥak reads 'the time of finding' as death. He links matza to the word from the same root in 'issues [totzaot] of death' (Psalms 68:21).",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M5"
+      ],
+      "explanation": "A baraita, introduced with 'tanya nami hakhi' ('it was also taught so'), backs Rav Naḥman bar Yitzḥak's link between totzaot and death. Inside the baraita, the claim of 903 kinds of death rests on a gimatriya: totzaot has a numerical value of 903.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "other",
+      "premise_move_ids": [
+        "M6"
+      ],
+      "explanation": "The text ranks the kinds of death, croup hardest and the kiss easiest, and illustrates croup with the image of a thorn pulled backwards out of wool. This is a descriptive tradition and an analogy. No verse or argument is given for it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M8",
+      "kind": "other",
+      "premise_move_ids": [
+        "M7"
+      ],
+      "explanation": "'Some say' gives a different image for croup: ropes at the entrance to the esophagus. It also compares the kiss to drawing a hair from milk. This replaces M7's illustration with another one; it does not reject the ranking.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M1",
+        "M10"
+      ],
+      "explanation": "Rabbi Yoḥanan reads 'the time of finding' as burial. He gives no verse himself; the proof text comes from Rabbi Ḥanina in M10.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M10",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M9"
+      ],
+      "explanation": "Rabbi Ḥanina supplies a verse for the burial reading: Job 3:22, 'are glad when they can find [yimtze'u] a grave.' The verb 'find' is applied directly to a grave, which ties the phrase in Psalms 32:6 to burial.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M11",
+      "kind": "other",
+      "premise_move_ids": [
+        "M9"
+      ],
+      "explanation": "Rabba bar Rav Sheila ties the burial reading to a folk saying: a person should pray for mercy until the last shovelful is thrown. The support comes from popular usage, not from scripture.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M12",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "Mar Zutra reads 'the time of finding' as finding a lavatory. The Gemara gives no proof text for this. The biblical link to II Kings 10:27 appears only in the explanatory gloss, so it is not attributed to Mar Zutra here.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M13",
+      "kind": "other",
+      "premise_move_ids": [
+        "M2",
+        "M4",
+        "M5",
+        "M9",
+        "M12"
+      ],
+      "explanation": "The sages in the West judge Mar Zutra's reading better than all the others. The text gives no reason. This ranks the competing readings without refuting any of them, and it closes the passage.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "The passage asks what \"the time of finding\" (le'et metzo) in Psalms 32:6 refers to, the time when every pious person should pray. There are five readings. Rabbi Ḥanina says it means a wife (Proverbs 18:22), supported by the Eretz Yisrael custom of asking a groom \"matza or motzeh?\" Rabbi Natan says Torah (Proverbs 8:35). Rav Naḥman bar Yitzḥak says death, linking it to \"totzaot of death\" (Psalms 68:21). A baraita supports him: totzaot has a numerical value of 903, the number of kinds of death. A side discussion then ranks croup as the hardest death and the kiss as the easiest, with two different images for croup. Rabbi Yoḥanan says burial. Rabbi Ḥanina supplies Job 3:22 for this reading, and Rabba bar Rav Sheila adds a folk saying about praying until the last shovelful. Mar Zutra says a lavatory, and gives no proof text. The passage ends with the report that \"in the West\" Mar Zutra's reading is preferred over all the others. This ranks the readings without refuting any of them, and no reason is given.",
+    "open_questions": [
+      "Why do the sages in the West prefer Mar Zutra's reading? The passage gives no reason. Any reason offered, such as practical urgency or a biblical link to a lavatory, comes from outside the text or from the gloss, not from the Gemara.",
+      "Is the Rabbi Ḥanina who supplies the burial verse (M10) the same person who reads the phrase as a wife (M2)? If so, he supports a second reading besides his own. The two moves are not reconciled.",
+      "Is the ranking of croup as the hardest death and the kiss as the easiest (M7) a continuation of the baraita or a separate addition by the Gemara? The analysis attributes it to the anonymous Gemara voice, but the line between them is not certain.",
+      "Does M13's 'preferable to all of them' mean the other readings are set aside, or only that they are ranked lower? The analysis treats it as a ranking only."
+    ],
+    "reading_notes": [
+      "The dispute is marked 'resolved' only in the weak sense that the passage reports a preference. The other four readings are never rejected, so 'resolution' here means a ranking, not a ruling.",
+      "M13 lists M12 among the moves it 'responds to' and among its premises. It does not answer Mar Zutra; it endorses him over the others.",
+      "M9 lists M10 as a premise, but M10 responds to M9. Rabbi Yoḥanan's statement does not itself depend on Rabbi Ḥanina's verse; the verse supports it after the fact.",
+      "Several quote_en fields look shortened or reworded rather than copied: M2 'The time of finding a wife', M4, M5, M6, M7 and M8. They may not match en_literal word for word.",
+      "Each derasha that links the readings depends on the shared root מ-צ-א/י-צ-א (matza, motzeh, totzaot, yimtze'u). English translation hides this connection. The link from totzaot to matza is especially loose.",
+      "The 'matza or motzeh' custom (M3) only works on the Hebrew wordplay between Proverbs 18:22 and Ecclesiastes 7:26. It shows what 'finding' meant in common usage; it is not a proof.",
+      "Croup (askara) and the 'kiss' are standard translations. The analysis does not identify croup medically.",
+      "The analysis says no proof text is given for Mar Zutra's reading. Any biblical support for it (e.g., II Kings 10:27) comes from the explanatory gloss and is correctly not attributed to Mar Zutra.",
+      "Rabbi Natan is labeled a tanna among amoraim. This affects how the order of the readings might be read, but the passage itself makes nothing of it."
+    ]
+  },
+  "verification": {
+    "moves": 13,
+    "verified": 13,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 5143,
+        "output": 3866,
+        "calls": 1,
+        "seconds": 28.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 8284,
+        "output": 1744,
+        "calls": 1,
+        "seconds": 14.0
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 7754,
+        "output": 2281,
+        "calls": 1,
+        "seconds": 20.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 7340,
+        "output": 1705,
+        "calls": 1,
+        "seconds": 17.7
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 13,
+    "verified_moves": 13,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 2,
+    "inferences": 12,
+    "tokens_in": 28521,
+    "tokens_out": 9596,
+    "calls": 4,
+    "seconds": 67.5
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

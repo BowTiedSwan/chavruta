@@ -1,0 +1,802 @@
+{
+  "ref": "Berakhot 5a:9-23",
+  "segments": [
+    "Berakhot 5a:9",
+    "Berakhot 5a:10",
+    "Berakhot 5a:11",
+    "Berakhot 5a:12",
+    "Berakhot 5a:13",
+    "Berakhot 5a:14",
+    "Berakhot 5a:15",
+    "Berakhot 5a:16",
+    "Berakhot 5a:17",
+    "Berakhot 5a:18",
+    "Berakhot 5a:19",
+    "Berakhot 5a:20",
+    "Berakhot 5a:21",
+    "Berakhot 5a:22",
+    "Berakhot 5a:23"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:06:25+00:00",
+  "topic": "Suffering of the righteous: self-examination, afflictions of love, their definition, and the three gifts given through suffering",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 5a:9",
+      "kind": "statement",
+      "speaker": "Rava",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רבא ואיתימא רב חסדא אם רואה אדם שיסורין באין עליו יפשפש במעשיו",
+      "quote_en": "If a person sees that suffering has befallen him, he should examine his actions.",
+      "summary": "Rava (or Rav Ḥisda) teaches that a person who suffers should first examine his deeds.",
+      "responds_to": [],
+      "cites": [
+        "Lamentations 3:40"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 5a:9",
+      "kind": "statement",
+      "speaker": "Rava",
+      "speaker_era": "amora",
+      "quote_aramaic": "פשפש ולא מצא יתלה בבטול תורה",
+      "quote_en": "If he examined found no he may attribute to dereliction of Torah.",
+      "summary": "If self-examination finds no sin, he should attribute the suffering to neglect of Torah study.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [
+        "Psalms 94:12"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 5a:10",
+      "kind": "statement",
+      "speaker": "Rava",
+      "speaker_era": "amora",
+      "quote_aramaic": "ואם תלה ולא מצא בידוע שיסורין של אהבה הם",
+      "quote_en": "he may be confident that these are afflictions of love",
+      "summary": "If neglect of Torah is not the cause either, the suffering is classed as afflictions of love.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [
+        "Proverbs 3:12"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 5a:11",
+      "kind": "statement",
+      "speaker": "Rav Huna",
+      "speaker_era": "amora",
+      "quote_aramaic": "כל שהקדוש ברוך הוא חפץ בו מדכאו ביסורין",
+      "quote_en": "Anyone in whom the Holy One, Blessed be He, delights, He oppresses him with suffering",
+      "summary": "Through a chain of transmission from Rav Huna, Rava teaches that God afflicts with suffering those in whom He delights.",
+      "responds_to": [],
+      "cites": [
+        "Isaiah 53:10"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 5a:12",
+      "kind": "question",
+      "speaker": "Rav Huna",
+      "speaker_era": "amora",
+      "quote_aramaic": "יכול אפילו לא קבלם מאהבה",
+      "quote_en": "might if he does not accept with love.",
+      "summary": "The exposition asks whether this applies even when the person does not accept the suffering with love.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 5a:12",
+      "kind": "answer",
+      "speaker": "Rav Huna",
+      "speaker_era": "amora",
+      "quote_aramaic": "תלמוד לומר אם תשים אשם נפשו מה אשם לדעת אף יסורין לדעת",
+      "quote_en": "Just as a guilt-offering is brought knowingly, so too suffering knowingly.",
+      "summary": "The guilt-offering comparison shows that the suffering must be accepted knowingly and willingly.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [
+        "Isaiah 53:10"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 5a:13",
+      "kind": "question",
+      "speaker": "Rav Huna",
+      "speaker_era": "amora",
+      "quote_aramaic": "ואם קבלם מה שכרו",
+      "quote_en": "And if one accepts what is his reward?",
+      "summary": "It asks what the reward is for accepting suffering with love.",
+      "responds_to": [
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 5a:13",
+      "kind": "answer",
+      "speaker": "Rav Huna",
+      "speaker_era": "amora",
+      "quote_aramaic": "יראה זרע יאריך ימים ולא עוד אלא שתלמודו מתקיים בידו",
+      "quote_en": "Moreover, his study will endure",
+      "summary": "The reward is children, long life, and Torah learning that endures.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [
+        "Isaiah 53:10"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 5a:14",
+      "kind": "statement",
+      "speaker": "Rabbi Ya'akov bar Idi or Rabbi Aḥa bar Ḥanina",
+      "speaker_era": "amora",
+      "quote_aramaic": "חד אמר אלו הם יסורין של אהבה כל שאין בהן בטול תורה",
+      "quote_en": "Afflictions of love are any that do not cause dereliction of Torah",
+      "summary": "One sage defines afflictions of love as suffering that does not stop a person from studying Torah.",
+      "responds_to": [],
+      "cites": [
+        "Psalms 94:12"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 5a:15",
+      "kind": "statement",
+      "speaker": "Rabbi Ya'akov bar Idi or Rabbi Aḥa bar Ḥanina",
+      "speaker_era": "amora",
+      "quote_aramaic": "וחד אמר אלו הן יסורין של אהבה כל שאין בהן בטול תפלה",
+      "quote_en": "Afflictions of love are any that do not cause dereliction of prayer",
+      "summary": "The other sage defines afflictions of love as suffering that does not stop a person from praying.",
+      "responds_to": [
+        "M9"
+      ],
+      "cites": [
+        "Psalms 66:20"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 5a:16",
+      "kind": "statement",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "אלו ואלו יסורין של אהבה הן",
+      "quote_en": "Both, are afflictions of love",
+      "summary": "Rabbi Abba reports in Rabbi Yoḥanan's name that both kinds of suffering are afflictions of love, rejecting both limiting definitions.",
+      "responds_to": [
+        "M9",
+        "M10"
+      ],
+      "cites": [
+        "Proverbs 3:12"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M12",
+      "segment_ref": "Berakhot 5a:17",
+      "kind": "question",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "אלא מה תלמוד לומר ומתורתך תלמדנו",
+      "quote_en": "What then, the verse states: “And teach him from Your Torah”?",
+      "summary": "It asks what the verse used by the first view means if afflictions of love are not limited to suffering that leaves room for Torah study.",
+      "responds_to": [
+        "M9",
+        "M11"
+      ],
+      "cites": [
+        "Psalms 94:12"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M13",
+      "segment_ref": "Berakhot 5a:17",
+      "kind": "answer",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "אל תקרי תלמדנו אלא תלמדנו דבר זה מתורתך תלמדנו",
+      "quote_en": "You teach us this from Your Torah.",
+      "summary": "The verse is reread as 'teach us': the Torah teaches us the value of suffering.",
+      "responds_to": [
+        "M12"
+      ],
+      "cites": [
+        "Psalms 94:12"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M14",
+      "segment_ref": "Berakhot 5a:18",
+      "kind": "support",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "קל וחומר משן ועין מה שן ועין שהן אחד מאבריו של אדם עבד יוצא בהן לחרות",
+      "quote_en": "an a fortiori inference from the tooth and eye",
+      "summary": "An a fortiori argument: a slave goes free when he loses a tooth or an eye, so suffering that cleanses the whole body surely brings release from sin.",
+      "responds_to": [
+        "M13"
+      ],
+      "cites": [
+        "law of the slave's tooth and eye"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M15",
+      "segment_ref": "Berakhot 5a:19",
+      "kind": "support",
+      "speaker": "Rabbi Shimon ben Lakish",
+      "speaker_era": "amora",
+      "quote_aramaic": "והיינו דרבי שמעון בן לקיש דאמר רבי שמעון בן לקיש נאמר ברית במלח ונאמר ברית ביסורין",
+      "quote_en": "covenant is used with regard to salt, and covenant is used with regard to afflictions.",
+      "summary": "The Gemara matches this with Reish Lakish's analogy: just as salt sweetens meat, suffering cleanses a person's sins, both being called a covenant.",
+      "responds_to": [
+        "M14"
+      ],
+      "cites": [
+        "Leviticus 2:13",
+        "Deuteronomy 28:69"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M16",
+      "segment_ref": "Berakhot 5a:20",
+      "kind": "baraita",
+      "speaker": "Rabbi Shimon ben Yoḥai",
+      "speaker_era": "tanna",
+      "quote_aramaic": "שלש מתנות טובות נתן הקדוש ברוך הוא לישראל וכולן לא נתנן אלא על ידי יסורין",
+      "quote_en": "all of which were given only by means of suffering",
+      "summary": "A baraita in Rabbi Shimon ben Yoḥai's name says that Torah, the Land of Israel and the World-to-Come were all given only through suffering.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M17",
+      "segment_ref": "Berakhot 5a:21",
+      "kind": "support",
+      "speaker": "Rabbi Shimon ben Yoḥai",
+      "speaker_era": "tanna",
+      "quote_aramaic": "תורה מנין שנאמר אשרי הגבר אשר תיסרנו יה ומתורתך תלמדנו",
+      "quote_en": "“Happy is the man whom You afflict, Lord,”",
+      "summary": "Proof for Torah: in the verse, affliction is placed next to being taught Torah.",
+      "responds_to": [
+        "M16"
+      ],
+      "cites": [
+        "Psalms 94:12"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M18",
+      "segment_ref": "Berakhot 5a:22",
+      "kind": "support",
+      "speaker": "Rabbi Shimon ben Yoḥai",
+      "speaker_era": "tanna",
+      "quote_aramaic": "ארץ ישראל דכתיב כי כאשר ייסר איש את בנו ה׳ אלהיך מיסרך",
+      "quote_en": "“For the Lord your God will bring you to a good land”",
+      "summary": "Proof for the Land of Israel: God's rebuke is followed right away by the promise of bringing Israel to the good land.",
+      "responds_to": [
+        "M16"
+      ],
+      "cites": [
+        "Deuteronomy 8:5",
+        "Deuteronomy 8:7"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M19",
+      "segment_ref": "Berakhot 5a:23",
+      "kind": "support",
+      "speaker": "Rabbi Shimon ben Yoḥai",
+      "speaker_era": "tanna",
+      "quote_aramaic": "העולם הבא דכתיב כי נר מצוה ותורה אור ודרך חיים תוכחות מוסר",
+      "quote_en": "the reproofs of instruction are the way of life",
+      "summary": "Proof for the World-to-Come: the reproofs of instruction are called the way of life.",
+      "responds_to": [
+        "M16"
+      ],
+      "cites": [
+        "Proverbs 6:23"
+      ],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "How should a person interpret suffering that comes upon him?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "Does God's afflicting those He delights in depend on accepting the suffering with love, and what is the reward?",
+      "move_ids": [
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8"
+      ]
+    },
+    {
+      "id": "T3",
+      "question": "What counts as afflictions of love: only suffering that leaves Torah study or prayer possible, or both kinds?",
+      "move_ids": [
+        "M9",
+        "M10",
+        "M11",
+        "M12",
+        "M13",
+        "M14",
+        "M15"
+      ]
+    },
+    {
+      "id": "T4",
+      "question": "Which gifts did God give Israel only through suffering, and what is the scriptural source for each?",
+      "move_ids": [
+        "M16",
+        "M17",
+        "M18",
+        "M19"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "What counts as afflictions of love: only suffering that does not cause dereliction of Torah study, only suffering that does not cause dereliction of prayer, or both kinds?",
+      "positions": [
+        {
+          "holder": "Rabbi Ya'akov bar Idi or Rabbi Aḥa bar Ḥanina",
+          "holder_era": "amora",
+          "view": "Afflictions of love are only those that do not cause dereliction of Torah study (Psalms 94:12, 'and teach him from Your Torah').",
+          "move_ids": [
+            "M9"
+          ]
+        },
+        {
+          "holder": "Rabbi Ya'akov bar Idi or Rabbi Aḥa bar Ḥanina",
+          "holder_era": "amora",
+          "view": "Afflictions of love are only those that do not cause dereliction of prayer (Psalms 66:20, 'Who did not turn away my prayer').",
+          "move_ids": [
+            "M10"
+          ]
+        },
+        {
+          "holder": "Rabbi Yoḥanan",
+          "holder_era": "amora",
+          "view": "Both kinds are afflictions of love, as it says 'For whom the Lord loves, He rebukes' (Proverbs 3:12). The verse 'and teach him from Your Torah' is read as 'teach us': the Torah teaches us this lesson, by an a fortiori argument from the slave's tooth and eye.",
+          "move_ids": [
+            "M11",
+            "M12",
+            "M13",
+            "M14"
+          ]
+        }
+      ],
+      "status": "resolved",
+      "resolution": "The passage gives the last word to Rabbi Yoḥanan's tradition, reported by Rabbi Abba son of Rabbi Ḥiyya bar Abba and addressed to the two disputants: both kinds are afflictions of love. It then neutralizes the first view's proof-text by rereading it as 'teach us', supports this with the tooth-and-eye a fortiori argument, and links it to Reish Lakish's salt-covenant analogy. The prayer verse is not separately addressed.",
+      "resolution_move_ids": [
+        "M11",
+        "M13",
+        "M14",
+        "M15"
+      ],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "yissurin shel ahavah",
+      "kind": "concept",
+      "aramaic": "יסורין של אהבה",
+      "meaning_here": "Afflictions of love: suffering that is not punishment for sin but comes from God's love. Its definition is the subject of the dispute.",
+      "move_ids": [
+        "M3",
+        "M9",
+        "M10",
+        "M11"
+      ]
+    },
+    {
+      "term": "yefashpesh be-ma'asav",
+      "kind": "concept",
+      "aramaic": "יפשפש במעשיו",
+      "meaning_here": "Examining one's deeds: the first response to suffering, looking for a transgression that caused it.",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "term": "bittul Torah",
+      "kind": "concept",
+      "aramaic": "בטול תורה",
+      "meaning_here": "Dereliction in Torah study. It is both a possible cause of suffering (Rava) and, in one view, the test of whether suffering counts as afflictions of love.",
+      "move_ids": [
+        "M2",
+        "M9"
+      ]
+    },
+    {
+      "term": "bittul tefillah",
+      "kind": "concept",
+      "aramaic": "בטול תפלה",
+      "meaning_here": "Dereliction in prayer. In the second view, afflictions of love are those that do not prevent prayer.",
+      "move_ids": [
+        "M10"
+      ]
+    },
+    {
+      "term": "kibbel me-ahavah",
+      "kind": "concept",
+      "aramaic": "קבלם מאהבה",
+      "meaning_here": "Accepting suffering with love. This is the condition for God's delight and for the reward of children, long life and lasting Torah learning.",
+      "move_ids": [
+        "M5",
+        "M6",
+        "M7",
+        "M8"
+      ]
+    },
+    {
+      "term": "asham",
+      "kind": "concept",
+      "aramaic": "אשם",
+      "meaning_here": "Guilt-offering. Like it, suffering must be taken on knowingly and willingly (לדעת).",
+      "move_ids": [
+        "M6"
+      ]
+    },
+    {
+      "term": "shen va-ayin",
+      "kind": "concept",
+      "aramaic": "שן ועין",
+      "meaning_here": "The law that a slave goes free when his master destroys his tooth or eye. It is the base of the a fortiori argument that suffering frees a person from sin.",
+      "move_ids": [
+        "M14"
+      ]
+    },
+    {
+      "term": "memarkin",
+      "kind": "concept",
+      "aramaic": "ממרקין",
+      "meaning_here": "Cleanse or scour: suffering cleanses a person's body and wipes away his sins.",
+      "move_ids": [
+        "M14",
+        "M15"
+      ]
+    },
+    {
+      "term": "berit",
+      "kind": "concept",
+      "aramaic": "ברית",
+      "meaning_here": "Covenant. The shared word links salt, which sweetens meat, to suffering, which cleanses sins.",
+      "move_ids": [
+        "M15"
+      ]
+    },
+    {
+      "term": "kal va-chomer",
+      "kind": "formula",
+      "aramaic": "קל וחומר",
+      "meaning_here": "An a fortiori inference from the slave's tooth and eye to suffering that affects the whole body.",
+      "move_ids": [
+        "M14"
+      ]
+    },
+    {
+      "term": "al tikri",
+      "kind": "formula",
+      "aramaic": "אל תקרי",
+      "meaning_here": "'Do not read X but Y': rereading תלמדנו as 'teach us' to take away the first view's proof-text.",
+      "move_ids": [
+        "M13"
+      ]
+    },
+    {
+      "term": "yakhol ... talmud lomar",
+      "kind": "formula",
+      "aramaic": "יכול אפילו לא קבלם מאהבה תלמוד לומר",
+      "meaning_here": "An exegetical formula that raises a possible reading ('I might think') and rejects it from the verse.",
+      "move_ids": [
+        "M5",
+        "M6"
+      ]
+    },
+    {
+      "term": "pligi bah",
+      "kind": "formula",
+      "aramaic": "פליגי בה",
+      "meaning_here": "Introduces a dispute between two amoraim where it is not said which one held which view (חד אמר ... וחד אמר).",
+      "move_ids": [
+        "M9",
+        "M10"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "derasha_other",
+      "premise_move_ids": [],
+      "explanation": "Rava (or Rav Ḥisda) bases the duty to examine one's deeds on Lamentations 3:40, \"We will search and examine our ways, and return.\" The verse's call to search one's ways is read as the right response to suffering.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M2",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "The next step, blaming neglect of Torah when no sin is found, comes from Psalms 94:12. The verse puts \"whom You punish\" next to \"teach out of Your law,\" and that pairing ties suffering to Torah study.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "If neither cause applies, the suffering is classed as afflictions of love. The source is Proverbs 3:12, \"For whom the Lord loves, He rebukes.\"",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "derasha_other",
+      "premise_move_ids": [],
+      "explanation": "Rav Huna's teaching, passed down to Rava, reads Isaiah 53:10, \"in whom the Lord delights, He oppresses him with disease,\" as a general rule: God afflicts those He delights in.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M4",
+        "M5"
+      ],
+      "explanation": "This answers M5's question. It reads the word asham (guilt-offering) in the same verse through a 'just as... so too' comparison: a guilt-offering is brought knowingly, so suffering must be accepted knowingly. The comparison comes from the verse's own wording, not from two subjects placed side by side, so it is classed as general exegesis rather than a formal hekesh.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M8",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M7"
+      ],
+      "explanation": "This answers M7's question about the reward. The rest of Isaiah 53:10 supplies it: 'he might see his children, lengthen his days.' The added reward of lasting Torah learning comes from reading 'the purpose of the Lord might prosper by his hand' as referring to Torah.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "derasha_other",
+      "premise_move_ids": [],
+      "explanation": "One sage reads 'and teach from Your Torah' in Psalms 94:12 as a condition: only suffering that still allows Torah study counts as afflictions of love. M11 rejects this limit by reporting Rabbi Yoḥanan's view that both kinds are afflictions of love. M13 then gives the verse a different reading ('teach us'). The passage leaves Rabbi Yoḥanan's position standing.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M10",
+      "kind": "derasha_other",
+      "premise_move_ids": [],
+      "explanation": "The other sage uses Psalms 66:20, \"Who did not turn away my prayer,\" to limit afflictions of love to suffering that still allows prayer. M11 rejects this limit, and nothing in the passage takes up M10's side again.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M11",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M9",
+        "M10"
+      ],
+      "explanation": "Rabbi Yoḥanan's view, reported by Rabbi Abba, rests on the general wording of Proverbs 3:12, \"For whom He loves, He rebukes,\" which sets no condition about Torah or prayer. On that basis both kinds of suffering are afflictions of love, which rejects both M9 and M10.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M13",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M12",
+        "M9",
+        "M11"
+      ],
+      "explanation": "This answers M12, which asked about the verse M9 relied on. It uses an 'al tikrei' rereading ('do not read it as X but as Y'): the verse is taken to mean 'teach us,' so it tells us that the Torah teaches the value of suffering. Read this way, the verse no longer supports M9's limit.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M14",
+      "kind": "kal_vachomer",
+      "premise_move_ids": [
+        "M13"
+      ],
+      "explanation": "An a fortiori argument: if losing a tooth or an eye, a single limb, frees a slave, then suffering that cleanses the whole body does so all the more. The text itself only says 'all the more so'; Steinsaltz's gloss fills in the conclusion as release, or atonement, from sin. The dayo limit does not narrow anything here, because the conclusion is the same kind of release as in the source case and claims nothing beyond it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": false
+    },
+    {
+      "move_id": "M15",
+      "kind": "gezeirah_shavah",
+      "premise_move_ids": [
+        "M14"
+      ],
+      "explanation": "Reish Lakish links two passages by a shared word (gezeirah shavah). 'Covenant' appears with salt (Leviticus 2:13) and with afflictions (Deuteronomy 28:69). Just as salt sweetens meat, suffering cleanses a person's sins. The Gemara's phrase 'and that is' (vehaynu) shows it citing this as the same idea that M14 reached by a fortiori.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M16",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [],
+      "explanation": "A baraita in Rabbi Shimon ben Yoḥai's name, a tannaitic source, states that Torah, the Land of Israel and the World-to-Come were given only through suffering. The verse proofs follow in M17–M19.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M17",
+      "kind": "semukhim",
+      "premise_move_ids": [
+        "M16"
+      ],
+      "explanation": "The proof for Torah rests on the order within Psalms 94:12: 'whom You afflict' comes right before 'and teach from Your Torah.'",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M18",
+      "kind": "semukhim",
+      "premise_move_ids": [
+        "M16"
+      ],
+      "explanation": "The proof for the Land of Israel rests on what follows the verse. God's rebuke in Deuteronomy 8:5 is 'written thereafter' by the promise of the good land in 8:7, and that sequence links suffering to receiving the Land.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M19",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M16"
+      ],
+      "explanation": "The proof for the World-to-Come reads 'the way of life' in Proverbs 6:23 as the World-to-Come. Since the verse says the reproofs of instruction are that way, reproof is the path to it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "The passage asks how a person should understand suffering that comes upon him. Rava (or Rav Ḥisda) gives three steps: first examine your deeds; if you find no sin, attribute the suffering to neglect of Torah; if that does not fit either, you may be confident these are afflictions of love. A teaching traced back to Rav Huna adds that God afflicts those He delights in, but only if they accept the suffering knowingly, as a guilt-offering is brought knowingly. The reward is children, long life and Torah learning that endures. Two sages, Rabbi Ya'akov bar Idi and Rabbi Aḥa bar Ḥanina (the text does not say which holds which view), then disagree about what afflictions of love are: suffering that does not stop Torah study, or suffering that does not stop prayer. Rabbi Yoḥanan's tradition, reported by Rabbi Abba, settles the dispute by saying both kinds count. It rereads the Torah verse as 'teach us', backs this with an a fortiori argument from the slave freed for a lost tooth or eye, and links it to Reish Lakish's analogy between salt and suffering, both called a 'covenant'. The passage ends with Rabbi Shimon ben Yoḥai's baraita: Torah, the Land of Israel and the World-to-Come were given only through suffering, and each has its own proof verse.",
+    "open_questions": [
+      "Rava's second step treats suffering as possibly caused by neglect of Torah (Psalms 94:12). The first view in the dispute uses the same verse to define afflictions of love as suffering that does not cause neglect of Torah. Does the 'teach us' rereading (M13) also change the verse's role in Rava's sequence? The passage never connects the two uses.",
+      "The prayer-based definition (M10, Psalms 66:20) is rejected by Rabbi Yoḥanan's 'both of them', but its proof verse is never reinterpreted the way the Torah verse is. Why is only one of the two proof-texts addressed?",
+      "Does the condition of accepting suffering 'knowingly' (M6) also apply to Rava's afflictions of love (M3) and to Rabbi Yoḥanan's broad definition (M11)? Or are these separate traditions that the editor placed side by side?",
+      "What does Rabbi Shimon ben Yoḥai's baraita (M16–M19) add to the sugya? Its proof for Torah reuses Psalms 94:12 in its plain sense, 'whom You afflict ... and teach from Your Torah', which M13 had just reread as 'teach us'. The passage does not comment on this."
+    ],
+    "reading_notes": [
+      "The opening statement is credited to 'Rava, and some say Rav Ḥisda', so the attribution itself is uncertain. Likewise, the text does not say which of Rabbi Ya'akov bar Idi and Rabbi Aḥa bar Ḥanina holds the Torah view and which holds the prayer view; the analysis treats them as unassigned.",
+      "The teaching in M4 comes through a chain of transmission ending in Rava. Crediting the question-and-answer steps (M5–M8) to Rav Huna is a convenience; they could also be read as the setting out of the derasha by whoever transmitted it.",
+      "M12–M14 (the question about the verse, the 'al tikrei' rereading and the tooth-and-eye argument) are credited to Rabbi Yoḥanan, as part of what Rabbi Abba reports. They could also belong to Rabbi Abba himself or to the Gemara's anonymous voice. The boundary of the quoted tradition is a matter of interpretation.",
+      "In M14 the text only says 'all the more so'. The conclusion that suffering brings release from sin, or atonement, is filled in by Steinsaltz's gloss and should not be credited to Rabbi Yoḥanan. For the same reason the dayo assessment is the analyst's reconstruction.",
+      "M15 is classed as a gezeirah shavah because the word 'covenant' appears with both salt and afflictions. The comparison to salt sweetening meat could also be read as a homiletic analogy rather than a formal gezeirah shavah. The Gemara's 'and that is' (vehaynu) is read as the editor joining this to M14's argument, not as Reish Lakish responding to Rabbi Yoḥanan.",
+      "M17 is labelled semukhim (proof from the order of verses), but the two phrases sit inside one verse, Psalms 94:12. It is a proof from adjacent phrases more than from adjacent passages. M18 really does rely on a later verse following (Deuteronomy 8:5 → 8:7).",
+      "Several quote_en fields are fragments of the literal translation (for example M2 and M5). Their grammar reflects the clipped literal rendering, not a full sentence of the Gemara.",
+      "Calling the dispute 'resolved' reflects the order in which the passage presents the views and the fact that Rabbi Yoḥanan's tradition is addressed to the disputants. It describes how the sugya concludes on its own terms, not any halakhic ruling."
+    ]
+  },
+  "verification": {
+    "moves": 19,
+    "verified": 19,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 7674,
+        "output": 5551,
+        "calls": 1,
+        "seconds": 43.6
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 12005,
+        "output": 2647,
+        "calls": 1,
+        "seconds": 23.1
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 11475,
+        "output": 3290,
+        "calls": 1,
+        "seconds": 30.7
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 9151,
+        "output": 2311,
+        "calls": 1,
+        "seconds": 23.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 19,
+    "verified_moves": 19,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 1,
+    "inferences": 16,
+    "tokens_in": 40305,
+    "tokens_out": 13799,
+    "calls": 4,
+    "seconds": 97.8
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

@@ -1,0 +1,455 @@
+{
+  "ref": "Berakhot 12a:4-9",
+  "segments": [
+    "Berakhot 12a:4",
+    "Berakhot 12a:5",
+    "Berakhot 12a:6",
+    "Berakhot 12a:7",
+    "Berakhot 12a:8",
+    "Berakhot 12a:9"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:26:28+00:00",
+  "topic": "Daily recitation of the Ten Commandments in the Temple and why it was not adopted outside it, and the Shabbat blessing for the outgoing priestly watch",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 12a:4",
+      "kind": "mishnah",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "וקורין עשרת הדברות שמע והיה אם שמוע ויאמר אמת ויציב ועבודה וברכת כהנים",
+      "quote_en": "read the Ten Commandments, Shema, VeHaya im Shamoa, VaYomer, True and Firm, Avoda, and the priestly benediction.",
+      "summary": "The cited mishnaic text lists what the priests recited, including the Ten Commandments alongside the Shema sections and blessings.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 12a:5",
+      "kind": "statement",
+      "speaker": "Shmuel",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רב יהודה אמר שמואל אף בגבולין בקשו לקרות כן אלא שכבר בטלום מפני תרעומת המינין",
+      "quote_en": "Rav Yehuda said Shmuel said: Even in the outlying areas, they sought to recite in this manner but they had already abolished due to the grievance of the heretics,",
+      "summary": "Rav Yehuda, citing Shmuel, says that people outside the Temple wanted to recite the same way, but the recitation had already been abolished because of the heretics' grievance.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 12a:6",
+      "kind": "support",
+      "speaker": "Rabbi Natan",
+      "speaker_era": "tanna",
+      "quote_aramaic": "תניא נמי הכי רבי נתן אומר בגבולין בקשו לקרות כן אלא שכבר בטלום מפני תרעומת המינין",
+      "quote_en": "That was also taught Rabbi Natan says: In the outlying areas, they sought to recite in this manner, but they had already abolished due to the grievance of the heretics.",
+      "summary": "A baraita in Rabbi Natan's name says the same thing as Shmuel and supports his statement.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 12a:7",
+      "kind": "story",
+      "speaker": "Rabba bar bar Ḥana",
+      "speaker_era": "amora",
+      "quote_aramaic": "רבה בר בר חנה סבר למקבעינהו בסורא",
+      "quote_en": "Rabba bar bar Ḥana thought to institute this in Sura,",
+      "summary": "Rabba bar bar Ḥana thought of instituting the recitation of the Ten Commandments in Sura.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 12a:7",
+      "kind": "refutation",
+      "speaker": "Rav Ḥisda",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר ליה רב חסדא כבר בטלום מפני תרעומת המינין",
+      "quote_en": "Rav Ḥisda said to him: They already abolished them due to the grievance of the heretics.",
+      "summary": "Rav Ḥisda turns down the proposal on the grounds that the recitation had already been abolished because of the heretics.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 12a:8",
+      "kind": "story",
+      "speaker": "Ameimar",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמימר סבר למקבעינהו בנהרדעא",
+      "quote_en": "Ameimar thought to institute this in Neharde’a.",
+      "summary": "Ameimar thought of instituting the recitation in Neharde'a.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 12a:8",
+      "kind": "refutation",
+      "speaker": "Rav Ashi",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר ליה רב אשי כבר בטלום מפני תרעומת המינין:",
+      "quote_en": "Rav Ashi, said to him: They already abolished them due to the grievance of the heretics.",
+      "summary": "Rav Ashi turns down Ameimar's proposal for the same reason.",
+      "responds_to": [
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 12a:9",
+      "kind": "mishnah",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "ובשבת מוסיפין ברכה אחת למשמר היוצא",
+      "quote_en": "on Shabbat a single blessing is added to the outgoing priestly watch.",
+      "summary": "The cited mishnaic text says that on Shabbat one blessing is added for the outgoing priestly watch.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 12a:9",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מאי ברכה אחת",
+      "quote_en": "What is single blessing?",
+      "summary": "The Gemara asks what that single blessing is.",
+      "responds_to": [
+        "M8"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 12a:9",
+      "kind": "answer",
+      "speaker": "Rabbi Ḥelbo",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רבי חלבו משמר היוצא אומר למשמר הנכנס מי ששכן את שמו בבית הזה הוא ישכין ביניכם אהבה ואחוה ושלום וריעות:",
+      "quote_en": "Rabbi Ḥelbo said: the outgoing priestly watch would say to the incoming priestly watch: May He who caused His Name to dwell in this house cause love and brotherhood, peace and camaraderie to dwell among you.",
+      "summary": "Rabbi Ḥelbo gives the wording: the outgoing watch blesses the incoming watch with love, brotherhood, peace and fellowship.",
+      "responds_to": [
+        "M9"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Why was the Temple practice of reciting the Ten Commandments not adopted outside the Temple, and can it be brought back?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "What is the single blessing added on Shabbat for the outgoing priestly watch?",
+      "move_ids": [
+        "M8",
+        "M9",
+        "M10"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "Should the daily recitation of the Ten Commandments be instituted in Sura?",
+      "positions": [
+        {
+          "holder": "Rabba bar bar Ḥana",
+          "holder_era": "amora",
+          "view": "He thought to institute the recitation of the Ten Commandments in Sura.",
+          "move_ids": [
+            "M4"
+          ]
+        },
+        {
+          "holder": "Rav Ḥisda",
+          "holder_era": "amora",
+          "view": "It should not be instituted: the recitation was already abolished because of the grievance of the heretics.",
+          "move_ids": [
+            "M5"
+          ]
+        }
+      ],
+      "status": "resolved",
+      "resolution": "The passage records Rav Ḥisda's objection with no reply. That objection repeats the abolition already reported by Shmuel and by the baraita of Rabbi Natan. The narrative presents the proposal as turned back.",
+      "resolution_move_ids": [
+        "M5",
+        "M2",
+        "M3"
+      ],
+      "distinction": ""
+    },
+    {
+      "id": "D2",
+      "question": "Should the daily recitation of the Ten Commandments be instituted in Neharde'a?",
+      "positions": [
+        {
+          "holder": "Ameimar",
+          "holder_era": "amora",
+          "view": "He thought to institute the recitation of the Ten Commandments in Neharde'a.",
+          "move_ids": [
+            "M6"
+          ]
+        },
+        {
+          "holder": "Rav Ashi",
+          "holder_era": "amora",
+          "view": "It should not be instituted: the recitation was already abolished because of the grievance of the heretics.",
+          "move_ids": [
+            "M7"
+          ]
+        }
+      ],
+      "status": "resolved",
+      "resolution": "The passage records Rav Ashi's objection with no reply. Its wording is the same as Rav Ḥisda's and as the abolition reported earlier. The narrative presents the proposal as turned back.",
+      "resolution_move_ids": [
+        "M7",
+        "M2",
+        "M3"
+      ],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "tar'omet haminin",
+      "kind": "concept",
+      "aramaic": "תרעומת המינין",
+      "meaning_here": "The grievance or claim of the heretics. The passage gives it as the reason the Ten Commandments recitation was abolished outside the Temple.",
+      "move_ids": [
+        "M2",
+        "M3",
+        "M5",
+        "M7"
+      ]
+    },
+    {
+      "term": "gevulin",
+      "kind": "concept",
+      "aramaic": "בגבולין",
+      "meaning_here": "The outlying areas, meaning places outside the Temple, as opposed to the Temple practice described in the mishnah.",
+      "move_ids": [
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "term": "aseret hadibrot",
+      "kind": "concept",
+      "aramaic": "עשרת הדברות",
+      "meaning_here": "The Ten Commandments. The priests in the Temple recited them along with the Shema sections.",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "term": "mishmar hayotze",
+      "kind": "concept",
+      "aramaic": "משמר היוצא",
+      "meaning_here": "The outgoing priestly watch. On Shabbat it blesses the incoming watch.",
+      "move_ids": [
+        "M8",
+        "M10"
+      ]
+    },
+    {
+      "term": "tanya nami hakhi",
+      "kind": "formula",
+      "aramaic": "תניא נמי הכי",
+      "meaning_here": "\"That was also taught.\" It introduces a baraita (Rabbi Natan) that supports the amoraic statement of Shmuel.",
+      "move_ids": [
+        "M3"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M2",
+      "kind": "other",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "Shmuel, transmitted by Rav Yehuda, does not derive his point from a verse or argue it out. He reports a historical tradition about a rabbinic enactment: outside the Temple there was a wish to copy the Temple liturgy in M1, but reciting the Ten Commandments had already been abolished because of the heretics' grievance. The text gives the reason only as 'the grievance of the heretics'. The account of what the heretics claimed comes from the explanatory gloss, not from the Gemara. Nothing in the passage questions the report.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "'Tanya nami hakhi': the Gemara backs up Shmuel's report (M2) with a baraita in Rabbi Natan's name that says the same thing. A tannaitic source confirming an amora's statement is the standard way to support it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "other",
+      "premise_move_ids": [
+        "M4",
+        "M2",
+        "M3"
+      ],
+      "explanation": "Rav Ḥisda rejects Rabba bar bar Ḥana's proposal (M4) to bring the recitation back in Sura. His ground is precedent: an existing enactment had already abolished it because of the heretics, using the same wording as M2 and M3. The text does not say he is quoting those sources directly. The passage does not challenge his objection, so the proposal stays rejected.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "other",
+      "premise_move_ids": [
+        "M6",
+        "M2",
+        "M3"
+      ],
+      "explanation": "Rav Ashi rejects Ameimar's proposal (M6) to bring the recitation back in Neharde'a for the same reason: the earlier abolition because of the heretics still stands. This repeats the pattern of M5, and the passage leaves the rejection unchallenged.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M10",
+      "kind": "other",
+      "premise_move_ids": [
+        "M8",
+        "M9"
+      ],
+      "explanation": "Rabbi Ḥelbo answers the Gemara's question (M9) about the Mishnah's 'single blessing' (M8). He gives the received wording that the outgoing watch said to the incoming watch. This passes on a liturgical tradition rather than deriving it, and no one disputes it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 12a:9",
+      "target_ref": "Mishneh Torah, Daily Offerings and Additional Offerings 6:4",
+      "target_work": "Mishneh Torah, Daily Offerings and Additional Offerings",
+      "move_ids": [
+        "M8",
+        "M9",
+        "M10"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "The passage takes up two clauses of the Mishnah about the priests' morning liturgy in the Temple. The first is that they recited the Ten Commandments along with the Shema sections and blessings. Rav Yehuda, citing Shmuel, says that people outside the Temple also wanted to recite this way, but the practice had already been abolished because of 'the grievance of the heretics'. A baraita in Rabbi Natan's name says the same and supports him. In two later stories, first Rabba bar bar Ḥana in Sura and then Ameimar in Neharde'a thought of bringing the recitation back. Each was answered in the same words: Rav Ḥisda told the first and Rav Ashi told the second that the recitation had already been abolished for that reason. Neither objection gets a reply, so the passage presents both proposals as turned back. The second clause is the 'single blessing' added on Shabbat for the outgoing priestly watch. Rabbi Ḥelbo gives its wording: the outgoing watch asks that He who caused His Name to dwell in this house cause love, brotherhood, peace and camaraderie to dwell among the incoming watch. No one disputes this.",
+    "open_questions": [
+      "What exactly was 'the grievance of the heretics'? The Gemara gives only that phrase. Any account of what the heretics claimed, or how reciting the Ten Commandments fed that claim, comes from the explanatory gloss, not the text.",
+      "Who abolished the recitation outside the Temple, and when? 'They had already abolished' has no named subject and no date.",
+      "Why did Rabba bar bar Ḥana and later Ameimar each consider bringing it back, if the abolition was already known? Did they think the original reason no longer applied in Babylonia, or did they not know of the abolition?",
+      "Were Rav Ḥisda and Rav Ashi quoting the tradition of Shmuel and Rabbi Natan, or a separate tradition in the same words? The passage does not say.",
+      "How does the Temple practice relate to the outlying areas? The abolition explains why the practice was not adopted outside, but the text does not say whether it touched the Temple practice itself.",
+      "In what sense is Rabbi Ḥelbo's formula a 'blessing'? It is a wish addressed by one watch to the other, not a standard blessing formula.",
+      "Why is this blessing said only on Shabbat? The text says nothing about it beyond the Mishnah's statement."
+    ],
+    "reading_notes": [
+      "Calling D1 and D2 'resolved' is a reading of how the stories are told. Each ends with an objection nobody answers. There is no explicit conclusion, and the passage states no ruling on whether the recitation may be restored.",
+      "Rav Yehuda, citing Shmuel, and the baraita of Rabbi Natan report a historical enactment rather than arguing for a position. Rav Ḥisda's and Rav Ashi's objections rest on that existing abolition, not on new reasoning. Linking M5 and M7 back to M2 and M3 is my reconstruction, based on the identical wording.",
+      "'Outlying areas' (בגבולין) is taken to mean everywhere outside the Temple. The translation depends on that reading of the term.",
+      "The Mishnah translation says the blessing is added 'to the outgoing priestly watch' (למשמר היוצא). Rabbi Ḥelbo has the outgoing watch saying it to the incoming watch, so the preposition is better understood as 'for' or 'by' the outgoing watch. The English 'to' could mislead.",
+      "In the artifacts, Rabba bar bar Ḥana's and Ameimar's proposals (M4, M6) are not linked to Shmuel's report (M2). Reading them as attempts to undo that abolition depends on the objections that answer them.",
+      "The codification entry (Mishneh Torah, Daily Offerings and Additional Offerings 6:4) is only a cross-reference in the upstream artifacts. The passage does not cite it, and it played no part in this analysis."
+    ]
+  },
+  "verification": {
+    "moves": 10,
+    "verified": 10,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 4191,
+        "output": 2876,
+        "calls": 1,
+        "seconds": 21.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 13151,
+        "output": 2595,
+        "calls": 2,
+        "seconds": 23.6
+      },
+      "attempts": 2,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 6000,
+        "output": 1321,
+        "calls": 1,
+        "seconds": 12.6
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 5519,
+        "output": 1935,
+        "calls": 1,
+        "seconds": 22.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 10,
+    "verified_moves": 10,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 2,
+    "inferences": 5,
+    "tokens_in": 28861,
+    "tokens_out": 8727,
+    "calls": 5,
+    "seconds": 68.1
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

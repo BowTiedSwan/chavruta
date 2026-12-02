@@ -1,0 +1,279 @@
+{
+  "ref": "Berakhot 8b:13-16",
+  "segments": [
+    "Berakhot 8b:13",
+    "Berakhot 8b:14",
+    "Berakhot 8b:15",
+    "Berakhot 8b:16"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:16:29+00:00",
+  "topic": "Two baraitot praising the customs of the Medes and the Persians, with a verse source for consulting in the field and a contrasting teaching that the Persians are destined for Gehenna",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 8b:13",
+      "kind": "baraita",
+      "speaker": "Rabbi Akiva",
+      "speaker_era": "tanna",
+      "quote_aramaic": "אמר רבי עקיבא בשלשה דברים אוהב אני את המדיים",
+      "quote_en": "Rabbi Akiva said: In three aspects I like the Medes",
+      "summary": "A baraita in which Rabbi Akiva praises three Median practices: they cut meat only on a table, kiss only the back of the hand, and hold counsel only in the field.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 8b:14",
+      "kind": "support",
+      "speaker": "Rav Adda bar Ahava",
+      "speaker_era": "amora",
+      "quote_aramaic": "מאי קראה וישלח יעקב ויקרא לרחל וללאה השדה אל צאנו",
+      "quote_en": "what verse “And Jacob sent and he called Rachel and Leah to the field to his flock”",
+      "summary": "Rav Adda bar Ahava gives a verse source for holding counsel in the field: Jacob called Rachel and Leah out to the field.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [
+        "the verse “And Jacob sent and he called Rachel and Leah to the field to his flock”"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 8b:15",
+      "kind": "baraita",
+      "speaker": "Rabban Gamliel",
+      "speaker_era": "tanna",
+      "quote_aramaic": "אמר רבן גמליאל בשלשה דברים אוהב אני את הפרסיים",
+      "quote_en": "Rabban Gamliel said: In three aspects I like the Persians",
+      "summary": "A baraita in which Rabban Gamliel praises the Persians for being modest in three areas: eating, the lavatory, and 'another matter'.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 8b:16",
+      "kind": "verse",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אני צויתי למקדשי",
+      "quote_en": "“I have commanded My consecrated ones",
+      "summary": "The Gemara cites the verse 'I have commanded My consecrated ones' to set up an exposition about the Persians.",
+      "responds_to": [],
+      "cites": [
+        "the verse “I have commanded My consecrated ones”"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 8b:16",
+      "kind": "baraita",
+      "speaker": "Rav Yosef",
+      "speaker_era": "amora",
+      "quote_aramaic": "תני רב יוסף אלו הפרסיים המקודשין ומזומנין לגיהנם",
+      "quote_en": "These are the Persians who are consecrated and designated for Gehenna",
+      "summary": "Rav Yosef teaches that the verse's 'consecrated ones' are the Persians, consecrated and designated for Gehenna. Placed right after Rabban Gamliel's praise, it offers a contrasting view of the Persians.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Which practices of the Medes did Rabbi Akiva admire, and where in Scripture does the practice of holding counsel in the field come from?",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "How are the Persians viewed: praised for their modesty, or destined for Gehenna?",
+      "move_ids": [
+        "M3",
+        "M4",
+        "M5"
+      ]
+    }
+  ],
+  "disputes": [],
+  "terms": [
+    {
+      "term": "mai kra'ah",
+      "kind": "formula",
+      "aramaic": "מאי קראה",
+      "meaning_here": "\"What is its verse?\": asks for a scriptural source for a practice already stated. Here it asks for the source of holding counsel in the field, and the answer is Jacob calling Rachel and Leah to the field.",
+      "move_ids": [
+        "M2"
+      ]
+    },
+    {
+      "term": "tzenu'in",
+      "kind": "concept",
+      "aramaic": "צנועין",
+      "meaning_here": "Modest or discreet. This is the quality Rabban Gamliel praises in the Persians, in how they eat, in the lavatory and in 'another matter'.",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "term": "davar acher",
+      "kind": "concept",
+      "aramaic": "בדבר אחר",
+      "meaning_here": "\"Another matter\": a polite way of avoiding the plain word. The gloss takes it to mean sexual relations, but the text itself leaves it unnamed.",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "term": "mekudashin u-mezumanin",
+      "kind": "concept",
+      "aramaic": "המקודשין ומזומנין",
+      "meaning_here": "\"Consecrated and designated\": Rav Yosef's reading of 'My consecrated ones' in the verse. He turns the word for consecration into being set aside for Gehenna.",
+      "move_ids": [
+        "M5"
+      ]
+    },
+    {
+      "term": "Gehinnom",
+      "kind": "concept",
+      "aramaic": "לגיהנם",
+      "meaning_here": "Gehenna, the place of punishment. Rav Yosef says the Persians are designated for it.",
+      "move_ids": [
+        "M5"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "sevara",
+      "premise_move_ids": [],
+      "explanation": "Rabbi Akiva gives no verse or earlier source. He praises three Median practices (cutting meat on a table, kissing the back of the hand, holding counsel in the field) based on his own judgment of what proper conduct is. It is an assessment grounded in reasoning, not something derived from a text.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M2",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "Rav Adda bar Ahava asks 'what verse?' and supplies a scriptural source for the third practice in M1, holding counsel in the field. Jacob called Rachel and Leah 'to the field' (Genesis 31:4) to consult with them, so a biblical narrative serves as the model for the practice. This is narrative exegesis that supports the baraita. It covers only the counsel item, not the other two practices. No move in the passage challenges it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "sevara",
+      "premise_move_ids": [],
+      "explanation": "Rabban Gamliel cites no source. He praises the Persians for modesty in eating, in the lavatory and in 'another matter', based on his own judgment of what modest conduct is.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M4"
+      ],
+      "explanation": "Rav Yosef reads the phrase 'My consecrated ones' (מקדשי) in the verse cited in M4 as referring to the Persians. He takes 'consecrated' to mean 'designated' (מקודשין ומזומנין), here designated for Gehenna. This is verse exegesis that identifies who the phrase refers to and gives a wordplay on the root ק-ד-ש. It stands next to Rabban Gamliel's praise in M3, but the passage never treats the two as a contradiction to be resolved, and no move here objects to the exposition.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "The passage gives two parallel baraitot praising foreign customs, then sets a contrasting teaching beside the second one. In the first, Rabbi Akiva praises three practices of the Medes: they cut meat only on a table, kiss only the back of the hand, and hold counsel only in the field. Rav Adda bar Ahava then supplies a verse for the third practice: Jacob called Rachel and Leah \"to the field\" to consult them. In the second, Rabban Gamliel praises the Persians for modesty in eating, in the lavatory and in \"another matter\". Right after this, the Gemara cites the verse \"I have commanded My consecrated ones\", and Rav Yosef teaches that these are the Persians, \"consecrated and designated for Gehenna\". The passage places the praise and the condemnation side by side without calling them a contradiction, without reconciling them, and without deciding between them. No dispute is formally recorded, and nothing here amounts to a halakhic ruling.",
+    "open_questions": [
+      "What is the third area of Persian modesty, 'another matter'? The euphemism is never spelled out in the moves supplied.",
+      "Why does Rav Adda bar Ahava give a verse only for holding counsel in the field? Do the other two Median practices have no scriptural source, or do they not need one?",
+      "How does Rav Yosef's teaching relate to Rabban Gamliel's praise? Does it qualify the praise, contradict it, or address a different aspect of the Persians? The passage does not say.",
+      "Does the passage treat the Medes and the Persians as separate peoples? The contrasting teaching is aimed only at the Persians, not the Medes."
+    ],
+    "reading_notes": [
+      "The upstream data classifies Rav Yosef's teaching (M5) as a baraita, though Rav Yosef is an amora. The label reflects the formula 'tanei Rav Yosef' (Rav Yosef taught), which introduces a taught tradition. It does not mean Rav Yosef is a tanna.",
+      "Calling M5 a 'contrasting view' is an interpretation based on where it is placed, right after Rabban Gamliel's praise. The supplied moves contain no explicit statement that the two are opposed, and no dispute is recorded.",
+      "Rav Yosef's exposition rests on reading the root ק-ד-ש in 'My consecrated ones' (מקדשי) as 'designated' (מקודשין ומזומנין). Translating it as 'consecrated' hides this semantic shift, so the wordplay depends on the Aramaic and Hebrew.",
+      "Treating Rabbi Akiva's and Rabban Gamliel's praise as sevara (independent judgment) means only that no source is cited in the moves supplied. Their grounds are otherwise not stated.",
+      "M4 (the verse) is attributed to the Gemara's anonymous voice (stam) as the setup for Rav Yosef's exposition. Whether the verse quotation belongs to Rav Yosef's own teaching is a structural judgment."
+    ]
+  },
+  "verification": {
+    "moves": 5,
+    "verified": 5,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 3753,
+        "output": 1939,
+        "calls": 1,
+        "seconds": 16.0
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 5001,
+        "output": 986,
+        "calls": 1,
+        "seconds": 9.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 4471,
+        "output": 1073,
+        "calls": 1,
+        "seconds": 10.3
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 3544,
+        "output": 1261,
+        "calls": 1,
+        "seconds": 13.2
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 5,
+    "verified_moves": 5,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 0,
+    "inferences": 4,
+    "tokens_in": 16769,
+    "tokens_out": 5259,
+    "calls": 4,
+    "seconds": 39.5
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

@@ -1,0 +1,779 @@
+{
+  "ref": "Berakhot 10b:14-25",
+  "segments": [
+    "Berakhot 10b:14",
+    "Berakhot 10b:15",
+    "Berakhot 10b:16",
+    "Berakhot 10b:17",
+    "Berakhot 10b:18",
+    "Berakhot 10b:19",
+    "Berakhot 10b:20",
+    "Berakhot 10b:21",
+    "Berakhot 10b:22",
+    "Berakhot 10b:23",
+    "Berakhot 10b:24",
+    "Berakhot 10b:25"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:23:41+00:00",
+  "topic": "Aggadic exposition of II Kings 4:9-10 about the Shunammite woman's chamber for Elisha: what the chamber was, whether to accept benefit, how she knew he was holy, and the merit of hosting a Torah scholar.",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 10b:14",
+      "kind": "verse",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "נעשה נא עלית קיר קטנה",
+      "quote_en": "Let us make, I pray thee, a small chamber on the roof,",
+      "summary": "The Gemara cites the Shunammite woman's proposal to build a small chamber on the roof for Elisha.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 10b:15",
+      "kind": "statement",
+      "speaker": "Rav and Shmuel",
+      "speaker_era": "amora",
+      "quote_aramaic": "רב ושמואל חד אמר עלייה פרועה היתה וקירוה",
+      "quote_en": "One said: They had an uncovered second story over which they built a ceiling;",
+      "summary": "One of Rav and Shmuel says the chamber was an uncovered upper story that they roofed over.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 10b:15",
+      "kind": "statement",
+      "speaker": "Rav and Shmuel",
+      "speaker_era": "amora",
+      "quote_aramaic": "וחד אמר אכסדרה גדולה היתה וחלקוה לשנים",
+      "quote_en": "one said: There was an enclosed veranda [akhsadra] and they divided it in half.",
+      "summary": "The other says it was a large enclosed veranda that they divided in two.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 10b:16",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אלא למאן דאמר עלייה מאי קיר",
+      "quote_en": "However, according to the one who said that they had an second story, what is wall?",
+      "summary": "The veranda view explains the word 'wall', but the upper-story view seems unable to account for it.",
+      "responds_to": [
+        "M2",
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 10b:17",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "שקירוה",
+      "quote_en": "built a ceiling",
+      "summary": "The upper-story view reads kir as 'they roofed it' (kiruy), not as 'wall'.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 10b:18",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אלא למאן דאמר אכסדרה מאי עליית",
+      "quote_en": "But according to the one who said an enclosed veranda, what is second story?",
+      "summary": "The upper-story view explains the word aliyat, but the veranda view seems unable to account for it.",
+      "responds_to": [
+        "M3",
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 10b:19",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מעולה שבבתים",
+      "quote_en": "as the most outstanding [me’ula] of the rooms.",
+      "summary": "The veranda view reads aliyat as 'the finest of the rooms' (me'ula), so both readings stand.",
+      "responds_to": [
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 10b:20",
+      "kind": "verse",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ונשים לו שם מטה ושלחן וכסא ומנורה",
+      "quote_en": "“And let us place a bed, table, stool and candlestick for him there.”",
+      "summary": "The Gemara cites the furnishings the woman proposed to provide for Elisha.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 10b:21",
+      "kind": "statement",
+      "speaker": "Abaye",
+      "speaker_era": "amora",
+      "quote_aramaic": "הרוצה להנות יהנה כאלישע ושאינו רוצה להנות אל יהנה כשמואל הרמתי",
+      "quote_en": "who seeks to enjoy may enjoy as Elisha And one who does not seek to enjoy should not enjoy them, as Samuel from Rama,",
+      "summary": "Abaye (or Rabbi Yitzḥak) says one who wants to benefit from others may do so like Elisha, and one who does not want to need not, like Samuel.",
+      "responds_to": [
+        "M8"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 10b:21",
+      "kind": "verse",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "שנאמר ותשובתו הרמתה כי שם ביתו",
+      "quote_en": "As it is stated: “And he returned to Rama, for there was his house,",
+      "summary": "A verse about Samuel returning to Rama, 'for there was his house', is cited to show Samuel's practice.",
+      "responds_to": [
+        "M9"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 10b:21",
+      "kind": "support",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "ואמר רבי יוחנן שכל מקום שהלך שם ביתו עמו",
+      "quote_en": "And Rabbi Yoḥanan said: Every place where went, his house was with him,",
+      "summary": "Rabbi Yoḥanan reads the verse to mean Samuel brought his household wherever he went, so he did not depend on others.",
+      "responds_to": [
+        "M10",
+        "M9"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M12",
+      "segment_ref": "Berakhot 10b:22",
+      "kind": "verse",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ותאמר אל אישה הנה נא ידעתי כי איש אלהים קדוש הוא",
+      "quote_en": "“And she said to her husband: Behold now, I perceive that he is a holy man of God",
+      "summary": "The Gemara cites the woman telling her husband that she perceives Elisha is a holy man of God.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M13",
+      "segment_ref": "Berakhot 10b:22",
+      "kind": "statement",
+      "speaker": "Rabbi Yosei, son of Rabbi Ḥanina",
+      "speaker_era": "amora",
+      "quote_aramaic": "מכאן שהאשה מכרת באורחין יותר מן האיש",
+      "quote_en": "From here, that a woman recognizes guests more than a man",
+      "summary": "From this verse he derives that a woman judges the character of guests better than a man does.",
+      "responds_to": [
+        "M12"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M14",
+      "segment_ref": "Berakhot 10b:23",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "קדוש הוא מנא ידעה",
+      "quote_en": "From where did she know",
+      "summary": "The Gemara asks how she knew that Elisha was holy.",
+      "responds_to": [
+        "M12"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M15",
+      "segment_ref": "Berakhot 10b:23",
+      "kind": "answer",
+      "speaker": "Rav and Shmuel",
+      "speaker_era": "amora",
+      "quote_aramaic": "רב ושמואל חד אמר שלא ראתה זבוב עובר על שלחנו",
+      "quote_en": "One said: She never saw a fly pass over his table;",
+      "summary": "One of Rav and Shmuel says she knew because she never saw a fly pass over his table.",
+      "responds_to": [
+        "M14"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M16",
+      "segment_ref": "Berakhot 10b:23",
+      "kind": "answer",
+      "speaker": "Rav and Shmuel",
+      "speaker_era": "amora",
+      "quote_aramaic": "וחד אמר סדין של פשתן הציעה על מטתו ולא ראתה קרי עליו",
+      "quote_en": "and the other said: She spread a linen sheet on his bed, she never saw a seminal emission on it.",
+      "summary": "The other says she spread a linen sheet on his bed and never saw a seminal emission on it.",
+      "responds_to": [
+        "M14"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M17",
+      "segment_ref": "Berakhot 10b:24",
+      "kind": "statement",
+      "speaker": "Rabbi Yosei, son of Rabbi Ḥanina",
+      "speaker_era": "amora",
+      "quote_aramaic": "הוא קדוש ומשרתו אינו קדוש",
+      "quote_en": "He is holy, his attendant, is not holy,",
+      "summary": "He reads 'he is holy' as implying that Elisha was holy but his attendant was not.",
+      "responds_to": [
+        "M12"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M18",
+      "segment_ref": "Berakhot 10b:24",
+      "kind": "support",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "שנאמר ויגש גיחזי להדפה",
+      "quote_en": "as it is stated: “And Geihazi approached her to push her away [lehodfa]”",
+      "summary": "A verse about Geihazi approaching to push her away is cited as proof that the attendant was not holy.",
+      "responds_to": [
+        "M17"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M19",
+      "segment_ref": "Berakhot 10b:24",
+      "kind": "statement",
+      "speaker": "Rabbi Yosei, son of Rabbi Ḥanina",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רבי יוסי ברבי חנינא שאחזה בהוד יפיה",
+      "quote_en": "He grabbed her by the majesty of her beauty [hod yofya],",
+      "summary": "He reads lehodfa as hod yofya, meaning Geihazi grabbed her indecently, which shows his lack of holiness.",
+      "responds_to": [
+        "M18"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M20",
+      "segment_ref": "Berakhot 10b:25",
+      "kind": "verse",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "עובר עלינו תמיד",
+      "quote_en": "who passes by us continually,”",
+      "summary": "The Gemara cites the phrase 'who passes by us continually (tamid)'.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M21",
+      "segment_ref": "Berakhot 10b:25",
+      "kind": "statement",
+      "speaker": "Rabbi Eliezer ben Ya’akov",
+      "speaker_era": "tanna",
+      "quote_aramaic": "כל המארח תלמיד חכם בתוך ביתו ומהנהו מנכסיו מעלה עליו הכתוב כאילו מקריב תמידין",
+      "quote_en": "one who hosts a Torah scholar in his home and lets him enjoy his possessions, the verse ascribes to him as if he is sacrificing the daily [tamid] offering,",
+      "summary": "Rabbi Yosei, son of Rabbi Ḥanina, citing Rabbi Eliezer ben Ya'akov, teaches that hosting a Torah scholar and providing for him counts as offering the daily tamid sacrifices.",
+      "responds_to": [
+        "M20"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "What was the 'small chamber on the roof', and how does each view explain the verse's words?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "May a great person accept material benefit from others?",
+      "move_ids": [
+        "M8",
+        "M9",
+        "M10",
+        "M11"
+      ]
+    },
+    {
+      "id": "T3",
+      "question": "What does the woman's statement 'he is a holy man of God' show about her judgment of guests?",
+      "move_ids": [
+        "M12",
+        "M13",
+        "M17",
+        "M18",
+        "M19"
+      ]
+    },
+    {
+      "id": "T4",
+      "question": "How did the woman know Elisha was holy?",
+      "move_ids": [
+        "M14",
+        "M15",
+        "M16"
+      ]
+    },
+    {
+      "id": "T5",
+      "question": "How much merit is there in hosting a Torah scholar?",
+      "move_ids": [
+        "M20",
+        "M21"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "What was the 'small chamber on the roof' (aliyat kir ketana) that the Shunammite woman built for Elisha?",
+      "positions": [
+        {
+          "holder": "Rav or Shmuel (one of them)",
+          "holder_era": "amora",
+          "view": "It was an uncovered upper story that they roofed over. Kir is read as 'they roofed it' (kiruha), not as 'wall'.",
+          "move_ids": [
+            "M2",
+            "M4",
+            "M5"
+          ]
+        },
+        {
+          "holder": "Rav or Shmuel (the other)",
+          "holder_era": "amora",
+          "view": "It was a large enclosed veranda that they divided in two. Aliyat is read as 'the finest of the rooms' (me'ula), not as 'upper story'.",
+          "move_ids": [
+            "M3",
+            "M6",
+            "M7"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The Gemara challenges each view from a word in the verse. Each view answers by rereading that word (kir as roofing; aliyat as the finest room). Both views survive, and the passage does not decide between them.",
+      "resolution_move_ids": [
+        "M5",
+        "M7"
+      ],
+      "distinction": ""
+    },
+    {
+      "id": "D2",
+      "question": "How did the Shunammite woman know that Elisha was holy?",
+      "positions": [
+        {
+          "holder": "Rav or Shmuel (one of them)",
+          "holder_era": "amora",
+          "view": "She never saw a fly pass over his table.",
+          "move_ids": [
+            "M15"
+          ]
+        },
+        {
+          "holder": "Rav or Shmuel (the other)",
+          "holder_era": "amora",
+          "view": "She spread a linen sheet on his bed and never saw a seminal emission on it.",
+          "move_ids": [
+            "M16"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "Both explanations are recorded side by side. The passage does not decide between them.",
+      "resolution_move_ids": [],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "akhsadra",
+      "kind": "concept",
+      "aramaic": "אכסדרה",
+      "meaning_here": "An enclosed veranda or portico. According to one view, the Shunammites divided it to make Elisha's room.",
+      "move_ids": [
+        "M3",
+        "M4",
+        "M6"
+      ]
+    },
+    {
+      "term": "kiruha",
+      "kind": "concept",
+      "aramaic": "שקירוה",
+      "meaning_here": "'They roofed it' (from kiruy, covering). The upper-story view reads the verse's word kir this way instead of as 'wall'.",
+      "move_ids": [
+        "M5"
+      ]
+    },
+    {
+      "term": "me'ula shebabatim",
+      "kind": "concept",
+      "aramaic": "מעולה שבבתים",
+      "meaning_here": "'The finest of the rooms'. The veranda view reads the verse's word aliyat this way instead of as 'upper story'.",
+      "move_ids": [
+        "M7"
+      ]
+    },
+    {
+      "term": "lehanot",
+      "kind": "concept",
+      "aramaic": "להנות",
+      "meaning_here": "Benefiting materially from others' gifts and hospitality. Elisha accepted it; Samuel refused it.",
+      "move_ids": [
+        "M9"
+      ]
+    },
+    {
+      "term": "keri",
+      "kind": "concept",
+      "aramaic": "קרי",
+      "meaning_here": "Seminal emission. Its absence from Elisha's linen sheet is one explanation of how she knew he was holy.",
+      "move_ids": [
+        "M16"
+      ]
+    },
+    {
+      "term": "tamid",
+      "kind": "concept",
+      "aramaic": "תמידין",
+      "meaning_here": "The daily offering. Hosting a Torah scholar is counted as if one offered it, drawn from the verse's word tamid ('continually').",
+      "move_ids": [
+        "M20",
+        "M21"
+      ]
+    },
+    {
+      "term": "bishlama le-man de-amar ... ela le-man de-amar",
+      "kind": "formula",
+      "aramaic": "בשלמא למאן דאמר",
+      "meaning_here": "'Granted according to the one who says X; but according to the one who says Y...': a formula that tests each view against a word in the verse, used here in both directions.",
+      "move_ids": [
+        "M4",
+        "M6"
+      ]
+    },
+    {
+      "term": "mena yad'a",
+      "kind": "formula",
+      "aramaic": "מנא ידעה",
+      "meaning_here": "'From where did she know?': asks what evidence lay behind the woman's perception.",
+      "move_ids": [
+        "M14"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M2",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "One of Rav and Shmuel reads the verse's 'aliyat kir' as an existing open upper story that was roofed over. The reading rests mainly on the word aliyat ('upper story'). The stam objects in M4, but M5 answers the objection, so the reading stands.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "The other of Rav and Shmuel reads the verse as describing a large veranda that was divided in two. The reading rests mainly on the word kir ('wall'). The stam objects in M6, but M7 answers the objection, so the reading stands.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M1",
+        "M2",
+        "M3"
+      ],
+      "explanation": "The objection works from the verse's wording. On the assumption that every word in the verse must be accounted for, the word kir fits the veranda view (a dividing wall), and the stam asks what it means on the upper-story view. M5 answers it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M1",
+        "M4"
+      ],
+      "explanation": "The answer re-reads kir through a related word: not 'wall' but kiruy, 'roofing'. This makes the upper-story view fit the verse's wording, and M4 is answered.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M1",
+        "M2",
+        "M3"
+      ],
+      "explanation": "This objection mirrors M4. The word aliyat fits the upper-story view, and the stam asks what it means on the veranda view. M7 answers it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M1",
+        "M6"
+      ],
+      "explanation": "The answer re-reads aliyat through a related word as me'ula, 'the finest of the rooms'. With this reading the veranda view accounts for the word, so both views remain standing.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M8",
+        "M10",
+        "M11"
+      ],
+      "explanation": "Abaye (or Rabbi Yitzḥak) draws a rule of conduct from two biblical models. Elisha accepted the furnishings described in the verse (M8). Samuel's practice of not depending on others comes from the verse about Rama (M10) as Rabbi Yoḥanan reads it (M11). Both models are therefore presented as acceptable.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M11",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M10"
+      ],
+      "explanation": "Rabbi Yoḥanan reads 'for there was his house' as 'his house was with him wherever he went'. This reading supplies the evidence for Samuel's self-sufficiency that M9 relies on.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M13",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M12"
+      ],
+      "explanation": "Rabbi Yosei, son of Rabbi Ḥanina, generalizes from the verse. It is the woman who tells her husband that she perceives the guest's holiness, and from this ('from here') he derives that women judge guests better than men do.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M15",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M14",
+        "M12"
+      ],
+      "explanation": "This answers how she could know he was holy. The verse gives no basis, so the answer infers the sign she observed: no fly passed over his table, which is taken as a mark of holiness.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M16",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M14",
+        "M12"
+      ],
+      "explanation": "This is the alternative answer to the same question. On a linen sheet she never saw a seminal emission, and that is taken as evidence of his holiness. Neither this answer nor M15 refutes the other. Both stand.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M17",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M12"
+      ],
+      "explanation": "Rabbi Yosei, son of Rabbi Ḥanina, reads the stress in 'he is holy' as excluding someone: he is holy, but his attendant is not.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M18",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M17"
+      ],
+      "explanation": "A later verse about Geihazi approaching to push the woman away is offered as proof of M17's claim that the attendant was not holy.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M19",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M18"
+      ],
+      "explanation": "Rabbi Yosei, son of Rabbi Ḥanina, breaks the word lehodfa into hod yofya ('the majesty of her beauty') and reads it as Geihazi grabbing her indecently. This makes the verse in M18 actually show that he was not holy.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M21",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M20"
+      ],
+      "explanation": "The teaching, in the name of Rabbi Eliezer ben Ya'akov, plays on the word tamid ('continually') in 'passes by us continually'. Through that word, hosting a Torah scholar is likened to offering the daily tamid sacrifices.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "The passage is a phrase-by-phrase aggadic exposition of the Shunammite woman's plan to build a chamber for Elisha (II Kings 4:9-10). Rav and Shmuel disagree about what the 'small chamber on the roof' was. One says it was an uncovered upper story that was roofed over. The other says it was a large veranda divided in two. The Gemara challenges each view with a word of the verse that seems to fit only the other view (kir, aliyat). Each view answers by rereading that word ('they roofed it'; 'the finest of the rooms'), so both stand. The furnishings lead to the teaching attributed to Abaye (or Rabbi Yitzḥak): one may accept benefit like Elisha or refuse it like Samuel. Rabbi Yoḥanan backs the Samuel model by reading 'there was his house' to mean his household went with him wherever he went. Rabbi Yosei, son of Rabbi Ḥanina, learns from the verse that women recognize guests better than men. He also reads 'he is holy' as saying the attendant, Geihazi, was not holy, and proves it by breaking lehodfa into hod yofya. Rav and Shmuel give two signs by which the woman knew Elisha was holy (no fly on his table; no emission on his linen sheet). That dispute is also left undecided. The unit closes with Rabbi Eliezer ben Ya'akov's teaching, linked through the word tamid, that hosting a Torah scholar is like offering the daily tamid sacrifices.",
+    "open_questions": [
+      "Rav and Shmuel disagree twice (D1, D2), each time as 'one said… the other said'. Does the passage let us tell which sage holds which view, or whether the same sage takes the 'architectural' side in D1 and a particular sign in D2?",
+      "In D1, is either rereading (kir as roofing, aliyat as me'ula) more strained than the other? The Gemara answers both challenges in parallel and gives no preference.",
+      "M9 sets the Elisha and Samuel models side by side as equally acceptable. Does the passage hint that one is better, or is it simply permitting both?",
+      "Why would a fly not passing over his table, or no emission on his sheet, show holiness? The passage states the signs but does not explain why they count as evidence.",
+      "How does M13 (women judge guests better) relate to M17-M19 (Elisha holy, Geihazi not)? Are they two separate expositions of the same verse, or does the second develop the first?"
+    ],
+    "reading_notes": [
+      "The speaker of M9 is uncertain. The upstream summary gives 'Abaye (or Rabbi Yitzḥak)', so the attribution itself is disputed, and assigning it to Abaye alone in the move record is a simplification.",
+      "M21 is recorded with Rabbi Eliezer ben Ya'akov as speaker, but the summary describes a chain: Rabbi Yosei, son of Rabbi Ḥanina, citing Rabbi Eliezer ben Ya'akov. Which sage is the teacher and which the transmitter depends on how the attribution is read.",
+      "M17 and M19 are attributed to Rabbi Yosei, son of Rabbi Ḥanina, but only M19's quote actually names him. Assigning M17 to him depends on context (and possibly the gloss), not on its quoted words.",
+      "Thread T3 puts M13 (women recognize guests) together with M17-M19 (Geihazi not holy). Grouping them under 'her judgment of guests' is an editorial choice. M17-M19 are about Elisha's attendant, not about the woman's discernment.",
+      "The objections in D1 (M4, M6) assume that each word of the verse must be accounted for. That assumption is the analyst's reconstruction of why the stam objects; the passage does not state it.",
+      "The answers in M5 and M7 are wordplays: kir read as kiruy/kiruha ('roofing'), and aliyat read as me'ula ('most outstanding'). Rendering them in English depends on the translation, since the Aramaic gives only 'שקירוה' and 'מעולה שבבתים'.",
+      "In M19, lehodfa ('to push her away') is broken up into hod yofya ('the majesty of her beauty'). Reading this as an indecent grab is the translation's understanding of the phrase 'He grabbed her by the majesty of her beauty'.",
+      "Some quote_en renderings are fragmentary ('Every place where went'; 'who seeks to enjoy may enjoy as Elisha'). That reflects how the literal translation was cut into quotes, not missing content in the argument.",
+      "M15 and M16 are classed as sevara, meaning the signs are taken as observable evidence, not drawn from the verse. That classification is interpretive: the passage just states the signs as answers to 'from where did she know'.",
+      "The link between tamid ('continually') and the tamid offering in M21 is a play on the word. The passage gives no further reason why hospitality is like sacrifice."
+    ]
+  },
+  "verification": {
+    "moves": 21,
+    "verified": 21,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 6012,
+        "output": 5490,
+        "calls": 1,
+        "seconds": 39.7
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 10375,
+        "output": 1673,
+        "calls": 1,
+        "seconds": 14.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 9845,
+        "output": 2441,
+        "calls": 1,
+        "seconds": 20.8
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 8703,
+        "output": 2131,
+        "calls": 1,
+        "seconds": 23.6
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 21,
+    "verified_moves": 21,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 2,
+    "inferences": 15,
+    "tokens_in": 34935,
+    "tokens_out": 11735,
+    "calls": 4,
+    "seconds": 84.1
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

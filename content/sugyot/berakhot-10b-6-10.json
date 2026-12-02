@@ -1,0 +1,389 @@
+{
+  "ref": "Berakhot 10b:6-10",
+  "segments": [
+    "Berakhot 10b:6",
+    "Berakhot 10b:7",
+    "Berakhot 10b:8",
+    "Berakhot 10b:9",
+    "Berakhot 10b:10"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:22:17+00:00",
+  "topic": "A baraita on King Hezekiah's six actions, three the Sages agreed with and three they did not, and the Gemara's explanation of his intercalating Nisan in Nisan",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 10b:6",
+      "kind": "baraita",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "תנו רבנן ששה דברים עשה חזקיהו המלך על שלשה הודו לו ועל שלשה לא הודו לו",
+      "quote_en": "The Sages taught: King Hezekiah performed six actions.",
+      "summary": "A baraita introduces six actions of King Hezekiah: the Sages agreed with three and disagreed with three.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 10b:7",
+      "kind": "baraita",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "גנז ספר רפואות והודו לו כתת נחש הנחשת והודו לו",
+      "quote_en": "He suppressed the Book of Remedies, and they agreed with him.",
+      "summary": "The baraita lists the three actions the Sages agreed with: suppressing the Book of Remedies, grinding up the copper snake, and dragging his father's bones on a bed of ropes.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 10b:8",
+      "kind": "baraita",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "סתם מי גיחון ולא הודו לו קצץ דלתות היכל ושגרם למלך אשור ולא הודו לו עבר ניסן בניסן ולא הודו לו",
+      "quote_en": "He stopped up the waters of the Gihon, and they did not agree with him.",
+      "summary": "The baraita lists the three actions the Sages did not agree with: stopping up the Gihon, cutting off the Sanctuary doors and sending them to the king of Assyria, and intercalating Nisan in Nisan.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 10b:9",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ומי לית ליה לחזקיהו החדש הזה לכם ראש חדשים זה ניסן ואין אחר ניסן",
+      "quote_en": "Did Hezekiah not “This month will be for you the first of the months; this is Nisan, and no other is Nisan.",
+      "summary": "The Gemara challenges the report that Hezekiah intercalated Nisan in Nisan: the verse implies that only this month is Nisan, so how could he have added a second Nisan?",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [
+        "the verse \"This month will be for you the first of the months\""
+      ],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 10b:10",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אלא טעה בדשמואל",
+      "quote_en": "Rather, Hezekiah erred with regard to Shmuel,",
+      "summary": "The Gemara answers that Hezekiah did not knowingly add a second Nisan; his error concerned the rule that Shmuel would later state.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 10b:10",
+      "kind": "support",
+      "speaker": "Shmuel",
+      "speaker_era": "amora",
+      "quote_aramaic": "דאמר שמואל אין מעברין את השנה ביום שלשים של אדר הואיל וראוי לקובעו ניסן",
+      "quote_en": "Shmuel said: One may not intercalate the year on the thirtieth day of Adar, since it is fit to establish it Nisan.",
+      "summary": "Shmuel's ruling is cited: the year may not be intercalated on the thirtieth of Adar, because that day could be declared the first of Nisan.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 10b:10",
+      "kind": "resolution",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "סבר הואיל וראוי לא אמרינן",
+      "quote_en": "held we do not say: Since is fit to establish it",
+      "summary": "The Gemara explains that Hezekiah held that the day's mere fitness to become Nisan does not prevent intercalation, so he intercalated on the thirtieth of Adar. The Sages did not agree with this, and that settles the challenge.",
+      "responds_to": [
+        "M4",
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Which of King Hezekiah's six actions did the Sages agree with, and which did they reject?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "How could Hezekiah intercalate Nisan in Nisan, given the verse that implies only one Nisan?",
+      "move_ids": [
+        "M4",
+        "M5",
+        "M6",
+        "M7"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "May the year be made a leap year on the thirtieth day of Adar, a day that could still be declared the first of Nisan?",
+      "positions": [
+        {
+          "holder": "Hezekiah",
+          "holder_era": "unknown",
+          "view": "Yes. The day's mere fitness to become the first of Nisan does not block intercalation ('since it is fit' is not applied), so he intercalated on the thirtieth of Adar. This is what the baraita calls 'intercalating Nisan in Nisan'.",
+          "move_ids": [
+            "M3",
+            "M7"
+          ]
+        },
+        {
+          "holder": "the Sages",
+          "holder_era": "tanna",
+          "view": "No. They did not agree with Hezekiah's intercalation. The Gemara explains their objection through Shmuel's later rule: the thirtieth of Adar is fit to be fixed as Nisan, so the year may not be intercalated on it.",
+          "move_ids": [
+            "M3",
+            "M6"
+          ]
+        },
+        {
+          "holder": "Shmuel",
+          "holder_era": "amora",
+          "view": "One may not intercalate the year on the thirtieth of Adar, since it is fit to be established as Nisan.",
+          "move_ids": [
+            "M6"
+          ]
+        }
+      ],
+      "status": "resolved",
+      "resolution": "The Gemara rejects the idea that Hezekiah knowingly added a second Nisan against the verse. Instead it says he 'erred' (טעה) on the matter Shmuel would later state. He held that 'since it is fit' does not apply. The Sages, whose view matches Shmuel's rule, did not agree with him. By calling it an error, the passage sides against Hezekiah.",
+      "resolution_move_ids": [
+        "M4",
+        "M5",
+        "M6",
+        "M7"
+      ],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "ibbur ha-shana (intercalating the year)",
+      "kind": "concept",
+      "aramaic": "מעברין את השנה",
+      "meaning_here": "Making a leap year by adding an extra month. The question here is whether this may be done on the thirtieth day of Adar.",
+      "move_ids": [
+        "M6"
+      ]
+    },
+    {
+      "term": "ibbur Nisan be-Nisan",
+      "kind": "concept",
+      "aramaic": "עבר ניסן בניסן",
+      "meaning_here": "Hezekiah's intercalation, which the baraita describes as 'Nisan in Nisan'. The Gemara reads it as an intercalation made on the thirtieth of Adar, a day fit to become Nisan.",
+      "move_ids": [
+        "M3",
+        "M4",
+        "M5",
+        "M7"
+      ]
+    },
+    {
+      "term": "ho'il ve-ra'uy (since it is fit)",
+      "kind": "concept",
+      "aramaic": "הואיל וראוי לקובעו ניסן",
+      "meaning_here": "The idea that because the thirtieth of Adar could be declared the New Moon of Nisan, it already counts as possibly Nisan and so blocks intercalation. Shmuel accepts this; Hezekiah did not ('לא אמרינן').",
+      "move_ids": [
+        "M6",
+        "M7"
+      ]
+    },
+    {
+      "term": "zeh Nisan ve-ein acher Nisan",
+      "kind": "concept",
+      "aramaic": "זה ניסן ואין אחר ניסן",
+      "meaning_here": "The reading of Exodus 12:2 that only this month is Nisan, so a second Nisan cannot be added. This is the basis of the Gemara's challenge.",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "term": "genizah (suppression)",
+      "kind": "concept",
+      "aramaic": "גנז ספר רפואות",
+      "meaning_here": "Hezekiah's hiding away of the Book of Remedies, which the Sages approved.",
+      "move_ids": [
+        "M2"
+      ]
+    },
+    {
+      "term": "u-mi leit leih",
+      "kind": "formula",
+      "aramaic": "ומי לית ליה לחזקיהו",
+      "meaning_here": "A rhetorical challenge: 'Did Hezekiah not accept…?' It questions how the reported action fits with a known verse.",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "term": "ela ta'ah",
+      "kind": "formula",
+      "aramaic": "אלא טעה בדשמואל",
+      "meaning_here": "'Rather, he erred': the Gemara reinterprets the action as a mistake about a specific rule (Shmuel's), not as knowingly going against the verse.",
+      "move_ids": [
+        "M5"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M4",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M3"
+      ],
+      "explanation": "The Gemara reads the restrictive word \"zeh\" (\"this\") in \"This month will be for you the first of the months\" to mean that only this month is Nisan, and no other month is. It sets that reading against the baraita's report that Hezekiah \"intercalated Nisan in Nisan\" (M3), which seems to create a second Nisan. The exegesis is a standard inference from a limiting word, and the Gemara uses it to raise a difficulty. M5–M7 answer the difficulty by reinterpreting the baraita, not by rejecting the reading of the verse.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "ukimta",
+      "premise_move_ids": [
+        "M3",
+        "M4"
+      ],
+      "explanation": "\"Rather, Hezekiah erred\" limits the baraita's phrase \"intercalated Nisan in Nisan\" to a specific case. Hezekiah did not knowingly add a second Nisan. He made a mistake about the rule that Shmuel states. M6–M7 show that the case is intercalating on the thirtieth of Adar, a day that could become Nisan. This keeps both the verse and the baraita's report, so the contradiction raised in M4 goes away.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M5"
+      ],
+      "explanation": "Shmuel's ruling is cited in support of M5. It rests on reasoning from what could happen (\"ho'il\", \"since\"): the thirtieth of Adar may be declared the New Moon of Nisan, so it already counts as potentially Nisan, and intercalating on that day would be like intercalating in Nisan. This gives the baraita's phrase \"Nisan in Nisan\" a concrete meaning. The passage cites the ruling as an amora's statement and leaves it unchallenged.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M4",
+        "M5",
+        "M6",
+        "M3"
+      ],
+      "explanation": "The resolution explains Hezekiah's position with reasoning: he held \"we do not say 'since it is fit'\". In his view, a day that could become Nisan but has not been declared Nisan is still Adar, so intercalating on it is allowed. The baraita (M3) already reports that the Sages did not agree with him. Taken together, these answer the challenge in M4: Hezekiah did not violate the verse knowingly. He took a position on the 'since it is fit' principle that differed from the one represented by Shmuel's ruling. Nothing in the passage challenges this resolution.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "A baraita lists six actions of King Hezekiah. The Sages agreed with three of them: suppressing the Book of Remedies, grinding up the copper snake, and dragging his father's bones on a bed of ropes. They disagreed with three: stopping up the Gihon, cutting off the Sanctuary doors and sending them to the king of Assyria, and intercalating Nisan in Nisan. The Gemara challenges the last item. It reads \"This month will be for you the first of the months\" to mean that this month alone is Nisan, so how could Hezekiah have added a second Nisan? The Gemara answers that Hezekiah \"erred\" on the matter Shmuel addresses. Shmuel rules that the year may not be intercalated on the thirtieth of Adar, because that day could still be fixed as Nisan. Hezekiah held that \"since it is fit\" is not applied, so he intercalated on that day. The challenge is settled by narrowing what the baraita's phrase refers to, and by calling the act an \"error\" the passage sides against Hezekiah.",
+    "open_questions": [
+      "The baraita says only that the Sages \"did not agree.\" The analysis ties their objection to Shmuel's rule. Does the passage itself make that link, or does it say only that Hezekiah erred on Shmuel's matter?",
+      "Did Hezekiah consciously hold that \"since it is fit\" is not applied, or did he simply overlook the issue? \"Erred\" (טעה) together with \"he held\" (סבר) could support either reading.",
+      "The passage explains only the intercalation item. Why the Sages agreed or disagreed with the other five actions is left unexplained in this unit.",
+      "Hezekiah lived long before Shmuel, so in what sense did he err \"with regard to Shmuel\"? Is the rule being treated as older law that Shmuel later stated? The passage does not say."
+    ],
+    "reading_notes": [
+      "Some English quotes are fragmentary and should be checked against the literal translation. M4's quote_en (\"Did Hezekiah not 'This month…\") is missing a verb. M7's quote_en (\"held we do not say: Since is fit to establish it\") is also broken. The meaning has to be reconstructed from the Aramaic: ומי לית ליה (\"does he not hold\") and סבר הואיל וראוי לא אמרינן (\"he held: we do not say 'since it is fit'\").",
+      "M2's summary includes the third agreed action (dragging his father's bones), but the quoted Aramaic covers only the first two. That item depends on the rest of the segment, which is not quoted.",
+      "Calling Shmuel's rule something he 'would later state' is the analysis's way of handling the chronology. The text says only בדשמואל, \"in the matter of Shmuel.\"",
+      "Hezekiah's era is recorded as 'unknown' because he is a biblical king, not a tanna or amora. His 'position' is the Gemara's reconstruction, not a statement he makes in the passage.",
+      "The dispute lists Shmuel and the Sages as separate positions that say the same thing. Treating the Sages' unexplained disagreement as identical to Shmuel's rule is interpretive.",
+      "Rendering הואיל וראוי as 'since it is fit' and קובעו ניסן as 'establish it as Nisan' follows a standard translation. The theory that potential status counts as actual status ('ho'il') is supplied by the analysis, not spelled out in the passage.",
+      "The resolution is described as siding against Hezekiah because the Gemara uses the word 'erred.' This is how the passage concludes, not a ruling on the calendar law."
+    ]
+  },
+  "verification": {
+    "moves": 7,
+    "verified": 7,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 4251,
+        "output": 2265,
+        "calls": 1,
+        "seconds": 17.4
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 6005,
+        "output": 1885,
+        "calls": 1,
+        "seconds": 17.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 5475,
+        "output": 1374,
+        "calls": 1,
+        "seconds": 14.2
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 4847,
+        "output": 1590,
+        "calls": 1,
+        "seconds": 15.7
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 7,
+    "verified_moves": 7,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 1,
+    "inferences": 4,
+    "tokens_in": 20578,
+    "tokens_out": 7114,
+    "calls": 4,
+    "seconds": 51.1
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

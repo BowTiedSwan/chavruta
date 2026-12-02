@@ -1,0 +1,317 @@
+{
+  "ref": "Berakhot 10b:11-13",
+  "segments": [
+    "Berakhot 10b:11",
+    "Berakhot 10b:12",
+    "Berakhot 10b:13"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:22:39+00:00",
+  "topic": "Whether a prayer is answered on one's own merit or the merit of others: Rabbi Yosei ben Zimra's principle, shown through Moses and Hezekiah",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 10b:11",
+      "kind": "statement",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רבי יוחנן משום רבי יוסי בן זמרא כל התולה בזכות עצמו תולין לו בזכות אחרים",
+      "quote_en": "Rabbi Yoḥanan said in the name of Rabbi Yosei ben Zimra",
+      "summary": "Rabbi Yoḥanan, quoting Rabbi Yosei ben Zimra, states a principle that works in reverse: whoever relies on his own merit is answered through the merit of others, and whoever relies on others' merit is answered through his own.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 10b:12",
+      "kind": "verse",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "משה תלה בזכות אחרים שנאמר זכר לאברהם ליצחק ולישראל עבדיך",
+      "quote_en": "he based upon the merit of others",
+      "summary": "The first proof is Moses. He relied on the merit of the patriarchs in his prayer, as Exodus 32:13 shows.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 10b:12",
+      "kind": "support",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "תלו לו בזכות עצמו שנאמר ויאמר להשמידם לולי משה בחירו עמד בפרץ לפניו",
+      "quote_en": "And He said He would destroy them",
+      "summary": "Psalms 106:23 says the outcome came through Moses' own merit, which bears out the second half of the principle.",
+      "responds_to": [
+        "M1",
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 10b:13",
+      "kind": "verse",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "חזקיהו תלה בזכות עצמו דכתיב זכר נא את אשר התהלכתי לפניך",
+      "quote_en": "Hezekiah, based upon his own merit",
+      "summary": "The opposite case is Hezekiah. He relied on his own merit, as Isaiah 38:3 shows.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 10b:13",
+      "kind": "support",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "תלו לו בזכות אחרים שנאמר וגנותי אל העיר הזאת להושיעה למעני ולמען דוד עבדי",
+      "quote_en": "it was based upon the merit of others",
+      "summary": "II Kings 19:34 says the answer came for the sake of God and David, meaning through the merit of others, which bears out the first half of the principle.",
+      "responds_to": [
+        "M1",
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 10b:13",
+      "kind": "support",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "והיינו דרבי יהושע בן לוי",
+      "quote_en": "And that is what Rabbi Yehoshua ben Levi",
+      "summary": "The Gemara says the Hezekiah case matches a teaching of Rabbi Yehoshua ben Levi.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 10b:13",
+      "kind": "statement",
+      "speaker": "Rabbi Yehoshua ben Levi",
+      "speaker_era": "amora",
+      "quote_aramaic": "מאי דכתיב הנה לשלום מר לי מר אפילו בשעה ששיגר לו הקדוש ברוך הוא שלום מר הוא לו",
+      "quote_en": "even when the Holy One, Blessed be He, sent him peace it was bitter for him",
+      "summary": "Rabbi Yehoshua ben Levi reads Isaiah 38:17 to mean that even when God sent Hezekiah peace, it was bitter for him.",
+      "responds_to": [
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Is a person answered through his own merit or through the merit of others, depending on which he relied on in his prayer?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7"
+      ]
+    }
+  ],
+  "disputes": [],
+  "terms": [
+    {
+      "term": "toleh bizkhut atzmo",
+      "kind": "concept",
+      "aramaic": "התולה בזכות עצמו",
+      "meaning_here": "Basing one's prayer or request on one's own merit. Under the principle, a person who does this is answered through the merit of others, as happened to Hezekiah.",
+      "move_ids": [
+        "M1",
+        "M4"
+      ]
+    },
+    {
+      "term": "zekhut acherim",
+      "kind": "concept",
+      "aramaic": "בזכות אחרים",
+      "meaning_here": "The merit of others, such as the patriarchs or David. A person who relies on it is answered through his own merit, as happened to Moses.",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M5"
+      ]
+    },
+    {
+      "term": "teluyin lo",
+      "kind": "concept",
+      "aramaic": "תולין לו",
+      "meaning_here": "How the answer to the prayer is attributed: the merit on which Heaven bases its response. This can differ from the merit the person invoked.",
+      "move_ids": [
+        "M1",
+        "M3",
+        "M5"
+      ]
+    },
+    {
+      "term": "ve-haynu",
+      "kind": "formula",
+      "aramaic": "והיינו דרבי יהושע בן לוי",
+      "meaning_here": "\"And that is what [X said]\": the Gemara points out that an existing teaching, here Rabbi Yehoshua ben Levi's reading of Isaiah 38:17, matches the case of Hezekiah.",
+      "move_ids": [
+        "M6",
+        "M7"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "other",
+      "premise_move_ids": [],
+      "explanation": "Rabbi Yoḥanan passes on a teaching from Rabbi Yosei ben Zimra: whoever relies on his own merit is answered through the merit of others, and the reverse. The statement gives no reasoning of its own. The Gemara grounds it afterwards in readings of verses about Moses (M2–M3) and Hezekiah (M4–M5), and the passage accepts it without challenge.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M1",
+        "M2"
+      ],
+      "explanation": "Moses' prayer (Exodus 32:13, M2) appeals to Abraham, Isaac and Israel. Psalms 106:23 says destruction was averted because 'Moses, His chosen' stood in the breach, so the Gemara reads the outcome as credited to Moses' own merit. Putting the prayer verse next to the outcome verse illustrates the second half of the principle. The proof goes unchallenged.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M1",
+        "M4"
+      ],
+      "explanation": "Hezekiah's prayer (Isaiah 38:3, M4) appeals to his own conduct. God answers in II Kings 19:34 'for My sake and for the sake of David, My servant', so the Gemara reads the answer as coming through the merit of others. This illustrates the first half of the principle and mirrors the Moses proof. The proof goes unchallenged.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "other",
+      "premise_move_ids": [
+        "M5",
+        "M7"
+      ],
+      "explanation": "'And that is what Rabbi Yehoshua ben Levi said' (והיינו) links the conclusion about Hezekiah to an independent amoraic teaching. It presents Rabbi Yehoshua ben Levi's reading of Isaiah 38:17 as matching the Hezekiah case, which backs up M5. It is a link to another teaching, not a new derivation, and nothing in the passage disputes it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "derasha_other",
+      "premise_move_ids": [],
+      "explanation": "Rabbi Yehoshua ben Levi reads Isaiah 38:17 ('Behold, for my peace I had great bitterness') to mean that even when God sent Hezekiah peace, it was bitter for him. In the text he does not say why it was bitter. The explanation that God did not take Hezekiah's merit into account comes only from the explanatory gloss, but the Gemara's link in M6 implies that connection to the Hezekiah case. Nothing in the passage challenges this reading.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "The passage asks whether a person whose prayer is answered is answered through his own merit or through the merit of others. Rabbi Yoḥanan, quoting Rabbi Yosei ben Zimra, gives a principle that runs in reverse: whoever relies on his own merit is answered through the merit of others, and whoever relies on the merit of others is answered through his own. The Gemara's anonymous voice backs this up with two matching cases built from paired verses. Moses appealed to the merit of the patriarchs (Exodus 32:13) and was credited with saving Israel himself (Psalms 106:23). Hezekiah appealed to his own conduct (Isaiah 38:3) and was answered \"for My sake and for the sake of David, My servant\" (II Kings 19:34). The Gemara then links the Hezekiah case to Rabbi Yehoshua ben Levi's reading of Isaiah 38:17, that even when God sent Hezekiah peace it was bitter for him. Nothing in the passage disputes or challenges any of this, so the principle stands as stated and illustrated.",
+    "open_questions": [
+      "Is the principle meant to describe how merit works, or to teach something about humility in prayer? The passage itself does not say which.",
+      "In the Moses case, Exodus 32:13 is Moses' prayer, but is Psalms 106:23 about how that same prayer was answered or about Moses' role more generally? The proof depends on reading the two verses as describing one event.",
+      "In the Hezekiah case, the plea for healing (Isaiah 38:3) and the protection of the city (II Kings 19:34) come from related but separate narratives. The passage reads the verse about saving the city as the answer to the personal plea, and it does not explain why the two can be linked.",
+      "Rabbi Yehoshua ben Levi does not say in the text why the peace was bitter. The Gemara's 'and that is what' (והיינו) assumes his teaching fits the Hezekiah case, but how exactly it fits is left unstated.",
+      "Does the principle apply to everyone who prays, or only to righteous figures like Moses and Hezekiah? The passage gives no scope."
+    ],
+    "reading_notes": [
+      "The idea that Hezekiah felt bitter because God did not take his own merit into account comes from the explanatory gloss, not from Rabbi Yehoshua ben Levi. In the text he says only that even when God sent peace, it was bitter for him.",
+      "'Relies on' (תולה) and 'they make it depend for him' (תולין לו) are understood here as relying on merit in prayer, and as Heaven crediting the answer to a particular merit. The specific setting of prayer is an interpretive framing taken from the examples.",
+      "The two cases are treated as mirror images, each proving one half of the reversal principle. This symmetry is a reconstruction of how the anonymous voice builds the argument, though the text sets it up clearly.",
+      "Isaiah 38:17 ('for my peace I had great bitterness') is read through Rabbi Yehoshua ben Levi's interpretation. A plain reading of the verse might give it a different sense, and how it is translated affects how strongly it supports the Hezekiah case.",
+      "The principle is attributed in two layers: Rabbi Yoḥanan passes it on in the name of Rabbi Yosei ben Zimra. The proofs from verses belong to the Gemara's anonymous voice, not to either sage."
+    ]
+  },
+  "verification": {
+    "moves": 7,
+    "verified": 7,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 4109,
+        "output": 2275,
+        "calls": 1,
+        "seconds": 22.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 5713,
+        "output": 678,
+        "calls": 1,
+        "seconds": 9.2
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 5183,
+        "output": 1446,
+        "calls": 1,
+        "seconds": 13.7
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 4178,
+        "output": 1213,
+        "calls": 1,
+        "seconds": 13.1
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 7,
+    "verified_moves": 7,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 0,
+    "inferences": 5,
+    "tokens_in": 19183,
+    "tokens_out": 5612,
+    "calls": 4,
+    "seconds": 49.7
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

@@ -1,0 +1,725 @@
+{
+  "ref": "Berakhot 3a:15-3b:9",
+  "segments": [
+    "Berakhot 3a:15",
+    "Berakhot 3b:1",
+    "Berakhot 3b:2",
+    "Berakhot 3b:3",
+    "Berakhot 3b:4",
+    "Berakhot 3b:5",
+    "Berakhot 3b:6",
+    "Berakhot 3b:7",
+    "Berakhot 3b:8",
+    "Berakhot 3b:9"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:01:56+00:00",
+  "topic": "Why the baraita gives three separate reasons (suspicion, collapse, demons) for not entering a ruin",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 3a:15",
+      "kind": "baraita",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "תנו רבנן מפני שלשה דברים אין נכנסין לחורבה מפני חשד מפני המפולת ומפני המזיקין",
+      "quote_en": "The Sages taught, for three reasons one may not enter a ruin",
+      "summary": "A baraita gives three reasons not to enter a ruin: suspicion, collapse and demons.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 3a:15",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מפני חשד ותיפוק ליה משום מפולת",
+      "quote_en": "Let this be derived because of collapse.",
+      "summary": "The Gemara asks why suspicion is needed as a reason when collapse is already enough.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 3b:1",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "בחדתי",
+      "quote_en": "in new,",
+      "summary": "Suspicion is needed for a new ruin, which is in no danger of collapse.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 3b:2",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ותיפוק ליה משום מזיקין",
+      "quote_en": "And let this be derived because of demons?",
+      "summary": "The Gemara objects that, even for a new ruin, demons alone would be enough reason.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 3b:2",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מזיקין בתרי",
+      "quote_en": "where two",
+      "summary": "Suspicion is needed when two people enter, since demons are no concern for two.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 3b:3",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אי בתרי חשד נמי ליכא",
+      "quote_en": "if there are two there is no suspicion either.",
+      "summary": "The Gemara objects that when two enter there is no suspicion either.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 3b:3",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "בתרי ופריצי",
+      "quote_en": "two individuals immoral",
+      "summary": "The case is two people known to be immoral, where suspicion still applies.",
+      "responds_to": [
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 3b:4",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מפני המפולת ותיפוק ליה משום חשד ומזיקין",
+      "quote_en": "Let be derived from suspicion and demons.",
+      "summary": "The Gemara asks why collapse is needed when suspicion and demons are enough.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 3b:5",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "בתרי וכשרי",
+      "quote_en": "two upstanding individuals",
+      "summary": "Collapse is needed when two upstanding people enter: there is no suspicion and no demons.",
+      "responds_to": [
+        "M8"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 3b:6",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מפני המזיקין ותיפוק ליה מפני חשד ומפולת",
+      "quote_en": "Let be derived from suspicion and collapse.",
+      "summary": "The Gemara asks why demons are needed when suspicion and collapse are enough.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 3b:7",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "בחורבה חדתי ובתרי וכשרי",
+      "quote_en": "new two upstanding",
+      "summary": "Demons are needed for a new ruin entered by two upstanding people, where neither collapse nor suspicion applies.",
+      "responds_to": [
+        "M10"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M12",
+      "segment_ref": "Berakhot 3b:8",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אי בתרי מזיקין נמי ליכא",
+      "quote_en": "if there are two people, there is also no demons.",
+      "summary": "The Gemara objects that demons are no concern for two people either.",
+      "responds_to": [
+        "M11"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M13",
+      "segment_ref": "Berakhot 3b:9",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "במקומן חיישינן",
+      "quote_en": "in their place, we are concerned",
+      "summary": "In a place where demons are found, there is concern even for two people.",
+      "responds_to": [
+        "M12"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M14",
+      "segment_ref": "Berakhot 3b:9",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ואיבעית אימא לעולם בחד ובחורבה חדתי דקאי בדברא",
+      "quote_en": "And if you wish, say Actually, to an individual a new ruin located in a field.",
+      "summary": "Second answer: the case is one person in a new ruin in a field. A woman is rarely found in a field, so there is no suspicion, but demons are still a concern.",
+      "responds_to": [
+        "M12"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Why is suspicion needed as a separate reason?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "Why is collapse needed as a separate reason?",
+      "move_ids": [
+        "M8",
+        "M9"
+      ]
+    },
+    {
+      "id": "T3",
+      "question": "Why are demons needed as a separate reason?",
+      "move_ids": [
+        "M10",
+        "M11",
+        "M12",
+        "M13",
+        "M14"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "Is there a concern of suspicion when two people enter a ruin together?",
+      "positions": [
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "When two enter, there is no suspicion either.",
+          "move_ids": [
+            "M6"
+          ]
+        },
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "Suspicion still applies when the two are known to be immoral.",
+          "move_ids": [
+            "M7"
+          ]
+        }
+      ],
+      "status": "reconciled_by_distinction",
+      "resolution": "The Gemara narrows the case of suspicion to two immoral people, so suspicion still counts as a separate reason, and it uses two upstanding people for the cases where suspicion does not apply.",
+      "resolution_move_ids": [
+        "M7",
+        "M9",
+        "M11"
+      ],
+      "distinction": "Two ordinary people raise no suspicion, but two immoral people (פריצי) do. Two upstanding people (כשרי) do not, as M9 and M11 assume."
+    },
+    {
+      "id": "D2",
+      "question": "Is there a concern of demons when two people enter a ruin together?",
+      "positions": [
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "Demons are no concern for two people.",
+          "move_ids": [
+            "M5",
+            "M12"
+          ]
+        },
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "In a place where demons are found, they are a concern even for two.",
+          "move_ids": [
+            "M13"
+          ]
+        }
+      ],
+      "status": "reconciled_by_distinction",
+      "resolution": "The passage gives two answers and does not choose between them: either demons are a concern for two people in demons' own places, or the case is one person in a new ruin in a field.",
+      "resolution_move_ids": [
+        "M13",
+        "M14"
+      ],
+      "distinction": "In general two people need not worry about demons, but in demons' own places (במקומן) they must. Second answer: the case is one person in a new ruin in a field, where there is no suspicion and no collapse but demons remain a concern."
+    }
+  ],
+  "terms": [
+    {
+      "term": "churba",
+      "kind": "concept",
+      "aramaic": "לחורבה",
+      "meaning_here": "A ruined building, which a person should not enter.",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "term": "chashad",
+      "kind": "concept",
+      "aramaic": "חשד",
+      "meaning_here": "Suspicion of sexual impropriety when someone enters a secluded ruin.",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M6"
+      ]
+    },
+    {
+      "term": "mapolet",
+      "kind": "concept",
+      "aramaic": "המפולת",
+      "meaning_here": "The danger that the ruin collapses.",
+      "move_ids": [
+        "M1",
+        "M8"
+      ]
+    },
+    {
+      "term": "mazikin",
+      "kind": "concept",
+      "aramaic": "המזיקין",
+      "meaning_here": "Demons. According to the sugya they threaten a lone person, not two, except in their own places.",
+      "move_ids": [
+        "M1",
+        "M4",
+        "M5",
+        "M10",
+        "M12"
+      ]
+    },
+    {
+      "term": "chadti",
+      "kind": "concept",
+      "aramaic": "בחדתי",
+      "meaning_here": "A new ruin, with no danger of collapse.",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "term": "peritzi",
+      "kind": "concept",
+      "aramaic": "ופריצי",
+      "meaning_here": "People known to be immoral. Suspicion applies to them even when there are two.",
+      "move_ids": [
+        "M7"
+      ]
+    },
+    {
+      "term": "kesherei",
+      "kind": "concept",
+      "aramaic": "וכשרי",
+      "meaning_here": "Upstanding people, about whom there is no suspicion.",
+      "move_ids": [
+        "M9",
+        "M11"
+      ]
+    },
+    {
+      "term": "bimkoman",
+      "kind": "concept",
+      "aramaic": "במקומן חיישינן",
+      "meaning_here": "In a place where demons are found there is concern, even for two people.",
+      "move_ids": [
+        "M13"
+      ]
+    },
+    {
+      "term": "dabra",
+      "kind": "concept",
+      "aramaic": "בדברא",
+      "meaning_here": "An open field. A woman is rarely found there, so there is no suspicion.",
+      "move_ids": [
+        "M14"
+      ]
+    },
+    {
+      "term": "tifuk lei",
+      "kind": "formula",
+      "aramaic": "ותיפוק ליה",
+      "meaning_here": "'Let it be derived from': the challenge that one reason is unnecessary because the others already cover it.",
+      "move_ids": [
+        "M2",
+        "M4",
+        "M8",
+        "M10"
+      ]
+    },
+    {
+      "term": "i ba'it eima",
+      "kind": "formula",
+      "aramaic": "ואיבעית אימא",
+      "meaning_here": "Brings in a second answer to the objection about demons.",
+      "move_ids": [
+        "M14"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M2",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "A redundancy argument: if collapse already forbids entering a ruin, listing suspicion seems unnecessary. The challenge assumes that each reason in the baraita must do work of its own. M3 answers it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "ukimta",
+      "premise_move_ids": [
+        "M1",
+        "M2"
+      ],
+      "explanation": "The answer restricts the suspicion reason to a new ruin ('bechadti'), where collapse does not apply, so suspicion is not redundant there. M4 refines this rather than overturning it: the case is narrowed further in M5 and M7.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M1",
+        "M3"
+      ],
+      "explanation": "A redundancy argument again: even in a new ruin, the demons reason would forbid entry, so suspicion is still unnecessary. M5 answers it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "ukimta",
+      "premise_move_ids": [
+        "M4"
+      ],
+      "explanation": "The case is restricted further to two people entering. This relies on the premise that demons are no concern for two, which removes the demons reason. M6 challenges it, and M7 answers by narrowing the case again.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M5"
+      ],
+      "explanation": "The challenge reasons that when two people enter, suspicion does not apply either, so the case in M5 leaves suspicion without work to do. M7 answers it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "ukimta",
+      "premise_move_ids": [
+        "M6",
+        "M5",
+        "M3"
+      ],
+      "explanation": "The case is restricted to two people known to be immoral ('betarei uferitzei'). Here suspicion applies even though there are two, while collapse (a new ruin) and demons (two people) do not. Thread T1 ends here, so suspicion has a case of its own.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M8",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "A redundancy argument: suspicion and demons seem to cover every case, so collapse looks unnecessary. M9 answers it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "ukimta",
+      "premise_move_ids": [
+        "M8",
+        "M5",
+        "M6"
+      ],
+      "explanation": "The answer restricts the collapse reason to two upstanding people. It reuses premises already set out in the passage: two people removes demons (M5), and upstanding people remove suspicion. Only collapse is left. No move challenges this.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M10",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "A redundancy argument: suspicion and collapse seem to make the demons reason unnecessary. M11 answers it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M11",
+      "kind": "ukimta",
+      "premise_move_ids": [
+        "M10",
+        "M3",
+        "M9"
+      ],
+      "explanation": "The answer restricts the demons reason to a new ruin entered by two upstanding people. A new ruin removes collapse, and upstanding people remove suspicion. M12 points out that this clashes with the passage's own premise that demons are no concern for two. M13 and M14 answer that objection: M13 keeps the two-person case by restricting it to a demon-frequented place.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M12",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M11",
+        "M5"
+      ],
+      "explanation": "An internal-consistency objection: the passage assumed in M5 that demons are no concern for two, so the case in M11 leaves demons with no work either. M13 and M14 answer it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M13",
+      "kind": "ukimta",
+      "premise_move_ids": [
+        "M12",
+        "M11"
+      ],
+      "explanation": "First answer: in a place where demons are found ('bimkoman'), there is concern even for two people. This narrows the M5 premise to ordinary places and keeps the M11 case.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M14",
+      "kind": "ukimta",
+      "premise_move_ids": [
+        "M12",
+        "M3"
+      ],
+      "explanation": "Second answer ('ve'i ba'it eima'): the case is one person in a new ruin in a field. Suspicion is removed by a piece of reasoning in the text: a woman is rarely found in a field. The new ruin removes collapse. Demons remain a concern for a single person. This avoids the two-person premise altogether. The passage leaves both answers standing as alternatives.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 3a:15",
+      "target_ref": "Mishneh Torah, Murderer and the Preservation of Life 12:6",
+      "target_work": "Mishneh Torah, Murderer and the Preservation of Life",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 3a:15",
+      "target_ref": "Mishneh Torah, Prayer and the Priestly Blessing 5:6",
+      "target_work": "Mishneh Torah, Prayer and the Priestly Blessing",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 3a:15",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 19",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 3a:15",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 79",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 3a:15",
+      "target_ref": "Shulchan Arukh, Orach Chayim 90:6",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 3a:15",
+      "target_ref": "Tur, Orach Chayim 90",
+      "target_work": "Tur",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "A baraita (M1) gives three reasons not to enter a ruin: suspicion, collapse and demons. For each reason in turn, the Gemara's anonymous voice (stam) asks why it is needed when the other two seem to cover every case. The Gemara answers each time by finding a case where only that reason applies. Suspicion is placed in a new ruin, which removes collapse, entered by two people, which removes demons. When the Gemara objects that two people raise no suspicion either, the case is narrowed to two immoral people (M3–M7). Collapse is placed with two upstanding people, which removes suspicion and demons (M9). Demons are placed in a new ruin with two upstanding people (M11). That runs into the passage's own assumption that two people need not fear demons, and the passage gives two answers without choosing between them. Either demons are a concern even for two in places where demons are found (M13), or the case is one person in a new ruin in a field, where there is no suspicion because a woman is rarely found in a field (M14). The passage ends by showing that each of the three reasons covers a case of its own, and both answers in the last step are left standing.",
+    "open_questions": [
+      "M13 and M14 are two answers to the same objection. Does the second ('if you wish, say') mean the first is weaker, or are they simply parallel? The passage does not say.",
+      "If demons are a concern for two only in places where demons are found (M13), does that weaken the ukimta in M5 and M7, which relied on two people having no concern of demons? The passage does not go back to that question.",
+      "Why does the Gemara give no alternative answer for collapse (M9), when it gives two for demons? Is it because no move challenges the two-upstanding-people case?",
+      "In M7 (two immoral people in a new ruin), why does suspicion apply to two even though M6 said it does not? The passage only implies that being known as immoral is what makes the difference.",
+      "Does the field in M14 do any work beyond removing suspicion? For example, is a field itself a place where demons are found, as in M13? The text does not say."
+    ],
+    "reading_notes": [
+      "The whole passage rests on an unstated assumption: each reason in the baraita must cover a case the others do not. M2, M8 and M10 all apply it, but the text never says it outright. This is my reconstruction of what drives the challenges.",
+      "The Gemara's answers are given in very short phrases: 'bechadti' (new), 'betarei' (two), 'peritzei' (immoral), 'kashrei' (upstanding), 'bimkoman' (in their place). Several quote_en fields are only fragments ('in new,', 'where two', 'new two upstanding'). Full readings like 'a new ruin' or 'two people known to be immoral' fill in words the text leaves out.",
+      "For collapse (M9), the text says only 'two upstanding individuals'. It does not say the ruin is old. That only collapse is left assumes an old ruin by contrast with the new one in M3 and M11. This is an inference, not a stated detail.",
+      "M7 keeps the earlier conditions (a new ruin, two people) and adds 'immoral'. Reading the answers as building on each other follows from the order of the challenges, not from anything the text says explicitly.",
+      "The text treats 'two people, so no suspicion' (M6) and 'two people, so no demons' (M5, M12) as given premises. It does not argue for either.",
+      "'Bimkoman' (M13) is read here as 'a place where demons are found'. Whose place is meant, and whether a ruin itself counts as such a place, depends on the reading. If a ruin is always such a place, M5 would be weakened.",
+      "In M14, the reason suspicion falls away (a woman is rarely found in a field) is part of the Gemara's own answer as the move records it. It is not taken from the explanatory gloss.",
+      "The codification entries (Mishneh Torah, Sefer Mitzvot Gadol, Tur, Shulchan Arukh) are outside the passage and were not used in this analysis."
+    ]
+  },
+  "verification": {
+    "moves": 14,
+    "verified": 14,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 8748,
+        "output": 6449,
+        "calls": 2,
+        "seconds": 47.9
+      },
+      "attempts": 2,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 6798,
+        "output": 1903,
+        "calls": 1,
+        "seconds": 17.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 6268,
+        "output": 2380,
+        "calls": 1,
+        "seconds": 21.6
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 6999,
+        "output": 1906,
+        "calls": 1,
+        "seconds": 21.1
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 14,
+    "verified_moves": 14,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 2,
+    "inferences": 13,
+    "tokens_in": 28813,
+    "tokens_out": 12638,
+    "calls": 5,
+    "seconds": 90.6
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

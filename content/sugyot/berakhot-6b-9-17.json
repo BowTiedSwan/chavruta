@@ -1,0 +1,783 @@
+{
+  "ref": "Berakhot 6b:9-17",
+  "segments": [
+    "Berakhot 6b:9",
+    "Berakhot 6b:10",
+    "Berakhot 6b:11",
+    "Berakhot 6b:12",
+    "Berakhot 6b:13",
+    "Berakhot 6b:14",
+    "Berakhot 6b:15",
+    "Berakhot 6b:16",
+    "Berakhot 6b:17"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:10:09+00:00",
+  "topic": "How one walks to and from the synagogue, running to Torah study even on Shabbat, and a series of sayings on what the real reward lies in for different activities",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 6b:9",
+      "kind": "statement",
+      "speaker": "Rav Huna",
+      "speaker_era": "amora",
+      "quote_aramaic": "היוצא מבית הכנסת אל יפסיע פסיעה גסה",
+      "quote_en": "One who leaves the synagogue should not take large strides",
+      "summary": "Rav Huna, as reported by Rabbi Ḥelbo, rules that one leaving the synagogue should not take large strides.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 6b:9",
+      "kind": "statement",
+      "speaker": "Abaye",
+      "speaker_era": "amora",
+      "quote_aramaic": "לא אמרן אלא למיפק אבל למיעל מצוה למרהט",
+      "quote_en": "was only said to leaving However, to entering it is a mitzva to run",
+      "summary": "Abaye limits Rav Huna's rule to leaving the synagogue and says that running when entering is a mitzva.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 6b:9",
+      "kind": "verse",
+      "speaker": "Abaye",
+      "speaker_era": "amora",
+      "quote_aramaic": "שנאמר נרדפה לדעת את ה׳",
+      "quote_en": "As it is said: eagerly strive to know the Lord”",
+      "summary": "A verse about eagerly striving to know God is brought to support running to the synagogue.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [
+        "Hosea 6:3"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 6b:10",
+      "kind": "story",
+      "speaker": "Rabbi Zeira",
+      "speaker_era": "amora",
+      "quote_aramaic": "מריש כי הוה חזינא להו לרבנן דקא רהטי לפרקא בשבתא אמינא קא מחליין רבנן שבתא",
+      "quote_en": "Initially, when I saw the Sages running to the lecture on Shabbat, I said: These Sages are desecrating Shabbat.",
+      "summary": "Rabbi Zeira tells that at first he thought Sages who ran to the lecture on Shabbat were desecrating Shabbat.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 6b:10",
+      "kind": "statement",
+      "speaker": "Rabbi Yehoshua ben Levi",
+      "speaker_era": "amora",
+      "quote_aramaic": "לעולם ירוץ אדם לדבר הלכה ואפילו בשבת",
+      "quote_en": "One should always run for a matter of halakha, even on Shabbat,",
+      "summary": "Rabbi Yehoshua ben Levi, as reported by Rabbi Tanḥum, teaches that one should always run to a matter of halakha, even on Shabbat.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 6b:10",
+      "kind": "verse",
+      "speaker": "Rabbi Yehoshua ben Levi",
+      "speaker_era": "amora",
+      "quote_aramaic": "שנאמר אחרי ה׳ ילכו כאריה ישאג",
+      "quote_en": "as it is stated: “They shall walk after the Lord, who will roar like a lion”",
+      "summary": "The verse about walking after God, who roars like a lion, is the proof text for running to Torah study.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [
+        "Hosea 11:10"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 6b:10",
+      "kind": "resolution",
+      "speaker": "Rabbi Zeira",
+      "speaker_era": "amora",
+      "quote_aramaic": "אנא נמי רהיטנא",
+      "quote_en": "I too run.",
+      "summary": "After hearing this teaching, Rabbi Zeira drops his first view and runs to the lecture himself.",
+      "responds_to": [
+        "M4",
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 6b:11",
+      "kind": "statement",
+      "speaker": "Rabbi Zeira",
+      "speaker_era": "amora",
+      "quote_aramaic": "אגרא דפרקא רהטא",
+      "quote_en": "The reward for the lecture is running.",
+      "summary": "Rabbi Zeira says that the reward for attending a lecture comes from the running to it.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 6b:12",
+      "kind": "statement",
+      "speaker": "Abaye",
+      "speaker_era": "amora",
+      "quote_aramaic": "אגרא דכלה דוחקא",
+      "quote_en": "The reward for the kalla is the crowding.",
+      "summary": "Abaye says that the reward for attending the kalla comes from putting up with the crowding.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 6b:13",
+      "kind": "statement",
+      "speaker": "Rava",
+      "speaker_era": "amora",
+      "quote_aramaic": "אגרא דשמעתא סברא",
+      "quote_en": "The reward for traditions is the logical",
+      "summary": "Rava says that the reward for learning traditions comes from the logical reasoning.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 6b:14",
+      "kind": "statement",
+      "speaker": "Rav Pappa",
+      "speaker_era": "amora",
+      "quote_aramaic": "אגרא דבי טמיא שתיקותא",
+      "quote_en": "The reward for a house of mourning [bei tammaya] is silence,",
+      "summary": "Rav Pappa says that the reward for visiting a house of mourning comes from keeping silent.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M12",
+      "segment_ref": "Berakhot 6b:15",
+      "kind": "statement",
+      "speaker": "Mar Zutra",
+      "speaker_era": "amora",
+      "quote_aramaic": "אגרא דתעניתא צדקתא",
+      "quote_en": "The reward for fasting is charity",
+      "summary": "Mar Zutra says that the reward for a fast comes from the charity given.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M13",
+      "segment_ref": "Berakhot 6b:16",
+      "kind": "statement",
+      "speaker": "Rav Sheshet",
+      "speaker_era": "amora",
+      "quote_aramaic": "אגרא דהספדא דלויי",
+      "quote_en": "The reward for a eulogy is raise their voices",
+      "summary": "Rav Sheshet says that the reward for a eulogy comes from making the listeners raise their voices.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M14",
+      "segment_ref": "Berakhot 6b:17",
+      "kind": "statement",
+      "speaker": "Rav Ashi",
+      "speaker_era": "amora",
+      "quote_aramaic": "אגרא דבי הלולי מילי",
+      "quote_en": "The reward for a wedding is the words,",
+      "summary": "Rav Ashi says that the reward for attending a wedding comes from the words spoken.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "How should one walk when leaving and when entering the synagogue?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "May one run to Torah study on Shabbat?",
+      "move_ids": [
+        "M4",
+        "M5",
+        "M6",
+        "M7"
+      ]
+    },
+    {
+      "id": "T3",
+      "question": "Where does the main reward lie for different religious and social activities?",
+      "move_ids": [
+        "M8",
+        "M9",
+        "M10",
+        "M11",
+        "M12",
+        "M13",
+        "M14"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "Is running to a Torah lecture on Shabbat a desecration of Shabbat?",
+      "positions": [
+        {
+          "holder": "Rabbi Zeira",
+          "holder_era": "amora",
+          "view": "At first he thought that Sages running to the lecture on Shabbat were desecrating Shabbat.",
+          "move_ids": [
+            "M4"
+          ]
+        },
+        {
+          "holder": "Rabbi Yehoshua ben Levi",
+          "holder_era": "amora",
+          "view": "One should always run for a matter of halakha, even on Shabbat. He supports this with Hosea 11:10.",
+          "move_ids": [
+            "M5",
+            "M6"
+          ]
+        }
+      ],
+      "status": "resolved",
+      "resolution": "Rabbi Zeira heard Rabbi Yehoshua ben Levi's teaching through Rabbi Tanḥum and dropped his first view. He says: \"I too run.\"",
+      "resolution_move_ids": [
+        "M7"
+      ],
+      "distinction": ""
+    },
+    {
+      "id": "D2",
+      "question": "Does Rav Huna's rule against large strides apply to all movement to and from the synagogue?",
+      "positions": [
+        {
+          "holder": "Rav Huna",
+          "holder_era": "amora",
+          "view": "One who leaves the synagogue should not take large strides.",
+          "move_ids": [
+            "M1"
+          ]
+        },
+        {
+          "holder": "Abaye",
+          "holder_era": "amora",
+          "view": "The rule applies only to leaving. When entering, running is a mitzva, based on Hosea 6:3.",
+          "move_ids": [
+            "M2",
+            "M3"
+          ]
+        }
+      ],
+      "status": "reconciled_by_distinction",
+      "resolution": "Abaye limits Rav Huna's statement to leaving, so the two statements address different cases and do not conflict.",
+      "resolution_move_ids": [
+        "M2"
+      ],
+      "distinction": "Leaving versus entering: the ban on large strides covers only leaving the synagogue. When entering, running is a mitzva."
+    }
+  ],
+  "terms": [
+    {
+      "term": "pesia gasa",
+      "kind": "concept",
+      "aramaic": "פסיעה גסה",
+      "meaning_here": "A large stride, here when leaving the synagogue.",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "term": "mitzva lemirhat",
+      "kind": "concept",
+      "aramaic": "מצוה למרהט",
+      "meaning_here": "It is a mitzva to run, here when entering the synagogue.",
+      "move_ids": [
+        "M2"
+      ]
+    },
+    {
+      "term": "lo amaran ela",
+      "kind": "formula",
+      "aramaic": "לא אמרן אלא",
+      "meaning_here": "\"This was only said about...\"; the formula Abaye uses to limit Rav Huna's rule to one case.",
+      "move_ids": [
+        "M2"
+      ]
+    },
+    {
+      "term": "chillul Shabbat",
+      "kind": "concept",
+      "aramaic": "קא מחליין רבנן שבתא",
+      "meaning_here": "Desecrating Shabbat; Rabbi Zeira's first view of the Sages running on Shabbat.",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "term": "devar halakha",
+      "kind": "concept",
+      "aramaic": "לדבר הלכה",
+      "meaning_here": "A matter of halakha, meaning Torah study. One should run to it even on Shabbat.",
+      "move_ids": [
+        "M5"
+      ]
+    },
+    {
+      "term": "pirka",
+      "kind": "concept",
+      "aramaic": "פרקא",
+      "meaning_here": "The public lecture given on Shabbat.",
+      "move_ids": [
+        "M4",
+        "M8"
+      ]
+    },
+    {
+      "term": "agra",
+      "kind": "concept",
+      "aramaic": "אגרא",
+      "meaning_here": "Reward. Each statement in the series names which part of an activity the reward is for.",
+      "move_ids": [
+        "M8",
+        "M9",
+        "M10",
+        "M11",
+        "M12",
+        "M13",
+        "M14"
+      ]
+    },
+    {
+      "term": "kalla",
+      "kind": "concept",
+      "aramaic": "כלה",
+      "meaning_here": "The kalla gathering for Torah study. Abaye says its reward is for putting up with the crowding.",
+      "move_ids": [
+        "M9"
+      ]
+    },
+    {
+      "term": "sevara",
+      "kind": "concept",
+      "aramaic": "סברא",
+      "meaning_here": "Logical reasoning. Rava says this is what learning traditions is rewarded for.",
+      "move_ids": [
+        "M10"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "other",
+      "premise_move_ids": [],
+      "explanation": "Rav Huna's rule, reported by Rabbi Helbo, is stated outright. The text gives no verse or reasoning for it. The explanation that large strides look like eagerness to leave comes from the Steinsaltz gloss, not from Rav Huna.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M2",
+      "kind": "ukimta",
+      "premise_move_ids": [
+        "M1",
+        "M3"
+      ],
+      "explanation": "Abaye limits Rav Huna's ban on large strides to leaving the synagogue (\"was only said to leaving\"). He then adds that running when entering is a mitzva. That addition rests on the verse in M3 (Hosea 6:3, \"eagerly strive to know the Lord\"). Restricting an earlier statement this way is a standard move, and nothing in the passage challenges it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M6"
+      ],
+      "explanation": "Rabbi Yehoshua ben Levi, reported by Rabbi Tanhum, teaches that one should always run for a matter of halakha, even on Shabbat. He reads this from the verse in M6 (Hosea 11:10, \"They shall walk after the Lord, who will roar like a lion\"). The reading that one should hurry as if chased by a lion belongs to the gloss. The text itself only quotes the verse as the source.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "other",
+      "premise_move_ids": [
+        "M4",
+        "M5",
+        "M6"
+      ],
+      "explanation": "Rabbi Zeira had first thought running on Shabbat was forbidden (M4). He drops that view because of the amoraic teaching and proof text he received (M5-M6), and now runs himself. Neither a Mishnah nor a baraita settles the question here; it is settled by deferring to an earlier amora's verse-based teaching. The passage raises no objection.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M8",
+      "kind": "sevara",
+      "premise_move_ids": [],
+      "explanation": "Rabbi Zeira says the reward for the lecture lies in the running. No source is cited, so this is the sage's own judgment. Linking it to effort rather than understanding is the gloss's reading. The text may be connected to the running theme in M7 because the two statements sit next to each other, but the text does not say they are linked.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "sevara",
+      "premise_move_ids": [],
+      "explanation": "Abaye says the reward for the kalla lies in the crowding. No source is cited, so this is his own judgment. The explanation about how hard it is to study in a crowd comes from the gloss.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M10",
+      "kind": "sevara",
+      "premise_move_ids": [],
+      "explanation": "Rava says the reward for learning traditions lies in the logical reasoning. He states this outright as his own judgment, with no source.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M11",
+      "kind": "sevara",
+      "premise_move_ids": [],
+      "explanation": "Rav Pappa says the reward for visiting a house of mourning lies in keeping silent. He states this outright as his own judgment. The point that silence is the best way to show empathy comes from the gloss.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M12",
+      "kind": "sevara",
+      "premise_move_ids": [],
+      "explanation": "Mar Zutra says the reward for fasting lies in the charity given. He states this outright. The reference to Isaiah 58 appears only in the gloss; Mar Zutra does not cite it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M13",
+      "kind": "sevara",
+      "premise_move_ids": [],
+      "explanation": "Rav Sheshet says the reward for a eulogy lies in making the listeners raise their voices. He states this outright as his own judgment, with no source.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M14",
+      "kind": "sevara",
+      "premise_move_ids": [],
+      "explanation": "Rav Ashi says the reward for attending a wedding lies in the words spoken. He states this outright. Taking the words as the guests' good wishes to the couple is the gloss's reading.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 6b:10",
+      "target_ref": "Mishneh Torah, Prayer and the Priestly Blessing 8:2",
+      "target_work": "Mishneh Torah, Prayer and the Priestly Blessing",
+      "move_ids": [
+        "M4",
+        "M5",
+        "M6",
+        "M7"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 6b:10",
+      "target_ref": "Mishneh Torah, Sabbath 24:5",
+      "target_work": "Mishneh Torah, Sabbath",
+      "move_ids": [
+        "M4",
+        "M5",
+        "M6",
+        "M7"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 6b:10",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 12",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M4",
+        "M5",
+        "M6",
+        "M7"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 6b:10",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 19",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M4",
+        "M5",
+        "M6",
+        "M7"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 6b:10",
+      "target_ref": "Shulchan Arukh, Orach Chayim 301:1",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M4",
+        "M5",
+        "M6",
+        "M7"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 6b:10",
+      "target_ref": "Shulchan Arukh, Orach Chayim 90:12",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M4",
+        "M5",
+        "M6",
+        "M7"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 6b:10",
+      "target_ref": "Tur, Orach Chayim 301",
+      "target_work": "Tur",
+      "move_ids": [
+        "M4",
+        "M5",
+        "M6",
+        "M7"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 6b:10",
+      "target_ref": "Tur, Orach Chayim 90",
+      "target_work": "Tur",
+      "move_ids": [
+        "M4",
+        "M5",
+        "M6",
+        "M7"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 6b:16",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 12",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M13"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 6b:16",
+      "target_ref": "Shulchan Arukh, Yoreh De'ah 344:1",
+      "target_work": "Shulchan Arukh, Yoreh De'ah",
+      "move_ids": [
+        "M13"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 6b:16",
+      "target_ref": "Tur, Yoreh De'ah 344",
+      "target_work": "Tur",
+      "move_ids": [
+        "M13"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 6b:9",
+      "target_ref": "Mishneh Torah, Prayer and the Priestly Blessing 8:2",
+      "target_work": "Mishneh Torah, Prayer and the Priestly Blessing",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 6b:9",
+      "target_ref": "Mishneh Torah, Sabbath 24:5",
+      "target_work": "Mishneh Torah, Sabbath",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 6b:9",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 12",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 6b:9",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 19",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 6b:9",
+      "target_ref": "Shulchan Arukh, Orach Chayim 301:1",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 6b:9",
+      "target_ref": "Shulchan Arukh, Orach Chayim 90:12",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 6b:9",
+      "target_ref": "Tur, Orach Chayim 301",
+      "target_work": "Tur",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 6b:9",
+      "target_ref": "Tur, Orach Chayim 90",
+      "target_work": "Tur",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "The passage covers three linked topics: how to walk to and from the synagogue, whether one may run to Torah study on Shabbat, and a list of sayings about where the real reward of an activity lies. Rav Huna, as reported by Rabbi Helbo, says that one leaving the synagogue should not take large strides. Abaye limits this to leaving and says that running when entering is a mitzva, citing Hosea 6:3. Since the two statements address different cases, there is no standing dispute. Rabbi Zeira tells that he once thought Sages running to the lecture on Shabbat were desecrating Shabbat. Then he heard, through Rabbi Tanhum, Rabbi Yehoshua ben Levi's teaching that one should always run for a matter of halakha, even on Shabbat, based on Hosea 11:10. He dropped his earlier view and says, \"I too run.\" The passage ends with a chain of separate sayings in the form \"the reward for X is Y\" by Rabbi Zeira, Abaye, Rava, Rav Pappa, Mar Zutra, Rav Sheshet and Rav Ashi. None of them answers another, and the passage does not weigh them against each other.",
+    "open_questions": [
+      "Does Abaye's limit only narrow Rav Huna's ban, or does it also add a separate positive rule (running when entering is a mitzva)? And is the verse in M3 Abaye's own proof or the editors' addition?",
+      "Rabbi Yehoshua ben Levi speaks of running for 'a matter of halakha', while Rabbi Zeira's story is about running to the lecture. How far does the teaching reach beyond the lecture setting? The passage does not say.",
+      "Is Rabbi Zeira's saying 'The reward for the lecture is running' (M8) meant to follow from his story about running on Shabbat (M7), or does it simply open the list of 'reward' sayings? The text only places them next to each other.",
+      "Do the 'reward' sayings (M8-M14) share one idea, for example that the reward lies in a side element rather than the main activity? Or are they just grouped by their shared wording 'the reward for X is Y'?",
+      "What exactly do 'kalla' (M9) and 'bei tammaya' (M11) refer to? The literal translation keeps the terms and the passage does not define them."
+    ],
+    "reading_notes": [
+      "D1 is presented as a dispute, but Rabbi Zeira's 'position' is his own earlier impression that he gives up, not a ruling he defended. The resolution comes from his own change of mind after hearing an earlier amora's teaching based on a verse. No Mishnah or baraita settles it.",
+      "D2 is not a standing dispute. It is settled by a distinction between leaving and entering the synagogue.",
+      "Rav Huna's rule (M1) has no reason in the text. The idea that large strides look like eagerness to leave belongs to the Steinsaltz gloss and should not be attributed to Rav Huna.",
+      "The reading of Hosea 11:10 as hurrying as if chased by a lion is the gloss's. The text only quotes the verse as the source.",
+      "Several English quotes are cut off in the literal translation: Rava's 'The reward for traditions is the logical' and Rav Sheshet's 'The reward for a eulogy is raise their voices'. The full sense of the Aramaic terms (sevara; dalluyei) therefore depends on how they are translated or glossed.",
+      "The explanations of the reward sayings come from the gloss, not the sages: effort as the reward of the lecture, putting up with the crowding at the kalla, silence as empathy in the house of mourning, Isaiah 58 for fasting, and the words at a wedding as good wishes to the couple. The sages themselves give no reasons or sources.",
+      "'The reward for X is Y' can be read as 'the main reward lies in Y' or as 'Y is what earns the reward'. Which reading is right is an interpretive choice.",
+      "The codification links are tied to whole segments, so the same targets attach to both the synagogue-walking moves (6b:9) and the Shabbat-running moves (6b:10). From these data alone we cannot tell which target relates to which teaching."
+    ]
+  },
+  "verification": {
+    "moves": 14,
+    "verified": 14,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 4622,
+        "output": 3306,
+        "calls": 1,
+        "seconds": 24.6
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 7346,
+        "output": 1746,
+        "calls": 1,
+        "seconds": 15.0
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 6816,
+        "output": 1873,
+        "calls": 1,
+        "seconds": 17.1
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 8245,
+        "output": 1917,
+        "calls": 1,
+        "seconds": 19.3
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 14,
+    "verified_moves": 14,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 2,
+    "inferences": 11,
+    "tokens_in": 27029,
+    "tokens_out": 8842,
+    "calls": 4,
+    "seconds": 61.0
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

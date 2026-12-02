@@ -1,0 +1,364 @@
+{
+  "ref": "Berakhot 12b:6-8",
+  "segments": [
+    "Berakhot 12b:6",
+    "Berakhot 12b:7",
+    "Berakhot 12b:8"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:28:10+00:00",
+  "topic": "The obligation to pray for others who need mercy, and the greater duty to make oneself ill with worry over a Torah scholar",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 12b:6",
+      "kind": "statement",
+      "speaker": "Rabba bar Ḥinnana Sava",
+      "speaker_era": "amora",
+      "quote_aramaic": "כל שאפשר לו לבקש רחמים על חבירו ואינו מבקש נקרא חוטא",
+      "quote_en": "Anyone who can ask for mercy on behalf of another, and does not ask is called a sinner",
+      "summary": "Rabba bar Ḥinnana Sava, citing Rav, says that anyone who is able to pray for another and does not is called a sinner.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 12b:6",
+      "kind": "verse",
+      "speaker": "Rabba bar Ḥinnana Sava",
+      "speaker_era": "amora",
+      "quote_aramaic": "גם אנכי חלילה לי מחטא לה׳ מחדל להתפלל בעדכם",
+      "quote_en": "As for me, far be it from me that I should transgress against the Lord in ceasing to pray for you,",
+      "summary": "Samuel's words, which call ceasing to pray for the people a sin, are cited as the source for the statement.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [
+        "I Samuel 12:23"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 12b:7",
+      "kind": "statement",
+      "speaker": "Rava",
+      "speaker_era": "amora",
+      "quote_aramaic": "אם תלמיד חכם הוא צריך שיחלה עצמו עליו",
+      "quote_en": "If is a Torah scholar, one must make himself ill about him.",
+      "summary": "Rava adds that when the person in need is a Torah scholar, one must make oneself ill over him.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 12b:8",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מאי טעמא",
+      "quote_en": "What is the reason",
+      "summary": "The Gemara asks for the scriptural source of Rava's rule.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 12b:8",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אילימא משום דכתיב ואין חלה מכם עלי ואין גולה את אזני",
+      "quote_en": "If you say because as it is written: “And there is none of you that is ill over me or tells unto me”",
+      "summary": "The Gemara proposes Saul's complaint that none of his men were ill over him as the source.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [
+        "I Samuel 22:8"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 12b:8",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "דילמא מלך שאני",
+      "quote_en": "Perhaps a king is different",
+      "summary": "The Gemara rejects that proof: a king may be a special case, so the verse need not apply to a Torah scholar.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 12b:8",
+      "kind": "resolution",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אלא מהכא ואני בחלותם לבושי וגו׳",
+      "quote_en": "from here: “But for me, when they were sick, my clothing was sackcloth,",
+      "summary": "The Gemara instead derives the rule from David's statement that when they were sick he wore sackcloth.",
+      "responds_to": [
+        "M4",
+        "M6"
+      ],
+      "cites": [
+        "Psalms 35:13"
+      ],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Is a person who fails to pray for another considered a sinner?",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "Must one go further for a Torah scholar and make oneself ill over him, and what is the scriptural source?",
+      "move_ids": [
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7"
+      ]
+    }
+  ],
+  "disputes": [],
+  "terms": [
+    {
+      "term": "bakashat rachamim",
+      "kind": "concept",
+      "aramaic": "לבקש רחמים",
+      "meaning_here": "Praying for mercy on another person's behalf. Rav's statement treats failing to do it, when one is able to, as a sin.",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "term": "nikra chote",
+      "kind": "concept",
+      "aramaic": "נקרא חוטא",
+      "meaning_here": "'Is called a sinner.' This is the label for someone who could pray for another and does not. It is derived from Samuel's words in I Samuel 12:23.",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "term": "talmid chakham",
+      "kind": "concept",
+      "aramaic": "תלמיד חכם",
+      "meaning_here": "A Torah scholar. Rava sets a higher duty when the person in need is a scholar.",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "term": "yachaleh atzmo",
+      "kind": "concept",
+      "aramaic": "שיחלה עצמו עליו",
+      "meaning_here": "To make oneself ill over him: to be so concerned that it goes beyond ordinary prayer. Rava requires this for a Torah scholar.",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "term": "mai ta'ama",
+      "kind": "formula",
+      "aramaic": "מאי טעמא",
+      "meaning_here": "'What is the reason?' The Gemara asks for the scriptural source of Rava's rule.",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "term": "ilima",
+      "kind": "formula",
+      "aramaic": "אילימא",
+      "meaning_here": "'If you say...' This introduces a proposed source (Saul's complaint in I Samuel 22:8) that the Gemara will reject.",
+      "move_ids": [
+        "M5"
+      ]
+    },
+    {
+      "term": "dilma ... shani",
+      "kind": "formula",
+      "aramaic": "דילמא מלך שאני",
+      "meaning_here": "'Perhaps X is different.' The Gemara rejects the proposed proof because a king may be a special case, so the verse cannot be applied to a Torah scholar.",
+      "move_ids": [
+        "M6"
+      ]
+    },
+    {
+      "term": "ela mehakha",
+      "kind": "formula",
+      "aramaic": "אלא מהכא",
+      "meaning_here": "'Rather, from here.' After rejecting the first source, the Gemara gives the one it accepts: Psalms 35:13.",
+      "move_ids": [
+        "M7"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "Rabba bar Ḥinnana Sava, citing Rav, bases his rule on Samuel's words in I Samuel 12:23 (M2). Samuel calls ceasing to pray for the people a sin against the Lord. The rule takes this and applies it to anyone who can pray for another and does not. Nothing in the passage challenges this reading.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M1",
+        "M7"
+      ],
+      "explanation": "Rava builds on M1. For a Torah scholar, one must go further than praying and make oneself ill over him. Rava states this without giving a source. The Gemara supplies one afterwards (M4–M7) and settles on Psalms 35:13 (M7). That source is accepted, so the rule stands on it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M4"
+      ],
+      "explanation": "To answer 'what is the reason' (M4), the Gemara tentatively offers I Samuel 22:8. There Saul complains that none of his men is ill over him, which seems to show that one should make oneself ill over such a person. The Gemara introduces it with 'If you say' (אילימא), which signals that the proof is about to be rejected. M6 does reject it ('perhaps a king is different'). The passage never answers that objection and turns to a different verse with 'rather' (אלא), so the proof remains rejected.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M5"
+      ],
+      "explanation": "The objection is a piece of reasoning: Saul's verse is about a king, and a king may deserve special concern. So the verse cannot prove anything about a Torah scholar. The passage accepts this and drops the proposed source.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M4",
+        "M6"
+      ],
+      "explanation": "With the Saul proof rejected, the Gemara takes the source from Psalms 35:13 instead. David says that when they were sick, he wore sackcloth. This verse does not involve a king, so the objection in M6 does not apply to it. The Aramaic quotes only the verse. The claim that 'they' were Torah scholars, and that one should fast, comes from Steinsaltz's gloss, not from the Gemara. The passage ends with this proof and no further challenge.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "The passage asks what a person owes to someone else who needs divine mercy. Rabba bar Ḥinnana Sava, citing Rav, says that anyone who can pray for another and does not is called a sinner. He bases this on Samuel's words in I Samuel 12:23, which call ceasing to pray for the people a sin against the Lord. Rava adds that when the person is a Torah scholar, one must make oneself ill over him. The Gemara asks for the source of Rava's rule. It first proposes Saul's complaint in I Samuel 22:8 that none of his men was ill over him, but rejects it because a king may be a special case. It then derives the rule from Psalms 35:13 (\"when they were sick, my clothing was sackcloth\"), and the passage ends with that proof. There is no dispute between sages here: Rava builds on the first rule rather than arguing with it.",
+    "open_questions": [
+      "Is Rava's \"must\" (צריך) a stronger duty than the first rule, where failing to pray is a \"sin\"? Or is it a fuller degree of the same duty? The passage does not say how the two relate.",
+      "What exactly does \"make himself ill\" (יחלה עצמו) require: real physical suffering, deep worry, or concrete acts such as fasting or wearing sackcloth? The verse in Psalms 35:13 points to outward acts of mourning, but the passage never spells out what is required.",
+      "The source finally adopted, Psalms 35:13, does not mention a Torah scholar in the words quoted. How it supports a rule that applies specifically to a scholar is left unstated in the Gemara itself.",
+      "The objection to Saul's verse (\"perhaps a king is different\") is accepted and never answered. Could the same objection apply to David, who was also a king? The passage does not take this up."
+    ],
+    "reading_notes": [
+      "The link to Rav (\"citing Rav\") comes from the move summary. The quoted Aramaic span gives only the rule itself, so who said it depends on the wider segment.",
+      "The literal translation of Rava's rule (\"If is a Torah scholar\") is missing a subject. That the subject is the person in need of mercy is inferred from the context of the first rule.",
+      "\"Make himself ill\" translates יחלה עצמו literally. Whether this means real illness, anguish, or something like going to great lengths is an interpretive choice.",
+      "The literal translation of I Samuel 22:8 gives \"tells unto me\" for ואין גולה את אזני, which literally means \"uncovers my ear\". The proof rests on the first half of the verse (\"none of you that is ill over me\"), not on this phrase.",
+      "The inference record lists the Psalms proof (the last move) among the premises of Rava's rule. That reflects the Gemara supplying a source afterwards. Rava himself gives no source.",
+      "Calling the Saul proof \"contested\" follows from how it is framed: it opens with \"If you say\" (אילימא), is rejected, and the Gemara then turns to another verse with \"rather\" (אלא). This reflects the structure of the passage, not a dispute between named sages.",
+      "The identification of \"they\" in Psalms 35:13 as Torah scholars, and the idea of fasting, come from Steinsaltz's explanatory gloss. The Gemara itself quotes only the verse, so these points should not be credited to the Gemara or to any sage.",
+      "The reason the Psalms verse escapes the \"perhaps a king is different\" objection is reconstructed in the analysis. The Gemara does not explain why the objection no longer applies."
+    ]
+  },
+  "verification": {
+    "moves": 7,
+    "verified": 7,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 3618,
+        "output": 1957,
+        "calls": 1,
+        "seconds": 15.4
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 5094,
+        "output": 1324,
+        "calls": 1,
+        "seconds": 12.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 4564,
+        "output": 1317,
+        "calls": 1,
+        "seconds": 13.2
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 3959,
+        "output": 1563,
+        "calls": 1,
+        "seconds": 16.6
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 7,
+    "verified_moves": 7,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 0,
+    "inferences": 5,
+    "tokens_in": 17235,
+    "tokens_out": 6161,
+    "calls": 4,
+    "seconds": 45.3
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

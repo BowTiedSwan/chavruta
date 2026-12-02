@@ -1,0 +1,966 @@
+{
+  "ref": "Berakhot 9a:11-28",
+  "segments": [
+    "Berakhot 9a:11",
+    "Berakhot 9a:12",
+    "Berakhot 9a:13",
+    "Berakhot 9a:14",
+    "Berakhot 9a:15",
+    "Berakhot 9a:16",
+    "Berakhot 9a:17",
+    "Berakhot 9a:18",
+    "Berakhot 9a:19",
+    "Berakhot 9a:20",
+    "Berakhot 9a:21",
+    "Berakhot 9a:22",
+    "Berakhot 9a:23",
+    "Berakhot 9a:24",
+    "Berakhot 9a:25",
+    "Berakhot 9a:26",
+    "Berakhot 9a:27",
+    "Berakhot 9a:28"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:18:19+00:00",
+  "topic": "How late the Paschal lamb may be eaten: the dispute between Rabbi Elazar ben Azarya (until midnight) and Rabbi Akiva (until dawn), with its scriptural sources, a parallel tannaitic dispute, and Rabbi Abba's explanation of what they disagree about",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 9a:11",
+      "kind": "mishnah",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "הקטר חלבים",
+      "quote_en": "the burning of fats and limbs",
+      "summary": "The Gemara quotes the Mishnah's list of mitzvot that may be done until dawn, which includes burning fats and limbs.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 9a:12",
+      "kind": "statement",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ואילו אכילת פסחים לא קתני",
+      "quote_en": "the eating of the Paschal lamb was not taught",
+      "summary": "The Gemara notes that eating the Paschal lamb is missing from the Mishnah's list, which implies that its time does not run until dawn.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 9a:13",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ורמינהי קריאת שמע ערבית והלל בלילי פסחים ואכילת פסח מצותן עד שיעלה עמוד השחר",
+      "quote_en": "The mitzvot of the recitation of the evening Shema, hallel on the nights of Passover as well as eating the Paschal lamb, until dawn.",
+      "summary": "The Gemara sets against this inference a baraita that lists eating the Paschal lamb among the mitzvot that run until dawn.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [
+        "a baraita"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 9a:14",
+      "kind": "answer",
+      "speaker": "Rav Yosef",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רב יוסף לא קשיא הא רבי אלעזר בן עזריה הא רבי עקיבא",
+      "quote_en": "Rav Yosef said: This is not difficult This, is in accordance with Rabbi Elazar ben Azarya. While this, is in accordance with Rabbi Akiva.",
+      "summary": "Rav Yosef settles the contradiction by assigning the two sources to different tannaim: the Mishnah follows Rabbi Elazar ben Azarya and the baraita follows Rabbi Akiva.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 9a:14",
+      "kind": "baraita",
+      "speaker": "Rabbi Elazar ben Azarya",
+      "speaker_era": "tanna",
+      "quote_aramaic": "דתניא ואכלו את הבשר בלילה הזה רבי אלעזר בן עזריה אומר נאמר כאן בלילה הזה",
+      "quote_en": "Rabbi Elazar ben Azarya says: Here it is stated: “On that night,”",
+      "summary": "A baraita in which Rabbi Elazar ben Azarya draws a verbal analogy on \"on that night\" from the slaying of the firstborn, so the lamb may be eaten only until midnight.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [
+        "Exodus 12:8",
+        "Exodus 12:12"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 9a:15",
+      "kind": "challenge",
+      "speaker": "Rabbi Akiva",
+      "speaker_era": "tanna",
+      "quote_aramaic": "אמר ליה רבי עקיבא והלא כבר נאמר בחפזון עד שעת חפזון",
+      "quote_en": "Rabbi Akiva said to him: Was it not already said, in haste until the time of haste.",
+      "summary": "Rabbi Akiva objects that the verse says \"in haste\", so the lamb may be eaten until the time of haste.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [
+        "Exodus 12:11"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 9a:15",
+      "kind": "question",
+      "speaker": "Rabbi Akiva",
+      "speaker_era": "tanna",
+      "quote_aramaic": "אם כן מה תלמוד לומר בלילה",
+      "quote_en": "If that is so, why does the verse state: On night?",
+      "summary": "Rabbi Akiva asks what the word \"night\" then teaches on his reading.",
+      "responds_to": [
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 9a:16",
+      "kind": "answer",
+      "speaker": "Rabbi Akiva",
+      "speaker_era": "tanna",
+      "quote_aramaic": "יכול יהא נאכל כקדשים ביום תלמוד לומר בלילה בלילה הוא נאכל ולא ביום",
+      "quote_en": "might is eaten during the day, like sacrifices, the verse states: On night, is eaten at night and not during the day.",
+      "summary": "\"Night\" teaches that the Paschal lamb, unlike other sacrifices, is eaten at night and not during the day.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 9a:17",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אלא לרבי עקיבא האי הזה מאי עביד ליה",
+      "quote_en": "However, according to Rabbi Akiva, what does he do with “that”?",
+      "summary": "The Gemara asks what the word \"that\" adds for Rabbi Akiva, since only Rabbi Elazar ben Azarya needs it for his verbal analogy.",
+      "responds_to": [
+        "M5",
+        "M8"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 9a:18",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "למעוטי לילה אחר הוא דאתא",
+      "quote_en": "comes to exclude another night,",
+      "summary": "\"That\" rules out a second night, which one might have allowed by comparing the Paschal lamb to peace-offerings, which may be eaten for two days.",
+      "responds_to": [
+        "M9"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 9a:19",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ורבי אלעזר בן עזריה",
+      "quote_en": "Rabbi Elazar ben Azarya",
+      "summary": "The Gemara asks where Rabbi Elazar ben Azarya gets the rule against eating it on a second night.",
+      "responds_to": [
+        "M10"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M12",
+      "segment_ref": "Berakhot 9a:20",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מלא תותירו עד בקר נפקא",
+      "quote_en": "derives from “It should not remain until the morning”",
+      "summary": "He derives it from the verse \"It should not remain until the morning.\"",
+      "responds_to": [
+        "M11"
+      ],
+      "cites": [
+        "Exodus 12:10"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M13",
+      "segment_ref": "Berakhot 9a:21",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ורבי עקיבא אי מהתם הוה אמינא מאי בקר בקר שני",
+      "quote_en": "And Rabbi Akiva if from I would have said: What morning? second morning,",
+      "summary": "The Gemara explains that Rabbi Akiva cannot rely on that verse, because \"morning\" might mean the second morning.",
+      "responds_to": [
+        "M12"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M14",
+      "segment_ref": "Berakhot 9a:22",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ורבי אלעזר אמר לך כל בקר בקר ראשון הוא",
+      "quote_en": "And Rabbi Elazar could have said to you: every morning refers to the first, morning.",
+      "summary": "Rabbi Elazar ben Azarya would reply that an unqualified \"morning\" always means the first morning.",
+      "responds_to": [
+        "M13"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M15",
+      "segment_ref": "Berakhot 9a:23",
+      "kind": "statement",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "והני תנאי כהני תנאי",
+      "quote_en": "these tanna’im is parallel to those tanna’im,",
+      "summary": "The Gemara says this dispute matches another dispute between tannaim.",
+      "responds_to": [
+        "M5",
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M16",
+      "segment_ref": "Berakhot 9a:23",
+      "kind": "baraita",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "דתניא שם תזבח את הפסח בערב כבוא השמש מועד צאתך ממצרים",
+      "quote_en": "As it was taught “There you will offer the Paschal lamb, in the evening when the sun sets at the time when you left the land of Egypt”",
+      "summary": "A baraita quotes Deuteronomy 16:6, which names three times: evening, sunset, and the time of leaving Egypt.",
+      "responds_to": [
+        "M15"
+      ],
+      "cites": [
+        "Deuteronomy 16:6"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M17",
+      "segment_ref": "Berakhot 9a:24",
+      "kind": "baraita",
+      "speaker": "Rabbi Eliezer",
+      "speaker_era": "tanna",
+      "quote_aramaic": "רבי אליעזר אומר בערב אתה זובח וכבוא השמש אתה אוכל ומועד צאתך ממצרים אתה שורף",
+      "quote_en": "Rabbi Eliezer says: In the evening, you slaughter when the sun sets you eat it, and at the time when you left the land of Egypt you burn",
+      "summary": "Rabbi Eliezer reads the times as: slaughter in the evening, eat at sunset, and burn the leftovers at the time of leaving Egypt.",
+      "responds_to": [
+        "M16"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M18",
+      "segment_ref": "Berakhot 9a:24",
+      "kind": "baraita",
+      "speaker": "Rabbi Yehoshua",
+      "speaker_era": "tanna",
+      "quote_aramaic": "רבי יהושע אומר בערב אתה זובח כבוא השמש אתה אוכל ועד מתי אתה אוכל והולך עד מועד צאתך ממצרים",
+      "quote_en": "Rabbi Yehoshua says: In the evening, you slaughter when the sun sets, you eat it. And until when do you continue eating? Until the time when you left the land of Egypt,",
+      "summary": "Rabbi Yehoshua holds that eating continues until the time of leaving Egypt.",
+      "responds_to": [
+        "M16",
+        "M17"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M19",
+      "segment_ref": "Berakhot 9a:25",
+      "kind": "statement",
+      "speaker": "Rabbi Abba",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רבי אבא הכל מודים כשנגאלו ישראל ממצרים לא נגאלו אלא בערב",
+      "quote_en": "Rabbi Abba said: Everyone agrees that when Israel were redeemed from Egypt they were redeemed only in the evening,",
+      "summary": "Rabbi Abba says everyone agrees that the redemption happened at night and the actual departure happened by day.",
+      "responds_to": [
+        "M5",
+        "M6"
+      ],
+      "cites": [
+        "Deuteronomy 16:1",
+        "Numbers 33:3"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M20",
+      "segment_ref": "Berakhot 9a:26",
+      "kind": "resolution",
+      "speaker": "Rabbi Abba",
+      "speaker_era": "amora",
+      "quote_aramaic": "על מה נחלקו על שעת חפזון רבי אלעזר בן עזריה סבר מאי חפזון חפזון דמצרים",
+      "quote_en": "with regard to what did they disagree? with regard to the time of haste, Rabbi Elazar ben Azarya held: What is haste? the haste of the Egyptians",
+      "summary": "He places the disagreement in what \"haste\" means: for Rabbi Elazar ben Azarya it is the Egyptians' haste.",
+      "responds_to": [
+        "M19"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M21",
+      "segment_ref": "Berakhot 9a:27",
+      "kind": "resolution",
+      "speaker": "Rabbi Abba",
+      "speaker_era": "amora",
+      "quote_aramaic": "ורבי עקיבא סבר מאי חפזון חפזון דישראל",
+      "quote_en": "And Rabbi Akiva held: What is haste? the haste of Israel",
+      "summary": "For Rabbi Akiva the haste is Israel's haste.",
+      "responds_to": [
+        "M20"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M22",
+      "segment_ref": "Berakhot 9a:28",
+      "kind": "support",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "תניא נמי הכי הוציאך ה׳ אלהיך ממצרים לילה וכי בלילה יצאו",
+      "quote_en": "it was also taught “The Lord, your God, took you out from Egypt at night,” Did they leave at night?",
+      "summary": "A baraita supports Rabbi Abba: Israel left by day, but the redemption began for them in the evening.",
+      "responds_to": [
+        "M19"
+      ],
+      "cites": [
+        "Deuteronomy 16:1",
+        "Numbers 33:3"
+      ],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Why does the Mishnah leave out eating the Paschal lamb when a baraita says it may be eaten until dawn?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "What does the word \"that\" in \"on that night\" teach according to Rabbi Akiva?",
+      "move_ids": [
+        "M9",
+        "M10"
+      ]
+    },
+    {
+      "id": "T3",
+      "question": "Where does Rabbi Elazar ben Azarya get the rule against eating it on a second night, and why does Rabbi Akiva not use the same source?",
+      "move_ids": [
+        "M11",
+        "M12",
+        "M13",
+        "M14"
+      ]
+    },
+    {
+      "id": "T4",
+      "question": "Which other tannaitic dispute matches this one?",
+      "move_ids": [
+        "M15",
+        "M16",
+        "M17",
+        "M18"
+      ]
+    },
+    {
+      "id": "T5",
+      "question": "What exactly do Rabbi Elazar ben Azarya and Rabbi Akiva disagree about?",
+      "move_ids": [
+        "M19",
+        "M20",
+        "M21",
+        "M22"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "Is eating the Paschal lamb a mitzva that runs until dawn? The Mishnah's list leaves it out, but a baraita includes it.",
+      "positions": [
+        {
+          "holder": "stam",
+          "holder_era": "tanna",
+          "view": "Our Mishnah: eating the Paschal lamb is not on the list of mitzvot that may be done until dawn, which implies its time ends earlier.",
+          "move_ids": [
+            "M1",
+            "M2"
+          ]
+        },
+        {
+          "holder": "stam",
+          "holder_era": "tanna",
+          "view": "The baraita: the evening Shema, hallel on Passover nights and eating the Paschal lamb may all be done until dawn.",
+          "move_ids": [
+            "M3"
+          ]
+        }
+      ],
+      "status": "resolved",
+      "resolution": "Rav Yosef says 'this is not difficult.' The two anonymous sources follow different tannaim: the Mishnah follows Rabbi Elazar ben Azarya (until midnight) and the baraita follows Rabbi Akiva (until dawn). The contradiction becomes the tannaitic dispute in D2.",
+      "resolution_move_ids": [
+        "M4"
+      ],
+      "distinction": ""
+    },
+    {
+      "id": "D2",
+      "question": "Until when may the Paschal lamb be eaten?",
+      "positions": [
+        {
+          "holder": "Rabbi Elazar ben Azarya",
+          "holder_era": "tanna",
+          "view": "Until midnight. He draws a verbal analogy between 'on that night' (Exodus 12:8) and 'on that night' at the slaying of the firstborn (Exodus 12:12).",
+          "move_ids": [
+            "M4",
+            "M5"
+          ]
+        },
+        {
+          "holder": "Rabbi Akiva",
+          "holder_era": "tanna",
+          "view": "Until the 'time of haste' (Exodus 12:11), meaning until dawn. On his view, 'night' only teaches that the lamb is eaten at night and not by day, unlike other sacrifices.",
+          "move_ids": [
+            "M4",
+            "M6",
+            "M7",
+            "M8"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The passage does not decide between them. It matches the dispute to Rabbi Eliezer and Rabbi Yehoshua (D4), and Rabbi Abba places the disagreement in the meaning of 'haste' (D5).",
+      "resolution_move_ids": [
+        "M15",
+        "M19",
+        "M20",
+        "M21"
+      ],
+      "distinction": ""
+    },
+    {
+      "id": "D3",
+      "question": "What is the source that the Paschal lamb may not be eaten on a second night, given the possible comparison to peace-offerings?",
+      "positions": [
+        {
+          "holder": "Rabbi Akiva",
+          "holder_era": "tanna",
+          "view": "(As the Gemara explains his view) The word 'that' in 'on that night' rules out another night. He cannot use 'It should not remain until the morning' because 'morning' might mean the second morning.",
+          "move_ids": [
+            "M10",
+            "M13"
+          ]
+        },
+        {
+          "holder": "Rabbi Elazar ben Azarya",
+          "holder_era": "tanna",
+          "view": "(As the Gemara explains his view) He derives it from 'It should not remain until the morning' (Exodus 12:10), because an unqualified 'morning' always means the first morning. He needs 'that' for his verbal analogy.",
+          "move_ids": [
+            "M12",
+            "M14"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The Gemara gives each tanna's reasoning and ends with Rabbi Elazar ben Azarya's possible reply ('every morning is the first morning'). It does not decide.",
+      "resolution_move_ids": [
+        "M14"
+      ],
+      "distinction": ""
+    },
+    {
+      "id": "D4",
+      "question": "How should the three times in Deuteronomy 16:6 (evening, sunset, the time of leaving Egypt) be read for the Paschal lamb?",
+      "positions": [
+        {
+          "holder": "Rabbi Eliezer",
+          "holder_era": "tanna",
+          "view": "Slaughter in the evening, eat from sunset, and burn the leftovers at the time of leaving Egypt.",
+          "move_ids": [
+            "M17"
+          ]
+        },
+        {
+          "holder": "Rabbi Yehoshua",
+          "holder_era": "tanna",
+          "view": "Slaughter in the evening, eat from sunset, and keep eating until the time of leaving Egypt.",
+          "move_ids": [
+            "M18"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The Gemara does not decide. It says only that 'these tannaim are like those tannaim': this dispute matches the one between Rabbi Elazar ben Azarya and Rabbi Akiva.",
+      "resolution_move_ids": [
+        "M15"
+      ],
+      "distinction": ""
+    },
+    {
+      "id": "D5",
+      "question": "Whose 'haste' sets the time limit for eating the Paschal lamb?",
+      "positions": [
+        {
+          "holder": "Rabbi Elazar ben Azarya",
+          "holder_era": "tanna",
+          "view": "The haste of the Egyptians.",
+          "move_ids": [
+            "M20"
+          ]
+        },
+        {
+          "holder": "Rabbi Akiva",
+          "holder_era": "tanna",
+          "view": "The haste of Israel.",
+          "move_ids": [
+            "M21"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "Rabbi Abba first states what both sides agree on: the redemption came at night and the departure came by day, which a baraita also teaches. He then limits the disagreement to the meaning of 'haste' and does not decide it.",
+      "resolution_move_ids": [
+        "M19",
+        "M20",
+        "M21",
+        "M22"
+      ],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "gezeira shava",
+      "kind": "concept",
+      "aramaic": "גזירה שוה",
+      "meaning_here": "A verbal analogy: Rabbi Elazar ben Azarya links 'on that night' for the Paschal lamb to 'on that night' at the slaying of the firstborn, which gives the midnight limit.",
+      "move_ids": [
+        "M9"
+      ]
+    },
+    {
+      "term": "sha'at chipazon",
+      "kind": "concept",
+      "aramaic": "שעת חפזון",
+      "meaning_here": "The 'time of haste' (Exodus 12:11). It sets how long the lamb may be eaten, and the two sides disagree over whether it is the Egyptians' haste or Israel's.",
+      "move_ids": [
+        "M6",
+        "M20",
+        "M21"
+      ]
+    },
+    {
+      "term": "amud hashachar",
+      "kind": "concept",
+      "aramaic": "עד שיעלה עמוד השחר",
+      "meaning_here": "Until dawn: the time limit the baraita gives for the evening Shema, hallel and eating the Paschal lamb.",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "term": "kodashim kalim",
+      "kind": "concept",
+      "aramaic": "קדשים קלים",
+      "meaning_here": "Sacrifices of lesser sanctity. Both the Paschal lamb and peace-offerings belong to this group, which could suggest the lamb may also be eaten for two nights.",
+      "move_ids": [
+        "M10"
+      ]
+    },
+    {
+      "term": "lo totiru ad boker",
+      "kind": "concept",
+      "aramaic": "מלא תותירו עד בקר",
+      "meaning_here": "The ban on leaving any of the lamb until morning. Rabbi Elazar ben Azarya's source against a second night.",
+      "move_ids": [
+        "M12"
+      ]
+    },
+    {
+      "term": "boker rishon",
+      "kind": "concept",
+      "aramaic": "כל בקר בקר ראשון הוא",
+      "meaning_here": "The principle that an unqualified 'morning' means the next morning, not a later one.",
+      "move_ids": [
+        "M14"
+      ]
+    },
+    {
+      "term": "ve-reminhu",
+      "kind": "formula",
+      "aramaic": "ורמינהי",
+      "meaning_here": "Sets one source against another: here the baraita against the Mishnah's implication.",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "term": "la kashya, ha... ha...",
+      "kind": "formula",
+      "aramaic": "לא קשיא הא רבי אלעזר בן עזריה הא רבי עקיבא",
+      "meaning_here": "Settles a contradiction by assigning each source to a different tanna.",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "term": "ka mashma lan",
+      "kind": "formula",
+      "aramaic": "קמשמע לן",
+      "meaning_here": "'It teaches us': the word 'that' is needed to rule out a mistaken comparison to peace-offerings.",
+      "move_ids": [
+        "M10"
+      ]
+    },
+    {
+      "term": "hani tanna'ei ke-hani tanna'ei",
+      "kind": "formula",
+      "aramaic": "והני תנאי כהני תנאי",
+      "meaning_here": "Says one tannaitic dispute matches another (Rabbi Eliezer and Rabbi Yehoshua alongside Rabbi Elazar ben Azarya and Rabbi Akiva).",
+      "move_ids": [
+        "M15"
+      ]
+    },
+    {
+      "term": "ha-kol modim",
+      "kind": "formula",
+      "aramaic": "הכל מודים",
+      "meaning_here": "Rabbi Abba first states what both sides agree on, then narrows the disagreement to the meaning of 'haste'.",
+      "move_ids": [
+        "M19"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M2",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "The Gemara reasons from an omission: the Mishnah lists mitzvot that may be done until dawn, and eating the Paschal lamb is not on the list, so its time must not run until dawn. M3 challenges this inference and M4 resolves the challenge, so the inference stands.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "contradiction_between_sources",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "The Gemara (ורמינהי) sets the Mishnah's implication against a baraita that explicitly includes eating the Paschal lamb among the mitzvot that run until dawn. This is a legitimate contradiction between two tannaitic sources.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "other",
+      "premise_move_ids": [
+        "M3",
+        "M5",
+        "M6"
+      ],
+      "explanation": "Rav Yosef resolves the contradiction by assigning each source to a different tanna: the Mishnah to Rabbi Elazar ben Azarya and the baraita to Rabbi Akiva. He supports this with a baraita that records their dispute (M5-M8). This is a standard way to reconcile sources. The disagreement remains a real tannaitic dispute rather than being harmonized away.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "gezeirah_shavah",
+      "premise_move_ids": [],
+      "explanation": "Rabbi Elazar ben Azarya draws a verbal analogy on \"on that night\" (Exodus 12:8 and Exodus 12:12): just as the slaying of the firstborn ran until midnight, so the eating of the lamb runs until midnight. M17 grants that he has this verbal analogy. Rabbi Akiva disputes the time limit in M6, and the passage leaves that dispute standing as a disagreement between tannaim.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M5"
+      ],
+      "explanation": "Rabbi Akiva reads \"in haste\" (Exodus 12:11) as \"until the time of haste\", which extends the time for eating the lamb. Rabbi Abba (M19-M21) later explains the dispute as a disagreement over whose haste the verse means; he does not reject the reading.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M8",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M7"
+      ],
+      "explanation": "This answers Rabbi Akiva's own question in M7. The word \"night\" excludes eating the lamb by day, which one might otherwise have assumed since other sacrifices are eaten by day. Because haste sets the time limit, \"night\" is free to teach this.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M10",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M9",
+        "M8"
+      ],
+      "explanation": "For Rabbi Akiva, the word \"that\" rules out a second night. Without it one might have compared the Paschal lamb to peace-offerings, since both are sacrifices of lesser sanctity, and allowed it two nights. The verse's restrictive word overrides that possible comparison.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M12",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M11"
+      ],
+      "explanation": "Rabbi Elazar ben Azarya derives the ban on a second night from \"It should not remain until the morning\" (Exodus 12:10). M13 questions whether this works for Rabbi Akiva, and M14 defends it for Rabbi Elazar ben Azarya.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M13",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M12"
+      ],
+      "explanation": "The reasoning is that \"morning\" is ambiguous and could mean the second morning, so Rabbi Akiva needs the word \"that\". M14 rejects the premise, saying an unqualified \"morning\" means the first morning. The passage leaves the two readings standing as the two tannaim's positions.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M14",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M13"
+      ],
+      "explanation": "This is a general rule of reading: an unqualified \"morning\" refers to the first morning. That keeps Rabbi Elazar ben Azarya's derivation from the verse in M12 intact.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M15",
+      "kind": "other",
+      "premise_move_ids": [
+        "M5",
+        "M6",
+        "M16",
+        "M17",
+        "M18"
+      ],
+      "explanation": "The Gemara says this dispute parallels another tannaitic dispute (\"these tannaim are like those tannaim\") and supports the claim with the baraita in M16-M18. The text does not spell out which side matches which; that mapping appears only in the explanatory gloss.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M17",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M16"
+      ],
+      "explanation": "Rabbi Eliezer reads the three times in Deuteronomy 16:6 as three stages: slaughter in the evening, eat at sunset, and burn the leftovers at the time of leaving Egypt. Rabbi Yehoshua (M18) reads the last phrase differently, and the passage leaves the dispute unresolved.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M18",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M16",
+        "M17"
+      ],
+      "explanation": "Rabbi Yehoshua reads \"the time when you left Egypt\" as the end point for eating, so eating continues until then. This is an exegetical reading of the same verse.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M19",
+      "kind": "derasha_other",
+      "premise_move_ids": [],
+      "explanation": "Rabbi Abba establishes a point both sides accept by reading two verses together: Deuteronomy 16:1 says the redemption came at night, and Numbers 33:3 says the departure was by day. M22 supports this with a baraita.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M20",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M19"
+      ],
+      "explanation": "Rabbi Abba locates the disagreement in what \"haste\" means. For Rabbi Elazar ben Azarya it is the Egyptians' haste, which is why he ends the time for eating earlier.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M21",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M19",
+        "M20"
+      ],
+      "explanation": "For Rabbi Akiva, \"haste\" means Israel's haste when they left. This presents his view as a reading of the same word, not a denial of the shared facts in M19.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M22",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M19"
+      ],
+      "explanation": "A baraita (תניא נמי הכי) confirms Rabbi Abba's shared premise. It notes that the verses conflict, since one says night and the other says Israel left by day, and resolves this by saying the redemption began in the evening.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 9a:15",
+      "target_ref": "Mishneh Torah, Paschal Offering 8:15",
+      "target_work": "Mishneh Torah, Paschal Offering",
+      "move_ids": [
+        "M6",
+        "M7"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "The passage starts from a gap in the Mishnah. Its list of mitzvot that may be done until dawn includes burning fats and limbs but leaves out eating the Paschal lamb, while a baraita puts eating the lamb on that list. Rav Yosef resolves the clash by saying the two anonymous sources follow different tannaim: the Mishnah follows Rabbi Elazar ben Azarya, and the baraita follows Rabbi Akiva. Rabbi Elazar ben Azarya limits eating to midnight through a verbal analogy on \"on that night,\" which ties it to the slaying of the firstborn. Rabbi Akiva extends it to \"the time of haste.\" On his view \"night\" only teaches that the lamb is eaten at night and not by day, and \"that\" rules out a second night. Rabbi Elazar ben Azarya gets the ban on a second night from \"It should not remain until the morning\" instead. The Gemara then matches this dispute to one between Rabbi Eliezer and Rabbi Yehoshua over Deuteronomy 16:6. Rabbi Abba finally sets out what both sides accept: the redemption came at night and the departure by day, which a baraita also teaches. He narrows the disagreement to whose \"haste\" the verse means, the Egyptians' or Israel's. The passage explains the dispute but does not decide it.",
+    "open_questions": [
+      "Does Rabbi Abba's statement of shared ground (redemption at night, departure by day) fully explain Rabbi Akiva's reading of \"night\" in M8, or is it an independent framing added afterwards?",
+      "In the parallel dispute, is Rabbi Eliezer's \"time of leaving Egypt\" (when leftovers are burned) the same moment as Rabbi Elazar ben Azarya's midnight limit? The text gives no exact match.",
+      "Rabbi Akiva says \"morning\" could mean the second morning, and Rabbi Elazar ben Azarya says an unqualified \"morning\" is the first. Is this disagreement about reading \"morning\" connected to their dispute over \"haste,\" or is it a separate point of exegesis?",
+      "Why would the Mishnah, if it follows Rabbi Elazar ben Azarya, leave out the Paschal lamb entirely rather than list it with a midnight limit? The passage takes the omission as meaningful without saying why."
+    ],
+    "reading_notes": [
+      "The contradiction between the Mishnah and the baraita is not settled by distinguishing cases. Rav Yosef assigns each source to a different tanna, so the disagreement remains a real one between tannaim (D2). It is not harmonized away.",
+      "\"Until dawn\" as Rabbi Akiva's limit comes from putting two things together: Rav Yosef assigns him the baraita that says dawn, and Rabbi Abba reads his \"haste\" as Israel's haste. Rabbi Akiva's own words say only \"until the time of haste.\" Likewise, the idea that the Egyptians' haste falls at midnight is an inference from the slaying of the firstborn. Rabbi Abba does not say it outright.",
+      "M7 and M8 (\"If so, why does the verse say 'night'?\") are treated as Rabbi Akiva raising and answering his own question. They could also be read as a challenge from Rabbi Elazar ben Azarya's side that Rabbi Akiva then answers. Who speaks there depends on how the translation and the punctuation are read.",
+      "The phrase \"these tannaim are like those tannaim\" (M15) does not say which of Rabbi Eliezer and Rabbi Yehoshua matches which of the earlier pair. As the inference for M15 already notes, that mapping comes only from the explanatory gloss and is not attributed to any sage here.",
+      "The explanation for M5 says that \"M17 grants\" Rabbi Elazar ben Azarya his verbal analogy, but M17 is Rabbi Eliezer's reading of Deuteronomy 16:6. The reference looks wrong. The passage simply takes the analogy as his reasoning when it asks what \"that\" teaches for Rabbi Akiva (M9).",
+      "The comparison to peace-offerings, which might have allowed a second night (M10), appears only in the move summary. How much of that reasoning is the Gemara's own wording and how much is the gloss cannot be checked from the materials here.",
+      "Several quote_en fields are broken fragments, for example in M8 and M13, so the full sense of those moves has to be taken from the summaries.",
+      "The codification entry pointing to the Mishneh Torah was not used. The passage itself does not cite it, and no ruling is drawn here."
+    ]
+  },
+  "verification": {
+    "moves": 22,
+    "verified": 22,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 8567,
+        "output": 6675,
+        "calls": 1,
+        "seconds": 48.6
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 13782,
+        "output": 3878,
+        "calls": 1,
+        "seconds": 32.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 13252,
+        "output": 3652,
+        "calls": 1,
+        "seconds": 31.7
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 11427,
+        "output": 2462,
+        "calls": 1,
+        "seconds": 23.7
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 22,
+    "verified_moves": 22,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 5,
+    "inferences": 17,
+    "tokens_in": 47028,
+    "tokens_out": 16667,
+    "calls": 4,
+    "seconds": 104.8
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

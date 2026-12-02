@@ -1,0 +1,1097 @@
+{
+  "ref": "Berakhot 9b:9-18",
+  "segments": [
+    "Berakhot 9b:9",
+    "Berakhot 9b:10",
+    "Berakhot 9b:11",
+    "Berakhot 9b:12",
+    "Berakhot 9b:13",
+    "Berakhot 9b:14",
+    "Berakhot 9b:15",
+    "Berakhot 9b:16",
+    "Berakhot 9b:17",
+    "Berakhot 9b:18"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:20:03+00:00",
+  "topic": "The start and end times for the morning Shema, what \"distinguishing sky-blue from white\" means, rival signs for daybreak, the vatikin custom of finishing Shema at sunrise, and the merit of joining redemption to prayer",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 9b:9",
+      "kind": "mishnah",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "מאימתי קורין את שמע בשחרית משיכיר בין תכלת ללבן",
+      "quote_en": "From when does one recite Shema in the morning From can distinguish between sky-blue [tekhelet] and white.",
+      "summary": "The anonymous Mishnah asks when the morning Shema may first be recited and answers: once one can tell sky-blue from white.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 9b:9",
+      "kind": "mishnah",
+      "speaker": "Rabbi Eliezer",
+      "speaker_era": "tanna",
+      "quote_aramaic": "רבי אליעזר אומר בין תכלת לכרתי וגומרה עד הנץ החמה",
+      "quote_en": "Rabbi Eliezer says: between sky-blue and leek-green. And finish until sunrise,",
+      "summary": "Rabbi Eliezer sets the start at telling sky-blue from leek-green and says one must finish by sunrise.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 9b:9",
+      "kind": "mishnah",
+      "speaker": "Rabbi Yehoshua",
+      "speaker_era": "tanna",
+      "quote_aramaic": "רבי יהושע אומר עד שלש שעות שכן דרך מלכים לעמוד בשלש שעות",
+      "quote_en": "Rabbi Yehoshua says: until three hours as that is the habit of kings to rise at three hours",
+      "summary": "Rabbi Yehoshua extends the deadline to three hours into the day, reasoning that kings rise at that hour.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 9b:10",
+      "kind": "mishnah",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "הקורא מכאן ואילך לא הפסיד כאדם הקורא בתורה",
+      "quote_en": "one who recites from that time onward loses nothing. he is like one who reads the Torah,",
+      "summary": "The Mishnah adds that someone who recites after the deadline loses nothing and counts as one reading Torah.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 9b:11",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מאי בין תכלת ללבן",
+      "quote_en": "what between sky-blue and white",
+      "summary": "The Gemara asks what the Mishnah means by distinguishing sky-blue from white.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 9b:11",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אילימא בין גבבא דעמרא חיורא לגבבא דעמרא דתכלתא הא בליליא נמי מידע ידעי",
+      "quote_en": "If you say a pile of white wool and a pile of sky-blue wool, wouldn’t one know at night, as well?",
+      "summary": "The Gemara tests and rejects one reading: separate piles of white and sky-blue wool can be told apart even at night.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 9b:11",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אלא בין תכלת שבה ללבן שבה",
+      "quote_en": "Rather, between the sky-blue and the white in",
+      "summary": "The Gemara concludes the Mishnah means telling apart the sky-blue and the white within a single item.",
+      "responds_to": [
+        "M5",
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 9b:12",
+      "kind": "baraita",
+      "speaker": "Rabbi Meir",
+      "speaker_era": "tanna",
+      "quote_aramaic": "תניא רבי מאיר אומר משיכיר בין זאב לכלב",
+      "quote_en": "It was taught Rabbi Meir says one can distinguish between a wolf and a dog.",
+      "summary": "A baraita gives Rabbi Meir's sign for the start time: once one can tell a wolf from a dog.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 9b:12",
+      "kind": "baraita",
+      "speaker": "Rabbi Akiva",
+      "speaker_era": "tanna",
+      "quote_aramaic": "רבי עקיבא אומר בין חמור לערוד",
+      "quote_en": "Rabbi Akiva says that the between a donkey and a wild donkey.",
+      "summary": "Rabbi Akiva's sign is being able to tell a donkey from a wild donkey.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 9b:12",
+      "kind": "baraita",
+      "speaker": "Aḥerim",
+      "speaker_era": "tanna",
+      "quote_aramaic": "ואחרים אומרים משיראה את חברו רחוק ארבע אמות ויכירנו",
+      "quote_en": "And Aḥerim say: When one can see another a distance of four cubits and recognize him.",
+      "summary": "Aḥerim's sign is being able to see and recognize another person from four cubits away.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 9b:13",
+      "kind": "statement",
+      "speaker": "Rav Huna",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רב הונא הלכה כאחרים",
+      "quote_en": "Rav Huna said: The halakha is in accordance with Aḥerim.",
+      "summary": "Rav Huna rules that the halakha follows Aḥerim.",
+      "responds_to": [
+        "M8",
+        "M9",
+        "M10"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M12",
+      "segment_ref": "Berakhot 9b:13",
+      "kind": "statement",
+      "speaker": "Abaye",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר אביי לתפילין כאחרים לקריאת שמע כותיקין",
+      "quote_en": "Abaye said: phylacteries, is in accordance with Aḥerim. the recitation of in accordance with the vatikin,",
+      "summary": "Abaye limits the ruling: Aḥerim's view applies to phylacteries, but for Shema one follows the vatikin's practice.",
+      "responds_to": [
+        "M11"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M13",
+      "segment_ref": "Berakhot 9b:13",
+      "kind": "support",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "דאמר רבי יוחנן ותיקין היו גומרין אותה עם הנץ החמה",
+      "quote_en": "Rabbi Yoḥanan said: The vatikin would conclude with sunrise,",
+      "summary": "Rabbi Yoḥanan's report that the vatikin finished Shema right at sunrise supports Abaye.",
+      "responds_to": [
+        "M12"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M14",
+      "segment_ref": "Berakhot 9b:14",
+      "kind": "support",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "תניא נמי הכי ותיקין היו גומרין אותה עם הנץ החמה כדי שיסמוך גאולה לתפלה ונמצא מתפלל ביום",
+      "quote_en": "It was also taught The vatikin would conclude with sunrise in order to juxtapose redemption, with prayer, and pray during the day.",
+      "summary": "A baraita confirms the vatikin practice and gives its reason: to join redemption to prayer and pray in the daytime.",
+      "responds_to": [
+        "M13"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M15",
+      "segment_ref": "Berakhot 9b:15",
+      "kind": "question",
+      "speaker": "Rabbi Zeira",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רבי זירא מאי קראה",
+      "quote_en": "Rabbi Zeira said: What verse",
+      "summary": "Rabbi Zeira asks which verse is the source for the vatikin practice.",
+      "responds_to": [
+        "M14"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M16",
+      "segment_ref": "Berakhot 9b:15",
+      "kind": "verse",
+      "speaker": "Rabbi Zeira",
+      "speaker_era": "amora",
+      "quote_aramaic": "ייראוך עם שמש ולפני ירח דור דורים",
+      "quote_en": "“They shall fear You with the sun, and before the moon for all generations”",
+      "summary": "He cites \"They shall fear You with the sun\" as the source, tying awe of Heaven to sunrise.",
+      "responds_to": [
+        "M15"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M17",
+      "segment_ref": "Berakhot 9b:16",
+      "kind": "statement",
+      "speaker": "Rabbi Yosei ben Elyakim",
+      "speaker_era": "amora",
+      "quote_aramaic": "העיד רבי יוסי בן אליקים משום קהלא קדישא דבירושלים כל הסומך גאולה לתפלה אינו נזוק כל היום כולו",
+      "quote_en": "Rabbi Yosei ben Elyakim testified in the name of the holy community in Jerusalem, one who juxtaposes redemption and prayer will incur no harm for the entire day.",
+      "summary": "Rabbi Yosei ben Elyakim testifies, in the name of the holy community in Jerusalem, that anyone who joins redemption to prayer comes to no harm all day.",
+      "responds_to": [
+        "M14"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M18",
+      "segment_ref": "Berakhot 9b:17",
+      "kind": "challenge",
+      "speaker": "Rabbi Zeira",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רבי זירא איני והא אנא סמכי ואיתזקי",
+      "quote_en": "Rabbi Zeira said: Is that so? Didn’t I juxtapose and I was harmed?",
+      "summary": "Rabbi Zeira objects that he himself joined redemption to prayer and was still harmed.",
+      "responds_to": [
+        "M17"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M19",
+      "segment_ref": "Berakhot 9b:17",
+      "kind": "answer",
+      "speaker": "unnamed respondent",
+      "speaker_era": "unknown",
+      "quote_aramaic": "אמר ליה במאי איתזקת דאמטיית אסא לבי מלכא התם נמי מבעי לך למיהב אגרא למחזי אפי מלכא",
+      "quote_en": "How were you harmed? That you brought a myrtle branch to the king’s palace? there, too, you had to pay a price in order to see the face of the king,",
+      "summary": "An unnamed responder (the literal text does not say who) replies that Rabbi Zeira's \"harm\", having to bring a myrtle to the king's palace, was really a price worth paying to see the king.",
+      "responds_to": [
+        "M18"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M20",
+      "segment_ref": "Berakhot 9b:17",
+      "kind": "support",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "דאמר רבי יוחנן לעולם ישתדל אדם לרוץ לקראת מלכי ישראל",
+      "quote_en": "as Rabbi Yoḥanan said: One should always strive to run to greet the kings of Israel",
+      "summary": "Rabbi Yoḥanan's teaching that one should run to see kings, even non-Jewish ones, so that one can later tell them apart from Israel's kings, supports the reply.",
+      "responds_to": [
+        "M19"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M21",
+      "segment_ref": "Berakhot 9b:18",
+      "kind": "story",
+      "speaker": "Rabbi El'a",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר ליה רבי אלעא לעולא כי עיילת להתם שאיל בשלמא דרב ברונא אחי במעמד כל החבורה",
+      "quote_en": "Rabbi El’a said to Ulla When you go to ask after my brother, Rav Beruna, in the presence of the entire group,",
+      "summary": "Rabbi El'a tells Ulla to greet his brother Rav Beruna publicly, as a great man who rejoices in mitzvot.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M22",
+      "segment_ref": "Berakhot 9b:18",
+      "kind": "support",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "זימנא חדא סמך גאולה לתפלה ולא פסיק חוכא מפומיה כוליה יומא",
+      "quote_en": "Once, juxtaposed redemption and prayer and laughter did not cease from his mouth for the entire day.",
+      "summary": "The Gemara shows Rav Beruna's joy in mitzvot: once, after joining redemption to prayer, he laughed all day, which also illustrates the value of the practice.",
+      "responds_to": [
+        "M21",
+        "M17"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "When does the time for the morning Shema begin and end, and what if one recites it late?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "What does the Mishnah mean by distinguishing sky-blue from white?",
+      "move_ids": [
+        "M5",
+        "M6",
+        "M7"
+      ]
+    },
+    {
+      "id": "T3",
+      "question": "Which sign of daybreak does the halakha follow for the start time, and does the same answer hold for phylacteries and for Shema?",
+      "move_ids": [
+        "M8",
+        "M9",
+        "M10",
+        "M11",
+        "M12",
+        "M13",
+        "M14"
+      ]
+    },
+    {
+      "id": "T4",
+      "question": "What is the verse behind the vatikin practice?",
+      "move_ids": [
+        "M15",
+        "M16"
+      ]
+    },
+    {
+      "id": "T5",
+      "question": "What is the merit of joining redemption to prayer, and how can a claimed harm fit with the promise of no harm?",
+      "move_ids": [
+        "M17",
+        "M18",
+        "M19",
+        "M20",
+        "M21",
+        "M22"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "From what point of daybreak may the morning Shema first be recited, i.e., what visual sign marks the start?",
+      "positions": [
+        {
+          "holder": "stam",
+          "holder_era": "tanna",
+          "view": "Once one can tell sky-blue from white. The Gemara explains this as the sky-blue and white threads in the same item.",
+          "move_ids": [
+            "M1",
+            "M5",
+            "M6",
+            "M7"
+          ]
+        },
+        {
+          "holder": "Rabbi Eliezer",
+          "holder_era": "tanna",
+          "view": "Once one can tell sky-blue from leek-green.",
+          "move_ids": [
+            "M2"
+          ]
+        },
+        {
+          "holder": "Rabbi Meir",
+          "holder_era": "tanna",
+          "view": "Once one can tell a wolf from a dog.",
+          "move_ids": [
+            "M8"
+          ]
+        },
+        {
+          "holder": "Rabbi Akiva",
+          "holder_era": "tanna",
+          "view": "Once one can tell a donkey from a wild donkey.",
+          "move_ids": [
+            "M9"
+          ]
+        },
+        {
+          "holder": "Aḥerim",
+          "holder_era": "tanna",
+          "view": "Once one can see and recognize another person four cubits away.",
+          "move_ids": [
+            "M10"
+          ]
+        }
+      ],
+      "status": "resolved",
+      "resolution": "Rav Huna says the halakha follows Aḥerim. Abaye limits this to phylacteries. For Shema he says one acts like the vatikin, who finished it at sunrise. Rabbi Yoḥanan's report and a baraita support this.",
+      "resolution_move_ids": [
+        "M11",
+        "M12",
+        "M13",
+        "M14"
+      ],
+      "distinction": ""
+    },
+    {
+      "id": "D2",
+      "question": "By when must one finish the morning Shema?",
+      "positions": [
+        {
+          "holder": "Rabbi Eliezer",
+          "holder_era": "tanna",
+          "view": "By sunrise.",
+          "move_ids": [
+            "M2"
+          ]
+        },
+        {
+          "holder": "Rabbi Yehoshua",
+          "holder_era": "tanna",
+          "view": "Until three hours into the day, since kings rise at three hours.",
+          "move_ids": [
+            "M3"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "This passage does not decide between them. The Mishnah only adds that someone who recites after the deadline loses nothing and counts as one reading Torah.",
+      "resolution_move_ids": [
+        "M4"
+      ],
+      "distinction": ""
+    },
+    {
+      "id": "D3",
+      "question": "Does Rav Huna's ruling for Aḥerim apply to the start time for both Shema and phylacteries?",
+      "positions": [
+        {
+          "holder": "Rav Huna",
+          "holder_era": "amora",
+          "view": "The halakha follows Aḥerim, stated without limits.",
+          "move_ids": [
+            "M11"
+          ]
+        },
+        {
+          "holder": "Abaye",
+          "holder_era": "amora",
+          "view": "Aḥerim's view applies to phylacteries. For Shema one follows the vatikin and finishes at sunrise.",
+          "move_ids": [
+            "M12",
+            "M13",
+            "M14"
+          ]
+        }
+      ],
+      "status": "reconciled_by_distinction",
+      "resolution": "Abaye's split is supported by Rabbi Yoḥanan's report about the vatikin and by a baraita giving their reason: to join redemption to prayer and pray during the day.",
+      "resolution_move_ids": [
+        "M12",
+        "M13",
+        "M14"
+      ],
+      "distinction": "Abaye splits the ruling by mitzva. Aḥerim's sign sets the time for phylacteries. For the recitation of Shema, the vatikin practice of finishing at sunrise applies."
+    },
+    {
+      "id": "D4",
+      "question": "Is someone who joins redemption to prayer really protected from harm all day?",
+      "positions": [
+        {
+          "holder": "Rabbi Yosei ben Elyakim",
+          "holder_era": "amora",
+          "view": "Yes. He testifies in the name of the holy community in Jerusalem that such a person comes to no harm all day.",
+          "move_ids": [
+            "M17"
+          ]
+        },
+        {
+          "holder": "Rabbi Zeira",
+          "holder_era": "amora",
+          "view": "He objects from his own experience: he joined redemption to prayer and was still harmed.",
+          "move_ids": [
+            "M18"
+          ]
+        }
+      ],
+      "status": "resolved",
+      "resolution": "The reply recasts Rabbi Zeira's 'harm', having to bring a myrtle to the king's palace, as a price worth paying to see the king. Rabbi Yoḥanan's teaching that one should run to see kings supports it. The story of Rav Beruna's day-long joy further illustrates the practice's value.",
+      "resolution_move_ids": [
+        "M19",
+        "M20",
+        "M22"
+      ],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "tekhelet",
+      "kind": "concept",
+      "aramaic": "תכלת",
+      "meaning_here": "Sky-blue dye or thread. Telling it apart from white (or from leek-green) is the Mishnah's sign that the morning Shema may begin.",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M5",
+        "M6",
+        "M7"
+      ]
+    },
+    {
+      "term": "hanetz hachama",
+      "kind": "concept",
+      "aramaic": "הנץ החמה",
+      "meaning_here": "Sunrise. It is Rabbi Eliezer's deadline for Shema and the moment the vatikin timed the end of their Shema to.",
+      "move_ids": [
+        "M2",
+        "M13",
+        "M14"
+      ]
+    },
+    {
+      "term": "vatikin",
+      "kind": "concept",
+      "aramaic": "ותיקין",
+      "meaning_here": "Scrupulous pious people who finished Shema exactly at sunrise. Abaye makes their practice the model for Shema.",
+      "move_ids": [
+        "M12",
+        "M13",
+        "M14"
+      ]
+    },
+    {
+      "term": "semikhat geula litefila",
+      "kind": "concept",
+      "aramaic": "גאולה לתפלה",
+      "meaning_here": "Joining the redemption blessing after Shema directly to the Amida prayer. The baraita gives it as the reason for the vatikin timing, and Rabbi Yosei ben Elyakim promises protection from harm for it.",
+      "move_ids": [
+        "M14",
+        "M17",
+        "M18",
+        "M22"
+      ]
+    },
+    {
+      "term": "tefillin",
+      "kind": "concept",
+      "aramaic": "תפילין",
+      "meaning_here": "Phylacteries, a daytime mitzva. Abaye says their start time follows Aḥerim.",
+      "move_ids": [
+        "M12"
+      ]
+    },
+    {
+      "term": "lo hifsid / kekore baTorah",
+      "kind": "concept",
+      "aramaic": "לא הפסיד כאדם הקורא בתורה",
+      "meaning_here": "Someone who recites Shema after its deadline loses nothing and counts as one reading Torah.",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "term": "halakha ke-",
+      "kind": "formula",
+      "aramaic": "הלכה כאחרים",
+      "meaning_here": "Rav Huna's ruling formula, settling the baraita dispute in favor of Aḥerim.",
+      "move_ids": [
+        "M11"
+      ]
+    },
+    {
+      "term": "ilima ... ela",
+      "kind": "formula",
+      "aramaic": "אילימא",
+      "meaning_here": "'If you say...' introduces a reading that is then rejected ('rather...') in favor of threads within a single item.",
+      "move_ids": [
+        "M6",
+        "M7"
+      ]
+    },
+    {
+      "term": "tanya nami hakhi",
+      "kind": "formula",
+      "aramaic": "תניא נמי הכי",
+      "meaning_here": "'It was also taught so': a baraita brought to support Rabbi Yoḥanan's report about the vatikin.",
+      "move_ids": [
+        "M14"
+      ]
+    },
+    {
+      "term": "mai kra'a",
+      "kind": "formula",
+      "aramaic": "מאי קראה",
+      "meaning_here": "'What is its verse?': Rabbi Zeira asks for the scriptural source of the vatikin practice.",
+      "move_ids": [
+        "M15",
+        "M16"
+      ]
+    },
+    {
+      "term": "ini",
+      "kind": "formula",
+      "aramaic": "איני",
+      "meaning_here": "'Is that so?': introduces Rabbi Zeira's challenge from his own experience to the promise of no harm.",
+      "move_ids": [
+        "M18"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M6",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M1",
+        "M5"
+      ],
+      "explanation": "The Gemara tests a reading by reductio. If the Mishnah meant separate piles of white and sky-blue wool, the sign would mark no time, because such piles can be told apart even at night. A sign that holds at night cannot mark the start of the morning Shema, so this reading of M1 is rejected.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M1",
+        "M5",
+        "M6"
+      ],
+      "explanation": "Once M6 rules out separate piles, the Gemara concludes ('Rather', אלא) that the Mishnah means telling apart the sky-blue and the white within one item (בין תכלת שבה ללבן שבה). That is a harder test and fits daybreak. The literal text does not name the item; the gloss identifies it as ritual fringes. The interpretation is reached by elimination, and nothing in the passage challenges it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M11",
+      "kind": "other",
+      "premise_move_ids": [
+        "M8",
+        "M9",
+        "M10"
+      ],
+      "explanation": "Rav Huna decides between the tannaitic signs listed in the baraita and follows Aḥerim (M10). The passage gives no stated reasoning, so this is a ruling between disputants, not a derivation. Abaye (M12) then narrows its scope but does not reject it. A limit on scope is not a standing objection, so the ruling is not contested.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M12",
+      "kind": "ukimta",
+      "premise_move_ids": [
+        "M11",
+        "M10",
+        "M13"
+      ],
+      "explanation": "Abaye restricts Rav Huna's general ruling to one case. Aḥerim's sign governs phylacteries, while Shema follows the vatikin's practice of finishing at sunrise. This settles the question by separating the two mitzvot, so the two positions are not a standing dispute. The supporting dictum of Rabbi Yoḥanan (M13) grounds the Shema half.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M13",
+      "kind": "other",
+      "premise_move_ids": [
+        "M12"
+      ],
+      "explanation": "Rabbi Yoḥanan's report of what the vatikin did (they finished Shema at sunrise) is brought with 'as' (דאמר) to support Abaye's Shema clause. The support rests on reported practice, not on a derivation.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M14",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M13",
+        "M12"
+      ],
+      "explanation": "A baraita introduced with 'it was also taught' (תניא נמי הכי) confirms the vatikin practice with tannaitic authority. It also states the reason: so that redemption is joined to prayer and one prays during the day.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M17",
+      "kind": "other",
+      "premise_move_ids": [
+        "M14"
+      ],
+      "explanation": "Rabbi Yosei ben Elyakim testifies, in the name of the holy community in Jerusalem, that whoever joins redemption to prayer will come to no harm all day. The claim rests on transmitted testimony, not on exegesis or reasoning. Rabbi Zeira challenges it in M18, but M19 answers that challenge, so the claim is not contested.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M18",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M17"
+      ],
+      "explanation": "Rabbi Zeira challenges the promise with a counterexample from his own experience: he joined redemption to prayer and was still harmed. Challenging with a counterexample is a legitimate move, and the passage takes it seriously. M19 then answers it by reinterpreting the claimed harm.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M19",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M18",
+        "M17"
+      ],
+      "explanation": "The literal text names this responder only as 'he said to him'. The reply recasts the alleged harm, having to bring a myrtle to the king's palace, as a price worth paying for the privilege of seeing the king. On that reading the counterexample does not refute M17, and M20 supports the reply.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M20",
+      "kind": "other",
+      "premise_move_ids": [
+        "M19"
+      ],
+      "explanation": "Rabbi Yoḥanan's dictum is brought with 'as' (דאמר) to show that seeing kings, even kings of the nations, is something to pursue. So the errand to the king's palace counts as a benefit, not a harm. The support rests on citing a sage's teaching.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M22",
+      "kind": "other",
+      "premise_move_ids": [
+        "M21",
+        "M17"
+      ],
+      "explanation": "An anecdote supports the description in M21 of Rav Beruna as one who rejoices in mitzvot: once, after joining redemption to prayer, he laughed all day. Read alongside M17, it also illustrates the value of the practice. This is support by illustration, not formal proof.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 9b:12",
+      "target_ref": "Mishneh Torah, Reading the Shema 1:11",
+      "target_work": "Mishneh Torah, Reading the Shema",
+      "move_ids": [
+        "M8",
+        "M9",
+        "M10"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 9b:12",
+      "target_ref": "Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll 4:10",
+      "target_work": "Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll",
+      "move_ids": [
+        "M8",
+        "M9",
+        "M10"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 9b:12",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 18",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M8",
+        "M9",
+        "M10"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 9b:12",
+      "target_ref": "Shulchan Arukh, Orach Chayim 58:1",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M8",
+        "M9",
+        "M10"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 9b:12",
+      "target_ref": "Shulchan Arukh, Orach Chayim 89:1",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M8",
+        "M9",
+        "M10"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 9b:12",
+      "target_ref": "Tur, Orach Chayim 58",
+      "target_work": "Tur",
+      "move_ids": [
+        "M8",
+        "M9",
+        "M10"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 9b:12",
+      "target_ref": "Tur, Orach Chayim 89",
+      "target_work": "Tur",
+      "move_ids": [
+        "M8",
+        "M9",
+        "M10"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 9b:13",
+      "target_ref": "Mishneh Torah, Reading the Shema 1:11",
+      "target_work": "Mishneh Torah, Reading the Shema",
+      "move_ids": [
+        "M11",
+        "M12",
+        "M13"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 9b:13",
+      "target_ref": "Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll 4:10",
+      "target_work": "Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll",
+      "move_ids": [
+        "M11",
+        "M12",
+        "M13"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 9b:13",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 18",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M11",
+        "M12",
+        "M13"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 9b:13",
+      "target_ref": "Shulchan Arukh, Orach Chayim 58:1",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M11",
+        "M12",
+        "M13"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 9b:13",
+      "target_ref": "Shulchan Arukh, Orach Chayim 89:1",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M11",
+        "M12",
+        "M13"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 9b:13",
+      "target_ref": "Tur, Orach Chayim 58",
+      "target_work": "Tur",
+      "move_ids": [
+        "M11",
+        "M12",
+        "M13"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 9b:13",
+      "target_ref": "Tur, Orach Chayim 89",
+      "target_work": "Tur",
+      "move_ids": [
+        "M11",
+        "M12",
+        "M13"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 9b:16",
+      "target_ref": "Mishneh Torah, Prayer and the Priestly Blessing 7:17",
+      "target_work": "Mishneh Torah, Prayer and the Priestly Blessing",
+      "move_ids": [
+        "M17"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 9b:16",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 19",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M17"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 9b:16",
+      "target_ref": "Shulchan Arukh, Orach Chayim 111:1",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M17"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 9b:16",
+      "target_ref": "Shulchan Arukh, Orach Chayim 66:8",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M17"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 9b:16",
+      "target_ref": "Tur, Orach Chayim 111",
+      "target_work": "Tur",
+      "move_ids": [
+        "M17"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 9b:16",
+      "target_ref": "Tur, Orach Chayim 66",
+      "target_work": "Tur",
+      "move_ids": [
+        "M17"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 9b:17",
+      "target_ref": "Mishneh Torah, Mourning 3:14",
+      "target_work": "Mishneh Torah, Mourning",
+      "move_ids": [
+        "M18",
+        "M19",
+        "M20"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 9b:17",
+      "target_ref": "Shulchan Arukh, Orach Chayim 224:9",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M18",
+        "M19",
+        "M20"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 9b:17",
+      "target_ref": "Tur, Orach Chayim 224",
+      "target_work": "Tur",
+      "move_ids": [
+        "M18",
+        "M19",
+        "M20"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "The passage asks when the morning Shema may first be recited and by when it must be finished. The anonymous Mishnah sets the start at telling sky-blue from white, and the Gemara narrows this by elimination to the sky-blue and white within a single item. Rabbi Eliezer sets the start at sky-blue versus leek-green and the deadline at sunrise. Rabbi Yehoshua extends the deadline to three hours, when kings rise. The Mishnah adds that a later recital loses nothing and counts as reading Torah. A baraita adds more signs of daybreak (Rabbi Meir: wolf and dog; Rabbi Akiva: donkey and wild donkey; Aḥerim: recognizing someone four cubits away). Rav Huna rules for Aḥerim, and Abaye limits that ruling to phylacteries: for Shema one follows the vatikin, who finished it at sunrise. Rabbi Yoḥanan's report and a baraita support Abaye, and the baraita gives the reason: to join redemption to prayer and pray in the daytime. The last part praises this joining. Rabbi Yosei ben Elyakim testifies that whoever does it comes to no harm all day. Rabbi Zeira's counterexample is answered by recasting his \"harm\" as the price of seeing the king, and the story of Rav Beruna's day-long joy illustrates the practice. The passage itself does not settle the Mishnah's dispute over the deadline (sunrise or three hours).",
+    "open_questions": [
+      "Abaye's vatikin standard is about finishing Shema at sunrise. Does it still use any sign of daybreak (Aḥerim's or the Mishnah's) as an earliest start, or does it replace the start-time question for Shema altogether? The passage does not say.",
+      "How does the vatikin practice of finishing at sunrise relate to the open dispute between Rabbi Eliezer (sunrise) and Rabbi Yehoshua (three hours)? Is it a preferred practice inside Rabbi Yehoshua's wider window, or does it line up with Rabbi Eliezer? The passage does not spell this out.",
+      "Which deadline does 'from that time onward' in the Mishnah's 'loses nothing' clause refer to: Rabbi Yehoshua's three hours, or the deadline in general?",
+      "How do the Mishnah's signs (sky-blue/white, sky-blue/leek-green) relate in time to the baraita's signs (wolf/dog, donkey/wild donkey, four cubits)? Rav Huna's ruling is stated only over the baraita's options.",
+      "Rabbi Zeira asks for a verse ('They shall fear You with the sun'). Does it ground only finishing at sunrise, or also the reason of joining redemption to prayer?",
+      "Who answers Rabbi Zeira? And does the reply mean the promise of 'no harm' must be read loosely (things that look like harm are really gain), or literally?"
+    ],
+    "reading_notes": [
+      "M7: the literal text says only 'the sky-blue and the white in it' (בין תכלת שבה ללבן שבה). Saying the item is ritual fringes comes from the explanatory gloss, not from the Gemara's own words.",
+      "M19: the literal text introduces the reply only with 'he said to him'. The analysis leaves the speaker unnamed, and any identification would be interpretive.",
+      "M19: the nature of Rabbi Zeira's 'harm' (bringing a myrtle to the king's palace, e.g. as a forced levy or duty) is compressed in the literal text. Calling it a burden depends on how the translation and gloss expand it.",
+      "M20: the quoted literal span mentions only 'the kings of Israel'. The summary's point about non-Jewish kings, and about later telling them apart from Israel's kings, depends on the fuller segment and not on the quoted words.",
+      "D1 puts the Mishnah's signs and the baraita's signs in one dispute about the start time. Treating them as one list of rival positions is an analytic grouping. Rav Huna explicitly rules only among the baraita's tannaim.",
+      "D3 is classed as reconciled by distinction because Abaye limits Rav Huna's ruling by mitzva. Abaye's statement could also be read as partly disagreeing with Rav Huna and not just narrowing him. The passage does not frame it as either.",
+      "The link between M22 (Rav Beruna's joy) and M17 (no harm all day) is drawn by the analysis. In the text, the anecdote mainly supports Rabbi El'a's description of Rav Beruna as someone who rejoices in mitzvot.",
+      "'Aḥerim' ('others') is a collective label in the text. It is not a named individual, and this analysis does not identify who they are.",
+      "Translating כרתי as 'leek-green' and ערוד as 'wild donkey' follows the supplied English. The exact colour or animal involved affects how early each sign falls.",
+      "The codification entries are cross-reference metadata linking segments to later codes. They were not analysed and imply no ruling here."
+    ]
+  },
+  "verification": {
+    "moves": 22,
+    "verified": 22,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 6335,
+        "output": 6844,
+        "calls": 1,
+        "seconds": 50.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 11442,
+        "output": 3476,
+        "calls": 1,
+        "seconds": 29.3
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 10912,
+        "output": 2650,
+        "calls": 1,
+        "seconds": 24.7
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 12101,
+        "output": 2328,
+        "calls": 1,
+        "seconds": 23.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 22,
+    "verified_moves": 22,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 4,
+    "inferences": 11,
+    "tokens_in": 40790,
+    "tokens_out": 15298,
+    "calls": 4,
+    "seconds": 103.5
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

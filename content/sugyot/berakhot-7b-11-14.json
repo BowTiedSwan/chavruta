@@ -1,0 +1,334 @@
+{
+  "ref": "Berakhot 7b:11-14",
+  "segments": [
+    "Berakhot 7b:11",
+    "Berakhot 7b:12",
+    "Berakhot 7b:13",
+    "Berakhot 7b:14"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:13:17+00:00",
+  "topic": "Wayward children at home are worse than the war of Gog and Magog, and why Psalm 3 is called \"a psalm\" and not \"a lament\"",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 7b:11",
+      "kind": "statement",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "ואמר רבי יוחנן משום רבי שמעון בן יוחי קשה תרבות רעה בתוך ביתו של אדם יותר ממלחמת גוג ומגוג",
+      "quote_en": "And Rabbi Yoḥanan said in the name of Rabbi Shimon ben Yoḥai",
+      "summary": "Rabbi Yoḥanan, citing Rabbi Shimon ben Yoḥai, says that a wayward upbringing in one's home is more troublesome than the war of Gog and Magog.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 7b:11",
+      "kind": "verse",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "שנאמר מזמור לדוד בברחו מפני אבשלום בנו וכתיב בתריה ה׳ מה רבו צרי רבים קמים עלי",
+      "quote_en": "“Lord, how numerous are my enemies, many have risen against me”",
+      "summary": "Proof from Psalm 3: when David fled from Absalom his son, he cried out about how numerous his enemies were.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [
+        "Psalms 3:1",
+        "Psalms 3:2"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 7b:11",
+      "kind": "support",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "ואילו גבי מלחמת גוג ומגוג כתיב למה רגשו גוים ולאמים יהגו ריק ואילו מה רבו צרי לא כתיב",
+      "quote_en": "Yet “how numerous are my enemies” is not written,",
+      "summary": "By contrast, the psalm about Gog and Magog speaks of the nations' futile uproar but does not say 'how numerous are my enemies', which shows the trouble from one's own household is worse.",
+      "responds_to": [
+        "M1",
+        "M2"
+      ],
+      "cites": [
+        "Psalms 2:1"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 7b:12",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מזמור לדוד קינה לדוד מיבעי ליה",
+      "quote_en": "A Psalm of David? It should have A lament of David.",
+      "summary": "The Gemara asks why the heading about fleeing Absalom calls it a 'psalm' when it should say a 'lament'.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [
+        "Psalms 3:1"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 7b:13",
+      "kind": "answer",
+      "speaker": "Rabbi Shimon ben Avishalom",
+      "speaker_era": "unknown",
+      "quote_aramaic": "משל למה הדבר דומה לאדם שיצא עליו שטר חוב קודם שפרעו היה עצב לאחר שפרעו שמח",
+      "quote_en": "Rabbi Shimon ben Avishalom said a parable",
+      "summary": "Parable: a debtor with a promissory note against him is despondent before he pays it and glad once it is paid.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 7b:14",
+      "kind": "resolution",
+      "speaker": "Rabbi Shimon ben Avishalom",
+      "speaker_era": "unknown",
+      "quote_aramaic": "אף כן דוד כיון שאמר לו הקדוש ברוך הוא הנני מקים עליך רעה מביתך היה עצב",
+      "quote_en": "That is why said a psalm,",
+      "summary": "Applied to David: after God's warning of evil from his house he was despondent and feared a slave or mamzer who would show no pity, but he rejoiced to see it was Absalom, so he said a psalm.",
+      "responds_to": [
+        "M4",
+        "M5"
+      ],
+      "cites": [
+        "Behold, I will raise up evil against you from your house"
+      ],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Is trouble from wayward children in one's home worse than the war of Gog and Magog, and what is the proof?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "Why is David's flight from Absalom headed 'a psalm' and not 'a lament'?",
+      "move_ids": [
+        "M4",
+        "M5",
+        "M6"
+      ]
+    }
+  ],
+  "disputes": [],
+  "terms": [
+    {
+      "term": "tarbut ra'ah",
+      "kind": "concept",
+      "aramaic": "תרבות רעה",
+      "meaning_here": "A wayward upbringing, meaning wayward offspring inside one's own household. Rabbi Shimon ben Yoḥai calls it more troublesome than the war of Gog and Magog.",
+      "move_ids": [
+        "M1",
+        "M3"
+      ]
+    },
+    {
+      "term": "milchemet Gog uMagog",
+      "kind": "concept",
+      "aramaic": "מלחמת גוג ומגוג",
+      "meaning_here": "The war of Gog and Magog, which the passage links to Psalm 2. It is the standard that household trouble is measured against.",
+      "move_ids": [
+        "M1",
+        "M3"
+      ]
+    },
+    {
+      "term": "mizmor / kinah",
+      "kind": "concept",
+      "aramaic": "קינה לדוד",
+      "meaning_here": "A 'psalm' versus a 'lament'. The Gemara asks why the heading of Psalm 3 uses the first and not the second.",
+      "move_ids": [
+        "M4",
+        "M6"
+      ]
+    },
+    {
+      "term": "shtar chov",
+      "kind": "concept",
+      "aramaic": "שטר חוב",
+      "meaning_here": "A promissory note. In the parable it stands for a debt hanging over the debtor that worries him until he pays it.",
+      "move_ids": [
+        "M5"
+      ]
+    },
+    {
+      "term": "mamzer",
+      "kind": "concept",
+      "aramaic": "ממזר",
+      "meaning_here": "A person of illegitimate lineage. David feared that someone of such low status, or a slave, would be the 'evil from your house' and would show him no pity.",
+      "move_ids": [
+        "M6"
+      ]
+    },
+    {
+      "term": "mashal lema hadavar domeh",
+      "kind": "formula",
+      "aramaic": "משל למה הדבר דומה",
+      "meaning_here": "The formula that opens a parable. It brings in the comparison to a debtor that answers the question about the heading.",
+      "move_ids": [
+        "M5"
+      ]
+    },
+    {
+      "term": "mibaei leih",
+      "kind": "formula",
+      "aramaic": "מיבעי ליה",
+      "meaning_here": "\"It should have said\": the formula for a question about a verse's wording, here asking why the verse does not say 'a lament' in place of 'a psalm'.",
+      "move_ids": [
+        "M4"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2",
+        "M3"
+      ],
+      "explanation": "Rabbi Yoḥanan, citing Rabbi Shimon ben Yoḥai, claims that a wayward upbringing at home is worse than the war of Gog and Magog. The claim rests on the verses brought in M2 and M3. It is read from how two psalms are worded. No a fortiori argument or analogy is used. Nothing in the passage challenges it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "This supporting derivation compares two psalms. Psalm 3, headed by David's flight from his son Absalom, contains the cry 'how numerous are my enemies'. The text takes Psalm 2 as speaking of the war of Gog and Magog, and that psalm describes the nations' uproar but does not contain that cry. The difference in wording is read as proof that trouble from one's own household weighs more heavily. This is an argument from what a verse leaves out, an accepted aggadic way of reading. Nothing in the passage rejects it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "other",
+      "premise_move_ids": [
+        "M4"
+      ],
+      "explanation": "Rabbi Shimon ben Avishalom answers the question in M4 with a parable. A debtor is despondent before he repays a promissory note and glad once it is repaid. Relief once a feared outcome is settled can be cause for joy. This is an argument by analogy using a parable, not a derivation from a verse or a source.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M4",
+        "M5"
+      ],
+      "explanation": "This resolves M4 by applying the parable in M5 to the verse 'Behold, I will raise up evil against you from your house'. David was despondent and feared that a slave or a mamzer would rise against him and have no pity on him. Once he saw it was Absalom, he rejoiced. That is why the heading says 'a psalm' and not 'a lament'. The answer turns on David's reasoning about which outcome would be least harsh, with the verse as the starting point. Nothing in the passage challenges it, so it stands as the answer to M4.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "The passage has two linked threads. In the first, Rabbi Yoḥanan, citing Rabbi Shimon ben Yoḥai, says that a wayward upbringing in a person's home is worse than the war of Gog and Magog. The proof compares two psalms. Psalm 3 is headed by David's flight from his son Absalom, and in it David cries \"how numerous are my enemies.\" The psalm read as being about Gog and Magog (Psalm 2) describes the nations' uproar but has no such cry. In the second thread, the Gemara's anonymous voice (stam) asks why Psalm 3 is headed \"a psalm\" when \"a lament\" would seem to fit. Rabbi Shimon ben Avishalom answers with a parable: a debtor is despondent before he repays a debt and glad once it is paid. In the same way, David was despondent after God's warning of evil from his own house, and he rejoiced when the threat turned out to be his son Absalom. Nothing in the passage challenges either claim, and both stand.",
+    "open_questions": [
+      "Is the proof from the two psalms (M2-M3) part of what Rabbi Shimon ben Yoḥai said, or did Rabbi Yoḥanan or the Gemara add it? The move list gives Rabbi Yoḥanan as the speaker of M2-M3, but the passage's wording may not settle this.",
+      "The two threads seem to pull against each other. The first treats Absalom's revolt as a source of deep distress ('how numerous are my enemies'). The second says David rejoiced to see that the threat was Absalom. The passage does not explicitly reconcile the two.",
+      "M3 assumes that Psalm 2 is about the war of Gog and Magog. The passage asserts this but does not argue for it.",
+      "The parable is about a feared debt finally being settled. Does the joy come from the waiting being over, or from the outcome being milder than feared (a son instead of a slave or a mamzer, someone of illegitimate birth)? M6 seems to rely on the second reading, but the parable on its own better fits the first."
+    ],
+    "reading_notes": [
+      "The phrase rendered 'wayward upbringing' (תרבות רעה) can also mean 'bad conduct' or 'a wayward child' raised in the home. The topic line's 'wayward children' is already an interpretation.",
+      "The English quotes for M1 and M6 do not carry the content of their moves. M1's quote is only the attribution formula, and M6's ('That is why said a psalm,') is a fragment. The substance of these moves comes from the summaries, not the quoted text.",
+      "M6's summary says David feared that a slave or a mamzer would rise against him and show no pity. The Aramaic quoted for M6 stops at David being despondent, so these details cannot be checked against the quote. They should be confirmed in the literal text and not taken from an explanatory gloss.",
+      "M6 cites the verse 'Behold, I will raise up evil against you from your house' by its wording only, with no reference. The passage treats it as God's words to David.",
+      "Rabbi Shimon ben Avishalom's era is marked as unknown. Nothing in the materials supplied identifies when he lived.",
+      "The inference labels are interpretive. M3 is classed as an argument from what a verse leaves out. M5 is classed as a parable (analogy), and M6 as reasoning (sevara) that applies the parable. M6 could just as well be seen as the second half of one parable-and-application move."
+    ]
+  },
+  "verification": {
+    "moves": 6,
+    "verified": 6,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 4277,
+        "output": 2443,
+        "calls": 1,
+        "seconds": 18.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 5899,
+        "output": 1096,
+        "calls": 1,
+        "seconds": 11.0
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 5369,
+        "output": 1181,
+        "calls": 1,
+        "seconds": 11.6
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 4010,
+        "output": 1651,
+        "calls": 1,
+        "seconds": 17.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 6,
+    "verified_moves": 6,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 0,
+    "inferences": 4,
+    "tokens_in": 19555,
+    "tokens_out": 6371,
+    "calls": 4,
+    "seconds": 48.4
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

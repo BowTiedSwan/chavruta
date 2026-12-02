@@ -1,0 +1,592 @@
+{
+  "ref": "Berakhot 3a:4-11",
+  "segments": [
+    "Berakhot 3a:4",
+    "Berakhot 3a:5",
+    "Berakhot 3a:6",
+    "Berakhot 3a:7",
+    "Berakhot 3a:8",
+    "Berakhot 3a:9",
+    "Berakhot 3a:10",
+    "Berakhot 3a:11"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:00:36+00:00",
+  "topic": "Rabbi Eliezer's 'until the end of the watch': how many watches the night has, why he speaks of watches, and what the earthly signs of the watches mark",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 3a:4",
+      "kind": "mishnah",
+      "speaker": "Rabbi Eliezer",
+      "speaker_era": "tanna",
+      "quote_aramaic": "עד סוף האשמורה:",
+      "quote_en": "until the end of the first watch.",
+      "summary": "The Gemara quotes Rabbi Eliezer's ruling from the Mishnah that the evening Shema may be recited until the end of the first watch.",
+      "responds_to": [],
+      "cites": [
+        "the Mishnah"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 3a:5",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מאי קסבר רבי אליעזר",
+      "quote_en": "What does Rabbi Eliezer hold?",
+      "summary": "The Gemara asks what Rabbi Eliezer holds about how the night is divided.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 3a:5",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אי קסבר שלש משמרות הוי הלילה לימא עד ארבע שעות ואי קסבר ארבע משמרות הוי הלילה לימא עד שלש שעות",
+      "quote_en": "If he holds that the night consists of three watches, let him say until the fourth hour.",
+      "summary": "The Gemara objects that whether the night has three watches or four, Rabbi Eliezer should have given the time in hours instead of watches.",
+      "responds_to": [
+        "M1",
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 3a:6",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "לעולם קסבר שלש משמרות הוי הלילה והא קמשמע לן דאיכא משמרות ברקיע ואיכא משמרות בארעא",
+      "quote_en": "Actually, holds that the night consists of three watches, in order to teach us: There are watches in heaven and there are watches on earth;",
+      "summary": "The Gemara answers that Rabbi Eliezer holds there are three watches, and he speaks of watches to teach that there are watches in heaven as well as on earth.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 3a:6",
+      "kind": "baraita",
+      "speaker": "Rabbi Eliezer",
+      "speaker_era": "tanna",
+      "quote_aramaic": "דתניא רבי אליעזר אומר שלש משמרות הוי הלילה ועל כל משמר ומשמר יושב הקדוש ברוך הוא ושואג כארי",
+      "quote_en": "As it was taught Rabbi Eliezer says: The night consists of three watches, and over each and every watch, the Holy One, Blessed be He, sits and roars like a lion",
+      "summary": "A baraita supports the answer: Rabbi Eliezer teaches that the night has three watches and that at each one God sits and roars like a lion.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [
+        "baraita"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 3a:6",
+      "kind": "verse",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "שנאמר ה׳ ממרום ישאג וממעון קדשו יתן קולו שאג ישאג על נוהו",
+      "quote_en": "as it is stated: “The Lord roars [yishag] from on high, from His holy dwelling He makes His voice heard.",
+      "summary": "The baraita cites a verse in which God roars repeatedly, as the source for its image of God roaring.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [
+        "“The Lord roars from on high … He roars mightily over His dwelling place”"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 3a:7",
+      "kind": "baraita",
+      "speaker": "Rabbi Eliezer",
+      "speaker_era": "tanna",
+      "quote_aramaic": "וסימן לדבר משמרה ראשונה חמור נוער שניה כלבים צועקים שלישית תינוק יונק משדי אמו ואשה מספרת עם בעלה",
+      "quote_en": "And signs of these the first watch, the donkey brays; the second, dogs bark;",
+      "summary": "The baraita continues by giving earthly signs of the watches: a donkey braying, dogs barking, and a baby nursing while a wife talks with her husband.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [
+        "baraita"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 3a:8",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מאי קא חשיב רבי אליעזר אי תחלת משמרות קא חשיב תחלת משמרה ראשונה סימנא למה לי אורתא הוא",
+      "quote_en": "What did Rabbi Eliezer enumerate?",
+      "summary": "The Gemara asks which points the signs mark: if they mark the start of each watch, the first needs no sign because it is evening, and if they mark the end of each watch, the last needs no sign because it is day.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 3a:9",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אלא חשיב סוף משמרה ראשונה ותחלת משמרה אחרונה ואמצעית דאמצעיתא",
+      "quote_en": "Rather, he enumerated the end of the first watch and the beginning of the last watch, the middle of the middle",
+      "summary": "First answer: the signs mark the end of the first watch, the start of the last watch and the middle of the middle watch, so none is superfluous.",
+      "responds_to": [
+        "M8"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 3a:9",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ואיבעית אימא כולהו סוף משמרות קא חשיב",
+      "quote_en": "And if you wish, say He enumerated the ends of all",
+      "summary": "Second answer: all the signs mark the ends of the watches.",
+      "responds_to": [
+        "M8"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 3a:9",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "וכי תימא אחרונה לא צריך",
+      "quote_en": "And if you say final is unnecessary",
+      "summary": "The Gemara anticipates the objection to the second answer that a sign for the end of the last watch is unnecessary.",
+      "responds_to": [
+        "M10"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M12",
+      "segment_ref": "Berakhot 3a:10",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "למאי נפקא מינה",
+      "quote_en": "What is the practical ramification",
+      "summary": "The Gemara asks what practical difference a sign for the end of the last watch makes.",
+      "responds_to": [
+        "M11"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M13",
+      "segment_ref": "Berakhot 3a:10",
+      "kind": "resolution",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "למיקרי קריאת שמע למאן דגני בבית אפל ולא ידע זמן קריאת שמע אימת כיון דאשה מספרת עם בעלה",
+      "quote_en": "to one who recites while lying in a dark house, who does not know when the time for reciting Shema",
+      "summary": "The sign is useful to someone lying in a dark house who cannot tell when it is time for Shema: when a wife talks with her husband and a baby nurses, he should get up and recite it.",
+      "responds_to": [
+        "M11",
+        "M12"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M14",
+      "segment_ref": "Berakhot 3a:11",
+      "kind": "statement",
+      "speaker": "Rav Yitzḥak bar Shmuel in the name of Rav",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רב יצחק בר שמואל משמיה דרב שלש משמרות הוי הלילה ועל כל משמר ומשמר יושב הקדוש ברוך הוא ושואג כארי",
+      "quote_en": "Rav Yitzḥak bar Shmuel said in the name of Rav: The night consists of three watches,",
+      "summary": "Rav Yitzḥak bar Shmuel, quoting Rav, likewise says the night has three watches at which God roars, and adds God's lament: woe to Me, who destroyed My house, burned My Temple and exiled them because of their sins.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Why does Rabbi Eliezer give the time as 'the end of the watch' rather than in hours, and how many watches does the night have?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M14"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "Which points of the night do the earthly signs of the watches mark, and what practical use do they have?",
+      "move_ids": [
+        "M7",
+        "M8",
+        "M9",
+        "M10",
+        "M11",
+        "M12",
+        "M13"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "Which points of the night do Rabbi Eliezer's three earthly signs (donkey braying, dogs barking, baby nursing and wife talking) mark?",
+      "positions": [
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "The signs mark the end of the first watch, the start of the last watch and the middle of the middle watch, so none of them is superfluous.",
+          "move_ids": [
+            "M9"
+          ]
+        },
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "All three signs mark the ends of the watches. The sign for the end of the last watch is still useful for someone lying in a dark house who cannot tell when it is time to recite Shema.",
+          "move_ids": [
+            "M10",
+            "M11",
+            "M12",
+            "M13"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The Gemara gives both readings as alternatives with 'and if you wish, say'. It answers the objection to the second reading by showing what practical use that sign has, and it does not choose between the two readings.",
+      "resolution_move_ids": [
+        "M9",
+        "M10",
+        "M13"
+      ],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "ashmura / mishmarot",
+      "kind": "concept",
+      "aramaic": "האשמורה",
+      "meaning_here": "A watch, one of the segments the night is divided into. Rabbi Eliezer's deadline for the evening Shema is the end of the first watch. The Gemara concludes that he holds the night has three watches.",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M14"
+      ]
+    },
+    {
+      "term": "mishmarot baraki'a",
+      "kind": "concept",
+      "aramaic": "משמרות ברקיע",
+      "meaning_here": "Watches in heaven. The Gemara says Rabbi Eliezer used 'watches' rather than hours to teach that the heavenly night is divided into watches just as the earthly night is.",
+      "move_ids": [
+        "M4",
+        "M5"
+      ]
+    },
+    {
+      "term": "siman ladavar",
+      "kind": "concept",
+      "aramaic": "וסימן לדבר",
+      "meaning_here": "An observable earthly sign that marks the passage from one watch to the next.",
+      "move_ids": [
+        "M7",
+        "M8"
+      ]
+    },
+    {
+      "term": "zeman keriat shema",
+      "kind": "concept",
+      "aramaic": "זמן קריאת שמע",
+      "meaning_here": "The time when Shema may be recited. Here it is the morning Shema time, which someone in a dark house can recognize from the sign of the last watch.",
+      "move_ids": [
+        "M13"
+      ]
+    },
+    {
+      "term": "ha ka mashma lan",
+      "kind": "formula",
+      "aramaic": "והא קמשמע לן",
+      "meaning_here": "'This is what he teaches us': explains that Rabbi Eliezer's wording is deliberate and teaches about watches in heaven.",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "term": "i ba'it eima",
+      "kind": "formula",
+      "aramaic": "ואיבעית אימא",
+      "meaning_here": "'And if you wish, say': introduces a second, alternative answer about which points the signs mark.",
+      "move_ids": [
+        "M10"
+      ]
+    },
+    {
+      "term": "lemai nafka mina",
+      "kind": "formula",
+      "aramaic": "למאי נפקא מינה",
+      "meaning_here": "'What is the practical difference?': asks why the sign for the end of the last watch is needed.",
+      "move_ids": [
+        "M12"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M3",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M1",
+        "M2"
+      ],
+      "explanation": "The Gemara reasons from Rabbi Eliezer's wording in the Mishnah (M1). Whether the night has three watches or four, the end of the first watch falls at a set hour, the fourth or the third. So stating hours would have been clearer than speaking of watches. This is reasoning about precise wording, not exegesis. M4 answers the objection, so it is not left standing.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M1",
+        "M3",
+        "M5"
+      ],
+      "explanation": "The answer explains the wording rather than rejecting it. Rabbi Eliezer does hold that the night has three watches, and he speaks of 'watches' to teach that there are watches in heaven as well as on earth. The baraita in Rabbi Eliezer's own name (M5) backs this up: it speaks of three watches of the night, at each of which God roars. This answers the objection in M3.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M6"
+      ],
+      "explanation": "The baraita grounds its image of God roaring like a lion at each watch in the verse it cites (M6), which repeats the root for roaring. The literal text says only that the verse is the source ('as it is stated'). The idea that each roar matches one of the three watches comes from the explanatory gloss, not from the Gemara.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M8",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M7"
+      ],
+      "explanation": "A two-sided challenge to the baraita's signs (M7). If the signs mark the start of each watch, the sign for the start of the first is superfluous, because that is simply evening. If they mark the end of each watch, the sign for the end of the last is superfluous, because that is simply day. The passage answers it in M9 and M10.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M7",
+        "M8"
+      ],
+      "explanation": "First answer: the signs mark the end of the first watch, the start of the last watch and the middle of the middle watch. On this reading every sign marks a point that is not otherwise obvious, so none is superfluous. This settles the challenge in M8.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M10",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M7",
+        "M8"
+      ],
+      "explanation": "Alternative answer: all the signs mark the ends of the watches. M11 raises the objection that a sign for the end of the last watch is unnecessary, and M13 answers it by showing the sign has a practical use. So the objection does not stand.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M11",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M10",
+        "M8"
+      ],
+      "explanation": "An objection the Gemara raises against itself, based on M8: if the signs mark the ends of the watches, the end of the last watch is daybreak and needs no sign. M12 and M13 answer it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M13",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M10",
+        "M11",
+        "M12"
+      ],
+      "explanation": "The Gemara shows a practical use for the sign. Someone lying in a dark house cannot see the daylight. For him, a wife talking with her husband and a baby nursing signal that it is time to get up and recite Shema. This answers the objection in M11 and supports the second answer (M10).",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M14",
+      "kind": "other",
+      "premise_move_ids": [
+        "M5"
+      ],
+      "explanation": "Rav Yitzḥak bar Shmuel, quoting Rav, gives an amoraic tradition that parallels the baraita (M5): three watches, with God roaring at each. He adds God's lament over the destroyed Temple and the exile. The passage gives no derivation for it. It stands as a received tradition that agrees with the baraita.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 3a:6",
+      "target_ref": "Shulchan Arukh, Orach Chayim 1:2",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M4",
+        "M5",
+        "M6"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 3a:6",
+      "target_ref": "Shulchan Arukh, Orach Chayim 1:3",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M4",
+        "M5",
+        "M6"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 3a:6",
+      "target_ref": "Tur, Orach Chayim 1",
+      "target_work": "Tur",
+      "move_ids": [
+        "M4",
+        "M5",
+        "M6"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "The Mishnah has Rabbi Eliezer say that the evening Shema may be recited \"until the end of the watch.\" The Gemara asks why he speaks of watches and not hours. If the night has three watches or four, he could simply have said \"until the fourth hour\" or \"until the third hour.\" The Gemara answers that he holds the night has three watches. He uses the word \"watches\" to teach that there are watches in heaven as well as on earth. A baraita in his name supports this: God roars like a lion at each watch, and a verse is cited for it. Rav Yitzḥak bar Shmuel, in the name of Rav, gives a matching three-watch tradition. The Gemara then asks what the baraita's earthly signs mark (donkey braying, dogs barking, a baby nursing while a wife talks with her husband). It gives two answers and does not choose between them. On the first, the signs mark the end of the first watch, the middle of the middle watch and the start of the last. On the second, all three mark the ends of the watches. The objection that the last sign is unnecessary is met by its use for someone lying in a dark house who cannot tell when it is time for Shema.",
+    "open_questions": [
+      "On the first answer (M9), which sign marks which point? The moves do not spell out how the dogs barking can mark the 'middle of the middle' watch when the baraita lists it as the sign of the second watch.",
+      "On the second answer (M10/M13), is the sign of the wife talking and the baby nursing a sign of daybreak itself, or only of the time for the morning Shema? The answer depends on how one reads 'when the time for reciting Shema' arrives.",
+      "Is the 'watches in heaven' theme (M4–M6) meant only to explain Rabbi Eliezer's wording, or does it bear on the time limit for Shema? The passage does not say.",
+      "M14 is recorded as responding to M5, but it is really a parallel amoraic tradition, not a reply. Does the passage present it as support for the baraita, or simply as a related teaching on the same theme?",
+      "The four-watch option comes up only as a hypothetical in M3. The passage gives no reason here for preferring three watches beyond the baraita in Rabbi Eliezer's name."
+    ],
+    "reading_notes": [
+      "The quote_en for M3 gives only the three-watch half of the challenge. The Aramaic span also covers the four-watch alternative ('until the third hour'), so the English quote is incomplete, not wrong.",
+      "In M4, the claim that Rabbi Eliezer chose 'watches' to teach about heavenly and earthly watches is the Gemara's own answer. Treating that as his intention is the Gemara's reconstruction, not a statement in the Mishnah.",
+      "M6: the idea that the verse's repeated root for roaring matches the three watches comes from the explanatory gloss, as the inference for M5 already notes. The literal text gives the verse only as a source ('as it is stated'). It should not be credited to Rabbi Eliezer or to the Gemara.",
+      "The M14 summary includes God's lament over the destroyed Temple and the exile. That wording is not in the quoted Aramaic span. The wording of the lament (who is addressed, and whether it is 'woe to Me' or something else) should be checked against the segment's en_literal before it is relied on.",
+      "D1 is marked 'stands' because the two answers come as alternatives with 'and if you wish, say' and the Gemara does not choose. Neither answer is rejected, so this is an open choice of readings, not an unresolved contradiction.",
+      "The links to the Tur and the Shulchan Arukh, Orach Chayim 1, come from the upstream artifacts. The passage itself does not cite them, and they are noted here only as cross-references, not as a ruling drawn from this passage.",
+      "Two terms depend on translation: 'watch' (ashmura/mishmar/mishmara), which the Gemara itself treats as a fraction of the night and not a fixed hour, and 'wife talks with her husband' (ishah mesaperet im ba'alah)."
+    ]
+  },
+  "verification": {
+    "moves": 14,
+    "verified": 14,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 5389,
+        "output": 4573,
+        "calls": 1,
+        "seconds": 34.2
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 8735,
+        "output": 1654,
+        "calls": 1,
+        "seconds": 14.7
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 8205,
+        "output": 2054,
+        "calls": 1,
+        "seconds": 18.6
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 7025,
+        "output": 2033,
+        "calls": 1,
+        "seconds": 24.4
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 14,
+    "verified_moves": 14,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 1,
+    "inferences": 9,
+    "tokens_in": 29354,
+    "tokens_out": 10314,
+    "calls": 4,
+    "seconds": 77.1
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

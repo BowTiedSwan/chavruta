@@ -257,6 +257,10 @@ def build(export: Export, subset: Subset, policy: str, log=print) -> Rows:
         aid = f"authority:{slug}"
         rows.nodes.append({"id": aid, "type": "authority", "label": a.get("en") or slug, "work": None, "attrs": {}})
         alias(aid, a.get("he"), "he")
+        alias(aid, slug.replace("-", " "), "en")  # 'rambam', 'moses ben jacob of coucy'
+        m = re.search(r"\(([^)]+)\)", a.get("en") or "")  # 'Moses ben Maimon (Rambam)' -> 'Rambam'
+        if m:
+            alias(aid, m.group(1), "en")
     for sec, work in sorted(sections.items()):
         rows.nodes.append({"id": f"ref:{sec}", "type": "section", "label": sec, "work": work, "attrs": {}})
     for seg in rows.segments:

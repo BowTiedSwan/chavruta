@@ -1,0 +1,633 @@
+{
+  "ref": "Berakhot 8a:30-8b:7",
+  "segments": [
+    "Berakhot 8a:30",
+    "Berakhot 8b:1",
+    "Berakhot 8b:2",
+    "Berakhot 8b:3",
+    "Berakhot 8b:4",
+    "Berakhot 8b:5",
+    "Berakhot 8b:6",
+    "Berakhot 8b:7"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:16:29+00:00",
+  "topic": "Completing the weekly Torah portion with the congregation (Bible twice, translation once), when it may be done, and Rabbi Yehoshua ben Levi's instructions to his sons",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 8a:30",
+      "kind": "statement",
+      "speaker": "Rabbi Ami",
+      "speaker_era": "amora",
+      "quote_aramaic": "לעולם ישלים אדם פרשיותיו עם הצבור שנים מקרא ואחד תרגום",
+      "quote_en": "A person should always complete his portions with the congregation. Bible twice and translation once.",
+      "summary": "Rabbi Ami, as transmitted by Rav Huna bar Yehuda, says a person should complete the weekly portions along with the congregation, reading the Bible text twice and the translation once.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 8b:1",
+      "kind": "statement",
+      "speaker": "Rabbi Ami",
+      "speaker_era": "amora",
+      "quote_aramaic": "ואפילו עטרות ודיבן שכל המשלים פרשיותיו עם הצבור מאריכין לו ימיו ושנותיו",
+      "quote_en": "even “Atarot and Divon as one who completes his portions with the congregation his days and years are extended.",
+      "summary": "The statement continues: this applies even to a verse like 'Atarot and Divon', and whoever completes his portions with the congregation has his days and years extended.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [
+        "Numbers 32:3"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 8b:2",
+      "kind": "story",
+      "speaker": "Rav Beivai bar Abaye",
+      "speaker_era": "amora",
+      "quote_aramaic": "רב ביבי בר אביי סבר לאשלומינהו לפרשייתא דכלא שתא במעלי יומא דכפורי",
+      "quote_en": "Rav Beivai bar Abaye thought to finish all the portions of the entire year, on the eve of Yom Kippur",
+      "summary": "Rav Beivai bar Abaye planned to finish all of the year's portions on the eve of Yom Kippur.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 8b:2",
+      "kind": "challenge",
+      "speaker": "Ḥiyya bar Rav of Difti",
+      "speaker_era": "amora",
+      "quote_aramaic": "תנא ליה חייא בר רב מדפתי כתיב ועניתם את נפשתיכם בתשעה לחדש בערב",
+      "quote_en": "Ḥiyya bar Rav of Difti taught him: It is written “And you shall afflict your souls on the ninth day of the month in the evening,",
+      "summary": "Ḥiyya bar Rav of Difti objects to Rav Beivai's plan by citing the verse about afflicting oneself on the ninth of the month.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [
+        "“And you shall afflict your souls on the ninth day of the month in the evening”"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 8b:3",
+      "kind": "question",
+      "speaker": "Ḥiyya bar Rav of Difti",
+      "speaker_era": "amora",
+      "quote_aramaic": "וכי בתשעה מתענין והלא בעשרה מתענין",
+      "quote_en": "And does one fast on the ninth Doesn’t one fast on the tenth of Tishrei,",
+      "summary": "The exposition asks how the verse can speak of the ninth when the fast falls on the tenth.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 8b:3",
+      "kind": "answer",
+      "speaker": "Ḥiyya bar Rav of Difti",
+      "speaker_era": "amora",
+      "quote_aramaic": "אלא לומר לך כל האוכל ושותה בתשיעי מעלה עליו הכתוב כאילו מתענה תשיעי ועשירי",
+      "quote_en": "Rather, to tell you: One who eats and drinks on the ninth the verse ascribes him as if he fasted on the ninth and the tenth",
+      "summary": "The answer: the verse teaches that whoever eats and drinks on the ninth is credited as if he fasted on both the ninth and the tenth, so the eve of Yom Kippur is set aside for eating, not for catching up on the portions.",
+      "responds_to": [
+        "M5",
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 8b:4",
+      "kind": "story",
+      "speaker": "Rav Beivai bar Abaye",
+      "speaker_era": "amora",
+      "quote_aramaic": "סבר לאקדומינהו",
+      "quote_en": "he thought to earlier,",
+      "summary": "Rav Beivai then thought to read the portions before the congregation does.",
+      "responds_to": [
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 8b:4",
+      "kind": "challenge",
+      "speaker": "a certain elder",
+      "speaker_era": "unknown",
+      "quote_aramaic": "אמר ליה ההוא סבא תנינא ובלבד שלא יקדים ושלא יאחר",
+      "quote_en": "A certain elder told him, we learned: As long as one does not earlier or later",
+      "summary": "An elder rejects this by citing a tannaitic teaching that one must not read the portions earlier or later than the congregation.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [
+        "a tannaitic teaching (tanina)"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 8b:5",
+      "kind": "support",
+      "speaker": "Rabbi Yehoshua ben Levi",
+      "speaker_era": "amora",
+      "quote_aramaic": "כדאמר להו רבי יהושע בן לוי לבניה אשלימו פרשיותייכו עם הצבור שנים מקרא ואחד תרגום",
+      "quote_en": "As Rabbi Yehoshua ben Levi told his sons: Complete your portions with the congregation, the Bible twice and translation once.",
+      "summary": "Support comes from Rabbi Yehoshua ben Levi's instruction to his sons to complete their portions with the congregation, Bible twice and translation once.",
+      "responds_to": [
+        "M8",
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 8b:6",
+      "kind": "statement",
+      "speaker": "Rabbi Yehoshua ben Levi",
+      "speaker_era": "amora",
+      "quote_aramaic": "והזהרו בורידין כרבי יהודה",
+      "quote_en": "Be careful with the veins, in accordance with Rabbi Yehuda,",
+      "summary": "Rabbi Yehoshua ben Levi also tells his sons to be careful with the veins in slaughter, following Rabbi Yehuda.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 8b:6",
+      "kind": "mishnah",
+      "speaker": "Rabbi Yehuda",
+      "speaker_era": "tanna",
+      "quote_aramaic": "דתנן רבי יהודה אומר עד שישחוט את הורידין",
+      "quote_en": "as we learned Rabbi Yehuda said: until he slaughters the veins",
+      "summary": "The Mishnah is cited as the source: Rabbi Yehuda requires slaughtering the veins.",
+      "responds_to": [
+        "M10"
+      ],
+      "cites": [
+        "the Mishnah"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M12",
+      "segment_ref": "Berakhot 8b:7",
+      "kind": "statement",
+      "speaker": "Rabbi Yehoshua ben Levi",
+      "speaker_era": "amora",
+      "quote_aramaic": "והזהרו בזקן ששכח תלמודו מחמת אונסו",
+      "quote_en": "And be careful an elder who has forgotten his knowledge due to beyond his control.",
+      "summary": "He further tells them to be careful about an elder who has forgotten his learning through circumstances beyond his control.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M13",
+      "segment_ref": "Berakhot 8b:7",
+      "kind": "support",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "דאמרינן לוחות ושברי לוחות מונחות בארון",
+      "quote_en": "As we say: the tablets and the broken tablets are placed in the Ark",
+      "summary": "The instruction is grounded in the saying that both the tablets and the broken tablets were placed in the Ark.",
+      "responds_to": [
+        "M12"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "What is the obligation to complete the weekly portions with the congregation, and what is its reward?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M9"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "May one make up the whole year's portions on the eve of Yom Kippur?",
+      "move_ids": [
+        "M3",
+        "M4",
+        "M5",
+        "M6"
+      ]
+    },
+    {
+      "id": "T3",
+      "question": "May one read the portions ahead of the congregation?",
+      "move_ids": [
+        "M7",
+        "M8",
+        "M9"
+      ]
+    },
+    {
+      "id": "T4",
+      "question": "What further instructions did Rabbi Yehoshua ben Levi give his sons, and what are their sources?",
+      "move_ids": [
+        "M10",
+        "M11",
+        "M12",
+        "M13"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "May someone who fell behind make up the whole year's weekly portions on the eve of Yom Kippur?",
+      "positions": [
+        {
+          "holder": "Rav Beivai bar Abaye",
+          "holder_era": "amora",
+          "view": "He planned to complete all of the year's missed portions on the eve of Yom Kippur.",
+          "move_ids": [
+            "M3"
+          ]
+        },
+        {
+          "holder": "Ḥiyya bar Rav of Difti",
+          "holder_era": "amora",
+          "view": "Through the verse 'afflict your souls on the ninth', eating and drinking on the ninth counts as fasting. So the eve of Yom Kippur is for eating and drinking, not for catching up on the portions.",
+          "move_ids": [
+            "M4",
+            "M5",
+            "M6"
+          ]
+        }
+      ],
+      "status": "resolved",
+      "resolution": "Rav Beivai accepts the teaching and drops the plan. He moves on to a different idea (M7), so the passage follows Ḥiyya bar Rav of Difti.",
+      "resolution_move_ids": [
+        "M6",
+        "M7"
+      ],
+      "distinction": ""
+    },
+    {
+      "id": "D2",
+      "question": "May one read the weekly portions ahead of the congregation?",
+      "positions": [
+        {
+          "holder": "Rav Beivai bar Abaye",
+          "holder_era": "amora",
+          "view": "He planned to read the portions before the congregation does.",
+          "move_ids": [
+            "M7"
+          ]
+        },
+        {
+          "holder": "a certain elder",
+          "holder_era": "unknown",
+          "view": "Citing a tannaitic teaching, he holds that one may not read earlier or later than the congregation. The portions must be completed together with it.",
+          "move_ids": [
+            "M8"
+          ]
+        }
+      ],
+      "status": "resolved",
+      "resolution": "The elder's tannaitic citation settles the question. Rabbi Yehoshua ben Levi's instruction to his sons to complete their portions 'with the congregation' backs it up.",
+      "resolution_move_ids": [
+        "M8",
+        "M9"
+      ],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "shnayim mikra ve-echad targum",
+      "kind": "concept",
+      "aramaic": "שנים מקרא ואחד תרגום",
+      "meaning_here": "The weekly duty to read the text of the Torah portion twice and its Aramaic translation once.",
+      "move_ids": [
+        "M1",
+        "M9"
+      ]
+    },
+    {
+      "term": "hashlamat parashiyot im ha-tzibbur",
+      "kind": "concept",
+      "aramaic": "ישלים אדם פרשיותיו עם הצבור",
+      "meaning_here": "Completing one's private reading of the weekly portions in step with the congregation's public reading cycle.",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "term": "arikhut yamim",
+      "kind": "concept",
+      "aramaic": "מאריכין לו ימיו ושנותיו",
+      "meaning_here": "The promised reward of longer life for someone who completes the portions with the congregation.",
+      "move_ids": [
+        "M2"
+      ]
+    },
+    {
+      "term": "erev Yom Kippur",
+      "kind": "concept",
+      "aramaic": "מעלי יומא דכפורי",
+      "meaning_here": "The eve of Yom Kippur. Rav Beivai thought of it as a time to catch up on the portions, but it is shown to be set aside for eating and drinking.",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "term": "ma'aleh alav ha-katuv ke-ilu",
+      "kind": "formula",
+      "aramaic": "מעלה עליו הכתוב כאילו",
+      "meaning_here": "Scripture credits a person as if he had done something. Here, eating on the ninth counts as fasting on both the ninth and the tenth.",
+      "move_ids": [
+        "M6"
+      ]
+    },
+    {
+      "term": "tanina",
+      "kind": "formula",
+      "aramaic": "תנינא",
+      "meaning_here": "'We have learned': introduces a tannaitic source used to reject Rav Beivai's plan to read early.",
+      "move_ids": [
+        "M8"
+      ]
+    },
+    {
+      "term": "lo yakdim ve-lo ye'akher",
+      "kind": "concept",
+      "aramaic": "ובלבד שלא יקדים ושלא יאחר",
+      "meaning_here": "The condition that the portions be read neither ahead of nor behind the congregation.",
+      "move_ids": [
+        "M8"
+      ]
+    },
+    {
+      "term": "veridin",
+      "kind": "concept",
+      "aramaic": "הורידין",
+      "meaning_here": "The jugular veins. Rabbi Yehuda requires them to be cut in slaughter, and Rabbi Yehoshua ben Levi tells his sons to be careful about this.",
+      "move_ids": [
+        "M10",
+        "M11"
+      ]
+    },
+    {
+      "term": "ones",
+      "kind": "concept",
+      "aramaic": "מחמת אונסו",
+      "meaning_here": "Circumstances beyond one's control. It explains why the elder forgot his learning and why he still deserves respect.",
+      "move_ids": [
+        "M12"
+      ]
+    },
+    {
+      "term": "luchot ve-shivrei luchot",
+      "kind": "concept",
+      "aramaic": "לוחות ושברי לוחות מונחות בארון",
+      "meaning_here": "Both the whole tablets and the broken ones were placed in the Ark. This is the model for continuing to respect an elder who has forgotten his learning.",
+      "move_ids": [
+        "M13"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "other",
+      "premise_move_ids": [],
+      "explanation": "Rabbi Ami's dictum (transmitted by Rav Huna bar Yehuda) is an unsupported normative statement: complete the portions with the congregation, Bible twice and translation once. No derivation is given in the text. It works as the base rule for the rest of the passage.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M2",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "The dictum is extended to cover even a verse like 'Atarot and Divon' (Numbers 32:3), whose translation adds little. The ground given is the reward: whoever completes his portions with the congregation has his days and years extended. The text only links the extension to the reward clause. The idea that the place names are identical in Aramaic comes from the gloss.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M3",
+        "M5",
+        "M6"
+      ],
+      "explanation": "Ḥiyya bar Rav of Difti objects to Rav Beivai's plan (M3) by citing Leviticus 23:32, 'afflict your souls on the ninth'. The objection depends on the exegesis worked out in M5-M6. The passage does not answer it, and Rav Beivai drops the plan (M7).",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M5",
+        "M4"
+      ],
+      "explanation": "Verse exegesis driven by an anomaly. The verse says 'ninth', but the fast is on the tenth (M5). So the verse must teach that eating and drinking on the ninth counts as if one fasted on both the ninth and the tenth. In the text the derasha itself says nothing about the portions. The step 'so the eve is for eating, not for making up portions' is implied by the story and spelled out only in the gloss.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M8",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M7"
+      ],
+      "explanation": "The elder settles Rav Beivai's new plan to read ahead (M7) by citing a tannaitic teaching ('tanina'): as long as one does not read earlier or later. The source decides the question and the passage raises no objection to it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "other",
+      "premise_move_ids": [
+        "M8",
+        "M1"
+      ],
+      "explanation": "Support from an amoraic dictum, not a Mishnah or baraita. Rabbi Yehoshua ben Levi tells his sons to complete their portions 'with the congregation', which backs the elder's ruling against reading early or late (M8). It also repeats Rabbi Ami's rule (M1).",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M10",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M11"
+      ],
+      "explanation": "Rabbi Yehoshua ben Levi's advice about the veins is anchored in the Mishnah's statement of Rabbi Yehuda's view (M11), cited with 'as we learned'. The reason about blood staying in the bird comes from the gloss and is not attributed to any sage in the text.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M12",
+      "kind": "other",
+      "premise_move_ids": [
+        "M13"
+      ],
+      "explanation": "The instruction to be careful about an elder who forgot his learning through circumstances beyond his control rests on the analogy given in M13.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M13",
+      "kind": "other",
+      "premise_move_ids": [
+        "M12"
+      ],
+      "explanation": "An analogy from a received tradition ('as we say'), not a verse-based hekesh. Both the tablets and the broken tablets were placed in the Ark, so what once held Torah keeps its standing even when broken. The elder is likened to the broken tablets.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 8a:30",
+      "target_ref": "Mishneh Torah, Prayer and the Priestly Blessing 13:25",
+      "target_work": "Mishneh Torah, Prayer and the Priestly Blessing",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8a:30",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 19",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8a:30",
+      "target_ref": "Shulchan Arukh, Orach Chayim 285:1",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8a:30",
+      "target_ref": "Tur, Orach Chayim 285",
+      "target_work": "Tur",
+      "move_ids": [
+        "M1"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "The passage opens with Rabbi Ami's dictum, transmitted by Rav Huna bar Yehuda: a person should complete his weekly portions with the congregation, reading the Bible text twice and the translation once. This applies \"even to Atarot and Divon,\" and the reward is long days and years. Two stories about Rav Beivai bar Abaye then test when that completion can happen. First, he planned to read the whole year's portions on the eve of Yom Kippur. Ḥiyya bar Rav of Difti countered with an exposition of \"afflict your souls on the ninth\": whoever eats and drinks on the ninth is credited as if he fasted on the ninth and the tenth. Rav Beivai then planned to read the portions before the congregation. A certain elder rejected this by citing a tannaitic teaching that one must not read \"earlier or later.\" The passage brings support from Rabbi Yehoshua ben Levi, who told his sons to complete their portions \"with the congregation.\" It then lists two more of his instructions: to be careful about the veins in slaughter, following Rabbi Yehuda in the Mishnah, and to be careful about an elder who forgot his learning through no fault of his own, based on the saying that both the whole tablets and the broken tablets lay in the Ark. Neither of Rav Beivai's plans stands. The passage does not state its conclusion outright; it ends each story with an unanswered objection.",
+    "open_questions": [
+      "Does the elder's 'not earlier and not later' rule out any make-up reading after the congregation has moved on, or only reading in bulk at one fixed time? The passage leaves unclear what someone who has already fallen behind should do.",
+      "Is the eve of Yom Kippur rejected only because the day is set aside for eating, or also because catching up all at once fails to read 'with the congregation'? The passage brings the two objections in separate stories.",
+      "Are M5-M6 the words of Ḥiyya bar Rav of Difti or a baraita he recited? This affects how authoritative the objection is.",
+      "Why does the passage place the instructions about the veins and the forgetful elder here, beyond the fact that Rabbi Yehoshua ben Levi gave them all to his sons?",
+      "Does 'even Atarot and Divon' mean the translation must be read even where it adds nothing, or that every verse must be read, however trivial it seems?"
+    ],
+    "reading_notes": [
+      "Speaker of M5-M6: the wording 'tana leih' (Ḥiyya bar Rav of Difti 'taught him') suggests he is reciting a tannaitic exposition, not making his own argument. The question 'does one fast on the ninth?' and the answer may belong to that cited teaching. If so, assigning M5-M6 to Ḥiyya as an amora overstates his authorship.",
+      "D1's resolution is inferred from the story's structure. The text never says Rav Beivai accepted the objection. It only says he then 'thought to' do something else (M7). Calling D1 'resolved' is a reconstruction.",
+      "The exposition about eating on the ninth (M6) does not mention the weekly portions. The link 'so the eve of Yom Kippur is for eating, not for catching up on reading' is implied by the story and spelled out by the explanatory gloss, not by any sage.",
+      "M2: 'even Atarot and Divon' (Numbers 32:3) gets its meaning only from the gloss, which explains that the translation of this verse adds little or nothing. The text itself says only 'even Atarot and Divon' and attaches the reward clause. It is also not certain that M2 continues Rabbi Ami's words rather than being an added comment.",
+      "M8: the elder's 'not earlier and not later' is a quoted tannaitic teaching ('tanina'). The literal translation is incomplete here ('does not earlier or later'), so the object of the verb (completing or reading the portions) has to be supplied.",
+      "M9's 'as Rabbi Yehoshua ben Levi told his sons' works as support for the 'with the congregation' requirement. It is an amoraic instruction, not an independent proof against reading early or late, and it mainly repeats Rabbi Ami's wording.",
+      "M10-M13 have no connection to the weekly-portion topic beyond being part of the same list of Rabbi Yehoshua ben Levi's instructions. The slaughter context (veins, and possibly birds and blood) and the meaning of 'be careful' with the forgetful elder (that is, keep honoring him) depend on the gloss and on how 'be careful' is translated.",
+      "M13 is introduced by 'as we say' in the Gemara's anonymous voice. Reading it as an analogy, in which the elder is like the broken tablets, is interpretive. The text sets the saying next to the instruction without stating the comparison.",
+      "The codification references (Mishneh Torah, Sefer Mitzvot Gadol, Tur, Shulchan Arukh) are listed upstream only as places where Rabbi Ami's dictum was taken up. They are not used in this analysis and imply no ruling."
+    ]
+  },
+  "verification": {
+    "moves": 13,
+    "verified": 13,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 4995,
+        "output": 4272,
+        "calls": 1,
+        "seconds": 32.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 8219,
+        "output": 1979,
+        "calls": 1,
+        "seconds": 17.4
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 7689,
+        "output": 1955,
+        "calls": 1,
+        "seconds": 19.0
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 7228,
+        "output": 2264,
+        "calls": 1,
+        "seconds": 22.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 13,
+    "verified_moves": 13,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 2,
+    "inferences": 9,
+    "tokens_in": 28131,
+    "tokens_out": 10470,
+    "calls": 4,
+    "seconds": 74.8
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

@@ -93,8 +93,14 @@ chavruta/build.py            every row built in memory, warnings aggregated
 chavruta/load_kg.py          CLI + the one-transaction write
 chavruta/migrate.py          applies db/migrations/*.sql not yet recorded
 chavruta/embed.py            resumable, hash-checked embeddings into kg.embeddings
+chavruta/embedders.py        embedding models (bge-m3 over HTTP, Meivin over local ONNX) and their specs
+chavruta/runs.py             run log: manifest + results per run in runs/, list and compare
 chavruta/eval/ground_truth.py   ein mishpat / mesorat hashas eval sets from the loaded edges
 chavruta/eval/retrieval.py   fts / vector / rrf scored on those sets
+chavruta/server/             MCP server: app (transport, auth, REST shim), queries, graph
+chavruta/agent/              chavruta pipeline: contracts, LLM client, prompts, verify, pipeline, CLI
+chavruta/claims.py           content/sugyot -> sugya/dispute/term/authority nodes, claims, edges
+content/sugyot/              pipeline output, one JSON trace per passage, reviewed by hand
 tests/fake_embeddings.py     lexical stand-in for an /embeddings endpoint (tests only)
 ```
 
@@ -120,10 +126,221 @@ mesorat hashas searches Talmud, Mishnah, Tosefta and Midrash base texts, excludi
 query's own amud. Vector search is exact (index scan disabled) so filters cannot starve
 the candidate list. Results land in `eval/results/`.
 
+## Results so far (bge-m3, Sefaria export of 2026-10-01)
+
+Eval sets come from Sefaria's own links, so nothing is hand-labelled. hit@10: share of queries
+with a correct target in the top 10. MRR@10: how high the first correct target ranks.
+
+**ein mishpat** (749 Gemara segments → their codification; candidates: Halakhah works)
+
+| method | hit@1 | hit@10 | recall@10 | MRR@10 | Tur recall@10 |
+|---|---|---|---|---|---|
+| keyword | 0.08 | 0.43 | 0.14 | 0.18 | 0.03 |
+| vector, English → English | 0.50 | 0.79 | 0.32 | 0.59 | 0.03 |
+| keyword ×0.3 + vector (RRF) | 0.46 | 0.81 | 0.33 | 0.57 | 0.04 |
+| vector, English → English + Hebrew | 0.50 | 0.79 | 0.33 | 0.59 | 0.05 |
+| vector, Aramaic → Hebrew | 0.44 | 0.69 | 0.35 | 0.52 | **0.31** |
+| **both languages, rankings fused (RRF)** | **0.51** | **0.82** | **0.36** | **0.60** | 0.10 |
+
+**mesorat hashas** (798 Gemara segments → parallels; candidates: Talmud, Mishnah, Tosefta, Midrash)
+
+| method | hit@1 | hit@10 | recall@10 | MRR@10 |
+|---|---|---|---|---|
+| keyword | 0.04 | 0.26 | 0.19 | 0.10 |
+| vector, English → English | **0.31** | **0.59** | **0.47** | **0.40** |
+| keyword + vector (RRF) | 0.26 | 0.59 | 0.45 | 0.37 |
+
+What this decided:
+- Vector search is the default. Keyword fusion never improved MRR (same finding as the
+  morpheus-comms Slack benchmark).
+- bge-m3 barely matches English queries to rabbinic Hebrew (Tur 3% → 5%), but Aramaic →
+  Hebrew reaches Tur at 31%. The two languages are complementary, so similarity search runs
+  one ranking per language and merges them (`--fuse` in the eval, `similar_passages` in
+  the server) instead of relying on one cross-lingual index. Fused is best on every
+  top-line metric (recall@20 0.47 against 0.36 English-only).
+- Fusion dilutes Hebrew-only works (Tur 0.31 → 0.10): a Tur siman has no English vector,
+  so it can only score from one of the two lists. Normalising each candidate's score by the
+  number of lists it can appear in is the next fusion experiment.
+- Sefer Mitzvot Gadol stays near 6%: its segments average 6,400 characters and are cut at
+  6,000 before embedding. Chunking long segments (the morpheus-comms 90-word finding) is the
+  next retrieval fix.
+
+## Experiment: Meivin-Embed-0.1 for Hebrew/Aramaic
+
+So far one model embeds both languages: bge-m3 through mordiem, on `en` and on `he_plain`.
+[Meivin-Embed-0.1](https://huggingface.co/ArieLLL123/Meivin-Embed-0.1) is trained for retrieval
+in Hebrew and Jewish Aramaic (Bavli, Yerushalmi, Biblical). It is 256-d, runs locally through
+ONNX, and has no English, so it is tested on `he_plain` against bge-m3 on the same segments.
+
+- **Model ids encode everything that changes the vectors.** One example is
+  `meivin-embed-0.1-fp32-t256-mean`. The full spec (repository revision, ONNX file, token limit,
+  chunking, `[PASSAGE]`/`[QUERY]` role, license) is stored in `kg.embedding_models`.
+  Migration 004 lets 1024-d and 256-d vectors sit in the same table.
+- **Long texts.** Meivin reads at most 256 tokens; bge-m3 got 6000 characters. Long segments
+  (Tur, SMaG) are cut into 256-token windows and the window vectors averaged (`meivin`);
+  `meivin-first` keeps only the first window, so the effect of chunking can be measured.
+- **Every run is logged** in `runs/` with the git commit, packages, dataset version, eval file
+  checksums, embedding model specs and parameters. Compare runs with `python -m chavruta.runs
+  compare`.
+- **License.** Meivin is under the Meivin Non-Commercial License 1.0: no use in a profit-seeking
+  system without the author's written permission. The William Davidson texts (CC-BY-NC) already
+  put the demo corpus under the same kind of restriction.
+
+```bash
+# 0. once: request access on the model page (the author approves manually), then log in
+.venv/bin/pip install -e '.[dev,meivin]'
+.venv/bin/hf auth login
+.venv/bin/python -m chavruta.migrate                      # 004: several embedding models
+
+# 1. logged baseline, same configs as the earlier bge-m3 results (exact search: should reproduce them)
+.venv/bin/python -m chavruta.eval.retrieval --methods vector --label baseline-bge \
+    --vectors en:en he_plain:he_plain --fuse en:en he_plain:he_plain
+
+# 2. Meivin on exactly the segments bge-m3 has (dry run first: count and size)
+.venv/bin/python -m chavruta.embed --embedder meivin --field he_plain --like-model bge --dry-run
+.venv/bin/python -m chavruta.embed --embedder meivin --field he_plain --like-model bge
+.venv/bin/python -m chavruta.embed --embedder meivin-query --field he_plain --like-model bge --work Berakhot   # optional: [QUERY] role for the eval queries
+
+# 3. Meivin alone, Meivin with the query prefix, and English bge + Hebrew Meivin fused
+.venv/bin/python -m chavruta.eval.retrieval --methods vector --label meivin \
+    --vectors he_plain:he_plain he_plain:he_plain@meivin he_plain@meivin-query:he_plain@meivin \
+    --fuse en:en he_plain:he_plain@meivin
+
+# 4. side by side
+.venv/bin/python -m chavruta.runs compare baseline-bge meivin
+```
+
+Ablations use the same commands with `--embedder meivin-first` or `meivin-int8`; reference them in
+eval configs as `he_plain:he_plain@meivin-first`. The agent pipeline does not use embeddings, so the
+traces need no rerun; each trace now records its LLM settings, prompt fingerprint and commit, and
+each agent batch is logged in `runs/` too.
+
+## Step 3: MCP server
+
+```bash
+.venv/bin/pip install -e '.[dev]'            # adds mcp, uvicorn, starlette
+.venv/bin/python -m chavruta.server          # http://127.0.0.1:8090/mcp (morpheus-comms uses 8080)
+claude mcp add --transport http chavruta http://127.0.0.1:8090/mcp
+```
+
+Stateless Streamable HTTP with JSON responses, plus a REST shim (`GET /api/tools`,
+`POST /api/tools/{name}`) and `GET /health`, as in morpheus-comms. Without
+`CHAVRUTA_MCP_TOKEN` it serves loopback only; with it, every route but `/health` needs
+`Authorization: Bearer …`. Every response carries `_meta`: the dataset version and the
+attribution line. All tools are read-only.
+
+| Tool | What it does |
+|---|---|
+| `search` | `vector` (default), `keyword` (Hebrew uses trigram matching) or `hybrid` (keyword weighted 0.3); filter by category or work; falls back to keyword without a key |
+| `get_passage` | a segment, amud, siman, commentary unit or range, with `en_literal`, Hebrew, versions and licenses |
+| `links` | cross-references grouped by type, with direction and snippets |
+| `trace_halakha` | Gemara → Mishneh Torah / Shulchan Arukh / Tur / SMaG via ein mishpat, with the code texts |
+| `similar_passages` | passages that read like a ref, linked or not: per-language rankings merged |
+| `search_nodes` | works and authorities by name, alias or Hebrew title |
+| `passage_graph` | multi-hop neighbourhood (nnn-mcp `buildGraph`): hubs collapsed, best-first truncation |
+| `dataset_status` | export, subset, row counts, embedding coverage |
+
+Search defaults to vector because of the eval: on ein mishpat, vector reached MRR@10 0.59
+against 0.50 for plain RRF with keyword.
+
+## Step 4: chavruta pipeline
+
+A Python port of galt-agent-pi's pipeline. The orchestrator is code; each model stage returns a
+typed object through a `submit_analysis` tool call (forced where the model allows it; Opus 5.5
+does not, so the client falls back to `auto` and the prompt requires the tool).
+
+```
+ref ─▶ sugya-splitter ─▶ passages (saved in content/plans/<work>.json)
+passage ─▶ sugya-mapper ─▶ verify (code) ─▶ dispute-mapper ┐
+               ▲ one retry with the errors  inference-auditor ┘─▶ ein mishpat (code) ─▶ synthesis
+```
+
+- **Passages are sugyot, not amudim.** The splitter divides the ref into units of argument
+  (a sugya may cross the amud line); a ref selects the sugyot that start inside it, and the last
+  one may run up to 40 segments past its end. The split is saved per tractate and reused, so a
+  rerun gives the same passages, file names and claim ids; only uncovered stretches go to the
+  model. `--by-amud` and `--whole` bypass it.
+
+- **Moves**: mishnah, baraita, verse, statement, question, challenge, answer, support,
+  refutation, resolution, teiku, story; speaker and era; `responds_to` earlier moves only.
+- **Verification (code)**: `quote_aramaic` must appear in that segment's Aramaic (vowels and
+  punctuation ignored); `quote_en` must come from `en_literal`, and a quote found only in the
+  Steinsaltz gloss is rejected as gloss. Failures go back to the model once with the exact
+  errors; moves that still fail are kept, marked `verified: false`, and later stages may cite
+  only verified moves.
+- **Checks that go back to the model** besides quotes: speakers and position holders must be
+  transliterated (authority ids are built from them); inferences may only be attached to moves
+  that derive a point (statement, baraita, challenge, answer, support, refutation, resolution).
+- **Codification** is not asked of the model: Sefaria's ein mishpat links are attached to the
+  moves in the linked segments.
+
+```bash
+# .env: LLM_BASE_URL, LLM_MODEL, LLM_API_KEY (any OpenAI-compatible endpoint with tool calls)
+.venv/bin/pip install -e '.[dev]'                         # adds pydantic
+.venv/bin/python -m chavruta.agent --check                 # one tiny call: do tool calls come back?
+.venv/bin/python -m chavruta.agent "Berakhot 2a-13a" --split-only  # split, save the plan, stop
+.venv/bin/python -m chavruta.agent "Berakhot 2a-13a" --jobs 3   # one trace per sugya (reuses the plan)
+.venv/bin/python -m chavruta.agent "Berakhot 2a-13a" --dry-run  # saved sugyot and sizes, no model calls
+.venv/bin/python -m chavruta.agent "Berakhot 2a" --by-amud --out content/runs/x   # per amud, for comparisons
+```
+
+Each trace holds the moves, threads, disputes, terms, inferences, codification, synthesis,
+verification report (quote pass rates, uncovered segments), per-stage attempts, unresolved
+checks and token usage, and `review.status: "unreviewed"`.
+
+### Into the graph
+
+```bash
+.venv/bin/python -m chavruta.terms                # concept clean-up -> content/terms.json (review it)
+.venv/bin/python -m chavruta.claims --dry-run     # build and check, write nothing
+.venv/bin/python -m chavruta.claims               # replace the chavruta layer (applies migration 003)
+```
+
+`chavruta.terms` first merges transliteration variants in code (a spelling key that ignores
+hyphens, ch/kh/h, tz/ts, y/i, v/b, doubled letters and a word-final h), then sends the rest to
+the model to group same-concept entries and drop non-concepts. Only slugs not yet in
+`terms.json` are processed, so rerun it after each batch. The loader applies the map; a slug the
+map has ruled on keeps its own id instead of being merged by its Aramaic. A slug listed in
+`keep_separate` (split out by a reviewer) is never merged again; hand edits are logged in `manual`.
+
+A second pass gives every concept its canonical Hebrew/Aramaic headword (חצות, not עד חצות) and up
+to two broader topics, so concepts from different sugyot meet: `term:chatzot-laila -broader->
+term:zmanei-keriat-shema`. Concept nodes are labelled with the Hebrew first ("חצות לילה (chatzot
+laila)"), the transliteration stays as an alias, and topic nodes carry `attrs.level = "topic"`.
+`node_claims` on a term lists its broader topics and narrower concepts. The run prints how many
+sugyot each concept and each topic connects. `--redo-hierarchy` recomputes headwords and topics.
+
+Speakers are normalized at load: aliases ("Reish Lakish" = Rabbi Shimon ben Lakish, "the Sages"
+= the Rabbis), joint names ("Rav and Shmuel") become one claim per sage, and transmission chains
+("X citing Y", or `in_the_name_of` from pipeline 0.4) keep X as speaker with Y in
+`attrs.in_the_name_of`. Disputes whose positions all have one holder are dropped (they are
+contradictions); pipeline 0.4 rejects them at generation.
+
+| From the trace | In kg.* |
+|---|---|
+| the passage | `sugya:<slug>` node holding the full map; `covers` edges to its segments |
+| move that challenges / answers / supports / refutes / resolves an earlier move | claim between the two speakers' `authority:` nodes (stam-to-stam left out) |
+| dispute with ≥2 positions on verified moves | `dispute:<slug>-dN` node, `in_sugya` edge, a `holds` claim per position |
+| inference | `ref:<segment> -derived_via-> term:<method>` (kal-vachomer, ukimta, sevara…) |
+| term of kind concept | `sugya -uses_term-> term:<slug>`, via `content/terms.json` (variants merged, non-concepts dropped); argument formulas stay in the sugya node |
+
+Claim ids are deterministic (`claim:berakhot-2a-6-14-m3-challenges-m1`). Each segment may
+belong to one trace only; overlapping traces fail the load. Quotes are re-checked
+against the loaded text: a move marked verified that no longer matches fails the load; moves
+that never verified are skipped. `python -m chavruta.load_kg` builds the same layer, so a full
+reload keeps it.
+
+Review by editing the JSON: `"review": {"status": "reviewed", "reviewer": "…", "reviewed_at":
+"2026-10-14T12:00:00Z"}` promotes the trace (confidence high, edges origin `reviewed`,
+append-only from then on, and the agent will not overwrite the file); `"status": "rejected"`
+leaves it out; `"rejected": true` on a move leaves that move out.
+
+MCP tools added: `sugya_map(ref)` (the analysis covering a passage) and `node_claims(node_id)`
+(what an authority, term or dispute takes part in across sugyot). `search_nodes` finds them,
+and `passage_graph` accepts `sugya:`, `dispute:` and `term:` roots.
+
 ## Next
 
-1. MCP server (FastMCP + REST shim, from morpheus-comms): `hybrid_search`, `get_segment`,
-   `get_passage`, `search_nodes`, `passage_graph` (nnn-mcp `buildGraph`: hub collapsing,
-   deterministic truncation), every response stamped with the dataset version and licenses.
-2. The chavruta pipeline writing reviewed claims to `content/`.
-3. Front end (trimmed mor-archive-fe): search, text reader with links, chavruta chat.
+1. A gold set of hand-mapped sugyot and a scorer for the pipeline.
+2. Front end (trimmed mor-archive-fe): search, text reader with links, chavruta chat over
+   this MCP server.

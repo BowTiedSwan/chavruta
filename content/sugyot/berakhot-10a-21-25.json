@@ -1,0 +1,485 @@
+{
+  "ref": "Berakhot 10a:21-25",
+  "segments": [
+    "Berakhot 10a:21",
+    "Berakhot 10a:22",
+    "Berakhot 10a:23",
+    "Berakhot 10a:24",
+    "Berakhot 10a:25"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:21:50+00:00",
+  "topic": "Two readings of \"Bless the Lord, O my soul\" (Psalms 103): God forms the child in the womb, and the five ways the soul parallels God",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 10a:21",
+      "kind": "story",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "רב שימי בר עוקבא ואמרי לה מר עוקבא הוה שכיח קמיה דרבי שמעון בן פזי",
+      "quote_en": "Rav Shimi bar Ukva, and some say Mar Ukva, would regularly before Rabbi Shimon ben Pazi,",
+      "summary": "Sets the scene: Rav Shimi bar Ukva (or Mar Ukva) regularly attended Rabbi Shimon ben Pazi, who arranged aggada before Rabbi Yehoshua ben Levi.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 10a:21",
+      "kind": "question",
+      "speaker": "Rabbi Shimon ben Pazi",
+      "speaker_era": "amora",
+      "quote_aramaic": "מאי דכתיב ברכי נפשי את ה׳ וכל קרבי את שם קדשו",
+      "quote_en": "What is that which is written: “Bless the Lord, my soul, and all that is within me bless His Holy name”?",
+      "summary": "Asks what the verse 'Bless the Lord, my soul, and all that is within me' means. The literal text says only 'said to him'; the gloss names the asker as Rabbi Shimon ben Pazi.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 10a:21",
+      "kind": "answer",
+      "speaker": "Rav Shimi bar Ukva",
+      "speaker_era": "amora",
+      "quote_aramaic": "בא וראה שלא כמדת הקדוש ברוך הוא מדת בשר ודם",
+      "quote_en": "Come and see that the attribute of the Holy One, Blessed be He, is not like the attribute of flesh and blood,",
+      "summary": "Explains that a human can draw a figure on a wall but cannot give it spirit, soul and inner organs. God forms one form inside another and gives it spirit, soul and inner organs. The gloss names this speaker as Rav Shimi bar Ukva.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 10a:21",
+      "kind": "support",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "והיינו דאמרה חנה אין קדוש כה׳ כי אין בלתך ואין צור כאלהינו",
+      "quote_en": "And this is what Hannah said “There is none holy like the Lord, for there is none like You, and there is no Rock like our God”",
+      "summary": "Backs up the point with Hannah's words, 'There is none holy like the Lord... no Rock like our God.'",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [
+        "I Samuel 2:2"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 10a:22",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מאי אין צור כאלהינו",
+      "quote_en": "What is there is no rock [tzur] like our God?",
+      "summary": "Asks what 'there is no rock like our God' means.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 10a:22",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אין צייר כאלהינו",
+      "quote_en": "There is no artist [tzayyar] like our God.",
+      "summary": "Reads tzur (rock) as tzayyar (artist): no one shapes forms like God, which ties the verse to the image of forming a child in the womb.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 10a:23",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מאי כי אין בלתך",
+      "quote_en": "What is “there is none like You”?",
+      "summary": "Asks what the phrase 'there is none like You' in Hannah's verse means.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 10a:23",
+      "kind": "answer",
+      "speaker": "Rabbi Yehuda ben Menasya",
+      "speaker_era": "tanna",
+      "quote_aramaic": "אמר רבי יהודה בר מנסיא אל תקרי כי אין בלתך אלא אין לבלותך",
+      "quote_en": "Rabbi Yehuda ben Menasya said: Do not read “there is none like You [biltekha]”; rather, read “none can outlast You [levalotkha],”",
+      "summary": "Rereads biltekha as levalotkha, 'none can outlast You': a human's creations outlast him, but God outlasts His works.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 10a:24",
+      "kind": "question",
+      "speaker": "Rav Shimi bar Ukva",
+      "speaker_era": "amora",
+      "quote_aramaic": "אנא הכי קא אמינא לך הני חמשה ברכי נפשי כנגד מי אמרן דוד",
+      "quote_en": "I say to you as follows: Corresponding to whom did David say these five “Bless O my soul”?",
+      "summary": "Restates the question to say what was really meant: whom do David's five instances of 'Bless, O my soul' refer to? The gloss attributes this restatement to Rav Shimi bar Ukva.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 10a:24",
+      "kind": "answer",
+      "speaker": "Rabbi Shimon ben Pazi",
+      "speaker_era": "amora",
+      "quote_aramaic": "לא אמרן אלא כנגד הקדוש ברוך הוא וכנגד נשמה",
+      "quote_en": "He said them about none other than the Holy One, Blessed be He, and corresponding to the soul,",
+      "summary": "Answers that David said them about God and about the soul. The gloss names this speaker as Rabbi Shimon ben Pazi.",
+      "responds_to": [
+        "M9"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 10a:25",
+      "kind": "support",
+      "speaker": "Rabbi Shimon ben Pazi",
+      "speaker_era": "amora",
+      "quote_aramaic": "מה הקדוש ברוך הוא מלא כל העולם אף נשמה מלאה את כל הגוף",
+      "quote_en": "Just as the Holy One, Blessed be He, fills the entire world, so too the soul fills the entire body.",
+      "summary": "Lists five parallels between God in the world and the soul in the body: each fills, sees without being seen, sustains, is pure, and dwells in an innermost chamber.",
+      "responds_to": [
+        "M10"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M12",
+      "segment_ref": "Berakhot 10a:25",
+      "kind": "resolution",
+      "speaker": "Rabbi Shimon ben Pazi",
+      "speaker_era": "amora",
+      "quote_aramaic": "יבא מי שיש בו חמשה דברים הללו וישבח למי שיש בו חמשה דברים הללו",
+      "quote_en": "that which has these five characteristics, should come and praise He Who has these five characteristics.",
+      "summary": "Concludes that the soul, which has these five traits, should praise God, who has the same five, and so explains the five 'Bless, O my soul' verses.",
+      "responds_to": [
+        "M9",
+        "M11"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "What does 'Bless the Lord, my soul, and all that is within me' mean? (God forms the child, inner organs and all, in the womb)",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "How should the phrases in Hannah's verse (I Samuel 2:2) be read?",
+      "move_ids": [
+        "M5",
+        "M6",
+        "M7",
+        "M8"
+      ]
+    },
+    {
+      "id": "T3",
+      "question": "Whom do David's five 'Bless, O my soul' refer to?",
+      "move_ids": [
+        "M9",
+        "M10",
+        "M11",
+        "M12"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "What does Psalms' 'Bless the Lord, O my soul' (and its repetition) refer to?",
+      "positions": [
+        {
+          "holder": "Rav Shimi bar Ukva",
+          "holder_era": "amora",
+          "view": "The verse praises God, who shapes a form within a form (the child in the womb) and gives it spirit, soul and inner organs, which no human craftsman can do. The literal text says only 'said to him'; the name comes from the move attribution.",
+          "move_ids": [
+            "M3",
+            "M4"
+          ]
+        },
+        {
+          "holder": "Rabbi Shimon ben Pazi",
+          "holder_era": "amora",
+          "view": "David's five instances of 'Bless, O my soul' were said about God and the soul. The soul has five traits like God's: it fills, sees unseen, sustains, is pure, and dwells in an inner chamber. So it is fitting for it to praise Him.",
+          "move_ids": [
+            "M10",
+            "M11",
+            "M12"
+          ]
+        }
+      ],
+      "status": "reconciled_by_distinction",
+      "resolution": "The passage does not reject the first explanation. It reframes the question ('I meant to say to you as follows') and ends with the five God–soul parallels, concluding that the soul, which has these five traits, should praise the One who has them.",
+      "resolution_move_ids": [
+        "M9",
+        "M12"
+      ],
+      "distinction": "The two answers address different questions. The first explains the content of the verse, 'all that is within me', as God forming a person in the womb. The questioner then clarifies that he meant something else: whom the five repetitions of 'Bless, O my soul' refer to. The God–soul parallel answers that question."
+    }
+  ],
+  "terms": [
+    {
+      "term": "al tikrei",
+      "kind": "formula",
+      "aramaic": "אל תקרי",
+      "meaning_here": "'Do not read X but Y': a homiletic rereading of the vowels of a word. Here biltekha ('none besides You') is read as levalotkha ('none can outlast You').",
+      "move_ids": [
+        "M8"
+      ]
+    },
+    {
+      "term": "midat basar vadam",
+      "kind": "concept",
+      "aramaic": "מדת בשר ודם",
+      "meaning_here": "The way of a human being. It is set against God's way to show God's superiority, both in creating living forms and in outlasting His works.",
+      "move_ids": [
+        "M3",
+        "M8"
+      ]
+    },
+    {
+      "term": "tzar tzurah betokh tzurah",
+      "kind": "concept",
+      "aramaic": "צר צורה בתוך צורה",
+      "meaning_here": "God shapes one form inside another, meaning the fetus in the mother's womb, and gives it spirit and inner organs.",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "term": "tzayyar",
+      "kind": "concept",
+      "aramaic": "צייר",
+      "meaning_here": "Artist or shaper. A wordplay reads tzur ('rock') as tzayyar, so that Hannah's verse calls God the unmatched shaper of forms.",
+      "move_ids": [
+        "M6"
+      ]
+    },
+    {
+      "term": "neshama",
+      "kind": "concept",
+      "aramaic": "נשמה",
+      "meaning_here": "The soul. Its relation to the body is presented as parallel to God's relation to the world, in five traits.",
+      "move_ids": [
+        "M10",
+        "M11",
+        "M12"
+      ]
+    },
+    {
+      "term": "chadrei chadarim",
+      "kind": "concept",
+      "aramaic": "חדרי חדרים",
+      "meaning_here": "A chamber within a chamber: the innermost place where both God and the soul reside.",
+      "move_ids": [
+        "M11"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M3",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "Reads the verse by contrasting God with flesh and blood. A human can draw a form on a wall but cannot give it spirit, soul and inner organs. God forms one form within another and gives it all of these. This grounds 'all that is within me' (kol keravai) in the matching inner organs (keravim). The literal text says only 'said to him'; the gloss is what names the speaker and adds the womb setting. Later, M9 says this is not what the questioner meant, but that only redirects the question. It does not reject this reading, so the inference stands.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M3"
+      ],
+      "explanation": "'And this is what Hannah said' backs up M3 with I Samuel 2:2. The verse is presented as stating the same idea, that God is incomparable as a former of life. The fit is not yet explained here; M5–M8 work out how the verse's phrases support it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M5",
+        "M4"
+      ],
+      "explanation": "Reads tzur ('rock') as tzayyar ('artist'), an exegesis based on similar sound and spelling. This links Hannah's verse directly to the image of God shaping forms in M3, so it confirms that M4's support fits.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M8",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M7",
+        "M4"
+      ],
+      "explanation": "An al tikrei reading ('do not read X, rather read Y'): biltekha is reread as levalotkha, 'none can outlast You.' It is built on the same contrast between God and flesh and blood: a human's works outlast him, but God outlasts His works. It explains another phrase of the verse cited in M4. Nothing in the passage challenges it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M10",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M9"
+      ],
+      "explanation": "Answers the restated question by reading 'Bless the Lord, O my soul' as said about God and corresponding to the soul. The verse's two terms, the Lord and my soul, are taken as the two sides of a parallel. The literal text says only 'said to him'; the gloss is what names the speaker.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M11",
+      "kind": "other",
+      "premise_move_ids": [
+        "M10"
+      ],
+      "explanation": "An aggadic comparison in 'just as… so too' (mah… af) form. It lists five traits that God has in the world and the soul has in the body: each fills, sees without being seen, sustains, is pure, and dwells in an innermost chamber. This is not a formal hekesh or binyan av used to derive law. It is a structured analogy that fills in the correspondence M10 asserts, and the five traits match the five instances of the phrase that M9 counts.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M12",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M9",
+        "M10",
+        "M11"
+      ],
+      "explanation": "Reasons that it is fitting for the soul, which has these five traits, to praise God, who has the same five. This explains why David addressed his soul five times (M9), which closes the thread. Nothing in the passage objects.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "The passage asks what Psalms 103's \"Bless the Lord, my soul, and all that is within me bless His Holy name\" means. It opens with Rav Shimi bar Ukva (or Mar Ukva) regularly attending Rabbi Shimon ben Pazi. The first answer contrasts God with flesh and blood. A human can draw a form on a wall but cannot give it spirit, soul and inner organs, while God forms one form within another and gives it all of these. This links \"all that is within me\" to the inner organs. The anonymous Gemara supports this with Hannah's verse (I Samuel 2:2). It reads tzur (\"rock\") as tzayyar (\"artist\"), and Rabbi Yehuda ben Menasya rereads biltekha as levalotkha, \"none can outlast You.\" The questioner then says the question was really \"Corresponding to whom did David say these five 'Bless, O my soul'?\" The answer is that David said them about God and about the soul. Five parallels follow: each fills, sees without being seen, sustains, is pure and dwells in an innermost chamber. So the soul, which has these five traits, should praise the One who has them. The passage never rejects the first answer. It treats the two answers as replies to different questions, the meaning of the verse versus the reason for the five repetitions, and ends on the God–soul reading.",
+    "open_questions": [
+      "Who is speaking in each exchange? The literal text says only \"said to him\". The artifacts name Rabbi Shimon ben Pazi as the asker (M2) and the one who gives the second answer (M10–M12), and Rav Shimi bar Ukva as the one who gives the first answer (M3) and restates the question (M9). But \"I say to you as follows\" (M9) most naturally comes from the person who asked first. If so, one man asks both times and the other answers both times. In that case D1 would not be a disagreement between two sages but one answerer correcting his own first reply. This needs checking against the attribution in en_full.",
+      "Is the first answer (God forming the child, inner organs and all) kept as a valid reading of the verse's content, or quietly set aside as missing the point? \"I say to you as follows\" does not settle this.",
+      "How much of the comparison to Hannah's verse (M4–M8) belongs to the first answerer, and how much is the anonymous Gemara's own development? Rabbi Yehuda ben Menasya's al tikrei is brought in from another source, and his era label (tanna) is not established by the passage itself.",
+      "The five God–soul traits are taken to match the five repetitions of \"Bless, O my soul\" counted in M9. The passage does not pair any trait with any particular repetition. Whether it intends a one-to-one match is left open."
+    ],
+    "reading_notes": [
+      "Speaker names for M2, M3, M9 and M10 come from Steinsaltz's gloss, not the literal text, which says only \"said to him\". The womb setting of the first answer also comes from the gloss. The literal text speaks of forming \"a form within a form.\" Neither should be credited to the sages as their own words.",
+      "Treating D1 as \"reconciled by distinction\" is an interpretation. The text shows a reframed question, not an explicit harmonisation. And if both answers come from the same person (see the open questions), the \"dispute\" is really a clarification within a single conversation.",
+      "The tzur/tzayyar link (M6) rests on similar sound and spelling. The translation's bracketed transliterations carry the wordplay, and it is lost in plain English.",
+      "The biltekha/levalotkha reading (M8) is a declared al tikrei (\"do not read X, rather read Y\"). The meaning \"none can outlast You\" depends on the translation's rendering of levalotkha.",
+      "Linking kol keravai (\"all that is within me\") to keravim (\"inner organs\") is a reconstruction of how the first answer fits the verse. It is not stated in the quoted literal text.",
+      "The five-part comparison (M11) is classed as an aggadic analogy, not a formal legal derivation. That classification is the analyst's, and the passage concerns aggada, not law."
+    ]
+  },
+  "verification": {
+    "moves": 12,
+    "verified": 12,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 5344,
+        "output": 3949,
+        "calls": 1,
+        "seconds": 30.7
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 8277,
+        "output": 1760,
+        "calls": 1,
+        "seconds": 17.4
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 7747,
+        "output": 1781,
+        "calls": 1,
+        "seconds": 18.1
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 6256,
+        "output": 2340,
+        "calls": 1,
+        "seconds": 23.3
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 12,
+    "verified_moves": 12,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 1,
+    "inferences": 7,
+    "tokens_in": 27624,
+    "tokens_out": 9830,
+    "calls": 4,
+    "seconds": 72.1
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

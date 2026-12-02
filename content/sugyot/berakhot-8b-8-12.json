@@ -1,0 +1,670 @@
+{
+  "ref": "Berakhot 8b:8-12",
+  "segments": [
+    "Berakhot 8b:8",
+    "Berakhot 8b:9",
+    "Berakhot 8b:10",
+    "Berakhot 8b:11",
+    "Berakhot 8b:12"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:16:34+00:00",
+  "topic": "Rava's three pieces of advice to his sons (cutting meat, the Aramean woman's bed, passing behind a synagogue) and the Gemara's explanations and limits on them",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 8b:8",
+      "kind": "statement",
+      "speaker": "Rava",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר להו רבא לבניה כשאתם חותכין בשר אל תחתכו על גב היד",
+      "quote_en": "When you cut meat, do not cut it on your hand.",
+      "summary": "Rava tells his sons not to cut meat while holding it on their hand.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 8b:8",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "איכא דאמרי משום סכנה",
+      "quote_en": "Some say: Due to danger",
+      "summary": "One explanation: the advice is given because of the danger involved.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 8b:8",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ואיכא דאמרי משום קלקול סעודה",
+      "quote_en": "and some say: Due to ruin the meal,",
+      "summary": "A second explanation: the advice is given because it could ruin the meal.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 8b:9",
+      "kind": "statement",
+      "speaker": "Rava",
+      "speaker_era": "amora",
+      "quote_aramaic": "ואל תשבו על מטת ארמית ואל תעברו אחורי בית הכנסת בשעה שהצבור מתפללין",
+      "quote_en": "And Do not sit on the bed of an Aramean woman, and do not pass by a synagogue when the community is praying.",
+      "summary": "Rava adds two more pieces of advice: do not sit on an Aramean woman's bed, and do not pass by a synagogue while the community is praying.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 8b:9",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "איכא דאמרי לא תגנו בלא קריאת שמע",
+      "quote_en": "one should not go to sleep without reciting Shema,",
+      "summary": "One reading: the advice about the Aramean bed means one should not go to sleep without reciting Shema.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 8b:9",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ואיכא דאמרי דלא תנסבו גיורתא",
+      "quote_en": "Others say: one should not marry a woman who converted,",
+      "summary": "Another reading: the advice means one should not marry a woman who converted.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 8b:9",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ואיכא דאמרי ארמית ממש",
+      "quote_en": "And some say: literally an Aramean, woman.",
+      "summary": "A third reading: the advice is meant literally and refers to an actual Aramean woman.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 8b:10",
+      "kind": "story",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ומשום מעשה דרב פפא דרב פפא אזל לגבי ארמית הוציאה לו מטה",
+      "quote_en": "due to an incident Rav Pappa. Rav Pappa went to an Aramean woman.",
+      "summary": "The literal reading is grounded in an incident: Rav Pappa refused to sit on an Aramean woman's bed until it was lifted, and a dead baby was found under it.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 8b:10",
+      "kind": "statement",
+      "speaker": "the Sages",
+      "speaker_era": "unknown",
+      "quote_aramaic": "מכאן אמרו חכמים אסור לישב על מטת ארמית",
+      "quote_en": "From the Sages said: One is prohibited from sitting on the bed of an Aramean woman.",
+      "summary": "From that incident the Sages derived a prohibition against sitting on an Aramean woman's bed.",
+      "responds_to": [
+        "M8"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 8b:11",
+      "kind": "support",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ואל תעברו אחורי בית הכנסת בשעה שהצבור מתפללין מסייע ליה לרבי יהושע בן לוי",
+      "quote_en": "This supports Rabbi Yehoshua ben Levi,",
+      "summary": "The Gemara notes that Rava's advice about passing behind a synagogue supports Rabbi Yehoshua ben Levi's view.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 8b:11",
+      "kind": "statement",
+      "speaker": "Rabbi Yehoshua ben Levi",
+      "speaker_era": "amora",
+      "quote_aramaic": "דאמר רבי יהושע בן לוי אסור לו לאדם שיעבור אחורי בית הכנסת בשעה שהצבור מתפללין",
+      "quote_en": "Rabbi Yehoshua ben Levi said: One is prohibited from passing behind a synagogue while the congregation is praying",
+      "summary": "Rabbi Yehoshua ben Levi forbids passing behind a synagogue while the congregation is praying.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M12",
+      "segment_ref": "Berakhot 8b:12",
+      "kind": "statement",
+      "speaker": "Abaye",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר אביי ולא אמרן אלא דליכא פתחא אחרינא אבל איכא פתחא אחרינא לית לן בה",
+      "quote_en": "Abaye said: We only said there is no other entrance but there is does not apply.",
+      "summary": "Abaye limits the prohibition to cases where the synagogue has no other entrance.",
+      "responds_to": [
+        "M11"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M13",
+      "segment_ref": "Berakhot 8b:12",
+      "kind": "statement",
+      "speaker": "Abaye",
+      "speaker_era": "amora",
+      "quote_aramaic": "ולא אמרן אלא דליכא בי כנישתא אחרינא אבל איכא בי כנישתא אחרינא לית לן בה",
+      "quote_en": "And we only said there is no other synagogue but there is another synagogue, does not apply.",
+      "summary": "Abaye further limits it to cases where there is no other synagogue.",
+      "responds_to": [
+        "M11"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M14",
+      "segment_ref": "Berakhot 8b:12",
+      "kind": "statement",
+      "speaker": "Abaye",
+      "speaker_era": "amora",
+      "quote_aramaic": "ולא אמרן אלא דלא דרי טונא ולא רהיט ולא מנח תפילין אבל איכא חד מהנך לית לן בה:",
+      "quote_en": "And we only said he is not carrying a burden, and not running, and not wearing phylacteries. But one of those applies does not apply.",
+      "summary": "Abaye further limits it to someone who is not carrying a burden, not running and not wearing phylacteries; if any one of these applies, the prohibition does not.",
+      "responds_to": [
+        "M11"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Why should one not cut meat on one's hand?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "What does 'do not sit on the bed of an Aramean woman' mean, and what is it based on?",
+      "move_ids": [
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ]
+    },
+    {
+      "id": "T3",
+      "question": "Is it forbidden to pass behind a synagogue during communal prayer, and when does this apply?",
+      "move_ids": [
+        "M4",
+        "M10",
+        "M11",
+        "M12",
+        "M13",
+        "M14"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "Why did Rava advise his sons not to cut meat on their hand?",
+      "positions": [
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "Because of danger (one might cut oneself).",
+          "move_ids": [
+            "M2"
+          ]
+        },
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "Because it could ruin the meal.",
+          "move_ids": [
+            "M3"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The Gemara gives both explanations as 'some say ... and some say' and does not decide between them.",
+      "resolution_move_ids": [],
+      "distinction": ""
+    },
+    {
+      "id": "D2",
+      "question": "What does Rava's advice 'do not sit on the bed of an Aramean woman' mean?",
+      "positions": [
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "It is figurative: do not go to sleep without reciting Shema.",
+          "move_ids": [
+            "M5"
+          ]
+        },
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "It is figurative: do not marry a woman who converted.",
+          "move_ids": [
+            "M6"
+          ]
+        },
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "It is literal: an actual Aramean woman's bed. This reading rests on the Rav Pappa incident, from which the Sages derived a prohibition.",
+          "move_ids": [
+            "M7",
+            "M8",
+            "M9"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The Gemara lists all three readings as 'some say' without choosing one. It gives a source only for the literal reading: the Rav Pappa incident and the Sages' prohibition drawn from it. It does not reject the other two readings.",
+      "resolution_move_ids": [
+        "M8",
+        "M9"
+      ],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "ika d'amri",
+      "kind": "formula",
+      "aramaic": "איכא דאמרי",
+      "meaning_here": "'Some say': introduces different explanations of Rava's advice, given side by side without a decision.",
+      "move_ids": [
+        "M2",
+        "M3",
+        "M5",
+        "M6",
+        "M7"
+      ]
+    },
+    {
+      "term": "sakkanah",
+      "kind": "concept",
+      "aramaic": "משום סכנה",
+      "meaning_here": "Physical danger as the reason behind a precaution.",
+      "move_ids": [
+        "M2"
+      ]
+    },
+    {
+      "term": "kilkul seudah",
+      "kind": "concept",
+      "aramaic": "משום קלקול סעודה",
+      "meaning_here": "Spoiling the meal: the meat becomes repulsive to eat.",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "term": "giyoreta",
+      "kind": "concept",
+      "aramaic": "גיורתא",
+      "meaning_here": "A woman who converted. In one reading she is the 'Aramean woman' of Rava's advice.",
+      "move_ids": [
+        "M6"
+      ]
+    },
+    {
+      "term": "mamash",
+      "kind": "formula",
+      "aramaic": "ארמית ממש",
+      "meaning_here": "'Literally': takes Rava's words in their plain sense rather than figuratively.",
+      "move_ids": [
+        "M7"
+      ]
+    },
+    {
+      "term": "mesayea leih",
+      "kind": "formula",
+      "aramaic": "מסייע ליה",
+      "meaning_here": "'This supports him': Rava's advice is cited as backing for Rabbi Yehoshua ben Levi's statement.",
+      "move_ids": [
+        "M10"
+      ]
+    },
+    {
+      "term": "lo amran ela",
+      "kind": "formula",
+      "aramaic": "ולא אמרן אלא",
+      "meaning_here": "'We only said this when...': Abaye limits the scope of Rabbi Yehoshua ben Levi's prohibition.",
+      "move_ids": [
+        "M12",
+        "M13",
+        "M14"
+      ]
+    },
+    {
+      "term": "lit lan bah",
+      "kind": "formula",
+      "aramaic": "לית לן בה",
+      "meaning_here": "'We have no problem with it': the prohibition does not apply in the excluded cases.",
+      "move_ids": [
+        "M12",
+        "M13",
+        "M14"
+      ]
+    },
+    {
+      "term": "achorei beit hakneset",
+      "kind": "concept",
+      "aramaic": "אחורי בית הכנסת",
+      "meaning_here": "Behind the synagogue: passing there during communal prayer is prohibited.",
+      "move_ids": [
+        "M10",
+        "M11"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "sevara",
+      "premise_move_ids": [],
+      "explanation": "Rava gives his sons practical advice with no source or verse behind it. His own words give no reason. The Gemara supplies the reasons afterwards in M2 and M3.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M2",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "One anonymous view ('some say') explains Rava's advice by reasoning: cutting meat on one's hand is dangerous. It sits alongside M3 as a second explanation. The passage does not choose between them, and neither one rejects the other.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "A second anonymous view explains the same advice by a different reason: it could ruin the meal. The passage records it next to M2 and does not decide between the two.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "sevara",
+      "premise_move_ids": [],
+      "explanation": "Rava gives two more pieces of advice without stating any reason or source. The Gemara interprets them afterwards: the bed advice in M5–M9 and the synagogue advice in M10–M14.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "other",
+      "premise_move_ids": [
+        "M4"
+      ],
+      "explanation": "This reads Rava's words about the Aramean woman's bed as a figure of speech: one should not go to sleep without reciting Shema. It is one of three alternative readings ('some say'). None of the readings is refuted, and the passage does not decide between them.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "other",
+      "premise_move_ids": [
+        "M4"
+      ],
+      "explanation": "This is a second figurative reading of Rava's advice: one should not marry a woman who converted. Like M5, it is listed as an alternative and is neither rejected nor decided in the passage.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "other",
+      "premise_move_ids": [
+        "M4",
+        "M8"
+      ],
+      "explanation": "This third reading takes Rava's words literally, meaning an actual Aramean woman. It is the only one of the three readings the passage backs with a reason: the Rav Pappa incident (M8) and the prohibition the Sages drew from it (M9). The passage still does not reject M5 or M6.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "other",
+      "premise_move_ids": [
+        "M8",
+        "M7"
+      ],
+      "explanation": "The Sages derive a general prohibition from a case: the story of Rav Pappa (M8), whose caution exposed a dead baby on the bed ('from here the Sages said'). The rule is learned from an incident, not from a verse or from reasoning alone. The Gemara offers this as the basis for the literal reading (M7).",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M10",
+      "kind": "other",
+      "premise_move_ids": [
+        "M4",
+        "M11"
+      ],
+      "explanation": "The Gemara says Rava's advice not to pass behind a synagogue during prayer (M4) supports Rabbi Yehoshua ben Levi's prohibition (M11). The support comes from matching an independent amoraic statement, not from a Mishnah or baraita. Nothing in the passage challenges this support.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M11",
+      "kind": "sevara",
+      "premise_move_ids": [],
+      "explanation": "Rabbi Yehoshua ben Levi states his prohibition without giving a source or a reason. Any reason (such as suspicion or contempt) appears only in the Steinsaltz gloss, not in the text. The Gemara treats the statement as the source that Abaye then limits.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M12",
+      "kind": "ukimta",
+      "premise_move_ids": [
+        "M11"
+      ],
+      "explanation": "Abaye limits Rabbi Yehoshua ben Levi's prohibition to a synagogue that has no other entrance. If there is another entrance, the prohibition does not apply ('lit lan bah'). He narrows when the rule applies; he does not reject it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M13",
+      "kind": "ukimta",
+      "premise_move_ids": [
+        "M11"
+      ],
+      "explanation": "Abaye adds a further limit: the prohibition applies only where there is no other synagogue. If there is one, it does not apply.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M14",
+      "kind": "ukimta",
+      "premise_move_ids": [
+        "M11"
+      ],
+      "explanation": "Abaye adds three more limits. The prohibition applies only to someone who is not carrying a burden, not running and not wearing tefillin. If any one of these is true, it does not apply. Abaye states these cases without reasons; the reasons appear only in the gloss.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 8b:11",
+      "target_ref": "Mishneh Torah, Prayer and the Priestly Blessing 6:1",
+      "target_work": "Mishneh Torah, Prayer and the Priestly Blessing",
+      "move_ids": [
+        "M10",
+        "M11"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8b:11",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 19",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M10",
+        "M11"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8b:11",
+      "target_ref": "Shulchan Arukh, Orach Chayim 90:8",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M10",
+        "M11"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8b:11",
+      "target_ref": "Tur, Orach Chayim 90",
+      "target_work": "Tur",
+      "move_ids": [
+        "M10",
+        "M11"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "Rava gives his sons three pieces of advice: don't cut meat on your hand, don't sit on an Aramean woman's bed, and don't pass behind a synagogue while the community is praying. The Gemara explains each one. For the meat, it records two \"some say\" reasons, danger and spoiling the meal, and does not choose between them. For the bed, it lists three \"some say\" readings: don't go to sleep without reciting Shema, don't marry a convert, or an actual Aramean woman's bed. Only the literal reading gets a grounding, in an incident with Rav Pappa from which \"the Sages said\" sitting on such a bed is forbidden. Even so, the other two readings are never rejected. For the synagogue, the Gemara says Rava's advice supports Rabbi Yehoshua ben Levi's prohibition. Abaye then accepts that prohibition but narrows it with a series of \"we only said\" limits: it applies only when there is no other entrance and no other synagogue, and only to someone who is not carrying a burden, not running and not wearing tefillin.",
+    "open_questions": [
+      "The passage does not explain how 'the bed of an Aramean woman' could figuratively mean going to sleep without Shema, or marrying a convert. The link between Rava's words and these readings is not stated in the supplied material.",
+      "Does the Rav Pappa incident ground only the literal reading (M7), or does the opening 'and due to the incident' explain why Rava gave the advice at all? The analysis ties it to M7, but the wording allows the wider reading.",
+      "Do Abaye's limits narrow only Rabbi Yehoshua ben Levi's statement, or Rava's matching advice too? The artifacts link them to M11 only.",
+      "Is Abaye's last limit (burden, running, tefillin) a separate exemption for each condition, as 'one of those' suggests? And how does it combine with the entrance and synagogue limits: does the prohibition need every condition to hold at once?",
+      "Rabbi Yehoshua ben Levi gives no reason for his prohibition, and Abaye gives none for his limits. The passage leaves open why each limit removes the problem."
+    ],
+    "reading_notes": [
+      "The quote_en for M4 says 'pass by a synagogue', but the Aramaic אחורי means 'behind'. Thread T3 and moves M10 and M11 use 'behind'. The difference matters for what is forbidden.",
+      "Several quote_en strings are broken fragments of the literal translation, for example 'Due to ruin the meal', 'From the Sages said' and 'there is does not apply'. They should be read alongside the Aramaic and not used on their own.",
+      "The detail about the dead baby under the bed appears only in the summary of M8. The quoted span stops at the woman bringing out a bed. That detail therefore comes from later in the segment, not from the quoted words.",
+      "M9's speaker, 'the Sages', is marked with era 'unknown'. It is unclear whether 'from here the Sages said' is part of the Gemara's own story or a separate rabbinic saying the Gemara quotes.",
+      "The reasons behind Rabbi Yehoshua ben Levi's prohibition and Abaye's three cases (burden, running, tefillin) come only from Steinsaltz's gloss. The analysis rightly does not credit those reasons to the sages.",
+      "The kind labels are interpretive: 'sevara' for Rava's bare advice, 'other' for the alternative readings, and 'ukimta' for Abaye's limits. Abaye's 'we only said' could just as well be called a limit on scope as a narrowing of the case (ukimta).",
+      "The analysis treats the 'some say' alternatives in D1 and D2 as standing disputes with no resolution. That fits the structure of the passage. Backing up the literal reading with a story does not mean the passage rejects the other readings.",
+      "The codification references are listed upstream as links only. They are not part of what the passage itself concludes, and nothing here relies on them."
+    ]
+  },
+  "verification": {
+    "moves": 14,
+    "verified": 14,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 4659,
+        "output": 3913,
+        "calls": 1,
+        "seconds": 29.1
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 7646,
+        "output": 1728,
+        "calls": 1,
+        "seconds": 15.0
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 7116,
+        "output": 2424,
+        "calls": 1,
+        "seconds": 29.4
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 7329,
+        "output": 1997,
+        "calls": 1,
+        "seconds": 20.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 14,
+    "verified_moves": 14,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 2,
+    "inferences": 13,
+    "tokens_in": 26750,
+    "tokens_out": 10062,
+    "calls": 4,
+    "seconds": 79.5
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

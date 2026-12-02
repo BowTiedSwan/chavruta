@@ -1,0 +1,2092 @@
+{
+  "canonical": {
+    "ruach-ha-kodesh": "ruach-hakodesh",
+    "semikhat-geula-litefilla": "semikhat-geula-litefila",
+    "semikhat-geulah-litefillah": "semikhat-geula-litefila",
+    "semikhat-geulah-li-tefillah": "semikhat-geula-litefila",
+    "chayav-mitah": "chayav-mita",
+    "urim-ve-tummim": "urim-vetummim",
+    "lemafre-a": "lemafrea",
+    "churvah": "churba",
+    "chatzot-layla": "chatzot-laila",
+    "chatzot-laylah": "chatzot-laila",
+    "keriat-shema-al-ha-mita": "keriat-shema-al-hamita",
+    "shekhinah": "shekhina",
+    "achorei-beit-ha-kneset": "achorei-beit-hakneset",
+    "kove-a-makom-litefillato": "kove-a-makom-litefilato",
+    "hanetz-hachamah": "hanetz-hachama",
+    "gezeira-shava": "gezeirah-shavah",
+    "chatzot": "chatzot-laila",
+    "ad-chatzot": "chatzot-laila",
+    "palga-de-leilya": "chatzot-laila",
+    "hashra-at-shekhina": "shekhina",
+    "semukhin": "semukhim",
+    "ad-she-ya-aleh-amud-ha-shachar": "amud-hashachar",
+    "asara-quorum-of-ten": "asara",
+    "asara-shemitpalelin": "asara",
+    "ashmura-mishmarot": "mishmarot",
+    "ben-ha-olam-ha-ba": "ben-olam-haba",
+    "ein-meratzin-lo-la-adam-bish-at-ka-aso": "ein-meratzin-le-adam-bi-sh-at-ka-aso",
+    "genizah-suppression": "genizat-sefer-refuot",
+    "kriat-shema": "keriat-shema",
+    "middat-yom-ba-laila": "middat-yom-ba-laylah-u-middat-laylah-ba-yom",
+    "mina": "min",
+    "shi-abud-malkhuyot": "shibud-malkhuyot",
+    "yatza": "yotzei-yedei-chovato",
+    "ol-malkhut-shamayim": "kabbalat-malkhut-shamayim",
+    "ba-u-rachamei": "bakashat-rachamim"
+  },
+  "labels": {
+    "ruach-hakodesh": "ruach hakodesh",
+    "semikhat-geula-litefila": "semikhat geula litefila",
+    "chayav-mita": "chayav mita",
+    "urim-vetummim": "Urim VeTummim",
+    "lemafrea": "lemafrea",
+    "churba": "churba",
+    "chatzot-laila": "chatzot laila",
+    "keriat-shema-al-hamita": "keriat shema al hamita",
+    "shekhina": "Shekhina",
+    "achorei-beit-hakneset": "achorei beit hakneset",
+    "kove-a-makom-litefilato": "kove'a makom litefilato",
+    "hanetz-hachama": "hanetz hachama",
+    "sevara": "sevara",
+    "semukhim": "semukhim",
+    "amud-hashachar": "amud hashachar",
+    "asara": "asara",
+    "mishmarot": "mishmarot",
+    "mishmar-hayotze": "mishmar hayotze",
+    "ben-olam-haba": "ben olam haba",
+    "ein-meratzin-le-adam-bi-sh-at-ka-aso": "ein meratzin le-adam bi-sh'at ka'aso",
+    "genizat-sefer-refuot": "genizat sefer refuot",
+    "keriat-shema": "keriat shema",
+    "lo-hifsid-kekore-batorah": "lo hifsid / kekore baTorah",
+    "middat-yom-ba-laylah-u-middat-laylah-ba-yom": "middat yom ba-laylah u-middat laylah ba-yom",
+    "min": "min",
+    "shibud-malkhuyot": "shibud malkhuyot",
+    "tzaddik-gamur": "tzaddik gamur",
+    "tevilat-kohanim": "tevilat kohanim",
+    "yotzei-yedei-chovato": "yotzei yedei chovato",
+    "kabbalat-malkhut-shamayim": "kabbalat ol malkhut shamayim",
+    "bakashat-rachamim": "bakashat rachamim"
+  },
+  "drop": [
+    "agra",
+    "akhsadra",
+    "amar-shira",
+    "anan-bedidan-ve-inhu-bedidhu",
+    "aris",
+    "batar-ganava-ganuv-ve-ta-ama-ta-im",
+    "batla",
+    "be-al-korcham",
+    "bimchitzati",
+    "bimkoman",
+    "chadrei-chadarim",
+    "chadti",
+    "dabra",
+    "echad-ha-marbeh-ve-echad-ha-mamit",
+    "ein-chavush-matir-atzmo-mi-beit-ha-asurim",
+    "giyoreta",
+    "gushpanka",
+    "kayif-leih",
+    "kerum",
+    "kesherei",
+    "kiruha",
+    "lamed-leshonkha-lomar-eini-yode-a",
+    "lav-orach-ar-a",
+    "lo-hen-ve-lo-sekharan",
+    "makom-bina",
+    "me-ula-shebabatim",
+    "mekudashin-u-mezumanin",
+    "mezan-zayni",
+    "mishmara-u-falga",
+    "muaf-biaf",
+    "oz",
+    "peritzi",
+    "samukh-le-mitati",
+    "sefeika-kamei-shemaya",
+    "shevisha",
+    "tarei-neshfei",
+    "tikhona-she-ba-tikhonot",
+    "tinokot-shel-beit-rabban",
+    "tzayyar"
+  ],
+  "seen": [
+    "achorei-beit-ha-kneset",
+    "achorei-beit-hakneset",
+    "ad-chatzot",
+    "ad-she-ya-aleh-amud-ha-shachar",
+    "adon",
+    "adra-a",
+    "agra",
+    "ahava-rabba",
+    "ahavat-olam",
+    "akhsadra",
+    "al-tenai",
+    "al-yimna-atzmo-min-harachamim",
+    "alef-beit",
+    "amar-shira",
+    "amud-hashachar",
+    "anan-bedidan-ve-inhu-bedidhu",
+    "arba-amot-shel-halakha",
+    "arikhut-yamim",
+    "aris",
+    "asara",
+    "asara-quorum-of-ten",
+    "asara-shemitpalelin",
+    "asara-yamim-shebein-rosh-hashana-veyom-hakippurim",
+    "aseret-hadibrot",
+    "asham",
+    "ashmoret-ha-tikhona",
+    "ashmura-mishmarot",
+    "ashmura-rishona",
+    "askara",
+    "avel",
+    "ba-al-hachalomot",
+    "ba-u-rachamei",
+    "bakashat-rachamim",
+    "bat-kol",
+    "batar-ganava-ganuv-ve-ta-ama-ta-im",
+    "batla",
+    "bayit-batei",
+    "be-al-korcham",
+    "be-onatah",
+    "behavayatan-yehu",
+    "bein-gavra-le-gavra",
+    "bein-haperakim",
+    "bein-hashemashot",
+    "bein-pesuka-le-pesuka",
+    "bein-tzafon-le-darom",
+    "beit-hakeneset",
+    "bekhol-lashon",
+    "bekhorah",
+    "ben-ha-olam-ha-ba",
+    "ben-olam-haba",
+    "berakha-achat",
+    "berakhot-ein-me-akvot-zo-et-zo",
+    "berit",
+    "beriyato-shel-olam",
+    "beshokhbekha-uvekumekha",
+    "bi-ah-rishonah-bi-ah-sheniyah",
+    "bi-at-oro",
+    "bi-at-shimsho",
+    "bifnei-ha-met",
+    "bikur-cholim",
+    "bimchitzati",
+    "bimkoman",
+    "birkat-hedyot",
+    "bishvil-avraham",
+    "bittahon-trust-in-god",
+    "bittul-tefillah",
+    "bittul-torah",
+    "boker-rishon",
+    "busha-mitbayesh",
+    "chadrei-chadarim",
+    "chadti",
+    "chamisha-kolot",
+    "chamisha-olamim",
+    "chashad",
+    "chasid",
+    "chata-im-chot-im",
+    "chatima-ha-chatum",
+    "chatzot",
+    "chatzot-laila",
+    "chatzot-layla",
+    "chatzot-laylah",
+    "chayav-mita",
+    "chayav-mitah",
+    "chillul-shabbat",
+    "churba",
+    "churvah",
+    "da-at-elyon",
+    "daat-minim-minut",
+    "dabra",
+    "dam-shefir-shilya",
+    "davar-acher",
+    "davar-chotzetz",
+    "dayah-letzarah-bishatah",
+    "derekh-melakhim",
+    "devar-ha-reshut",
+    "devar-halakha",
+    "devar-mitzva",
+    "devarim-hadevarim",
+    "din-belo-din",
+    "dina-shelama",
+    "dirah-bimkom-rabbo",
+    "divrei-torah",
+    "echad-ha-marbeh-ve-echad-ha-mamit",
+    "ein-amida-ela-tefilla",
+    "ein-chavush-matir-atzmo-mi-beit-ha-asurim",
+    "ein-meratzin-le-adam-bi-sh-at-ka-aso",
+    "ein-meratzin-lo-la-adam-bish-at-ka-aso",
+    "emet-ve-emuna",
+    "emet-veyatziv",
+    "erev-yom-kippur",
+    "et-ratzon",
+    "garam-ha-chet",
+    "gavhut-lifnei-ha-makom",
+    "gazlan",
+    "gehinnom",
+    "gemilut-chasadim",
+    "genizah-suppression",
+    "genizat-sefer-refuot",
+    "geulah-arikhta",
+    "geulah-me-alyata",
+    "gevulin",
+    "gezeira",
+    "gezeira-shava",
+    "gezelat-he-ani",
+    "gimatriya",
+    "giyoreta",
+    "gushpanka",
+    "ha-meniach-sefer-torah-ve-yotze",
+    "hakdamat-shalom",
+    "hallel-ha-gadol",
+    "halleluya",
+    "hamelekh-hakadosh",
+    "hamelekh-hamishpat",
+    "hamtanah-la-chaver",
+    "hanetz-hachama",
+    "hanetz-hachamah",
+    "harchakah-min-ha-aveirah",
+    "hashkivenu",
+    "hashlamat-parashiyot-im-ha-tzibbur",
+    "hashma-le-oznekha",
+    "hashra-at-shekhina",
+    "hativa-ahat",
+    "hazkarat-ha-shem",
+    "hekesh-shekhivah-lekimah",
+    "hekter-chalavim-ve-evarim",
+    "hirhur-aveirah",
+    "hirhur-avodah-zarah",
+    "ho-il-ve-ra-uy-since-it-is-fit",
+    "hoda-ah",
+    "ibbur-ha-shana-intercalating-the-year",
+    "ibbur-nisan-be-nisan",
+    "ikar-berakha",
+    "ikar-ve-tafel",
+    "im-kivven-libo",
+    "kabbalat-malkhut-shamayim",
+    "kachatzot",
+    "kadma-shekhina",
+    "kalla",
+    "kapparah",
+    "kavanah",
+    "kavshei-d-rachmana",
+    "kayif-leih",
+    "ke-heref-ayin",
+    "kedarko",
+    "keri",
+    "keriat-shema",
+    "keriat-shema-al-ha-mita",
+    "keriat-shema-al-hamita",
+    "kerum",
+    "kesher-shel-tefillin",
+    "kesherei",
+    "kibbel-me-ahavah",
+    "kiddush-hayom",
+    "kilkul-seudah",
+    "kiruha",
+    "kivun-ha-raglayim",
+    "knesset-yisrael",
+    "kodashim-kalim",
+    "kol-inclusive",
+    "kore-a-zokef",
+    "kore-batorah",
+    "korei-lehagiha",
+    "kove-a-makom-litefilato",
+    "kove-a-makom-litefillato",
+    "kriat-shema",
+    "la-asok-be-divrei-torah",
+    "lachtom",
+    "lamed-leshonkha-lomar-eini-yode-a",
+    "lashon-bakasha",
+    "lashon-hakodesh",
+    "lav-orach-ar-a",
+    "le-ayein-bemilei",
+    "le-et-metzo",
+    "lehaarikh-lekatzer",
+    "lehanot",
+    "lehitgarot-ba-resha-im",
+    "lemafre-a",
+    "lemafrea",
+    "letaher-ishah-leva-alah",
+    "letovah",
+    "lifnai-ve-lifnim",
+    "lifnim-mi-shurat-ha-din",
+    "lishna-me-alya",
+    "lo-asah-velo-kelum",
+    "lo-chazar-bo",
+    "lo-hen-ve-lo-sekharan",
+    "lo-hifsid",
+    "lo-hifsid-kekore-batorah",
+    "lo-totiru-ad-boker",
+    "lo-yakdim-ve-lo-ye-akher",
+    "lo-yatza-yedei-chovato",
+    "luchot-ve-shivrei-luchot",
+    "ma-aseh-keshafim",
+    "makom-bina",
+    "makom-erva",
+    "makom-gavoha-makom-namukh",
+    "makom-ha-tinofet",
+    "malakh-ha-mavet-bish-at-ha-magefa",
+    "malkhut",
+    "malkiyot",
+    "mamzer",
+    "mapelet-nefalim",
+    "mapolet",
+    "mardut",
+    "mata-ve-ata-me-ikara",
+    "matan-torah",
+    "mazikin",
+    "me-akev",
+    "me-ula-shebabatim",
+    "mechilat-avonot",
+    "mehadar-apei-le-bei-kenishta",
+    "mekadmei-u-mahshikhei",
+    "mekudashin-u-mezumanin",
+    "memarkin",
+    "mesamecho",
+    "metzuyanim-ba-halakha",
+    "mezan-zayni",
+    "mi-be-od-yom",
+    "mi-she-libo-nokfo",
+    "midat-basar-vadam",
+    "middat-rachamim",
+    "middat-yom-ba-laila",
+    "middat-yom-ba-laylah-u-middat-laylah-ba-yom",
+    "midrash",
+    "mikra",
+    "milchemet-gog-umagog",
+    "milei-de-alma",
+    "milei-di-shmaya-milei-dideih",
+    "min",
+    "mina",
+    "minhat-erev",
+    "mipnei-hakavod",
+    "mipnei-hayir-ah",
+    "mishmar",
+    "mishmar-hayotze",
+    "mishmara-u-falga",
+    "mishmarot",
+    "mishmarot-baraki-a",
+    "mishnah",
+    "mitzva-lemirhat",
+    "mitzvot-tzerikhot-kavana",
+    "mizbe-ach-kapparah",
+    "mizmor-kinah",
+    "muaf-biaf",
+    "mutin-zakuf",
+    "nakud",
+    "ne-echalim-le-yom-echad",
+    "nega-im",
+    "nehene-migi-o",
+    "neshama",
+    "neshef",
+    "neshika",
+    "niftar",
+    "nikra-chote",
+    "nitnu-le-moshe-mi-sinai",
+    "nitztarekh-la-briyot",
+    "ochazin-ma-aseh-avoteihem-bideihem",
+    "ol-malkhut-shamayim",
+    "ol-mitzvot",
+    "olam-haba",
+    "ones",
+    "ones-ke-ilu-asa-ah",
+    "ones-shena",
+    "osek-ba-mitzva",
+    "osek-ba-torah",
+    "over-b-lav",
+    "over-ba-aseh",
+    "oz",
+    "palga-de-leilya",
+    "parasha",
+    "parasha-depasqah-moshe",
+    "pe-er",
+    "perek-rishon",
+    "peritzi",
+    "periya-u-reviya",
+    "peshara",
+    "pesia-gasa",
+    "pesuka-derachamei",
+    "pirka",
+    "rega",
+    "rekhush-gadol",
+    "reshut",
+    "rit-cha",
+    "rosho-verubo-basukka",
+    "ruach-ha-kodesh",
+    "ruach-hakodesh",
+    "sakhar-tov-la-tzaddikim-le-atid-lavo",
+    "sakkanah",
+    "samukh-le-mitati",
+    "se-udat-chatan",
+    "seder-berakhot",
+    "sefeika-kamei-shemaya",
+    "sefer-hazikhronot",
+    "semikhat-geula-litefila",
+    "semikhat-geula-litefilla",
+    "semikhat-geulah-li-tefillah",
+    "semikhat-geulah-litefillah",
+    "semukhin",
+    "sevara",
+    "seyag",
+    "sha-ah-mesacheket-lo",
+    "sha-at-chipazon",
+    "sha-at-hadechak",
+    "shakhen-ra",
+    "shehakol-nihyeh-bidvaro",
+    "shekhina",
+    "shekhinah",
+    "shekhiva-mamash",
+    "sheluchei-mitzva",
+    "sheluha-de-tzibbura",
+    "shema-garim",
+    "shema-yigrom-ha-chet",
+    "shemoneh-esreh-berakhot",
+    "shen-va-ayin",
+    "shevisha",
+    "shi-abud-malkhuyot",
+    "shibud-malkhuyot",
+    "shimusha-shel-torah",
+    "shirot-ve-tishbachot",
+    "shishim-ribo",
+    "shiur-shnei-petahim",
+    "shiura",
+    "shnayim-mikra-ve-echad-targum",
+    "shtar-chov",
+    "shtayim-lefaneha-ve-achat-le-achareha",
+    "shtei-shulchanot",
+    "siman-ladavar",
+    "simana",
+    "takkanat-rabbanan",
+    "talmid-chakham",
+    "talmud",
+    "tamid",
+    "tar-omet-haminin",
+    "tarbut-ra-ah",
+    "tarei-neshfei",
+    "tefillah-arikhta",
+    "tefillah-ba-derekh",
+    "tefillah-ketzarah",
+    "tefillat-arvit",
+    "tefillat-arvit-reshut",
+    "tefillat-ha-minha",
+    "tefillat-ha-tzibbur-tefillatan-shel-rabbim",
+    "tefillat-shaharit",
+    "tefillin",
+    "tefillin-shebarosh",
+    "tefillot-ba-emtza",
+    "tehar-gavra",
+    "tehar-yoma",
+    "tehilla-ledavid-ashrei",
+    "tekhelet",
+    "teluyin-lo",
+    "teruma",
+    "teshuva",
+    "tevila",
+    "tevilat-kohanim",
+    "tikhona-she-ba-tikhonot",
+    "tinokot-shel-beit-rabban",
+    "tirda-de-mitzva-tirda-de-reshut",
+    "todah",
+    "toleh-bizkhut-atzmo",
+    "torach-tzibbur",
+    "torein-lo-tefillato-befanav",
+    "tzaddik-gamur",
+    "tzaddik-gamur-she-eino-gamur",
+    "tzar-tzurah-betokh-tzurah",
+    "tzayyar",
+    "tzeit-hakokhavim",
+    "tzenu-in",
+    "tzibbur",
+    "tzin-a-parhesya",
+    "urim-ve-tummim",
+    "urim-vetummim",
+    "vatikin",
+    "veridin",
+    "yachaleh-atzmo",
+    "yachid-ve-rabbim-halakha-ke-rabbim",
+    "yatza",
+    "yefashpesh-be-ma-asav",
+    "yehei-shemei-ha-gadol-mevorakh",
+    "yemot-hamashiach",
+    "yerei-shamayim",
+    "yetzer-tov-yetzer-hara",
+    "yetziat-mitzrayim",
+    "yihyu-leratzon-imrei-fi",
+    "yikbe-u-halakha-ledorot",
+    "yirat-shamayim",
+    "yissurin",
+    "yissurin-shel-ahavah",
+    "yom-hamita",
+    "yoshvin-badin",
+    "yotzei-yedei-chovato",
+    "yotzer-or",
+    "zahir",
+    "zeh-nisan-ve-ein-acher-nisan",
+    "zekhut-acherim",
+    "zeman-keriat-shema",
+    "zeman-yotzer-or"
+  ],
+  "keep_separate": [
+    "kore-batorah",
+    "lo-hifsid",
+    "mishmar",
+    "tevila",
+    "tzaddik-gamur-she-eino-gamur"
+  ],
+  "he": {
+    "achorei-beit-hakneset": "אחורי בית הכנסת",
+    "adon": "אדון",
+    "adra-a": "אדרעא",
+    "ahava-rabba": "אהבה רבה",
+    "ahavat-olam": "אהבת עולם",
+    "al-tenai": "על תנאי",
+    "al-yimna-atzmo-min-harachamim": "אל ימנע עצמו מן הרחמים",
+    "alef-beit": "אלף בית",
+    "amud-hashachar": "עמוד השחר",
+    "arba-amot-shel-halakha": "ארבע אמות של הלכה",
+    "arikhut-yamim": "אריכות ימים",
+    "asara": "עשרה",
+    "asara-yamim-shebein-rosh-hashana-veyom-hakippurim": "עשרה ימים שבין ראש השנה ויום הכפורים",
+    "aseret-hadibrot": "עשרת הדברות",
+    "asham": "אשם",
+    "ashmoret-ha-tikhona": "אשמרת התיכונה",
+    "ashmura-rishona": "אשמורה ראשונה",
+    "askara": "אסכרא",
+    "avel": "אבל",
+    "ba-al-hachalomot": "בעל החלומות",
+    "bakashat-rachamim": "בקשת רחמים",
+    "bat-kol": "בת קול",
+    "bayit-batei": "בית",
+    "be-onatah": "עונה",
+    "behavayatan-yehu": "הוייתן יהו",
+    "bein-gavra-le-gavra": "בין גברא לגברא",
+    "bein-haperakim": "בין הפרקים",
+    "bein-hashemashot": "בין השמשות",
+    "bein-pesuka-le-pesuka": "בין פסוקא לפסוקא",
+    "bein-tzafon-le-darom": "בין צפון לדרום",
+    "beit-hakeneset": "בית הכנסת",
+    "bekhol-lashon": "כל לשון",
+    "bekhorah": "בכורה",
+    "ben-olam-haba": "בן העולם הבא",
+    "berakha-achat": "ברכה אחת",
+    "berakhot-ein-me-akvot-zo-et-zo": "ברכות אין מעכבות זו את זו",
+    "berit": "ברית",
+    "beriyato-shel-olam": "בריאתו של עולם",
+    "beshokhbekha-uvekumekha": "בשכבך ובקומך",
+    "bi-ah-rishonah-bi-ah-sheniyah": "ביאה ראשונה",
+    "bi-at-oro": "ביאת אורו",
+    "bi-at-shimsho": "ביאת שמשו",
+    "bifnei-ha-met": "פני המת",
+    "bikur-cholim": "ביקור חולים",
+    "binyan-av": "בנין אב",
+    "birkat-hedyot": "ברכת הדיוט",
+    "bishvil-avraham": "בשביל אברהם",
+    "bittahon-trust-in-god": "ביטחון",
+    "bittul-tefillah": "ביטול תפלה",
+    "bittul-torah": "ביטול תורה",
+    "boker-rishon": "בקר ראשון",
+    "busha-mitbayesh": "בושה",
+    "chamisha-kolot": "חמשה קולות",
+    "chamisha-olamim": "חמשה עולמים",
+    "chashad": "חשד",
+    "chasid": "חסיד",
+    "chata-im-chot-im": "חטאים",
+    "chatima-ha-chatum": "חתימה",
+    "chatzot-laila": "חצות",
+    "chayav-mita": "חייב מיתה",
+    "chillul-shabbat": "חילול שבת",
+    "churba": "חורבה",
+    "contradiction-between-sources": "רמינהו",
+    "da-at-elyon": "דעת עליון",
+    "daat-minim-minut": "דעת מינים",
+    "dam-shefir-shilya": "דם שפיר שליא",
+    "davar-acher": "דבר אחר",
+    "davar-chotzetz": "דבר חוצץ",
+    "dayah-letzarah-bishatah": "דיה לצרה בשעתה",
+    "derasha": "דרשה",
+    "derekh-melakhim": "דרך מלכים",
+    "devar-ha-reshut": "דבר הרשות",
+    "devar-halakha": "דבר הלכה",
+    "devar-mitzva": "דבר מצוה",
+    "devarim-hadevarim": "דברים",
+    "din-belo-din": "דינא בלא דינא",
+    "dina-shelama": "דינא",
+    "dirah-bimkom-rabbo": "מקום רבו",
+    "divrei-torah": "דברי תורה",
+    "ein-amida-ela-tefilla": "אין עמידה אלא תפלה",
+    "ein-meratzin-le-adam-bi-sh-at-ka-aso": "אין מרצין לו לאדם בשעת כעסו",
+    "emet-ve-emuna": "אמת ואמונה",
+    "emet-veyatziv": "אמת ויציב",
+    "erev-yom-kippur": "ערב יום הכפורים",
+    "et-ratzon": "עת רצון",
+    "garam-ha-chet": "גרם החטא",
+    "gavhut-lifnei-ha-makom": "גבהות",
+    "gazlan": "גזלן",
+    "gehinnom": "גיהנם",
+    "gemilut-chasadim": "גמילות חסדים",
+    "genizat-sefer-refuot": "גניזת ספר רפואות",
+    "geulah-arikhta": "גאולה אריכתא",
+    "geulah-me-alyata": "גאולה מעלייתא",
+    "gevulin": "גבולין",
+    "gezeira": "גזירה",
+    "gezeirah-shavah": "גזירה שוה",
+    "gezelat-he-ani": "גזלת העני",
+    "gimatriya": "גימטריא",
+    "ha-meniach-sefer-torah-ve-yotze": "מניח ספר תורה ויוצא",
+    "hakdamat-shalom": "הקדמת שלום",
+    "hallel-ha-gadol": "הלל הגדול",
+    "halleluya": "הללויה",
+    "hamelekh-hakadosh": "המלך הקדוש",
+    "hamelekh-hamishpat": "המלך המשפט",
+    "hamtanah-la-chaver": "המתנה",
+    "hanetz-hachama": "הנץ החמה",
+    "harchakah-min-ha-aveirah": "הרחקה מן העבירה",
+    "hashkivenu": "השכיבנו",
+    "hashlamat-parashiyot-im-ha-tzibbur": "השלמת פרשיות",
+    "hashma-le-oznekha": "השמע לאזניך",
+    "hativa-ahat": "חטיבה אחת",
+    "hazkarat-ha-shem": "הזכרת השם",
+    "hekesh": "היקש",
+    "hekesh-shekhivah-lekimah": "היקש שכיבה לקימה",
+    "hekter-chalavim-ve-evarim": "הקטר חלבים ואברים",
+    "hirhur-aveirah": "הרהור עבירה",
+    "hirhur-avodah-zarah": "הרהור עבודה זרה",
+    "ho-il-ve-ra-uy-since-it-is-fit": "הואיל וראוי",
+    "hoda-ah": "הודאה",
+    "ibbur-ha-shana-intercalating-the-year": "עיבור השנה",
+    "ibbur-nisan-be-nisan": "עיבור ניסן בניסן",
+    "ikar-berakha": "עיקר ברכה",
+    "ikar-ve-tafel": "עיקר וטפל",
+    "im-kivven-libo": "כוון לבו",
+    "kabbalat-malkhut-shamayim": "עול מלכות שמים",
+    "kachatzot": "כחצות",
+    "kadma-shekhina": "קדמה שכינה",
+    "kal-vachomer": "קל וחומר",
+    "kalla": "כלה",
+    "kapparah": "כפרה",
+    "kavanah": "כוונה",
+    "kavshei-d-rachmana": "כבשי דרחמנא",
+    "ke-heref-ayin": "הרף עין",
+    "kedarko": "דרכו",
+    "keri": "קרי",
+    "keriat-shema": "קריאת שמע",
+    "keriat-shema-al-hamita": "קריאת שמע על המטה",
+    "kesher-shel-tefillin": "קשר של תפילין",
+    "kibbel-me-ahavah": "קבלם מאהבה",
+    "kiddush-hayom": "קידוש היום",
+    "kilkul-seudah": "קלקול סעודה",
+    "kivun-ha-raglayim": "כיוון רגלים",
+    "knesset-yisrael": "כנסת ישראל",
+    "kodashim-kalim": "קדשים קלים",
+    "kol-inclusive": "כל",
+    "kore-a-zokef": "כורע זוקף",
+    "kore-batorah": "קורא בתורה",
+    "korei-lehagiha": "קורא להגיה",
+    "kove-a-makom-litefilato": "קובע מקום לתפלתו",
+    "la-asok-be-divrei-torah": "עסוק בדברי תורה",
+    "lachtom": "חתימה",
+    "lashon-bakasha": "לשון בקשה",
+    "lashon-hakodesh": "לשון הקודש",
+    "le-ayein-bemilei": "לעיין במיליה",
+    "le-et-metzo": "עת מצא",
+    "lehaarikh-lekatzer": "להאריך",
+    "lehanot": "הנאה",
+    "lehitgarot-ba-resha-im": "התגרות ברשעים",
+    "lemafrea": "למפרע",
+    "letaher-ishah-leva-alah": "טהרת אשה לבעלה",
+    "letovah": "טובה",
+    "lifnai-ve-lifnim": "לפני ולפנים",
+    "lifnim-mi-shurat-ha-din": "לפנים משורת הדין",
+    "lishna-me-alya": "לישנא מעליא",
+    "lo-asah-velo-kelum": "לא עשה ולא כלום",
+    "lo-chazar-bo": "חזר בו",
+    "lo-hifsid": "לא הפסיד",
+    "lo-hifsid-kekore-batorah": "קורא בתורה",
+    "lo-totiru-ad-boker": "לא תותירו",
+    "lo-yakdim-ve-lo-ye-akher": "לא יקדים",
+    "lo-yatza-yedei-chovato": "לא יצא ידי חובתו",
+    "luchot-ve-shivrei-luchot": "לוחות ושברי לוחות",
+    "ma-aseh-keshafim": "כשפים",
+    "makom-erva": "ערוה",
+    "makom-gavoha-makom-namukh": "מקום גבוה",
+    "makom-ha-tinofet": "טינופת",
+    "malakh-ha-mavet-bish-at-ha-magefa": "מלאך המות",
+    "malkhut": "מלכות",
+    "malkiyot": "מלקות",
+    "mamzer": "ממזר",
+    "mapelet-nefalim": "נפלים",
+    "mapolet": "מפולת",
+    "mardut": "מרדות",
+    "mata-ve-ata-me-ikara": "מטה ואתא מעיקרא",
+    "matan-torah": "מתן תורה",
+    "mazikin": "מזיקין",
+    "me-akev": "מעכב",
+    "mechilat-avonot": "מחילת עונות",
+    "mehadar-apei-le-bei-kenishta": "מהדר אפיה לבי כנישתא",
+    "mekadmei-u-mahshikhei": "מקדמי ומחשכי",
+    "memarkin": "ממרקין",
+    "mesamecho": "משמח",
+    "metzuyanim-ba-halakha": "מצויינים בהלכה",
+    "mi-be-od-yom": "מבעוד יום",
+    "mi-she-libo-nokfo": "לבו נוקפו",
+    "midat-basar-vadam": "מדת בשר ודם",
+    "middat-rachamim": "מדת רחמים",
+    "middat-yom-ba-laylah-u-middat-laylah-ba-yom": "מדת יום בלילה",
+    "midrash": "מדרש",
+    "mikra": "מקרא",
+    "milchemet-gog-umagog": "מלחמת גוג ומגוג",
+    "milei-de-alma": "מילי דעלמא",
+    "milei-di-shmaya-milei-dideih": "מילי דשמיא",
+    "min": "מין",
+    "minhat-erev": "מנחת ערב",
+    "mipnei-hakavod": "כבוד",
+    "mipnei-hayir-ah": "יראה",
+    "mishmar": "משמר",
+    "mishmar-hayotze": "משמר היוצא",
+    "mishmarot": "משמרות",
+    "mishmarot-baraki-a": "משמרות ברקיע",
+    "mishnah": "משנה",
+    "mitzva-lemirhat": "מצוה למרהט",
+    "mitzvot-tzerikhot-kavana": "מצות צריכות כוונה",
+    "mizbe-ach-kapparah": "מזבח כפרה",
+    "mizmor-kinah": "מזמור",
+    "mutin-zakuf": "מטין",
+    "nakud": "נקוד",
+    "ne-echalim-le-yom-echad": "נאכלים ליום אחד",
+    "nega-im": "נגעים",
+    "nehene-migi-o": "נהנה מיגיעו",
+    "neshama": "נשמה",
+    "neshef": "נשף",
+    "neshika": "נשיקה",
+    "niftar": "נפטר",
+    "nikra-chote": "נקרא חוטא",
+    "nitnu-le-moshe-mi-sinai": "נתנו למשה מסיני",
+    "nitztarekh-la-briyot": "נצטרך לבריות",
+    "ochazin-ma-aseh-avoteihem-bideihem": "אוחזין מעשה אבותיהם בידיהם",
+    "ol-mitzvot": "עול מצות",
+    "olam-haba": "עולם הבא",
+    "ones": "אונס",
+    "ones-ke-ilu-asa-ah": "כאילו עשאה",
+    "ones-shena": "אונס שינה",
+    "osek-ba-mitzva": "עוסק במצוה",
+    "osek-ba-torah": "עוסק בתורה",
+    "over-b-lav": "לאו",
+    "over-ba-aseh": "עשה",
+    "parasha": "פרשה",
+    "parasha-depasqah-moshe": "פרשה דפסקה משה",
+    "pe-er": "פאר",
+    "perek-rishon": "פרק ראשון",
+    "periya-u-reviya": "פריה ורביה",
+    "peshara": "פשרה",
+    "pesia-gasa": "פסיעה גסה",
+    "pesuka-derachamei": "פסוקא דרחמי",
+    "pirka": "פרקא",
+    "proof-from-source": "ראיה",
+    "rega": "רגע",
+    "rekhush-gadol": "רכוש גדול",
+    "reshut": "רשות",
+    "rit-cha": "רתחא",
+    "rosho-verubo-basukka": "ראשו ורובו",
+    "ruach-hakodesh": "רוח הקודש",
+    "sakhar-tov-la-tzaddikim-le-atid-lavo": "שכר טוב לצדיקים לעתיד לבוא",
+    "sakkanah": "סכנה",
+    "se-udat-chatan": "סעודת חתן",
+    "seder-berakhot": "סדר ברכות",
+    "sefer-hazikhronot": "ספר הזכרונות",
+    "semikhat-geula-litefila": "סמיכת גאולה לתפלה",
+    "semukhim": "סמוכין",
+    "sevara": "סברא",
+    "seyag": "סייג",
+    "sha-ah-mesacheket-lo": "שעה משחקת לו",
+    "sha-at-chipazon": "חפזון",
+    "sha-at-hadechak": "שעת הדחק",
+    "shakhen-ra": "שכן רע",
+    "shehakol-nihyeh-bidvaro": "שהכל נהיה בדברו",
+    "shekhina": "שכינה",
+    "shekhiva-mamash": "שכיבה ממש",
+    "sheluchei-mitzva": "שלוחי מצוה",
+    "sheluha-de-tzibbura": "שלוחא דצבורא",
+    "shema-garim": "שמא גרים",
+    "shema-yigrom-ha-chet": "שמא יגרום החטא",
+    "shemoneh-esreh-berakhot": "שמונה עשרה ברכות",
+    "shen-va-ayin": "שן ועין",
+    "shibud-malkhuyot": "שעבוד מלכיות",
+    "shimusha-shel-torah": "שמושה של תורה",
+    "shirot-ve-tishbachot": "שירות ותשבחות",
+    "shishim-ribo": "ששים רבוא",
+    "shiur-shnei-petahim": "שיעור שני פתחים",
+    "shiura": "שעורא",
+    "shnayim-mikra-ve-echad-targum": "שנים מקרא ואחד תרגום",
+    "shtar-chov": "שטר חוב",
+    "shtayim-lefaneha-ve-achat-le-achareha": "שתים לפניה ואחת לאחריה",
+    "shtei-shulchanot": "שתי שלחנות",
+    "siman-ladavar": "סימן לדבר",
+    "simana": "סימנא",
+    "takkanat-rabbanan": "תקנת רבנן",
+    "talmid-chakham": "תלמיד חכם",
+    "talmud": "תלמוד",
+    "tamid": "תמיד",
+    "tar-omet-haminin": "תרעומת המינין",
+    "tefillah-arikhta": "תפלה אריכתא",
+    "tefillah-ba-derekh": "תפלה בדרך",
+    "tefillah-ketzarah": "תפלה קצרה",
+    "tefillat-arvit": "תפלת ערבית",
+    "tefillat-arvit-reshut": "תפלת ערבית רשות",
+    "tefillat-ha-minha": "תפלת המנחה",
+    "tefillat-ha-tzibbur-tefillatan-shel-rabbim": "תפלתן של רבים",
+    "tefillat-shaharit": "תפלת שחרית",
+    "tefillin": "תפילין",
+    "tefillin-shebarosh": "תפילין שבראש",
+    "tefillot-ba-emtza": "תפלות באמצע",
+    "tehar-gavra": "טהר גברא",
+    "tehar-yoma": "טהר יומא",
+    "tehilla-ledavid-ashrei": "תהלה לדוד",
+    "tekhelet": "תכלת",
+    "teluyin-lo": "תולין",
+    "teruma": "תרומה",
+    "teshuva": "תשובה",
+    "tevila": "טבילה",
+    "tevilat-kohanim": "טבילת כהנים",
+    "tirda-de-mitzva-tirda-de-reshut": "טרדא דמצוה",
+    "todah": "תודה",
+    "toleh-bizkhut-atzmo": "תולה בזכות עצמו",
+    "torach-tzibbur": "טורח צבור",
+    "torein-lo-tefillato-befanav": "טורפין לו תפלתו בפניו",
+    "tzaddik-gamur": "צדיק גמור",
+    "tzaddik-gamur-she-eino-gamur": "צדיק גמור",
+    "tzar-tzurah-betokh-tzurah": "צר צורה בתוך צורה",
+    "tzeit-hakokhavim": "צאת הכוכבים",
+    "tzenu-in": "צנועין",
+    "tzibbur": "צבור",
+    "tzin-a-parhesya": "צנעא",
+    "ukimta": "אוקימתא",
+    "urim-vetummim": "אורים ותומים",
+    "vatikin": "ותיקין",
+    "veridin": "ורידין",
+    "yachaleh-atzmo": "יחלה עצמו",
+    "yachid-ve-rabbim-halakha-ke-rabbim": "יחיד ורבים הלכה כרבים",
+    "yefashpesh-be-ma-asav": "יפשפש במעשיו",
+    "yehei-shemei-ha-gadol-mevorakh": "יהא שמיה הגדול מבורך",
+    "yemot-hamashiach": "ימות המשיח",
+    "yerei-shamayim": "ירא שמים",
+    "yetzer-tov-yetzer-hara": "יצר הרע",
+    "yetziat-mitzrayim": "יציאת מצרים",
+    "yihyu-leratzon-imrei-fi": "יהיו לרצון אמרי פי",
+    "yikbe-u-halakha-ledorot": "יקבעו הלכה לדורות",
+    "yirat-shamayim": "יראת שמים",
+    "yissurin": "יסורין",
+    "yissurin-shel-ahavah": "יסורין של אהבה",
+    "yom-hamita": "יום המיתה",
+    "yoshvin-badin": "יושבין בדין",
+    "yotzei-yedei-chovato": "יצא ידי חובתו",
+    "yotzer-or": "יוצר אור",
+    "zahir": "זהיר",
+    "zeh-nisan-ve-ein-acher-nisan": "זה ניסן ואין אחר ניסן",
+    "zekhut-acherim": "זכות אחרים",
+    "zeman-keriat-shema": "זמן קריאת שמע",
+    "zeman-yotzer-or": "זמן יוצר אור",
+    "tarbut-ra-ah": "תרבות רעה"
+  },
+  "broader": {
+    "achorei-beit-hakneset": [
+      "tefillah",
+      "beit-hakeneset"
+    ],
+    "adon": [
+      "tefillah"
+    ],
+    "adra-a": [
+      "tefillin"
+    ],
+    "ahava-rabba": [
+      "birkhot-keriat-shema"
+    ],
+    "ahavat-olam": [
+      "birkhot-keriat-shema"
+    ],
+    "al-tenai": [
+      "sekhar-ve-onesh"
+    ],
+    "al-yimna-atzmo-min-harachamim": [
+      "bakashat-rachamim"
+    ],
+    "alef-beit": [
+      "tehillim"
+    ],
+    "amud-hashachar": [
+      "zmanei-keriat-shema"
+    ],
+    "arba-amot-shel-halakha": [
+      "talmud-torah"
+    ],
+    "arikhut-yamim": [
+      "sekhar-ve-onesh"
+    ],
+    "asara": [
+      "tefillah"
+    ],
+    "asara-yamim-shebein-rosh-hashana-veyom-hakippurim": [
+      "tefillah"
+    ],
+    "aseret-hadibrot": [
+      "keriat-shema"
+    ],
+    "asham": [
+      "yissurin",
+      "korbanot"
+    ],
+    "ashmoret-ha-tikhona": [
+      "ashmurot"
+    ],
+    "ashmura-rishona": [
+      "ashmurot",
+      "zmanei-keriat-shema"
+    ],
+    "askara": [
+      "yissurin"
+    ],
+    "avel": [
+      "aveilut",
+      "tefillin"
+    ],
+    "ba-al-hachalomot": [
+      "bakashat-rachamim"
+    ],
+    "bakashat-rachamim": [
+      "tefillah"
+    ],
+    "bayit-batei": [
+      "tefillin"
+    ],
+    "be-onatah": [
+      "zmanei-keriat-shema"
+    ],
+    "behavayatan-yehu": [
+      "bekhol-lashon"
+    ],
+    "bein-gavra-le-gavra": [
+      "keriat-hatorah"
+    ],
+    "bein-haperakim": [
+      "birkhot-keriat-shema"
+    ],
+    "bein-hashemashot": [
+      "zmanei-keriat-shema"
+    ],
+    "bein-pesuka-le-pesuka": [
+      "keriat-hatorah"
+    ],
+    "bein-tzafon-le-darom": [
+      "tefillah",
+      "sekhar-ve-onesh"
+    ],
+    "beit-hakeneset": [
+      "tefillah"
+    ],
+    "bekhol-lashon": [
+      "keriat-shema"
+    ],
+    "ben-olam-haba": [
+      "olam-haba",
+      "tehillim"
+    ],
+    "berakha-achat": [
+      "birkhot-keriat-shema"
+    ],
+    "berakhot-ein-me-akvot-zo-et-zo": [
+      "birkhot-keriat-shema"
+    ],
+    "berit": [
+      "yissurin"
+    ],
+    "beriyato-shel-olam": [
+      "zmanei-keriat-shema"
+    ],
+    "beshokhbekha-uvekumekha": [
+      "zmanei-keriat-shema",
+      "keriat-shema"
+    ],
+    "bi-at-oro": [
+      "tumah-ve-taharah"
+    ],
+    "bi-at-shimsho": [
+      "tumah-ve-taharah"
+    ],
+    "bifnei-ha-met": [
+      "aveilut"
+    ],
+    "bikur-cholim": [
+      "gemilut-chasadim",
+      "chizkiyahu"
+    ],
+    "binyan-av": [
+      "middot-shehatorah-nidreshet"
+    ],
+    "bishvil-avraham": [
+      "tefillah"
+    ],
+    "bittahon-trust-in-god": [
+      "beit-hakeneset"
+    ],
+    "bittul-tefillah": [
+      "yissurin"
+    ],
+    "bittul-torah": [
+      "yissurin",
+      "talmud-torah"
+    ],
+    "boker-rishon": [
+      "korbanot"
+    ],
+    "busha-mitbayesh": [
+      "sekhar-ve-onesh"
+    ],
+    "chamisha-olamim": [
+      "tehillim"
+    ],
+    "chashad": [
+      "derekh-eretz"
+    ],
+    "chasid": [
+      "tehillim"
+    ],
+    "chata-im-chot-im": [
+      "tehillim",
+      "bakashat-rachamim"
+    ],
+    "chatima-ha-chatum": [
+      "nusach-haberakhot"
+    ],
+    "chatzot-laila": [
+      "zmanei-keriat-shema"
+    ],
+    "chayav-mita": [
+      "keriat-shema"
+    ],
+    "chillul-shabbat": [
+      "beit-hakeneset"
+    ],
+    "churba": [
+      "mazikin",
+      "derekh-eretz"
+    ],
+    "contradiction-between-sources": [
+      "middot-shehatorah-nidreshet"
+    ],
+    "daat-minim-minut": [
+      "keriat-shema"
+    ],
+    "dam-shefir-shilya": [
+      "tumah-ve-taharah",
+      "tehillim"
+    ],
+    "davar-acher": [
+      "derekh-eretz"
+    ],
+    "davar-chotzetz": [
+      "tefillah",
+      "chizkiyahu"
+    ],
+    "dayah-letzarah-bishatah": [
+      "yissurin"
+    ],
+    "derasha": [
+      "middot-shehatorah-nidreshet"
+    ],
+    "derekh-melakhim": [
+      "ashmurot",
+      "zmanei-keriat-shema"
+    ],
+    "devar-ha-reshut": [
+      "beit-hakeneset"
+    ],
+    "devar-halakha": [
+      "talmud-torah"
+    ],
+    "devar-mitzva": [
+      "beit-hakeneset"
+    ],
+    "devarim-hadevarim": [
+      "keriat-shema",
+      "derasha"
+    ],
+    "din-belo-din": [
+      "yissurin"
+    ],
+    "dina-shelama": [
+      "talmud-torah"
+    ],
+    "dirah-bimkom-rabbo": [
+      "talmud-torah"
+    ],
+    "divrei-torah": [
+      "talmud-torah",
+      "aveilut"
+    ],
+    "ein-amida-ela-tefilla": [
+      "kove-a-makom-litefilato"
+    ],
+    "ein-meratzin-le-adam-bi-sh-at-ka-aso": [
+      "derekh-eretz"
+    ],
+    "emet-ve-emuna": [
+      "birkhot-keriat-shema"
+    ],
+    "emet-veyatziv": [
+      "birkhot-keriat-shema"
+    ],
+    "erev-yom-kippur": [
+      "keriat-hatorah"
+    ],
+    "et-ratzon": [
+      "tefillah"
+    ],
+    "garam-ha-chet": [
+      "sekhar-ve-onesh"
+    ],
+    "gavhut-lifnei-ha-makom": [
+      "tefillah"
+    ],
+    "gazlan": [
+      "hakdamat-shalom"
+    ],
+    "gehinnom": [
+      "olam-haba",
+      "sekhar-ve-onesh"
+    ],
+    "gemilut-chasadim": [
+      "sekhar-ve-onesh"
+    ],
+    "genizat-sefer-refuot": [
+      "chizkiyahu"
+    ],
+    "geulah-arikhta": [
+      "hashkivenu"
+    ],
+    "geulah-me-alyata": [
+      "yetziat-mitzrayim"
+    ],
+    "gevulin": [
+      "keriat-shema"
+    ],
+    "gezeira": [
+      "chizkiyahu"
+    ],
+    "gezeirah-shavah": [
+      "middot-shehatorah-nidreshet"
+    ],
+    "gezelat-he-ani": [
+      "hakdamat-shalom"
+    ],
+    "gimatriya": [
+      "middot-shehatorah-nidreshet"
+    ],
+    "ha-meniach-sefer-torah-ve-yotze": [
+      "keriat-hatorah"
+    ],
+    "hakdamat-shalom": [
+      "derekh-eretz"
+    ],
+    "hallel-ha-gadol": [
+      "tehillim"
+    ],
+    "halleluya": [
+      "tehillim"
+    ],
+    "hamelekh-hakadosh": [
+      "asara-yamim-shebein-rosh-hashana-veyom-hakippurim",
+      "nusach-haberakhot"
+    ],
+    "hamelekh-hamishpat": [
+      "asara-yamim-shebein-rosh-hashana-veyom-hakippurim",
+      "nusach-haberakhot"
+    ],
+    "hamtanah-la-chaver": [
+      "tefillah"
+    ],
+    "hanetz-hachama": [
+      "zmanei-keriat-shema"
+    ],
+    "harchakah-min-ha-aveirah": [
+      "chatzot-laila"
+    ],
+    "hashkivenu": [
+      "birkhot-keriat-shema"
+    ],
+    "hashlamat-parashiyot-im-ha-tzibbur": [
+      "keriat-hatorah"
+    ],
+    "hashma-le-oznekha": [
+      "keriat-shema"
+    ],
+    "hativa-ahat": [
+      "keriat-shema",
+      "tefillin"
+    ],
+    "hazkarat-ha-shem": [
+      "nusach-haberakhot"
+    ],
+    "hekesh": [
+      "middot-shehatorah-nidreshet"
+    ],
+    "hekesh-shekhivah-lekimah": [
+      "zmanei-keriat-shema",
+      "hekesh"
+    ],
+    "hekter-chalavim-ve-evarim": [
+      "korbanot",
+      "zmanei-keriat-shema"
+    ],
+    "hirhur-aveirah": [
+      "keriat-shema"
+    ],
+    "hirhur-avodah-zarah": [
+      "keriat-shema"
+    ],
+    "ho-il-ve-ra-uy-since-it-is-fit": [
+      "kiddush-hachodesh"
+    ],
+    "hoda-ah": [
+      "tefillah"
+    ],
+    "ibbur-ha-shana-intercalating-the-year": [
+      "kiddush-hachodesh"
+    ],
+    "ibbur-nisan-be-nisan": [
+      "kiddush-hachodesh",
+      "chizkiyahu"
+    ],
+    "ikar-berakha": [
+      "nusach-haberakhot"
+    ],
+    "ikar-ve-tafel": [
+      "yetziat-mitzrayim"
+    ],
+    "im-kivven-libo": [
+      "kavanah"
+    ],
+    "kabbalat-malkhut-shamayim": [
+      "keriat-shema"
+    ],
+    "kachatzot": [
+      "chatzot-laila",
+      "yetziat-mitzrayim"
+    ],
+    "kadma-shekhina": [
+      "asara"
+    ],
+    "kal-vachomer": [
+      "middot-shehatorah-nidreshet"
+    ],
+    "kalla": [
+      "mazikin"
+    ],
+    "kapparah": [
+      "tumah-ve-taharah",
+      "korbanot"
+    ],
+    "kavanah": [
+      "keriat-shema"
+    ],
+    "kavshei-d-rachmana": [
+      "chizkiyahu"
+    ],
+    "ke-heref-ayin": [
+      "bein-hashemashot"
+    ],
+    "kedarko": [
+      "keriat-shema"
+    ],
+    "keri": [
+      "tumah-ve-taharah"
+    ],
+    "keriat-shema-al-hamita": [
+      "keriat-shema"
+    ],
+    "kesher-shel-tefillin": [
+      "tefillin"
+    ],
+    "kibbel-me-ahavah": [
+      "yissurin"
+    ],
+    "kiddush-hayom": [
+      "zmanei-keriat-shema"
+    ],
+    "kilkul-seudah": [
+      "yissurin"
+    ],
+    "kivun-ha-raglayim": [
+      "tefillah"
+    ],
+    "kodashim-kalim": [
+      "korbanot"
+    ],
+    "kol-inclusive": [
+      "yetziat-mitzrayim",
+      "derasha"
+    ],
+    "kore-a-zokef": [
+      "tefillah"
+    ],
+    "kore-batorah": [
+      "zmanei-keriat-shema"
+    ],
+    "korei-lehagiha": [
+      "kavanah"
+    ],
+    "kove-a-makom-litefilato": [
+      "tefillah"
+    ],
+    "la-asok-be-divrei-torah": [
+      "talmud-torah",
+      "nusach-haberakhot"
+    ],
+    "lachtom": [
+      "nusach-haberakhot"
+    ],
+    "lashon-bakasha": [
+      "middot-shehatorah-nidreshet",
+      "yetziat-mitzrayim"
+    ],
+    "lashon-hakodesh": [
+      "keriat-shema"
+    ],
+    "le-ayein-bemilei": [
+      "yissurin"
+    ],
+    "le-et-metzo": [
+      "tehillim"
+    ],
+    "lehaarikh-lekatzer": [
+      "nusach-haberakhot"
+    ],
+    "lehanot": [
+      "derekh-eretz"
+    ],
+    "lehitgarot-ba-resha-im": [
+      "sekhar-ve-onesh"
+    ],
+    "lemafrea": [
+      "keriat-shema"
+    ],
+    "letaher-ishah-leva-alah": [
+      "tumah-ve-taharah",
+      "tehillim"
+    ],
+    "letovah": [
+      "sekhar-ve-onesh"
+    ],
+    "lifnai-ve-lifnim": [
+      "korbanot"
+    ],
+    "lifnim-mi-shurat-ha-din": [
+      "middat-rachamim"
+    ],
+    "lishna-me-alya": [
+      "nusach-haberakhot",
+      "birkhot-keriat-shema"
+    ],
+    "lo-asah-velo-kelum": [
+      "keriat-shema"
+    ],
+    "lo-chazar-bo": [
+      "letovah"
+    ],
+    "lo-hifsid": [
+      "zmanei-keriat-shema",
+      "birkhot-keriat-shema"
+    ],
+    "lo-hifsid-kekore-batorah": [
+      "zmanei-keriat-shema"
+    ],
+    "lo-totiru-ad-boker": [
+      "korbanot"
+    ],
+    "lo-yakdim-ve-lo-ye-akher": [
+      "keriat-hatorah"
+    ],
+    "lo-yatza-yedei-chovato": [
+      "nusach-haberakhot"
+    ],
+    "luchot-ve-shivrei-luchot": [
+      "talmud-torah",
+      "derekh-eretz"
+    ],
+    "ma-aseh-keshafim": [
+      "tefillah"
+    ],
+    "makom-erva": [
+      "derekh-eretz"
+    ],
+    "makom-gavoha-makom-namukh": [
+      "tefillah"
+    ],
+    "makom-ha-tinofet": [
+      "derekh-eretz"
+    ],
+    "malakh-ha-mavet-bish-at-ha-magefa": [
+      "aveilut"
+    ],
+    "malkhut": [
+      "nusach-haberakhot"
+    ],
+    "malkiyot": [
+      "yissurin"
+    ],
+    "mamzer": [
+      "tehillim"
+    ],
+    "mapelet-nefalim": [
+      "tefillah"
+    ],
+    "mapolet": [
+      "sakkanah"
+    ],
+    "mardut": [
+      "yissurin"
+    ],
+    "mata-ve-ata-me-ikara": [
+      "keriat-shema"
+    ],
+    "matan-torah": [
+      "talmud-torah"
+    ],
+    "mazikin": [
+      "sakkanah"
+    ],
+    "me-akev": [
+      "tumah-ve-taharah",
+      "zmanei-keriat-shema"
+    ],
+    "mechilat-avonot": [
+      "sekhar-ve-onesh"
+    ],
+    "mehadar-apei-le-bei-kenishta": [
+      "kedushat-beit-haknesset"
+    ],
+    "mekadmei-u-mahshikhei": [
+      "kedushat-beit-haknesset"
+    ],
+    "memarkin": [
+      "yissurin"
+    ],
+    "mesamecho": [
+      "derekh-eretz"
+    ],
+    "metzuyanim-ba-halakha": [
+      "talmud-torah",
+      "kedushat-beit-haknesset"
+    ],
+    "mi-be-od-yom": [
+      "zmanei-keriat-shema"
+    ],
+    "mi-she-libo-nokfo": [
+      "lehitgarot-ba-resha-im"
+    ],
+    "midat-basar-vadam": [
+      "tehillim"
+    ],
+    "middat-rachamim": [
+      "tefillah"
+    ],
+    "middat-yom-ba-laylah-u-middat-laylah-ba-yom": [
+      "birkhot-keriat-shema"
+    ],
+    "midrash": [
+      "talmud-torah"
+    ],
+    "mikra": [
+      "talmud-torah"
+    ],
+    "milchemet-gog-umagog": [
+      "yetziat-mitzrayim"
+    ],
+    "milei-de-alma": [
+      "aveilut"
+    ],
+    "milei-di-shmaya-milei-dideih": [
+      "tefillah"
+    ],
+    "minhat-erev": [
+      "tefillah",
+      "korbanot"
+    ],
+    "mipnei-hakavod": [
+      "keriat-shema"
+    ],
+    "mipnei-hayir-ah": [
+      "keriat-shema"
+    ],
+    "mishmar": [
+      "korbanot"
+    ],
+    "mishmar-hayotze": [
+      "mishmar"
+    ],
+    "mishmarot": [
+      "ashmurot"
+    ],
+    "mishmarot-baraki-a": [
+      "ashmurot"
+    ],
+    "mishnah": [
+      "talmud-torah"
+    ],
+    "mitzva-lemirhat": [
+      "kedushat-beit-haknesset"
+    ],
+    "mitzvot-tzerikhot-kavana": [
+      "keriat-shema"
+    ],
+    "mizbe-ach-kapparah": [
+      "yissurin"
+    ],
+    "mizmor-kinah": [
+      "tehillim"
+    ],
+    "mutin-zakuf": [
+      "keriat-shema"
+    ],
+    "nakud": [
+      "tehillim"
+    ],
+    "ne-echalim-le-yom-echad": [
+      "korbanot"
+    ],
+    "nega-im": [
+      "yissurin"
+    ],
+    "nehene-migi-o": [
+      "derekh-eretz"
+    ],
+    "neshama": [
+      "tehillim"
+    ],
+    "neshef": [
+      "ashmurot"
+    ],
+    "neshika": [
+      "aveilut"
+    ],
+    "niftar": [
+      "birkhot-keriat-shema",
+      "talmud-torah"
+    ],
+    "nikra-chote": [
+      "tefillah"
+    ],
+    "nitnu-le-moshe-mi-sinai": [
+      "talmud-torah"
+    ],
+    "nitztarekh-la-briyot": [
+      "derekh-eretz"
+    ],
+    "ochazin-ma-aseh-avoteihem-bideihem": [
+      "sekhar-ve-onesh"
+    ],
+    "ol-mitzvot": [
+      "keriat-shema"
+    ],
+    "olam-haba": [
+      "sekhar-ve-onesh"
+    ],
+    "ones": [
+      "derekh-eretz"
+    ],
+    "ones-ke-ilu-asa-ah": [
+      "sekhar-ve-onesh"
+    ],
+    "ones-shena": [
+      "zmanei-keriat-shema"
+    ],
+    "osek-ba-mitzva": [
+      "keriat-shema"
+    ],
+    "osek-ba-torah": [
+      "talmud-torah",
+      "yissurin"
+    ],
+    "over-b-lav": [
+      "middot-shehatorah-nidreshet"
+    ],
+    "over-ba-aseh": [
+      "middot-shehatorah-nidreshet"
+    ],
+    "parasha": [
+      "tehillim"
+    ],
+    "parasha-depasqah-moshe": [
+      "keriat-shema",
+      "keriat-hatorah"
+    ],
+    "pe-er": [
+      "aveilut"
+    ],
+    "perek-rishon": [
+      "keriat-shema"
+    ],
+    "periya-u-reviya": [
+      "chizkiyahu"
+    ],
+    "peshara": [
+      "chizkiyahu"
+    ],
+    "pesia-gasa": [
+      "kedushat-beit-haknesset"
+    ],
+    "pesuka-derachamei": [
+      "tefillah"
+    ],
+    "pirka": [
+      "talmud-torah"
+    ],
+    "proof-from-source": [
+      "middot-shehatorah-nidreshet"
+    ],
+    "rega": [
+      "rit-cha"
+    ],
+    "rekhush-gadol": [
+      "yetziat-mitzrayim"
+    ],
+    "reshut": [
+      "keriat-shema"
+    ],
+    "rit-cha": [
+      "middat-rachamim"
+    ],
+    "rosho-verubo-basukka": [
+      "keriat-shema"
+    ],
+    "ruach-hakodesh": [
+      "chizkiyahu"
+    ],
+    "sakhar-tov-la-tzaddikim-le-atid-lavo": [
+      "olam-haba"
+    ],
+    "se-udat-chatan": [
+      "derekh-eretz"
+    ],
+    "seder-berakhot": [
+      "birkhot-keriat-shema"
+    ],
+    "sefer-hazikhronot": [
+      "talmud-torah"
+    ],
+    "semikhat-geula-litefila": [
+      "tefillah",
+      "birkhot-keriat-shema"
+    ],
+    "semukhim": [
+      "middot-shehatorah-nidreshet",
+      "tehillim"
+    ],
+    "sevara": [
+      "talmud-torah"
+    ],
+    "seyag": [
+      "zmanei-keriat-shema"
+    ],
+    "sha-ah-mesacheket-lo": [
+      "lehitgarot-ba-resha-im"
+    ],
+    "sha-at-chipazon": [
+      "korbanot",
+      "yetziat-mitzrayim"
+    ],
+    "sha-at-hadechak": [
+      "zmanei-keriat-shema"
+    ],
+    "shakhen-ra": [
+      "kedushat-beit-haknesset"
+    ],
+    "shehakol-nihyeh-bidvaro": [
+      "nusach-haberakhot"
+    ],
+    "shekhina": [
+      "tefillah"
+    ],
+    "shekhiva-mamash": [
+      "keriat-shema"
+    ],
+    "sheluchei-mitzva": [
+      "osek-ba-mitzva"
+    ],
+    "sheluha-de-tzibbura": [
+      "tefillah"
+    ],
+    "shema-garim": [
+      "middot-shehatorah-nidreshet"
+    ],
+    "shema-yigrom-ha-chet": [
+      "sekhar-ve-onesh"
+    ],
+    "shemoneh-esreh-berakhot": [
+      "tefillah",
+      "tehillim"
+    ],
+    "shen-va-ayin": [
+      "yissurin"
+    ],
+    "shibud-malkhuyot": [
+      "yetziat-mitzrayim"
+    ],
+    "shimusha-shel-torah": [
+      "talmud-torah"
+    ],
+    "shirot-ve-tishbachot": [
+      "tehillim"
+    ],
+    "shiur-shnei-petahim": [
+      "kedushat-beit-haknesset"
+    ],
+    "shiura": [
+      "zmanei-keriat-shema"
+    ],
+    "shnayim-mikra-ve-echad-targum": [
+      "keriat-hatorah"
+    ],
+    "shtar-chov": [
+      "yetziat-mitzrayim"
+    ],
+    "shtayim-lefaneha-ve-achat-le-achareha": [
+      "birkhot-keriat-shema"
+    ],
+    "shtei-shulchanot": [
+      "yissurin"
+    ],
+    "siman-ladavar": [
+      "ashmurot"
+    ],
+    "simana": [
+      "ashmurot",
+      "tehillim"
+    ],
+    "takkanat-rabbanan": [
+      "tefillah"
+    ],
+    "talmid-chakham": [
+      "talmud-torah"
+    ],
+    "talmud": [
+      "talmud-torah"
+    ],
+    "tamid": [
+      "korbanot"
+    ],
+    "tar-omet-haminin": [
+      "min",
+      "birkhot-keriat-shema"
+    ],
+    "tefillah-arikhta": [
+      "tefillah"
+    ],
+    "tefillah-ba-derekh": [
+      "tefillah"
+    ],
+    "tefillah-ketzarah": [
+      "tefillah"
+    ],
+    "tefillat-arvit": [
+      "tefillah"
+    ],
+    "tefillat-arvit-reshut": [
+      "tefillat-arvit"
+    ],
+    "tefillat-ha-minha": [
+      "tefillah"
+    ],
+    "tefillat-ha-tzibbur-tefillatan-shel-rabbim": [
+      "tefillah"
+    ],
+    "tefillat-shaharit": [
+      "tefillah"
+    ],
+    "tefillin-shebarosh": [
+      "tefillin"
+    ],
+    "tefillot-ba-emtza": [
+      "tefillah",
+      "zmanei-keriat-shema"
+    ],
+    "tehar-gavra": [
+      "tumah-ve-taharah",
+      "zmanei-keriat-shema"
+    ],
+    "tehar-yoma": [
+      "tumah-ve-taharah",
+      "zmanei-keriat-shema"
+    ],
+    "tehilla-ledavid-ashrei": [
+      "tehillim",
+      "tefillah"
+    ],
+    "tekhelet": [
+      "zmanei-keriat-shema"
+    ],
+    "teluyin-lo": [
+      "tefillah",
+      "sekhar-ve-onesh"
+    ],
+    "teruma": [
+      "tumah-ve-taharah",
+      "zmanei-keriat-shema"
+    ],
+    "teshuva": [
+      "sekhar-ve-onesh",
+      "tefillah"
+    ],
+    "tevila": [
+      "tumah-ve-taharah",
+      "teruma"
+    ],
+    "tevilat-kohanim": [
+      "tevila",
+      "zmanei-keriat-shema"
+    ],
+    "todah": [
+      "korbanot"
+    ],
+    "toleh-bizkhut-atzmo": [
+      "tefillah",
+      "chizkiyahu"
+    ],
+    "torach-tzibbur": [
+      "tzibbur"
+    ],
+    "torein-lo-tefillato-befanav": [
+      "tefillah",
+      "derekh-eretz"
+    ],
+    "tzaddik-gamur": [
+      "sekhar-ve-onesh"
+    ],
+    "tzaddik-gamur-she-eino-gamur": [
+      "sekhar-ve-onesh",
+      "yissurin"
+    ],
+    "tzar-tzurah-betokh-tzurah": [
+      "tehillim"
+    ],
+    "tzeit-hakokhavim": [
+      "zmanei-keriat-shema"
+    ],
+    "tzenu-in": [
+      "derekh-eretz"
+    ],
+    "tzibbur": [
+      "sekhar-ve-onesh"
+    ],
+    "tzin-a-parhesya": [
+      "yissurin-shel-ahavah"
+    ],
+    "ukimta": [
+      "middot-shehatorah-nidreshet"
+    ],
+    "vatikin": [
+      "zmanei-keriat-shema",
+      "tefillah"
+    ],
+    "yachaleh-atzmo": [
+      "tefillah"
+    ],
+    "yefashpesh-be-ma-asav": [
+      "yissurin"
+    ],
+    "yehei-shemei-ha-gadol-mevorakh": [
+      "tefillah",
+      "kedushat-beit-haknesset"
+    ],
+    "yemot-hamashiach": [
+      "olam-haba"
+    ],
+    "yerei-shamayim": [
+      "olam-haba",
+      "yirat-shamayim"
+    ],
+    "yetzer-tov-yetzer-hara": [
+      "talmud-torah",
+      "sekhar-ve-onesh"
+    ],
+    "yetziat-mitzrayim": [
+      "birkhot-keriat-shema"
+    ],
+    "yihyu-leratzon-imrei-fi": [
+      "tefillah",
+      "tehillim"
+    ],
+    "yissurin": [
+      "sekhar-ve-onesh"
+    ],
+    "yissurin-shel-ahavah": [
+      "yissurin"
+    ],
+    "yom-hamita": [
+      "yetzer-tov-yetzer-hara"
+    ],
+    "yotzei-yedei-chovato": [
+      "nusach-haberakhot"
+    ],
+    "yotzer-or": [
+      "birkhot-keriat-shema"
+    ],
+    "zahir": [
+      "tefillah"
+    ],
+    "zeh-nisan-ve-ein-acher-nisan": [
+      "kiddush-hachodesh",
+      "chizkiyahu"
+    ],
+    "zekhut-acherim": [
+      "tefillah",
+      "sekhar-ve-onesh"
+    ],
+    "zeman-keriat-shema": [
+      "zmanei-keriat-shema",
+      "ashmurot"
+    ],
+    "zeman-yotzer-or": [
+      "yotzer-or",
+      "birkhot-keriat-shema"
+    ],
+    "tarbut-ra-ah": [
+      "derekh-eretz",
+      "tehillim"
+    ]
+  },
+  "topics": {
+    "tefillah": {
+      "label": "tefillah",
+      "he": "תפלה",
+      "gloss": "prayer"
+    },
+    "birkhot-keriat-shema": {
+      "label": "birkhot keriat shema",
+      "he": "ברכות קריאת שמע",
+      "gloss": "blessings of Shema"
+    },
+    "sekhar-ve-onesh": {
+      "label": "sekhar ve-onesh",
+      "he": "שכר ועונש",
+      "gloss": "reward and punishment"
+    },
+    "tehillim": {
+      "label": "tehillim",
+      "he": "תהלים",
+      "gloss": "Psalms and David"
+    },
+    "zmanei-keriat-shema": {
+      "label": "zmanei keriat shema",
+      "he": "זמני קריאת שמע",
+      "gloss": "times for reciting Shema"
+    },
+    "talmud-torah": {
+      "label": "talmud torah",
+      "he": "תלמוד תורה",
+      "gloss": "Torah study"
+    },
+    "korbanot": {
+      "label": "korbanot",
+      "he": "קרבנות",
+      "gloss": "sacrifices"
+    },
+    "ashmurot": {
+      "label": "ashmurot",
+      "he": "אשמורות",
+      "gloss": "watches of the night"
+    },
+    "aveilut": {
+      "label": "aveilut",
+      "he": "אבלות",
+      "gloss": "mourning and the dead"
+    },
+    "keriat-hatorah": {
+      "label": "keriat hatorah",
+      "he": "קריאת התורה",
+      "gloss": "Torah reading"
+    },
+    "tumah-ve-taharah": {
+      "label": "tumah ve-taharah",
+      "he": "טומאה וטהרה",
+      "gloss": "ritual impurity and purity"
+    },
+    "chizkiyahu": {
+      "label": "chizkiyahu",
+      "he": "חזקיהו",
+      "gloss": "King Hezekiah"
+    },
+    "middot-shehatorah-nidreshet": {
+      "label": "middot shehatorah nidreshet",
+      "he": "מדות שהתורה נדרשת בהן",
+      "gloss": "hermeneutic methods"
+    },
+    "derekh-eretz": {
+      "label": "derekh eretz",
+      "he": "דרך ארץ",
+      "gloss": "proper conduct"
+    },
+    "nusach-haberakhot": {
+      "label": "nusach haberakhot",
+      "he": "נוסח הברכות",
+      "gloss": "wording of blessings"
+    },
+    "kiddush-hachodesh": {
+      "label": "kiddush hachodesh",
+      "he": "קידוש החודש",
+      "gloss": "calendar and intercalation"
+    },
+    "kedushat-beit-haknesset": {
+      "label": "kedushat beit ha-knesset",
+      "he": "קדושת בית הכנסת",
+      "gloss": "synagogue sanctity and conduct"
+    }
+  },
+  "manual": [
+    {
+      "at": "2026-10-14T19:30:09+00:00",
+      "action": "split",
+      "slug": "tzaddik-gamur-she-eino-gamur",
+      "was_merged_into": "tzaddik-gamur",
+      "reason": "'not fully righteous' was merged into 'fully righteous': opposite meanings"
+    },
+    {
+      "at": "2026-10-14T19:30:09+00:00",
+      "action": "split",
+      "slug": "tevila",
+      "was_merged_into": "tevilat-kohanim",
+      "reason": "general immersion was merged into the priests' immersion: general into specific"
+    },
+    {
+      "at": "2026-10-14T19:30:09+00:00",
+      "action": "split",
+      "slug": "kore-batorah",
+      "was_merged_into": "lo-hifsid-kekore-batorah",
+      "reason": "reading the Torah is not the same concept as 'lo hifsid ke-kore ba-torah'"
+    },
+    {
+      "at": "2026-10-14T19:30:09+00:00",
+      "action": "split",
+      "slug": "lo-hifsid",
+      "was_merged_into": "lo-hifsid-kekore-batorah",
+      "reason": "'did not lose' alone is not the same concept as 'lo hifsid ke-kore ba-torah'"
+    },
+    {
+      "at": "2026-10-14T19:30:09+00:00",
+      "action": "split",
+      "slug": "mishmar",
+      "was_merged_into": "mishmar-hayotze",
+      "reason": "'watch' in general was merged into 'the outgoing watch': general into specific"
+    },
+    {
+      "at": "2026-10-14T19:50:02+00:00",
+      "action": "remove-topic",
+      "slug": "olam-haba",
+      "reason": "already a concept; stays a concept used as a parent"
+    }
+  ],
+  "updated_at": "2026-10-14T21:02:10+00:00",
+  "model": "gpt-6-astra"
+}

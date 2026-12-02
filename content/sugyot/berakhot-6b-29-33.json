@@ -1,0 +1,447 @@
+{
+  "ref": "Berakhot 6b:29-33",
+  "segments": [
+    "Berakhot 6b:29",
+    "Berakhot 6b:30",
+    "Berakhot 6b:31",
+    "Berakhot 6b:32",
+    "Berakhot 6b:33"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:10:57+00:00",
+  "topic": "The obligation to make a groom rejoice: the penalty for failing to do so, and the reward for doing it",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 6b:29",
+      "kind": "statement",
+      "speaker": "Rav Huna",
+      "speaker_era": "amora",
+      "quote_aramaic": "כל הנהנה מסעדת חתן ואינו משמחו עובר בחמשה קולות",
+      "quote_en": "Anyone who benefits from the feast of a groom but does not cause him to rejoice violates the five voices",
+      "summary": "Rabbi Ḥelbo, in the name of Rav Huna, states that anyone who enjoys a groom's feast without making him rejoice violates the 'five voices.'",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 6b:29",
+      "kind": "verse",
+      "speaker": "Rav Huna",
+      "speaker_era": "amora",
+      "quote_aramaic": "שנאמר קול ששון וקול שמחה קול חתן וקול כלה קול אומרים הודו את ה׳ צבאות",
+      "quote_en": "as it is stated: “The voice of joy and the voice of gladness, the voice of the groom and the voice of the bride, and the voice of those who say: Give thanks to the Lord of hosts,",
+      "summary": "Rav Huna grounds the five voices in a verse that lists five 'voices' tied to the joy of groom and bride.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [
+        "Jeremiah 33:11"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 6b:30",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ואם משמחו מה שכרו",
+      "quote_en": "What is his reward if he causes to rejoice?",
+      "summary": "The Gemara asks what the reward is for someone who does make the groom rejoice.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 6b:30",
+      "kind": "answer",
+      "speaker": "Rabbi Yehoshua ben Levi",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רבי יהושע בן לוי זוכה לתורה שנתנה בחמשה קולות",
+      "quote_en": "Rabbi Yehoshua ben Levi said: He is privileged the Torah, which was given with five voices",
+      "summary": "Rabbi Yehoshua ben Levi answers that such a person merits the Torah, which was given with five voices, and he counts the voices in the Sinai verses.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [
+        "Exodus 19:16",
+        "Exodus 19:19"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 6b:31",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "איני והא כתיב וכל העם רואים את הקולות",
+      "quote_en": "Is this so? Isn’t it also written: “And the whole nation saw the voices",
+      "summary": "The Gemara challenges the count of five by citing another Sinai verse that mentions more voices.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [
+        "Exodus 20:15"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 6b:32",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אותן קולות דקודם מתן תורה הוו",
+      "quote_en": "Those voices were prior to the giving of the Torah,",
+      "summary": "The Gemara answers by distinguishing on timing: the voices in that verse came before the giving of the Torah, so they are not counted, and the count of five stands.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 6b:33",
+      "kind": "answer",
+      "speaker": "Rabbi Abbahu",
+      "speaker_era": "amora",
+      "quote_aramaic": "רבי אבהו אמר כאילו הקריב תודה שנאמר מבאים תודה בית ה׳",
+      "quote_en": "Rabbi Abbahu said: is as if one had offered a thanks-offering",
+      "summary": "Rabbi Abbahu gives a different reward: it is as if the person had brought a thanks-offering, which he derives from the Jeremiah verse.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [
+        "Jeremiah 33:11"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 6b:33",
+      "kind": "answer",
+      "speaker": "Rav Naḥman bar Yitzḥak",
+      "speaker_era": "amora",
+      "quote_aramaic": "רב נחמן בר יצחק אמר כאילו בנה אחת מחורבות ירושלים",
+      "quote_en": "And Rav Naḥman bar Yitzḥak said: as if one rebuilt one of Jerusalem’s ruins",
+      "summary": "Rav Naḥman bar Yitzḥak gives yet another reward: it is as if the person had rebuilt one of Jerusalem's ruins, based on the end of the same verse.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [
+        "Jeremiah 33:11"
+      ],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "What is the penalty for failing to make a groom rejoice, and what is the reward for doing so?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M7",
+        "M8"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "Was the Torah really given with exactly five voices?",
+      "move_ids": [
+        "M4",
+        "M5",
+        "M6"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "What is the reward for one who causes the groom to rejoice?",
+      "positions": [
+        {
+          "holder": "Rabbi Yehoshua ben Levi",
+          "holder_era": "amora",
+          "view": "He merits the Torah, which was given with five voices (Exodus 19:16, 19:19).",
+          "move_ids": [
+            "M4"
+          ]
+        },
+        {
+          "holder": "Rabbi Abbahu",
+          "holder_era": "amora",
+          "view": "It is as if he had brought a thanks-offering, based on 'those who bring a thanks-offering to the house of the Lord' (Jeremiah 33:11).",
+          "move_ids": [
+            "M7"
+          ]
+        },
+        {
+          "holder": "Rav Naḥman bar Yitzḥak",
+          "holder_era": "amora",
+          "view": "It is as if he had rebuilt one of Jerusalem's ruins, based on 'For I will restore the captivity of the land as it was in the beginning' (Jeremiah 33:11).",
+          "move_ids": [
+            "M8"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The Gemara gives the three answers side by side, each tied to a verse. It does not choose between them or say whether they conflict. Only Rabbi Yehoshua ben Levi's answer is challenged, and that challenge is answered (see D2).",
+      "resolution_move_ids": [],
+      "distinction": ""
+    },
+    {
+      "id": "D2",
+      "question": "Was the Torah given with exactly five voices, given that Exodus 20:15 mentions more voices at Sinai?",
+      "positions": [
+        {
+          "holder": "Rabbi Yehoshua ben Levi",
+          "holder_era": "amora",
+          "view": "The Torah was given with five voices, counted from Exodus 19:16 and 19:19.",
+          "move_ids": [
+            "M4"
+          ]
+        },
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "The challenge: Exodus 20:15 ('the whole nation saw the voices') seems to show that more than five voices were heard at Sinai.",
+          "move_ids": [
+            "M5"
+          ]
+        }
+      ],
+      "status": "reconciled_by_distinction",
+      "resolution": "The Gemara answers that those voices came before the giving of the Torah. The count of five stands.",
+      "resolution_move_ids": [
+        "M6"
+      ],
+      "distinction": "Timing: the voices in Exodus 20:15 came before the giving of the Torah, so they are not counted among the five voices with which the Torah was given."
+    }
+  ],
+  "terms": [
+    {
+      "term": "se'udat chatan",
+      "kind": "concept",
+      "aramaic": "מסעדת חתן",
+      "meaning_here": "The wedding feast of the groom. Benefiting from it creates an obligation to make him rejoice.",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "term": "mesamecho",
+      "kind": "concept",
+      "aramaic": "משמחו",
+      "meaning_here": "Making the groom rejoice. Failing to do so violates the five voices, and doing it earns a reward.",
+      "move_ids": [
+        "M1",
+        "M3"
+      ]
+    },
+    {
+      "term": "chamisha kolot",
+      "kind": "concept",
+      "aramaic": "חמשה קולות",
+      "meaning_here": "The 'five voices.' In Jeremiah 33:11 they are the voices of wedding joy. At Sinai they are the five voices with which the Torah was given.",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M4",
+        "M5"
+      ]
+    },
+    {
+      "term": "matan Torah",
+      "kind": "concept",
+      "aramaic": "מתן תורה",
+      "meaning_here": "The giving of the Torah at Sinai. It is the point in time used to separate the voices that are counted from those that are not.",
+      "move_ids": [
+        "M6"
+      ]
+    },
+    {
+      "term": "todah",
+      "kind": "concept",
+      "aramaic": "תודה",
+      "meaning_here": "The thanks-offering. Rabbi Abbahu likens the reward for making the groom rejoice to bringing one.",
+      "move_ids": [
+        "M7"
+      ]
+    },
+    {
+      "term": "ini veha ketiv",
+      "kind": "formula",
+      "aramaic": "איני והא כתיב",
+      "meaning_here": "'Is this so? Isn't it written…' A challenge from a verse to an amora's claim, here to the count of five voices.",
+      "move_ids": [
+        "M5"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "Rav Huna's statement, transmitted by Rabbi Ḥelbo, takes the five occurrences of 'voice' (kol) in Jeremiah 33:11 (M2), a verse about the joy of groom and bride. From them he reads a fivefold failing for anyone who enjoys the groom's feast without making him rejoice. This is exegesis that counts the repeated word in the verse. Nothing in the passage challenges it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M3",
+        "M1",
+        "M2"
+      ],
+      "explanation": "Rabbi Yehoshua ben Levi answers the question about reward (M3). He ties the 'five voices' of the wedding verse to the Torah, which he says was given with five voices, and supports this with the Sinai verses (Exodus 19:16, 19:19). How the five voices are counted (kolot as two, the shofar, the second shofar, and God answering 'by a voice') comes from the explanatory gloss, not from the Gemara's text. The link to the wedding is a parallel built on the word 'voice'. M5 challenges the count of five, M6 answers that challenge, and so the derivation stands.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "contradiction_between_sources",
+      "premise_move_ids": [
+        "M4"
+      ],
+      "explanation": "The Gemara sets Rabbi Yehoshua ben Levi's count of five voices at Sinai against Exodus 20:15, 'And the whole nation saw the voices,' which appears to add more voices to the Sinai event. The challenge points to a conflict between his claim and a verse.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M5",
+        "M4"
+      ],
+      "explanation": "The Gemara resolves the challenge by distinguishing on timing. The voices of Exodus 20:15 came before the giving of the Torah, so they do not belong to the count of voices with which the Torah was given. The count of five survives because the two sources are about different moments, not because either one is set aside.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M3",
+        "M2"
+      ],
+      "explanation": "Rabbi Abbahu offers another answer to the question about reward (M3). He reads the next phrase of the same Jeremiah verse, 'those who bring a thanks-offering to the house of the Lord,' as saying that gladdening the groom counts as if one had offered a thanks-offering. This is exegesis that uses the verse's context. The passage does not dispute it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M8",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M3",
+        "M2"
+      ],
+      "explanation": "Rav Naḥman bar Yitzḥak gives a third answer to M3. He reads the end of the Jeremiah verse, 'For I will restore the captivity of the land as it was in the beginning,' as saying that gladdening the groom counts as if one had rebuilt one of Jerusalem's ruins. The passage simply places this view alongside the others without challenging it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "The passage asks what happens to someone who enjoys a groom's feast: what he loses if he does not make the groom rejoice, and what he gains if he does. Rabbi Ḥelbo, quoting Rav Huna, says that a guest who eats but does not gladden the groom violates the 'five voices' of Jeremiah 33:11. The Gemara then asks what the reward is, and three amoraim answer. Rabbi Yehoshua ben Levi says he merits the Torah, which was given with five voices. Rabbi Abbahu says it is as if he brought a thanks-offering. Rav Naḥman bar Yitzḥak says it is as if he rebuilt one of Jerusalem's ruins. The Gemara challenges Rabbi Yehoshua ben Levi's count of five from Exodus 20:15 ('the whole nation saw the voices'). It answers by timing: those voices came before the giving of the Torah, so the count of five stands. The three reward answers are left side by side. The Gemara does not choose between them or say whether they conflict.",
+    "open_questions": [
+      "Are the three rewards competing answers to one question, or do they fit together? The Gemara puts them next to each other and does not say.",
+      "How exactly is Exodus 20:15 meant to undercut the count of five? Does it add more voices, or does it make the total unclear? The challenge in the move record does not say.",
+      "Does the timing answer ('before the giving of the Torah') take for granted a particular order of events at Sinai? The passage does not spell out that order.",
+      "Why does only Rabbi Yehoshua ben Levi's answer draw a challenge? Is it because his answer alone goes outside the Jeremiah verse that grounds the penalty?",
+      "What is it about the groom's joy that links to each reward: Torah, thanks-offering, the rebuilding of Jerusalem? Apart from the shared verses, the passage does not explain the connection."
+    ],
+    "reading_notes": [
+      "The penalty is said by Rabbi Ḥelbo in the name of Rav Huna. The moves list Rav Huna as the speaker, but Rabbi Ḥelbo is the one who transmits it.",
+      "The exact way of counting five voices in Exodus 19:16 and 19:19 (the plural 'kolot' counted as two, the shofar, the second shofar, and God answering 'by a voice') comes from Steinsaltz's explanatory gloss. It is not Rabbi Yehoshua ben Levi's own wording.",
+      "The literal translation 'He is privileged the Torah' is awkward. 'Merits the Torah' is our reading of the Aramaic 'zokheh la-Torah'.",
+      "The phrase 'violates the five voices' is not clear: it could mean a sin against each voice, or acting against the joy the verse describes. The text does not say which.",
+      "Rabbi Abbahu and Rav Naḥman bar Yitzḥak each tie their answer to a different phrase of Jeremiah 33:11. In the move record, the phrase behind Rav Naḥman's answer ('I will restore the captivity of the land') appears only in the summaries, not in the quoted text.",
+      "The timing answer means the challenge is reconciled by a distinction. It is not a dispute left standing. Whether D1 counts as a real dispute or as complementary answers is our interpretation."
+    ]
+  },
+  "verification": {
+    "moves": 8,
+    "verified": 8,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 4439,
+        "output": 2615,
+        "calls": 1,
+        "seconds": 19.7
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 6375,
+        "output": 1681,
+        "calls": 1,
+        "seconds": 13.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 5845,
+        "output": 1540,
+        "calls": 1,
+        "seconds": 17.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 5454,
+        "output": 1465,
+        "calls": 1,
+        "seconds": 14.7
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 8,
+    "verified_moves": 8,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 2,
+    "inferences": 6,
+    "tokens_in": 22113,
+    "tokens_out": 7301,
+    "calls": 4,
+    "seconds": 51.9
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

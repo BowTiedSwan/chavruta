@@ -1,0 +1,330 @@
+{
+  "ref": "Berakhot 10a:8-11",
+  "segments": [
+    "Berakhot 10a:8",
+    "Berakhot 10a:9",
+    "Berakhot 10a:10",
+    "Berakhot 10a:11"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:20:56+00:00",
+  "topic": "A heretic challenges Rabbi Abbahu about the order of Psalms 3 and 57; the answer is the homiletic method of juxtaposition, which explains why the Absalom psalm sits next to the Gog and Magog psalm.",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 10a:8",
+      "kind": "challenge",
+      "speaker": "a certain heretic",
+      "speaker_era": "unknown",
+      "quote_aramaic": "אמר ליה ההוא מינא לרבי אבהו כתיב מזמור לדוד בברחו מפני אבשלום בנו",
+      "quote_en": "A certain heretic said to Rabbi Abbahu, it is written: “A Psalm of David, when he fled from his son, Absalom”",
+      "summary": "The heretic points out that David fled from Saul before he fled from Absalom, so the psalm about Saul should come first, and he challenges the order of the Psalms.",
+      "responds_to": [],
+      "cites": [
+        "Psalms 3:1",
+        "Psalms 57:1"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 10a:9",
+      "kind": "answer",
+      "speaker": "Rabbi Abbahu",
+      "speaker_era": "amora",
+      "quote_aramaic": "אתון דלא דרשיתון סמוכין קשיא לכו אנן דדרשינן סמוכים לא קשיא לן",
+      "quote_en": "",
+      "summary": "Rabbi Abbahu replies that the order is a problem only for those who do not interpret juxtaposed passages; for those who do, it is not.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 10a:10",
+      "kind": "support",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "דאמר רבי יוחנן סמוכין מן התורה מנין שנאמר סמוכים לעד לעולם עשוים באמת וישר",
+      "quote_en": "",
+      "summary": "Rabbi Yoḥanan's teaching gives scriptural grounding for interpreting juxtaposition, citing the verse 'Adjoined forever and ever, made in truth and uprightness'.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [
+        "Psalms 111:8"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 10a:11",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "למה נסמכה פרשת אבשלום לפרשת גוג ומגוג",
+      "quote_en": "Why was the chapter of Absalom juxtaposed with the chapter of Gog and Magog?",
+      "summary": "Applying the method, the text asks why the Absalom psalm sits next to the Gog and Magog psalm.",
+      "responds_to": [
+        "M2",
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 10a:11",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "שאם יאמר לך אדם כלום יש עבד שמורד ברבו אף אתה אמור לו כלום יש בן שמורד באביו אלא הוה הכא נמי הוה",
+      "quote_en": "",
+      "summary": "The juxtaposition answers anyone who doubts that a servant could rebel against his master: a son did rebel against his father (Absalom), so such a rebellion can happen too. This finishes the reply to the heretic.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Why does the Absalom psalm come before the Saul psalm, when the Saul events happened first?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "Is interpreting juxtaposed passages legitimate, and what does the Absalom–Gog and Magog juxtaposition teach?",
+      "move_ids": [
+        "M3",
+        "M4",
+        "M5"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "Does the order of the Psalms, with the Absalom psalm (Ps. 3) placed before the Saul psalm (Ps. 57) even though the Saul events came first, show a flaw in the text?",
+      "positions": [
+        {
+          "holder": "a certain heretic",
+          "holder_era": "unknown",
+          "view": "Because the Saul events came first, the Saul psalm should have been written first, so the existing order is a difficulty.",
+          "move_ids": [
+            "M1"
+          ]
+        },
+        {
+          "holder": "Rabbi Abbahu",
+          "holder_era": "amora",
+          "view": "The order is a difficulty only for those who do not interpret juxtaposed passages (semukhin). For those who do, it is no difficulty, because the Absalom psalm is placed there for what its juxtaposition teaches.",
+          "move_ids": [
+            "M2",
+            "M3",
+            "M4",
+            "M5"
+          ]
+        }
+      ],
+      "status": "resolved",
+      "resolution": "The passage takes Rabbi Abbahu's side. It grounds the interpretation of juxtaposed passages in Rabbi Yoḥanan's reading of 'Adjoined forever and ever' (Ps. 111:8). It then explains why the Absalom psalm sits next to the Gog and Magog psalm: a son did rebel against his father, so a rebellion against God can also happen. This answers the heretic's objection.",
+      "resolution_move_ids": [
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+      ],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "semukhin",
+      "kind": "concept",
+      "aramaic": "סמוכין",
+      "meaning_here": "Juxtaposition: drawing an interpretation from the fact that two scriptural passages are placed next to each other. Here it explains why Psalm 3 (Absalom) sits beside the Gog and Magog psalm instead of following the order of events.",
+      "move_ids": [
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "term": "darshinan semukhin",
+      "kind": "formula",
+      "aramaic": "דדרשינן סמוכים",
+      "meaning_here": "'We who interpret juxtapositions.' Rabbi Abbahu uses this to mark which method of reading settles the heretic's difficulty, setting it against 'you who do not interpret juxtapositions'.",
+      "move_ids": [
+        "M2"
+      ]
+    },
+    {
+      "term": "semukhin min ha-Torah minayin",
+      "kind": "formula",
+      "aramaic": "סמוכין מן התורה מנין",
+      "meaning_here": "'From where in Scripture is juxtaposition derived?' Rabbi Yoḥanan's request for a scriptural source for the method, which he answers with Ps. 111:8.",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "term": "min",
+      "kind": "concept",
+      "aramaic": "מינא",
+      "meaning_here": "A heretic. Here, the one who challenges Rabbi Abbahu over how Scripture is ordered.",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "term": "lamah nismekha",
+      "kind": "formula",
+      "aramaic": "למה נסמכה",
+      "meaning_here": "'Why was it juxtaposed?' The question that applies the juxtaposition method to two particular passages, here the Absalom psalm and the Gog and Magog psalm.",
+      "move_ids": [
+        "M4"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "sevara",
+      "premise_move_ids": [],
+      "explanation": "The heretic reasons from an unstated assumption: if the Saul episode happened first, Scripture should record it first. He sets the superscriptions of Psalms 3:1 and 57:1 against that order and argues that the arrangement is wrong. M2 answers the challenge. It does not deny the chronology. Instead it denies that the order must follow chronology, since for those who interpret juxtaposed passages the placement has its own purpose. The passage defeats the premise, so the challenge does not stand on the passage's own terms.",
+      "valid_by_its_own_rules": "no",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M2",
+      "kind": "semukhim",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "Rabbi Abbahu removes the difficulty by applying the method of juxtaposition (semukhim). A passage's placement is meaningful in itself, so placing the Absalom psalm out of chronological order is no problem for those who interpret juxtapositions. The method's legitimacy is supplied by M3, and its application is given in M4–M5. No move in the passage questions it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "Rabbi Yoḥanan grounds the method in scripture by reading Psalms 111:8, \"Adjoined forever and ever, made in truth and uprightness\". He takes the word 'adjoined' (semukhim) as permission to interpret what Scripture places side by side. This is verse exegesis that establishes the method used in M2. No move challenges it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "semukhim",
+      "premise_move_ids": [
+        "M4",
+        "M2",
+        "M3"
+      ],
+      "explanation": "The stam answers M4's question by drawing a lesson from the placement of the Absalom passage next to the Gog and Magog passage. If someone doubts that a slave could rebel against his master, point out that a son did rebel against his father (Absalom). So the other rebellion can happen too. Inside the lesson the argument has an a fortiori shape: a son's rebellion is less expected than a slave's, yet it happened. The text, though, presents it as the meaning of the juxtaposition, not as a formal kal vachomer. The Aramaic itself does not identify the Gog and Magog passage as the next psalm; that link comes from the explanatory gloss. This answer completes the reply to M1, and nothing in the passage objects to it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "A heretic challenges Rabbi Abbahu about the order of the Psalms. The psalm \"when he fled from his son, Absalom\" (Ps. 3) comes before the psalm about fleeing from Saul (Ps. 57), even though the Saul events happened first. Rabbi Abbahu answers that this is a difficulty only for \"you who do not expound juxtapositions.\" For those who interpret adjoining passages (semukhin), it is no difficulty. The passage backs this with Rabbi Yoḥanan's reading of \"Adjoined forever and ever\" (Ps. 111:8) as scriptural support for the method. The anonymous Gemara (stam) then applies the method. It asks why the Absalom passage is placed next to the Gog and Magog passage, and answers that if someone asks \"Is there a servant who rebels against his master?\", you reply \"Is there a son who rebels against his father? Yet it happened, so this too can happen.\" The passage ends on Rabbi Abbahu's side: the order of the Psalms is explained by placement, not chronology, and the heretic's objection does not stand.",
+    "open_questions": [
+      "The stam's answer explains why the Absalom psalm sits next to the Gog and Magog passage. It never says why the Saul psalm comes later. Does showing that Ps. 3's position is meaningful fully answer a challenge based on the order of Ps. 3 and Ps. 57, or does it only show that chronology is not the governing rule?",
+      "Rabbi Abbahu speaks to the heretic in the plural ('you who do not expound'). The passage does not say whether this targets the heretic personally or a whole group that rejects the method.",
+      "Rabbi Yoḥanan's teaching shows that interpreting juxtapositions is legitimate. The passage does not say whether the method applies equally to the Psalms and to the Torah. The teaching speaks of semukhin 'from the Torah', but its proof verse comes from the Psalms.",
+      "In the 'son rebels against his father' lesson, the passage does not say who the servant and the master are, or how this connects to the Gog and Magog theme."
+    ],
+    "reading_notes": [
+      "The Aramaic and the literal translation speak only of 'a servant who rebels against his master'. Reading the master as God, and the rebellion as Gog and Magog's war against God, comes from Steinsaltz's gloss or from interpretation. It is not the Gemara's explicit wording. The dispute resolution's phrase 'a rebellion against God' should be read as interpretive.",
+      "The text speaks only of the 'passage (parasha) of Gog and Magog'. Identifying it as the psalm next to Ps. 3 (that is, Ps. 2) comes from the explanatory gloss, not from the Gemara.",
+      "M1 is marked 'not valid on its own terms'. That is a judgment about how the passage treats the premise that the order should follow chronology. The passage does not deny the chronology itself, so the marking does not mean the heretic's reasoning was weak in itself.",
+      "The argument in M5 has an a fortiori shape (a son's rebellion is less expected than a servant's, yet it happened). The text presents it as the lesson of a juxtaposition, not as a formal kal vachomer, so calling it a fortiori is analytical framing.",
+      "The heretic's comparison with Ps. 57 relies on that psalm's superscription about fleeing from Saul. The cited verses supply this; the quoted Aramaic of M1 states only the Absalom superscription.",
+      "M2, M3 and M5 have no quote_en. Their English summaries are paraphrases, not translations checked against the literal text.",
+      "Thread T1 includes M1–M5 and thread T2 includes M3–M5, so the two overlap. Treating them as separate questions (why this order, versus whether the method is legitimate and what this juxtaposition teaches) is an analytical choice; the passage reads as one continuous exchange."
+    ]
+  },
+  "verification": {
+    "moves": 5,
+    "verified": 5,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 4034,
+        "output": 1818,
+        "calls": 1,
+        "seconds": 15.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 5347,
+        "output": 1389,
+        "calls": 1,
+        "seconds": 13.7
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 4817,
+        "output": 1566,
+        "calls": 1,
+        "seconds": 16.4
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 4276,
+        "output": 1717,
+        "calls": 1,
+        "seconds": 17.1
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 5,
+    "verified_moves": 5,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 1,
+    "inferences": 4,
+    "tokens_in": 18474,
+    "tokens_out": 6490,
+    "calls": 4,
+    "seconds": 49.1
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

@@ -1,0 +1,407 @@
+{
+  "ref": "Berakhot 9b:25-10a:1",
+  "segments": [
+    "Berakhot 9b:25",
+    "Berakhot 9b:26",
+    "Berakhot 9b:27",
+    "Berakhot 9b:28",
+    "Berakhot 9b:29",
+    "Berakhot 9b:30",
+    "Berakhot 9b:31",
+    "Berakhot 10a:1"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:20:26+00:00",
+  "topic": "Why \"May the words of my mouth be acceptable\" is recited after the eighteen blessings, and whether Psalms 1 and 2 form a single chapter",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 9b:25",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מאי טעמא תקנוהו רבנן לאחר שמונה עשרה ברכות לימרו מעיקרא",
+      "quote_en": "Why did the Sages institute after the eighteen blessings Let it be recited at the beginning",
+      "summary": "The verse 'May the words of my mouth be acceptable' could refer either to a prayer already said or to one about to be said, so the Gemara asks why the Sages placed it after the Amida and not before.",
+      "responds_to": [],
+      "cites": [
+        "Psalms 19:15"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 9b:26",
+      "kind": "answer",
+      "speaker": "Rabbi Yehuda, son of Rabbi Shimon ben Pazi",
+      "speaker_era": "amora",
+      "quote_aramaic": "הואיל ולא אמרו דוד אלא לאחר שמונה עשרה פרשיות לפיכך תקינו רבנן לאחר שמונה עשרה ברכות",
+      "quote_en": "because David only said after eighteen chapters Therefore, the Sages instituted after the eighteen blessings",
+      "summary": "David said the verse only after eighteen chapters of Psalms, so the Sages placed it after the eighteen blessings.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 9b:27",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "הני שמונה עשרה תשע עשרה הוין",
+      "quote_en": "these eighteen They are nineteen",
+      "summary": "The Gemara objects that nineteen chapters come before the verse, not eighteen.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 9b:28",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אשרי האיש ולמה רגשו גוים חדא פרשה היא",
+      "quote_en": "“Happy is the man,” and “Why are the nations in an uproar,” constitute a single chapter,",
+      "summary": "The Gemara answers that Psalms 1 and 2 count as one chapter, so the count is eighteen.",
+      "responds_to": [],
+      "cites": [
+        "Psalms 1",
+        "Psalms 2"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 9b:29",
+      "kind": "support",
+      "speaker": "Rabbi Yehuda, son of Rabbi Shimon ben Pazi",
+      "speaker_era": "amora",
+      "quote_aramaic": "מאה ושלש פרשיות אמר דוד ולא אמר הללויה עד שראה במפלתן של רשעים",
+      "quote_en": "David said one hundred and three chapters, and he did not say Halleluya until he saw the downfall of the wicked.",
+      "summary": "A further statement by the same sage: David said 103 chapters before he first said Halleluya, at the downfall of the wicked.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 9b:29",
+      "kind": "verse",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "יתמו חטאים מן הארץ ורשעים עוד אינם ברכי נפשי את ה׳ הללויה",
+      "quote_en": "“Let sinners cease from the earth, and let the wicked be no more. Bless the Lord, my soul, Halleluya”",
+      "summary": "This verse, where the first Halleluya appears, backs the statement about the 103 chapters.",
+      "responds_to": [],
+      "cites": [
+        "Psalms 104:35"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 9b:30",
+      "kind": "resolution",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "הני מאה ושלש מאה וארבע הויין אלא שמע מינה אשרי האיש ולמה רגשו גוים חדא פרשה היא",
+      "quote_en": "these one hundred and three They are one hundred and four. Rather, conclude from this “Happy is the man” and “Why are the nations in uproar” constitute a single portion.",
+      "summary": "The Halleluya verse is in the 104th chapter, so the count of 103 only works if Psalms 1 and 2 are one portion, which confirms the answer.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 9b:31",
+      "kind": "support",
+      "speaker": "Rabbi Shmuel bar Nahmani citing Rabbi Yohanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "דאמר רבי שמואל בר נחמני אמר רבי יוחנן",
+      "quote_en": "Rabbi Shmuel bar Naḥmani said Rabbi Yoḥanan said:",
+      "summary": "This introduces another proof, a teaching of Rabbi Yohanan passed on by Rabbi Shmuel bar Nahmani.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 10a:1",
+      "kind": "statement",
+      "speaker": "Rabbi Yohanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "כל פרשה שהיתה חביבה על דוד פתח בה באשרי וסיים בה באשרי",
+      "quote_en": "Every chapter that was dear to David, he began with “happy is” and concluded with “happy is.”",
+      "summary": "Rabbi Yohanan teaches that David began and ended every chapter dear to him with 'happy'.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 10a:1",
+      "kind": "verse",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "פתח באשרי דכתיב אשרי האיש וסיים ב׳אשרי׳ דכתיב אשרי כל חוסי בו:",
+      "quote_en": "He opened with “happy is,” as it is written: “Happy is the man And he concluded with “happy,” as it is written Happy are those who take refuge in Him”",
+      "summary": "The unit opens with 'Happy is the man' (Psalms 1:1) and closes with 'Happy are those who take refuge in Him' (Psalms 2:12), so Psalms 1 and 2 form one chapter.",
+      "responds_to": [],
+      "cites": [
+        "Psalms 1:1",
+        "Psalms 2:12"
+      ],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Why is 'May the words of my mouth be acceptable' recited after the Amida and not before it?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "Do Psalms 1 and 2 form a single chapter, which makes the count of eighteen work?",
+      "move_ids": [
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9",
+        "M10"
+      ]
+    }
+  ],
+  "disputes": [],
+  "terms": [
+    {
+      "term": "yihyu leratzon imrei fi",
+      "kind": "concept",
+      "aramaic": "יהיו לרצון אמרי פי",
+      "meaning_here": "The verse (Psalms 19:15) recited at the close of the Amida. The sugya asks why it comes after the prayer and not before it.",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "term": "shemoneh esreh berakhot",
+      "kind": "concept",
+      "aramaic": "שמונה עשרה ברכות",
+      "meaning_here": "The eighteen blessings of the Amida. The sugya ties their number to the eighteen psalms that come before 'yihyu leratzon'.",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "term": "parasha",
+      "kind": "concept",
+      "aramaic": "פרשה",
+      "meaning_here": "A unit (chapter) of Psalms as the Sages counted them. The sugya argues that Psalms 1 and 2 make up a single parasha.",
+      "move_ids": [
+        "M4",
+        "M7",
+        "M9"
+      ]
+    },
+    {
+      "term": "takkanat rabbanan",
+      "kind": "concept",
+      "aramaic": "תקינו רבנן",
+      "meaning_here": "A rule set by the Sages, here the placement of the verse after the eighteen blessings.",
+      "move_ids": [
+        "M2"
+      ]
+    },
+    {
+      "term": "halleluya",
+      "kind": "concept",
+      "aramaic": "הללויה",
+      "meaning_here": "The praise word that David first used only at the downfall of the wicked (Psalms 104:35). It is used to count how many chapters come before it.",
+      "move_ids": [
+        "M5",
+        "M6"
+      ]
+    },
+    {
+      "term": "shema minah",
+      "kind": "formula",
+      "aramaic": "שמע מינה",
+      "meaning_here": "'Conclude from this'. The count of 103 chapters proves that Psalms 1 and 2 are one portion.",
+      "move_ids": [
+        "M7"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M2",
+      "kind": "other",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "The question in M1 is answered by matching numbers. The verse 'May the words of my mouth' (Psalms 19:15) comes after what is taken to be eighteen chapters of Psalms, so the Sages placed it after the eighteen blessings. This is not a reading of the verse's wording. It is a structural link between the place of the verse in Psalms and its place in the liturgy. M3 objects to the count, but M4 answers the objection and M5-M10 back the answer. The objection therefore does not stand.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "The Gemara counts the chapters itself and objects that nineteen chapters, not eighteen, come before Psalms 19:15. This undercuts the numerical premise of M2. The objection is correct given the ordinary division of Psalms. It is not left standing, because M4 answers it by counting Psalms 1 and 2 as one chapter.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M3"
+      ],
+      "explanation": "The Gemara answers M3 by saying that 'Happy is the man' (Psalms 1) and 'Why are the nations in an uproar' (Psalms 2) are one chapter. That brings the count back to eighteen. At this point the claim is simply asserted. It is then proven in two separate ways: from the count to the first Halleluya (M5-M7), and from the opening and closing 'happy' (M8-M10).",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M6"
+      ],
+      "explanation": "Rabbi Yehuda, son of Rabbi Shimon ben Pazi, teaches that David said 103 chapters before he first said Halleluya, which came at the downfall of the wicked. He bases this on reading Psalms 104:35 (M6), where the first Halleluya appears together with the wish that sinners cease. It is a teaching about the verse that the Gemara then uses as a fixed count.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M5",
+        "M6",
+        "M4"
+      ],
+      "explanation": "The Gemara reasons from a mismatch in the count. The first Halleluya (M6) is in what is usually the 104th psalm, yet the sage counts 103 chapters (M5). Since the sage's count is assumed to be exact, two of the psalms must be one, and the Gemara concludes ('conclude from this') that Psalms 1 and 2 are a single portion. This confirms M4 from a statement made for another purpose. No move in the passage challenges it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M8",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M9",
+        "M10",
+        "M4"
+      ],
+      "explanation": "This brings a second, independent proof for M4: Rabbi Yohanan's teaching as passed on by Rabbi Shmuel bar Nahmani (M9). The rule is that a chapter dear to David opens and closes with 'happy'. Psalms 1:1 opens with 'happy' and Psalms 2:12 closes with 'happy' (M10). So the two psalms together make up one framed chapter. The proof assumes that the framing rule marks where a chapter begins and ends. The passage accepts this without objection.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M10"
+      ],
+      "explanation": "Rabbi Yohanan states a pattern in how David composed: chapters dear to him begin and end with 'happy'. The verses in M10 illustrate it, and in this passage the rule serves as the major premise for the proof that Psalms 1 and 2 are one chapter.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "The Gemara (stam) asks why the Sages placed the verse \"May the words of my mouth be acceptable\" (Psalms 19:15) after the eighteen blessings of the Amida and not at the start. Rabbi Yehuda, son of Rabbi Shimon ben Pazi, answers by matching numbers: David said the verse only after eighteen chapters of Psalms, so the Sages placed it after the eighteen blessings. The stam objects that nineteen chapters come before it, not eighteen. It answers that \"Happy is the man\" (Psalms 1) and \"Why are the nations in an uproar\" (Psalms 2) count as one chapter. That claim is then proven in two separate ways. The first uses the same sage's other statement, that David said 103 chapters before his first Halleluya (Psalms 104:35). The count only works if Psalms 1 and 2 are one unit. The second is Rabbi Yohanan's teaching, passed on by Rabbi Shmuel bar Nahmani, that a chapter dear to David opens and closes with \"happy.\" Psalms 1:1 and 2:12 fit that frame. The passage concludes that Psalms 1 and 2 are a single portion, so the eighteen-to-eighteen match holds and the objection is answered.",
+    "open_questions": [
+      "The answer shows that the verse's place in Psalms matches its place in the liturgy. Does that fully explain why it comes after the Amida and not before? Or does the passage simply take the numerical link as enough?",
+      "Rabbi Yohanan's rule says chapters dear to David open and close with \"happy.\" Does that rule define where a chapter ends, or does it only describe some chapters? The proof needs the first reading, and it also assumes, without saying so, that Psalms 1-2 was a chapter dear to David.",
+      "The 103-chapter proof assumes the sage's count is exact and was not made for some other purpose. The passage does not ask whether another pair of psalms could be combined to explain the difference."
+    ],
+    "reading_notes": [
+      "The summary of M1 says the verse could refer to a prayer already said or one about to be said. That reasoning most likely comes from the explanatory gloss, not from the Gemara's own words. The question as quoted only asks why the verse was placed after the Amida and not at the beginning.",
+      "M6 and M10 are attributed to the stam. In the Gemara's flow, the verse proof in M6 may be part of the statement by Rabbi Yehuda, son of Rabbi Shimon ben Pazi. Likewise, the examples \"he opened... he concluded\" in M10 may continue Rabbi Yohanan's teaching. Who says these lines is a matter of interpretation.",
+      "The quote in M8 is only the attribution formula. The content of the proof sits in M9-M10.",
+      "The inference records for M7 and M8 list M4 as a premise. But M7 and M8 are proofs of M4, so in terms of logic M4 is what they conclude, not what they start from.",
+      "The translation varies between \"chapter\" and \"portion\" for the same Hebrew term (parasha). Nothing in the argument depends on the difference, but \"chapter\" should not be read as the modern psalm numbering. The whole debate is over how the units are divided.",
+      "M5 is labelled \"support,\" but its original purpose is a separate teaching about Halleluya and the downfall of the wicked. The Gemara uses it secondhand, as evidence for the count."
+    ]
+  },
+  "verification": {
+    "moves": 10,
+    "verified": 10,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 4806,
+        "output": 2420,
+        "calls": 1,
+        "seconds": 28.1
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 7308,
+        "output": 1037,
+        "calls": 1,
+        "seconds": 10.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 6778,
+        "output": 2119,
+        "calls": 1,
+        "seconds": 21.4
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 5490,
+        "output": 1764,
+        "calls": 1,
+        "seconds": 18.4
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 10,
+    "verified_moves": 10,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 0,
+    "inferences": 7,
+    "tokens_in": 24382,
+    "tokens_out": 7340,
+    "calls": 4,
+    "seconds": 67.8
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

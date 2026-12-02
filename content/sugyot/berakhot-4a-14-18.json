@@ -1,0 +1,491 @@
+{
+  "ref": "Berakhot 4a:14-18",
+  "segments": [
+    "Berakhot 4a:14",
+    "Berakhot 4a:15",
+    "Berakhot 4a:16",
+    "Berakhot 4a:17",
+    "Berakhot 4a:18"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:03:36+00:00",
+  "topic": "How David could call himself pious though he doubted his share in the World-to-Come, answered by the fear that a future sin could cancel a divine promise, with support from Jacob and from Israel in Ezra's time",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 4a:14",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ודוד מי קרי לנפשיה חסיד והכתיב לולא האמנתי לראות בטוב ה׳ בארץ חיים",
+      "quote_en": "Did David call himself pious?",
+      "summary": "The Gemara challenges David's calling himself pious by citing a verse in which he sounds unsure he will see God's goodness in the land of the living.",
+      "responds_to": [],
+      "cites": [
+        "Psalms 27:13"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 4a:14",
+      "kind": "baraita",
+      "speaker": "Rabbi Yosei",
+      "speaker_era": "tanna",
+      "quote_aramaic": "ותנא משמיה דרבי יוסי למה נקוד על לולא",
+      "quote_en": "In the name of Rabbi Yosei, it was taught Why dots over the word luleh",
+      "summary": "A teaching in Rabbi Yosei's name reads the dots over luleh as David saying he trusts God to reward the righteous but does not know if he will be among them. This backs up the challenge.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [
+        "Psalms 27:13"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 4a:15",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "שמא יגרום החטא",
+      "quote_en": "lest a transgression will cause",
+      "summary": "The Gemara answers that David's doubt was not about his piety. He feared that a sin might cost him the reward.",
+      "responds_to": [
+        "M1",
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 4a:16",
+      "kind": "support",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "כדרבי יעקב בר אידי",
+      "quote_en": "in accordance with Rabbi Ya’akov bar Idi",
+      "summary": "The Gemara backs its answer by pointing to a teaching of Rabbi Ya'akov bar Idi.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 4a:16",
+      "kind": "statement",
+      "speaker": "Rabbi Ya'akov bar Idi",
+      "speaker_era": "amora",
+      "quote_aramaic": "דרבי יעקב בר אידי רמי כתיב והנה אנכי עמך ושמרתיך בכל אשר תלך וכתיב ויירא יעקב מאד",
+      "quote_en": "as Rabbi Ya’akov bar Idi raised a contradiction",
+      "summary": "Rabbi Ya'akov bar Idi sets two verses against each other: God promised to protect Jacob, yet Jacob was very afraid.",
+      "responds_to": [],
+      "cites": [
+        "Genesis 28:15",
+        "Genesis 32:8"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 4a:16",
+      "kind": "resolution",
+      "speaker": "Rabbi Ya'akov bar Idi",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר שמא יגרום החטא",
+      "quote_en": "said Lest a transgression will cause",
+      "summary": "He resolves the contradiction: Jacob feared that a sin might cause God's promise to lapse. This is the same idea used to answer the question about David.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 4a:17",
+      "kind": "baraita",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "כדתניא עד יעבר עמך ה׳ עד יעבר עם זו קנית",
+      "quote_en": "as it was taught “Until Your people will cross, Lord, until the people You have acquired will cross.",
+      "summary": "The Gemara brings a baraita on the doubled phrase in the Song of the Sea to show that sin really can block a divine promise.",
+      "responds_to": [
+        "M6",
+        "M3"
+      ],
+      "cites": [
+        "Exodus 15:16"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 4a:18",
+      "kind": "baraita",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "עד יעבר עמך ה׳ זו ביאה ראשונה עד יעבר עם זו קנית זו ביאה שניה",
+      "quote_en": "until Your people will cross first entry until the people You have acquired pass over second entry",
+      "summary": "The baraita reads the first phrase as Israel's first entry into the land and the second as its second entry.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [
+        "Exodus 15:16"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 4a:18",
+      "kind": "support",
+      "speaker": "the Sages",
+      "speaker_era": "tanna",
+      "quote_aramaic": "מכאן אמרו חכמים ראוים היו ישראל ליעשות להם נס בימי עזרא כדרך שנעשה להם בימי יהושע בן נון אלא שגרם החטא",
+      "quote_en": "Based on the Sages said: Israel was worthy of having a miracle performed on its in the time of Ezra as was performed on their in the time of Joshua bin Nun. However, transgression caused",
+      "summary": "From this pairing the Sages conclude that Israel deserved a miracle in Ezra's time like the one in Joshua's time, but sin prevented it. This confirms that sin can cause a promise to go unfulfilled.",
+      "responds_to": [
+        "M8",
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "How could David call himself pious if he was unsure he had a share in the reward of the righteous?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "Is there reason to fear that sin may cause a divine promise to go unfulfilled?",
+      "move_ids": [
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "Can David call himself pious (chasid) when, according to the teaching in Rabbi Yosei's name, he did not know whether he had a share in the reward of the righteous?",
+      "positions": [
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "Challenge: calling himself pious does not fit Psalms 27:13 (luleh), where David sounds unsure he will see God's goodness in the land of the living.",
+          "move_ids": [
+            "M1"
+          ]
+        },
+        {
+          "holder": "Rabbi Yosei",
+          "holder_era": "tanna",
+          "view": "The dots over luleh show David saying he trusts God to reward the righteous in the World-to-Come but does not know whether he has a portion among them.",
+          "move_ids": [
+            "M2"
+          ]
+        },
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "Answer: David's doubt was not about whether he was pious now. He feared that a future sin might cost him the reward.",
+          "move_ids": [
+            "M3"
+          ]
+        }
+      ],
+      "status": "reconciled_by_distinction",
+      "resolution": "The Gemara reconciles the verses with 'lest a transgression will cause' (shema yigrom ha-chet). It supports this with Rabbi Ya'akov bar Idi's resolution about Jacob's fear and with the baraita on the first and second entries into the land, which shows that sin did prevent a miracle in Ezra's time.",
+      "resolution_move_ids": [
+        "M3",
+        "M4",
+        "M6",
+        "M9"
+      ],
+      "distinction": "David's confidence in his piety concerns where he stands now. His doubt concerns the future: a sin he might still commit could cost him the reward. The two verses address different things."
+    }
+  ],
+  "terms": [
+    {
+      "term": "shema yigrom ha-chet",
+      "kind": "concept",
+      "aramaic": "שמא יגרום החטא",
+      "meaning_here": "The fear that a sin committed later might cancel a reward or divine promise that one deserves now. The Gemara uses it to explain both David's doubt and Jacob's fear.",
+      "move_ids": [
+        "M3",
+        "M6"
+      ]
+    },
+    {
+      "term": "chasid",
+      "kind": "concept",
+      "aramaic": "חסיד",
+      "meaning_here": "Pious. The title David gives himself, which the Gemara questions.",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "term": "nakud",
+      "kind": "concept",
+      "aramaic": "נקוד",
+      "meaning_here": "Dotted. The dots written over the word luleh in Psalms 27:13, which the teaching in Rabbi Yosei's name reads as expressing David's uncertainty.",
+      "move_ids": [
+        "M2"
+      ]
+    },
+    {
+      "term": "sakhar tov la-tzaddikim le-atid lavo",
+      "kind": "concept",
+      "aramaic": "שכר טוב לצדיקים לעתיד לבוא",
+      "meaning_here": "The good reward God will give the righteous in the World-to-Come. David is sure of it in general but unsure of his own share.",
+      "move_ids": [
+        "M2"
+      ]
+    },
+    {
+      "term": "bi'ah rishonah / bi'ah sheniyah",
+      "kind": "concept",
+      "aramaic": "ביאה ראשונה",
+      "meaning_here": "The first entry into the land under Joshua, contrasted with the second entry (ביאה שניה) under Ezra. The baraita links these to the two parallel halves of Exodus 15:16.",
+      "move_ids": [
+        "M8",
+        "M9"
+      ]
+    },
+    {
+      "term": "garam ha-chet",
+      "kind": "concept",
+      "aramaic": "שגרם החטא",
+      "meaning_here": "Sin caused it. Israel deserved a miracle in Ezra's time, but sin prevented it. This shows that the fear of shema yigrom ha-chet is real.",
+      "move_ids": [
+        "M9"
+      ]
+    },
+    {
+      "term": "ve-ha-ktiv",
+      "kind": "formula",
+      "aramaic": "והכתיב",
+      "meaning_here": "'But isn't it written?' Introduces a verse that challenges the assumption that David called himself pious.",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "term": "rami",
+      "kind": "formula",
+      "aramaic": "רמי",
+      "meaning_here": "Raised a contradiction. Rabbi Ya'akov bar Idi sets God's promise to Jacob against Jacob's fear.",
+      "move_ids": [
+        "M5"
+      ]
+    },
+    {
+      "term": "mikan amru chakhamim",
+      "kind": "formula",
+      "aramaic": "מכאן אמרו חכמים",
+      "meaning_here": "'From here the Sages said.' Introduces the Sages' conclusion drawn from reading the doubled verse as the first and second entries.",
+      "move_ids": [
+        "M9"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "contradiction_between_sources",
+      "premise_move_ids": [],
+      "explanation": "The Gemara sets David's calling himself pious against Psalms 27:13, where the word luleh ('if I had not') makes him sound unsure that he will see God's goodness. The challenge is a sound use of the method. The passage answers it in M3, so it is not left standing.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M2",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "The teaching in Rabbi Yosei's name reads the scribal dots over luleh as a sign of reservation. On that reading, David trusts that the righteous will be rewarded but doubts that he will have a share among them. This is exegesis of a textual mark, and it backs up the challenge in M1.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M1",
+        "M2"
+      ],
+      "explanation": "The answer is a reasoned distinction. David's doubt was not about whether he was pious now. It was fear that a future sin might cost him the reward. With that distinction, calling himself pious and doubting his share no longer contradict each other.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "other",
+      "premise_move_ids": [
+        "M3",
+        "M6"
+      ],
+      "explanation": "The Gemara supports its answer by pointing to a matching amoraic teaching: Rabbi Ya'akov bar Idi used the same idea, 'lest a sin will cause', to explain Jacob's fear. This is support from precedent, not from a Mishnah or baraita.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "contradiction_between_sources",
+      "premise_move_ids": [],
+      "explanation": "Rabbi Ya'akov bar Idi sets two verses against each other. In Genesis 28:15 God promises to protect Jacob, yet in Genesis 32:8 Jacob is very afraid. He resolves the contradiction himself in M6.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M5"
+      ],
+      "explanation": "The resolution is reasoned: Jacob feared that a sin might cause God's promise to lapse. That removes the tension between God's promise and Jacob's fear. The Gemara then uses this idea to answer the question about David.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M6",
+        "M3",
+        "M8",
+        "M9"
+      ],
+      "explanation": "The Gemara brings a baraita (introduced with 'as it was taught') about the doubled phrase in Exodus 15:16. It uses the baraita to show that Jacob's fear had a real basis, because sin can in fact block a divine favor.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M8",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M7"
+      ],
+      "explanation": "The baraita reads the repeated words 'until... will cross' as two separate events. The first refers to Israel's first entry into the land and the second to its second entry. This is exegesis of a repeated phrase.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M8",
+        "M3"
+      ],
+      "explanation": "From the pairing in M8 ('based on this'), the Sages conclude that Israel deserved a miracle at the second entry, in Ezra's time, like the one at the first entry, in Joshua's time, but sin prevented it. This confirms the point made in M3 and M6 that sin can keep a promised good from happening.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "The Gemara asks how David could call himself pious (chasid) when Psalms 27:13 makes him sound unsure that he will see God's goodness in the land of the living. A teaching in Rabbi Yosei's name strengthens the question. It reads the dots over luleh as David saying that he trusts God to reward the righteous but does not know whether he will be among them. The Gemara answers that David was not doubting his piety. He feared \"lest a transgression will cause\" (shema yigrom ha-chet): a sin could still cost him the reward. The Gemara supports this with Rabbi Ya'akov bar Idi, who sets God's promise to protect Jacob (Genesis 28:15) against Jacob's great fear (Genesis 32:8) and resolves it the same way. A baraita then reads the doubled phrase in Exodus 15:16 as the first and second entries into the land. From it the Sages conclude that Israel deserved a miracle in Ezra's time like the one in Joshua's time, but sin prevented it. The passage ends with the contradiction reconciled by a distinction, not with a standing dispute: David is confident about where he stands now and fears what a future sin could do.",
+    "open_questions": [
+      "The moves do not identify the verse in which David calls himself pious. The challenge in M1 assumes that self-description without quoting it here, so the passage as supplied does not show exactly what claim is being tested.",
+      "Does the Exodus 15:16 baraita (M7–M9) support the general principle answering David (M3), Rabbi Ya'akov bar Idi's point about Jacob (M6), or both? The artifacts link it to both, and the passage as summarised does not settle which.",
+      "How does the doubled phrase lead to the claim that the second entry should have been miraculous like the first? M8 only sets up the pairing, and the step to M9 ('based on this') is compressed. The source does not spell out what exactly makes the two entries equal.",
+      "Does 'lest a transgression will cause' mean that a divine promise can actually be cancelled, or only that the person promised has reason to fear it might be? The Ezra example (M9) points to real loss, while the Jacob and David cases are framed as fear."
+    ],
+    "reading_notes": [
+      "Rabbi Yosei's teaching (M2) does not answer the challenge. It sharpens it by making David's doubt explicit. D1 lists it as a 'position', but it really strengthens the question, so it is not an opposing view. The only real tension is between David's self-description and the verse, and M3 removes it.",
+      "Reading 'shema yigrom ha-chet' as fear of a sin David might commit in the future is my reconstruction. The Aramaic gives only the terse phrase 'lest a transgression will cause'. The idea that David is confident about his present state but uncertain about the future comes from the distinction drawn in the analysis, not from words in the text.",
+      "Taking 'the land of the living' to mean the reward of the World-to-Come rests on how the summaries render the Rabbi Yosei teaching. The quoted span (M2) covers only the question about the dots.",
+      "Several English quotes come from a literal translation that reads awkwardly: M9 has 'on its'/'on their' and 'Based on the Sages said', and M2 has 'In the name of Rabbi Yosei, it was taught Why dots'. Their meaning was reconstructed from the summaries.",
+      "The order of dependencies in the inference graph is loose. M4 lists M6 as a premise and M7 lists M8 and M9, all of which come later in the text. This reflects support that runs back to earlier claims, not the order of argument.",
+      "Two anonymous voices are told apart by era: M7 and M8 are an anonymous baraita (stam, era tanna), while M1, M3 and M4 are the Gemara's own voice (stam, era stam). In M9, 'the Sages' speak inside the baraita."
+    ]
+  },
+  "verification": {
+    "moves": 9,
+    "verified": 9,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 4600,
+        "output": 3369,
+        "calls": 1,
+        "seconds": 27.0
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 6750,
+        "output": 2251,
+        "calls": 1,
+        "seconds": 20.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 6220,
+        "output": 1876,
+        "calls": 1,
+        "seconds": 16.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 5645,
+        "output": 1888,
+        "calls": 1,
+        "seconds": 19.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 9,
+    "verified_moves": 9,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 1,
+    "inferences": 9,
+    "tokens_in": 23215,
+    "tokens_out": 9384,
+    "calls": 4,
+    "seconds": 67.0
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

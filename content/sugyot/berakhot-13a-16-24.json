@@ -1,0 +1,711 @@
+{
+  "ref": "Berakhot 13a:16-24",
+  "segments": [
+    "Berakhot 13a:16",
+    "Berakhot 13a:17",
+    "Berakhot 13a:18",
+    "Berakhot 13a:19",
+    "Berakhot 13a:20",
+    "Berakhot 13a:21",
+    "Berakhot 13a:22",
+    "Berakhot 13a:23",
+    "Berakhot 13a:24"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:30:16+00:00",
+  "topic": "Reading the Shema passages in the Torah with intent, greetings that interrupt Shema, the breaks between its sections, and why its paragraphs come in their order; the Gemara asks whether the mishna shows that mitzvot require intent.",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 13a:16",
+      "kind": "mishnah",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "היה קורא בתורה והגיע זמן המקרא אם כוון לבו יצא",
+      "quote_en": "One who was reading the Torah and the time for the recitation arrived, if he focused his heart, he fulfilled",
+      "summary": "The anonymous mishna rules that someone reading the Shema passages in the Torah when the time to recite arrives fulfills the obligation if he focused his heart.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 13a:17",
+      "kind": "mishnah",
+      "speaker": "Rabbi Meir",
+      "speaker_era": "tanna",
+      "quote_aramaic": "בפרקים שואל מפני הכבוד ומשיב ובאמצע שואל מפני היראה ומשיב דברי רבי מאיר",
+      "quote_en": "At the paragraphs, one may greet due to the respect and one may respond And in the middle one may greet due to the fear and one may respond statement of Rabbi Meir.",
+      "summary": "Rabbi Meir allows greeting and responding out of respect between paragraphs, and only out of fear in the middle of a paragraph.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 13a:18",
+      "kind": "mishnah",
+      "speaker": "Rabbi Yehuda",
+      "speaker_era": "tanna",
+      "quote_aramaic": "רבי יהודה אומר באמצע שואל מפני היראה ומשיב מפני הכבוד ובפרקים שואל מפני הכבוד ומשיב שלום לכל אדם",
+      "quote_en": "Rabbi Yehuda says: In the middle greet due to fear and respond due to respect. In the paragraphs, one may greet due to respect and respond with a greeting to any person",
+      "summary": "Rabbi Yehuda treats greeting and responding differently: in the middle one greets out of fear and responds out of respect; between paragraphs one greets out of respect and may respond to anyone.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 13a:19",
+      "kind": "mishnah",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "אלו הן בין הפרקים בין ברכה ראשונה לשניה בין שניה לשמע",
+      "quote_en": "these are between the paragraphs: Between the first blessing and the second, between the second and Shema",
+      "summary": "The mishna lists the breaks between paragraphs: between the blessings, between the Shema sections, and between VaYomer and emet veyatziv.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 13a:20",
+      "kind": "mishnah",
+      "speaker": "Rabbi Yehuda",
+      "speaker_era": "tanna",
+      "quote_aramaic": "רבי יהודה אומר בין ויאמר לאמת ויציב לא יפסיק",
+      "quote_en": "Rabbi Yehuda, says: Between VaYomer and emet veyatziv, one may not interrupt",
+      "summary": "Rabbi Yehuda disagrees with the list on one point: no interruption at all is allowed between VaYomer and emet veyatziv.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 13a:21",
+      "kind": "mishnah",
+      "speaker": "Rabbi Yehoshua ben Korḥa",
+      "speaker_era": "tanna",
+      "quote_aramaic": "למה קדמה פרשת שמע לוהיה אם שמוע כדי שיקבל עליו עול מלכות שמים תחלה ואחר כך מקבל עליו עול מצות",
+      "quote_en": "Rabbi Yehoshua ben Korḥa said: Why, did the portion of Shema precede VeHaya im Shamoa? so that one will first accept upon himself the yoke of the kingdom of Heaven, and only then accept upon himself the yoke of the mitzvot,",
+      "summary": "Rabbi Yehoshua ben Korḥa says Shema comes before VeHaya im Shamoa so that one first accepts the yoke of Heaven and then the yoke of the mitzvot.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 13a:21",
+      "kind": "mishnah",
+      "speaker": "Rabbi Yehoshua ben Korḥa",
+      "speaker_era": "tanna",
+      "quote_aramaic": "והיה אם שמוע לויאמר שוהיה אם שמוע נוהג בין ביום ובין בלילה ויאמר אינו נוהג אלא ביום בלבד",
+      "quote_en": "VeHaya im Shamoa VaYomer? VeHaya im Shamoa is practiced both by day and by night, VaYomer, is only practiced during the day.",
+      "summary": "He also explains that VeHaya im Shamoa comes before VaYomer because it applies day and night, while VaYomer applies only by day.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 13a:22",
+      "kind": "statement",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "שמע מינה מצות צריכות כוונה",
+      "quote_en": "Learn from this mitzvot require intent,",
+      "summary": "The Gemara proposes that the mishna's requirement to focus one's heart proves that mitzvot require intent.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 13a:23",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מאי אם כוון לבו לקרות",
+      "quote_en": "What is If one focused his heart? to read.",
+      "summary": "The Gemara rejects the proof by reading 'focused his heart' as merely intending to read, not intending to fulfill the mitzva.",
+      "responds_to": [
+        "M8"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 13a:23",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "לקרות והא קא קרי",
+      "quote_en": "to read? Isn’t he already reading?",
+      "summary": "The Gemara objects that intending to read cannot be what is meant, since the person in the mishna is already reading.",
+      "responds_to": [
+        "M9"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 13a:24",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "בקורא להגיה",
+      "quote_en": "is reading in order to emend",
+      "summary": "The Gemara answers that the mishna speaks of someone reading to correct the text, so intending to actually read is a real condition; the proof that mitzvot require intent is not established.",
+      "responds_to": [
+        "M10"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Does the mishna's 'if he focused his heart' prove that mitzvot require intent?",
+      "move_ids": [
+        "M1",
+        "M8",
+        "M9",
+        "M10",
+        "M11"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "When may one greet or respond during Shema, and what counts as a break between paragraphs?",
+      "move_ids": [
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+      ]
+    },
+    {
+      "id": "T3",
+      "question": "Why are the paragraphs of Shema recited in their order?",
+      "move_ids": [
+        "M6",
+        "M7"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "When may one greet someone or respond to a greeting during the recitation of Shema, in the middle of a paragraph and between paragraphs?",
+      "positions": [
+        {
+          "holder": "Rabbi Meir",
+          "holder_era": "tanna",
+          "view": "Between paragraphs, one may greet and respond out of respect. In the middle of a paragraph, one may greet and respond only out of fear. Greeting and responding follow the same rule.",
+          "move_ids": [
+            "M2"
+          ]
+        },
+        {
+          "holder": "Rabbi Yehuda",
+          "holder_era": "tanna",
+          "view": "Responding is more lenient than greeting. In the middle of a paragraph, one greets out of fear but may respond out of respect. Between paragraphs, one greets out of respect and may respond to anyone.",
+          "move_ids": [
+            "M3"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The mishna gives both views and does not decide between them. The Gemara in this passage does not address this dispute.",
+      "resolution_move_ids": [],
+      "distinction": ""
+    },
+    {
+      "id": "D2",
+      "question": "Does the point between VaYomer and emet veyatziv count as a break between paragraphs, where interruption is allowed?",
+      "positions": [
+        {
+          "holder": "stam",
+          "holder_era": "tanna",
+          "view": "The anonymous list of breaks includes the point between VaYomer and emet veyatziv as one of the breaks between paragraphs.",
+          "move_ids": [
+            "M4"
+          ]
+        },
+        {
+          "holder": "Rabbi Yehuda",
+          "holder_era": "tanna",
+          "view": "One may not interrupt between VaYomer and emet veyatziv.",
+          "move_ids": [
+            "M5"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The mishna gives the anonymous list and Rabbi Yehuda's disagreement without deciding. The passage does not discuss it further.",
+      "resolution_move_ids": [],
+      "distinction": ""
+    },
+    {
+      "id": "D3",
+      "question": "Does the mishna's 'if he focused his heart' prove that mitzvot require intent?",
+      "positions": [
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "Proposal: the mishna requires focusing one's heart in order to fulfill the obligation. So it shows that mitzvot require intent.",
+          "move_ids": [
+            "M8",
+            "M10"
+          ]
+        },
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "Rejection: 'focused his heart' means intending to read. This is a real condition when the person was reading the text in order to correct it. So the mishna proves nothing about intent to fulfill a mitzva.",
+          "move_ids": [
+            "M9",
+            "M11"
+          ]
+        }
+      ],
+      "status": "resolved",
+      "resolution": "The proof is turned aside. The Gemara reads the mishna as speaking of someone reading in order to correct the text, so 'focused his heart' means intending to read. The mishna therefore does not establish that mitzvot require intent, and that broader question is left unresolved here.",
+      "resolution_move_ids": [
+        "M11"
+      ],
+      "distinction": "The mishna can be read as a case of someone reading to correct the text. There, intending to read is a separate condition from reading, so it does not need to mean intending to fulfill the mitzva."
+    }
+  ],
+  "terms": [
+    {
+      "term": "mitzvot tzerikhot kavana",
+      "kind": "concept",
+      "aramaic": "מצות צריכות כוונה",
+      "meaning_here": "The principle that performing a mitzva requires intent to fulfill the obligation. The Gemara tries to prove it from the mishna and fails.",
+      "move_ids": [
+        "M8"
+      ]
+    },
+    {
+      "term": "im kivven libo",
+      "kind": "concept",
+      "aramaic": "אם כוון לבו",
+      "meaning_here": "'If he focused his heart': the mishna's condition for fulfilling Shema while reading it in the Torah. Its meaning (intent to fulfill the mitzva or intent to read) is what the Gemara debates.",
+      "move_ids": [
+        "M1",
+        "M9"
+      ]
+    },
+    {
+      "term": "korei lehagiha",
+      "kind": "concept",
+      "aramaic": "בקורא להגיה",
+      "meaning_here": "Reading the text in order to correct it rather than to recite it. This is the Gemara's reading of the mishna's case.",
+      "move_ids": [
+        "M11"
+      ]
+    },
+    {
+      "term": "bein haperakim",
+      "kind": "concept",
+      "aramaic": "בין הפרקים",
+      "meaning_here": "The breaks between the paragraphs and blessings of Shema, where interruptions are treated more leniently than in the middle of a paragraph.",
+      "move_ids": [
+        "M4",
+        "M5"
+      ]
+    },
+    {
+      "term": "mipnei hakavod",
+      "kind": "concept",
+      "aramaic": "מפני הכבוד",
+      "meaning_here": "Greeting or responding out of the respect owed to a person. This is a lesser reason than fear for interrupting Shema.",
+      "move_ids": [
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "term": "mipnei hayir'ah",
+      "kind": "concept",
+      "aramaic": "מפני היראה",
+      "meaning_here": "Greeting or responding out of fear of a person. This is the stronger reason, which allows interrupting even in the middle of a paragraph.",
+      "move_ids": [
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "term": "ol malkhut shamayim",
+      "kind": "concept",
+      "aramaic": "עול מלכות שמים",
+      "meaning_here": "The yoke of the kingdom of Heaven, accepted in the first paragraph of Shema. This is why that paragraph comes first.",
+      "move_ids": [
+        "M6"
+      ]
+    },
+    {
+      "term": "ol mitzvot",
+      "kind": "concept",
+      "aramaic": "עול מצות",
+      "meaning_here": "The yoke of the mitzvot, accepted in VeHaya im Shamoa after the yoke of Heaven.",
+      "move_ids": [
+        "M6"
+      ]
+    },
+    {
+      "term": "shema mina",
+      "kind": "formula",
+      "aramaic": "שמע מינה",
+      "meaning_here": "'Learn from this': it introduces the Gemara's proposed proof from the mishna, which the Gemara then rejects.",
+      "move_ids": [
+        "M8"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M8",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "The Gemara takes the Mishnah's condition 'if he focused his heart, he fulfilled' (M1) as proof that mitzvot require intent. M9 rejects this by reading 'focused his heart' as intent to read. M10 objects to M9, but M11 answers that objection, so the rejection holds. The passage does not accept the proof.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M1",
+        "M8"
+      ],
+      "explanation": "The Gemara rejects the proof by giving the Mishnah's wording another meaning: 'focused his heart' means intending to read, not intending to fulfill the mitzva. M10 challenges this reading and M11 answers the challenge, so the reading survives.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M10",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M1",
+        "M9"
+      ],
+      "explanation": "This objection rests on the case itself: the Mishnah's person is already reading the Torah, so a condition of 'intending to read' would add nothing. M11 answers the objection by placing the Mishnah in a case where intending to read is a real condition. The answer is left standing, so the objection does not hold.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M11",
+      "kind": "ukimta",
+      "premise_move_ids": [
+        "M1",
+        "M9",
+        "M10"
+      ],
+      "explanation": "The Gemara limits the Mishnah to someone reading in order to emend (correct) the text. For that person, intending to actually read the words is a real condition. This defends M9's reading against M10, and the proof that mitzvot require intent (M8) is not established. No later move in the passage challenges this answer.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 13a:16",
+      "target_ref": "Mishneh Torah, Reading the Shema 2:1",
+      "target_work": "Mishneh Torah, Reading the Shema",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 13a:16",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 18",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 13a:16",
+      "target_ref": "Shulchan Arukh, Orach Chayim 60:5",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 13a:16",
+      "target_ref": "Tur, Orach Chayim 60",
+      "target_work": "Tur",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 13a:17",
+      "target_ref": "Mishneh Torah, Reading the Shema 2:15",
+      "target_work": "Mishneh Torah, Reading the Shema",
+      "move_ids": [
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 13a:17",
+      "target_ref": "Mishneh Torah, Reading the Shema 2:16",
+      "target_work": "Mishneh Torah, Reading the Shema",
+      "move_ids": [
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 13a:17",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 18",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 13a:17",
+      "target_ref": "Shulchan Arukh, Orach Chayim 66:1",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 13a:17",
+      "target_ref": "Tur, Orach Chayim 66",
+      "target_work": "Tur",
+      "move_ids": [
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 13a:19",
+      "target_ref": "Mishneh Torah, Reading the Shema 2:17",
+      "target_work": "Mishneh Torah, Reading the Shema",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 13a:19",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 18",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 13a:19",
+      "target_ref": "Shulchan Arukh, Orach Chayim 66:5",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 13a:19",
+      "target_ref": "Tur, Orach Chayim 66",
+      "target_work": "Tur",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 13a:20",
+      "target_ref": "Mishneh Torah, Reading the Shema 2:17",
+      "target_work": "Mishneh Torah, Reading the Shema",
+      "move_ids": [
+        "M5"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 13a:20",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 18",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M5"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 13a:20",
+      "target_ref": "Shulchan Arukh, Orach Chayim 66:5",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M5"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 13a:20",
+      "target_ref": "Tur, Orach Chayim 66",
+      "target_work": "Tur",
+      "move_ids": [
+        "M5"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 13a:21",
+      "target_ref": "Mishneh Torah, Fringes 3:7",
+      "target_work": "Mishneh Torah, Fringes",
+      "move_ids": [
+        "M6",
+        "M7"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 13a:21",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 26",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M6",
+        "M7"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 13a:21",
+      "target_ref": "Shulchan Arukh, Orach Chayim 18:1",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M6",
+        "M7"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 13a:21",
+      "target_ref": "Tur, Orach Chayim 18",
+      "target_work": "Tur",
+      "move_ids": [
+        "M6",
+        "M7"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 13a:22",
+      "target_ref": "Mishneh Torah, Shofar, Sukkah and Lulav 2:4",
+      "target_work": "Mishneh Torah, Shofar, Sukkah and Lulav",
+      "move_ids": [
+        "M8"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 13a:22",
+      "target_ref": "Shulchan Arukh, Orach Chayim 60:4",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M8"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 13a:22",
+      "target_ref": "Tur, Orach Chayim 60",
+      "target_work": "Tur",
+      "move_ids": [
+        "M8"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "The mishna rules that someone reading the Shema passages in the Torah when the time for recitation arrives fulfills the obligation \"if he focused his heart.\" It then records two tannaitic disputes. Rabbi Meir and Rabbi Yehuda disagree about when one may greet or answer a greeting, in the middle of a paragraph and between paragraphs. The anonymous list of breaks and Rabbi Yehuda also disagree about whether one may interrupt between VaYomer and emet veyatziv. Rabbi Yehoshua ben Korḥa explains the order of the paragraphs: accepting the yoke of Heaven comes before the yoke of the mitzvot, and a passage practiced day and night comes before one practiced only by day. The Gemara's own discussion covers only the first clause. It proposes that \"focused his heart\" proves that mitzvot require intent. It then rejects the proof by reading the phrase as \"intending to read.\" When it objects that the man is already reading, it answers that the case is someone reading to emend the text, so the proof fails. Both tannaitic disputes are left open in the passage, and the broader question of whether mitzvot require intent is left open too, not decided either way.",
+    "open_questions": [
+      "Since the proof is only turned aside, does the passage stay neutral on whether mitzvot require intent? Or does the Gemara's effort to avoid the inference hint at a view? The passage itself does not say.",
+      "In the reading-to-emend case, what exactly does 'intending to read' add? Is it reading the words as words rather than checking spelling, or something else? The passage gives only the bare answer 'reading in order to emend.'",
+      "Rabbi Yehoshua ben Korḥa gives reasons for the order of the paragraphs. Are those reasons meant to have practical consequences, or only to explain the order? The passage does not draw any.",
+      "Rabbi Yehuda says one may not interrupt between VaYomer and emet veyatziv. Does that cover greetings for fear as well as for respect? His statement as quoted does not say.",
+      "Does the Gemara's discussion continue beyond segment 24? Any analysis here is limited to the excerpt, and a continuation could change how the intent question stands."
+    ],
+    "reading_notes": [
+      "Treating D3 as 'resolved' means only that the proof is defeated. It would be wrong to read the outcome as the Gemara holding that mitzvot do not require intent. The broader question is not decided in this passage.",
+      "Both sides of D3 belong to the anonymous Gemara voice working through a proof and a rejection. They are steps in one argument, not two parties to a dispute.",
+      "M10 is coded as the 'proposal' side together with M8. That is a structural choice: M10 objects to the rejection, but it does not itself state that mitzvot require intent.",
+      "How M9 and M11 work depends on translating 'focused his heart' as either 'intending to read' or 'intending to fulfill.' The Aramaic 'to read' (לקרות) is terse, so the contrast drawn between the two kinds of intent is interpretive.",
+      "'Reading in order to emend' (בקורא להגיה) is understood here as proofreading or correcting the text. Any further detail about what such a reader does or does not intend is reconstruction, not the text's words.",
+      "M3's quote_en has 'In the paragraphs' where the sense is 'between the paragraphs.' The distinction between 'in the middle' and 'at/between the paragraphs' follows M2, so the translation's wording should not be pressed.",
+      "M7's quote_en is a broken fragment ('VeHaya im Shamoa VaYomer?'). The question 'why does VeHaya im Shamoa precede VaYomer' is reconstructed from the parallel with M6.",
+      "M4's summary includes the break between VaYomer and emet veyatziv, but the quoted span covers only the first items on the list. The rest depends on the segment beyond the quote.",
+      "On Rabbi Yehuda's position in D1, that 'responding is more lenient than greeting' is an analytic description. In his words, the leniency appears as responding out of respect in the middle and responding to anyone between paragraphs."
+    ]
+  },
+  "verification": {
+    "moves": 11,
+    "verified": 11,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 5293,
+        "output": 3203,
+        "calls": 1,
+        "seconds": 25.8
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 8020,
+        "output": 2431,
+        "calls": 1,
+        "seconds": 20.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 7490,
+        "output": 1038,
+        "calls": 1,
+        "seconds": 11.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 7984,
+        "output": 1758,
+        "calls": 1,
+        "seconds": 22.6
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 11,
+    "verified_moves": 11,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 3,
+    "inferences": 4,
+    "tokens_in": 28787,
+    "tokens_out": 8430,
+    "calls": 4,
+    "seconds": 68.9
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

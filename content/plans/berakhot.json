@@ -1,0 +1,875 @@
+{
+  "work": "Berakhot",
+  "sugyot": [
+    {
+      "start": "Berakhot 2a:1",
+      "end": "Berakhot 2a:11",
+      "label": "Berakhot 2a:1-11",
+      "title": "Mishnah on the time for the evening Shema; why the tanna asks 'from when' and starts with the evening",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 0,
+      "end_ord": 10
+    },
+    {
+      "start": "Berakhot 2a:12",
+      "end": "Berakhot 2b:4",
+      "label": "Berakhot 2a:12-2b:4",
+      "title": "Why 'when priests eat teruma' instead of 'emergence of stars'; the meaning of 'the sun sets and it is purified'",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 11,
+      "end_ord": 17
+    },
+    {
+      "start": "Berakhot 2b:5",
+      "end": "Berakhot 2b:16",
+      "label": "Berakhot 2b:5-16",
+      "title": "Contradiction from the poor man's mealtime: is the time of the poor man the same as the priest's, and which is later?",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 18,
+      "end_ord": 29
+    },
+    {
+      "start": "Berakhot 2b:17",
+      "end": "Berakhot 3a:3",
+      "label": "Berakhot 2b:17-3a:3",
+      "title": "Rabbi Yehuda's challenge that priests immerse by day; conflicting traditions of Rabbi Meir and Rabbi Eliezer",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 30,
+      "end_ord": 35
+    },
+    {
+      "start": "Berakhot 3a:4",
+      "end": "Berakhot 3a:11",
+      "label": "Berakhot 3a:4-11",
+      "title": "'Until the end of the first watch': how many watches Rabbi Eliezer holds, the heavenly watches and their signs",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 36,
+      "end_ord": 43
+    },
+    {
+      "start": "Berakhot 3a:12",
+      "end": "Berakhot 3a:14",
+      "label": "Berakhot 3a:12-14",
+      "title": "Rabbi Yosei meets Elijah in the ruins of Jerusalem",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 44,
+      "end_ord": 46
+    },
+    {
+      "start": "Berakhot 3a:15",
+      "end": "Berakhot 3b:9",
+      "label": "Berakhot 3a:15-3b:9",
+      "title": "Three reasons not to enter a ruin: suspicion, collapse, and demons",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 47,
+      "end_ord": 56
+    },
+    {
+      "start": "Berakhot 3b:10",
+      "end": "Berakhot 3b:16",
+      "label": "Berakhot 3b:10-16",
+      "title": "Is the night four watches or three? Rebbi and Rabbi Natan",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 57,
+      "end_ord": 63
+    },
+    {
+      "start": "Berakhot 3b:17",
+      "end": "Berakhot 3b:19",
+      "label": "Berakhot 3b:17-19",
+      "title": "Speaking only of the dead person's matters in the presence of the dead",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 64,
+      "end_ord": 66
+    },
+    {
+      "start": "Berakhot 3b:20",
+      "end": "Berakhot 3b:26",
+      "label": "Berakhot 3b:20-26",
+      "title": "Did David rise at midnight or in the evening; what does neshef mean?",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 67,
+      "end_ord": 73
+    },
+    {
+      "start": "Berakhot 3b:27",
+      "end": "Berakhot 4a:7",
+      "label": "Berakhot 3b:27-4a:7",
+      "title": "How did David and Moses know when it was midnight; David's lyre and seeking counsel before war",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 74,
+      "end_ord": 86
+    },
+    {
+      "start": "Berakhot 4a:8",
+      "end": "Berakhot 4a:13",
+      "label": "Berakhot 4a:8-13",
+      "title": "'Keep my soul, for I am pious': how David showed his piety; Mefivoshet and Kilav",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 87,
+      "end_ord": 92
+    },
+    {
+      "start": "Berakhot 4a:14",
+      "end": "Berakhot 4a:18",
+      "label": "Berakhot 4a:14-18",
+      "title": "Did David call himself pious? Fear that sin may cause a promise to go unfulfilled",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 93,
+      "end_ord": 97
+    },
+    {
+      "start": "Berakhot 4a:19",
+      "end": "Berakhot 4b:5",
+      "label": "Berakhot 4a:19-4b:5",
+      "title": "The Rabbis' 'until midnight' as a protective fence; why the death penalty for disregarding it",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 98,
+      "end_ord": 103
+    },
+    {
+      "start": "Berakhot 4b:6",
+      "end": "Berakhot 4b:15",
+      "label": "Berakhot 4b:6-15",
+      "title": "Juxtaposing redemption to prayer at night: Rabbi Yoḥanan against Rabbi Yehoshua ben Levi",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 104,
+      "end_ord": 113
+    },
+    {
+      "start": "Berakhot 4b:16",
+      "end": "Berakhot 4b:22",
+      "label": "Berakhot 4b:16-22",
+      "title": "Reciting Tehilla leDavid three times daily; why the psalm has no nun",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 114,
+      "end_ord": 120
+    },
+    {
+      "start": "Berakhot 4b:23",
+      "end": "Berakhot 4b:26",
+      "label": "Berakhot 4b:23-26",
+      "title": "Michael and Gabriel compared, and the number of flights each angel takes",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 121,
+      "end_ord": 124
+    },
+    {
+      "start": "Berakhot 4b:27",
+      "end": "Berakhot 5a:3",
+      "label": "Berakhot 4b:27-5a:3",
+      "title": "Reciting Shema on one's bed; stirring up the good inclination; what was revealed at Sinai",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 125,
+      "end_ord": 129
+    },
+    {
+      "start": "Berakhot 5a:4",
+      "end": "Berakhot 5a:8",
+      "label": "Berakhot 5a:4-8",
+      "title": "Shema on the bed protects against demons; Torah study keeps suffering away",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 130,
+      "end_ord": 134
+    },
+    {
+      "start": "Berakhot 5a:9",
+      "end": "Berakhot 5a:23",
+      "label": "Berakhot 5a:9-23",
+      "title": "Suffering: examining one's deeds, afflictions of love, and the three gifts acquired through suffering",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 135,
+      "end_ord": 149
+    },
+    {
+      "start": "Berakhot 5a:24",
+      "end": "Berakhot 5b:9",
+      "label": "Berakhot 5a:24-5b:9",
+      "title": "Atonement through Torah, kindness and burying one's children; which afflictions are not afflictions of love",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 150,
+      "end_ord": 159
+    },
+    {
+      "start": "Berakhot 5b:10",
+      "end": "Berakhot 5b:16",
+      "label": "Berakhot 5b:10-16",
+      "title": "Sickbed visits: 'neither the suffering nor its reward' and healing by giving a hand",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 160,
+      "end_ord": 166
+    },
+    {
+      "start": "Berakhot 5b:17",
+      "end": "Berakhot 5b:20",
+      "label": "Berakhot 5b:17-20",
+      "title": "Rav Huna's wine turns to vinegar and he examines his deeds",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 167,
+      "end_ord": 170
+    },
+    {
+      "start": "Berakhot 5b:21",
+      "end": "Berakhot 5b:24",
+      "label": "Berakhot 5b:21-24",
+      "title": "Abba Binyamin: praying before going to bed and placing the bed north to south",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 171,
+      "end_ord": 174
+    },
+    {
+      "start": "Berakhot 5b:25",
+      "end": "Berakhot 6a:1",
+      "label": "Berakhot 5b:25-6a:1",
+      "title": "Leaving without waiting for one's fellow at prayer, and the reward for waiting",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 175,
+      "end_ord": 178
+    },
+    {
+      "start": "Berakhot 6a:2",
+      "end": "Berakhot 6a:6",
+      "label": "Berakhot 6a:2-6",
+      "title": "How many demons there are, the harm they do, and how to detect them",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 179,
+      "end_ord": 183
+    },
+    {
+      "start": "Berakhot 6a:7",
+      "end": "Berakhot 6a:16",
+      "label": "Berakhot 6a:7-16",
+      "title": "Prayer is heard in the synagogue; the Divine Presence with ten, three, two and one",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 184,
+      "end_ord": 193
+    },
+    {
+      "start": "Berakhot 6a:17",
+      "end": "Berakhot 6b:1",
+      "label": "Berakhot 6a:17-6b:1",
+      "title": "God wears tefillin: what is written in them and how the compartments are arranged",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 194,
+      "end_ord": 203
+    },
+    {
+      "start": "Berakhot 6b:2",
+      "end": "Berakhot 6b:5",
+      "label": "Berakhot 6b:2-5",
+      "title": "God asks after a regular who misses synagogue, and is angry when there is no minyan",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 204,
+      "end_ord": 207
+    },
+    {
+      "start": "Berakhot 6b:6",
+      "end": "Berakhot 6b:8",
+      "label": "Berakhot 6b:6-8",
+      "title": "Setting a fixed place for prayer, learned from Abraham",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 208,
+      "end_ord": 210
+    },
+    {
+      "start": "Berakhot 6b:9",
+      "end": "Berakhot 6b:17",
+      "label": "Berakhot 6b:9-17",
+      "title": "Not taking large strides when leaving the synagogue, running to a lecture, and where the real reward lies",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 211,
+      "end_ord": 219
+    },
+    {
+      "start": "Berakhot 6b:18",
+      "end": "Berakhot 6b:25",
+      "label": "Berakhot 6b:18-25",
+      "title": "Praying behind the synagogue, and the meaning of 'kerum zulut'",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 220,
+      "end_ord": 227
+    },
+    {
+      "start": "Berakhot 6b:26",
+      "end": "Berakhot 6b:28",
+      "label": "Berakhot 6b:26-28",
+      "title": "Being vigilant about the afternoon, evening and morning prayers",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 228,
+      "end_ord": 230
+    },
+    {
+      "start": "Berakhot 6b:29",
+      "end": "Berakhot 6b:33",
+      "label": "Berakhot 6b:29-33",
+      "title": "Making a groom rejoice: the duty and its reward",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 231,
+      "end_ord": 235
+    },
+    {
+      "start": "Berakhot 6b:34",
+      "end": "Berakhot 6b:37",
+      "label": "Berakhot 6b:34-37",
+      "title": "More teachings of Rabbi Helbo from Rav Huna: fear of Heaven, and greeting someone first",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 236,
+      "end_ord": 239
+    },
+    {
+      "start": "Berakhot 7a:1",
+      "end": "Berakhot 7a:4",
+      "label": "Berakhot 7a:1-4",
+      "title": "God prays: what His prayer says, and Rabbi Yishmael's vision",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 240,
+      "end_ord": 243
+    },
+    {
+      "start": "Berakhot 7a:5",
+      "end": "Berakhot 7a:21",
+      "label": "Berakhot 7a:5-21",
+      "title": "Not placating someone while he is angry; God's anger, how long it lasts and when, and Balaam",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 244,
+      "end_ord": 260
+    },
+    {
+      "start": "Berakhot 7a:22",
+      "end": "Berakhot 7a:33",
+      "label": "Berakhot 7a:22-33",
+      "title": "Inner regret beats lashes; Moses' three requests and the suffering of the righteous",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 261,
+      "end_ord": 272
+    },
+    {
+      "start": "Berakhot 7a:34",
+      "end": "Berakhot 7a:36",
+      "label": "Berakhot 7a:34-36",
+      "title": "God never takes back a promise of good, even a conditional one",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 273,
+      "end_ord": 275
+    },
+    {
+      "start": "Berakhot 7b:1",
+      "end": "Berakhot 7b:4",
+      "label": "Berakhot 7b:1-4",
+      "title": "Abraham, the first to call God 'Lord', and Daniel's prayer",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 276,
+      "end_ord": 279
+    },
+    {
+      "start": "Berakhot 7b:5",
+      "end": "Berakhot 7b:10",
+      "label": "Berakhot 7b:5-10",
+      "title": "Leah, the first to thank God, and what names mean (Reuben, Ruth)",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 280,
+      "end_ord": 285
+    },
+    {
+      "start": "Berakhot 7b:11",
+      "end": "Berakhot 7b:14",
+      "label": "Berakhot 7b:11-14",
+      "title": "Wayward children are worse than the war of Gog and Magog: David's psalm on fleeing Absalom",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 286,
+      "end_ord": 289
+    },
+    {
+      "start": "Berakhot 7b:15",
+      "end": "Berakhot 7b:22",
+      "label": "Berakhot 7b:15-22",
+      "title": "Is one permitted to provoke the wicked in this world?",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 290,
+      "end_ord": 297
+    },
+    {
+      "start": "Berakhot 7b:23",
+      "end": "Berakhot 7b:26",
+      "label": "Berakhot 7b:23-26",
+      "title": "A fixed place for prayer defeats one's enemies; serving a Torah scholar is greater than studying with him",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 298,
+      "end_ord": 301
+    },
+    {
+      "start": "Berakhot 7b:27",
+      "end": "Berakhot 8a:8",
+      "label": "Berakhot 7b:27-8a:8",
+      "title": "Praying with the community, and why one should go to the synagogue",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 302,
+      "end_ord": 311
+    },
+    {
+      "start": "Berakhot 8a:9",
+      "end": "Berakhot 8a:15",
+      "label": "Berakhot 8a:9-15",
+      "title": "What 'a time of finding' means",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 312,
+      "end_ord": 318
+    },
+    {
+      "start": "Berakhot 8a:16",
+      "end": "Berakhot 8a:24",
+      "label": "Berakhot 8a:16-24",
+      "title": "Rav Hisda and Ulla: gates of halakha are preferred over synagogues, and other teachings",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 319,
+      "end_ord": 327
+    },
+    {
+      "start": "Berakhot 8a:25",
+      "end": "Berakhot 8a:29",
+      "label": "Berakhot 8a:25-29",
+      "title": "Leaving the synagogue during the Torah reading",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 328,
+      "end_ord": 332
+    },
+    {
+      "start": "Berakhot 8a:30",
+      "end": "Berakhot 8b:7",
+      "label": "Berakhot 8a:30-8b:7",
+      "title": "Reading the weekly portion with the congregation (text twice, translation once), and Rabbi Yehoshua ben Levi's advice to his sons",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 333,
+      "end_ord": 340
+    },
+    {
+      "start": "Berakhot 8b:8",
+      "end": "Berakhot 8b:12",
+      "label": "Berakhot 8b:8-12",
+      "title": "Rava's advice to his sons",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 341,
+      "end_ord": 345
+    },
+    {
+      "start": "Berakhot 8b:13",
+      "end": "Berakhot 8b:16",
+      "label": "Berakhot 8b:13-16",
+      "title": "What we can learn from the Medes and the Persians",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 346,
+      "end_ord": 349
+    },
+    {
+      "start": "Berakhot 8b:17",
+      "end": "Berakhot 9a:4",
+      "label": "Berakhot 8b:17-9a:4",
+      "title": "Mishnah: Rabban Gamliel's ruling, and reciting Shema around dawn and sunrise",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 350,
+      "end_ord": 360
+    },
+    {
+      "start": "Berakhot 9a:5",
+      "end": "Berakhot 9a:10",
+      "label": "Berakhot 9a:5-10",
+      "title": "Mishnah: Rabban Gamliel's sons, and the Rabbis' 'until midnight' as a protective fence",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 361,
+      "end_ord": 366
+    },
+    {
+      "start": "Berakhot 9a:11",
+      "end": "Berakhot 9a:28",
+      "label": "Berakhot 9a:11-28",
+      "title": "Until when may the Paschal lamb be eaten? Rabbi Elazar ben Azarya vs. Rabbi Akiva",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 367,
+      "end_ord": 384
+    },
+    {
+      "start": "Berakhot 9a:29",
+      "end": "Berakhot 9b:7",
+      "label": "Berakhot 9a:29-9b:7",
+      "title": "Aggada on the Exodus: borrowing from the Egyptians, emptying Egypt, 'I will be that I will be'",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 385,
+      "end_ord": 392
+    },
+    {
+      "start": "Berakhot 9b:8",
+      "end": "Berakhot 9b:8",
+      "label": "Berakhot 9b:8",
+      "title": "Why Elijah said 'Answer me' twice",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 393,
+      "end_ord": 393
+    },
+    {
+      "start": "Berakhot 9b:9",
+      "end": "Berakhot 9b:18",
+      "label": "Berakhot 9b:9-18",
+      "title": "Mishna and Gemara: when the morning Shema may begin; the vatikin and joining redemption to prayer",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 394,
+      "end_ord": 403
+    },
+    {
+      "start": "Berakhot 9b:19",
+      "end": "Berakhot 9b:24",
+      "label": "Berakhot 9b:19-24",
+      "title": "How redemption can be joined to prayer if 'Lord, open my lips' comes between them",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 404,
+      "end_ord": 409
+    },
+    {
+      "start": "Berakhot 9b:25",
+      "end": "Berakhot 10a:1",
+      "label": "Berakhot 9b:25-10a:1",
+      "title": "Why 'May the words of my mouth' comes after the eighteen blessings; how the first Psalms are counted",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 410,
+      "end_ord": 417
+    },
+    {
+      "start": "Berakhot 10a:2",
+      "end": "Berakhot 10a:4",
+      "label": "Berakhot 10a:2-4",
+      "title": "Rabbi Meir and Berurya: pray that sins end, not sinners",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 418,
+      "end_ord": 420
+    },
+    {
+      "start": "Berakhot 10a:5",
+      "end": "Berakhot 10a:7",
+      "label": "Berakhot 10a:5-7",
+      "title": "Berurya answers a heretic on 'Sing, barren woman'",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 421,
+      "end_ord": 423
+    },
+    {
+      "start": "Berakhot 10a:8",
+      "end": "Berakhot 10a:11",
+      "label": "Berakhot 10a:8-11",
+      "title": "Rabbi Abbahu on placing the Absalom psalm next to Gog and Magog",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 424,
+      "end_ord": 427
+    },
+    {
+      "start": "Berakhot 10a:12",
+      "end": "Berakhot 10a:20",
+      "label": "Berakhot 10a:12-20",
+      "title": "David's five 'Bless the Lord, O my soul' and the five worlds he lived in",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 428,
+      "end_ord": 436
+    },
+    {
+      "start": "Berakhot 10a:21",
+      "end": "Berakhot 10a:25",
+      "label": "Berakhot 10a:21-25",
+      "title": "The five 'Bless the Lord, O my soul': the soul compared to God",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 437,
+      "end_ord": 441
+    },
+    {
+      "start": "Berakhot 10a:26",
+      "end": "Berakhot 10b:5",
+      "label": "Berakhot 10a:26-10b:5",
+      "title": "Hezekiah's illness, Isaiah's visit and Hezekiah's prayer",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 442,
+      "end_ord": 453
+    },
+    {
+      "start": "Berakhot 10b:6",
+      "end": "Berakhot 10b:10",
+      "label": "Berakhot 10b:6-10",
+      "title": "Six things Hezekiah did: three the Sages approved, three they did not",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 454,
+      "end_ord": 458
+    },
+    {
+      "start": "Berakhot 10b:11",
+      "end": "Berakhot 10b:13",
+      "label": "Berakhot 10b:11-13",
+      "title": "Basing a prayer on one's own merit or on the merit of others",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 459,
+      "end_ord": 461
+    },
+    {
+      "start": "Berakhot 10b:14",
+      "end": "Berakhot 10b:25",
+      "label": "Berakhot 10b:14-25",
+      "title": "The woman from Shunem, the upper chamber she built and her hosting of Elisha",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 462,
+      "end_ord": 473
+    },
+    {
+      "start": "Berakhot 10b:26",
+      "end": "Berakhot 10b:30",
+      "label": "Berakhot 10b:26-30",
+      "title": "Rabbi Yosei son of Rabbi Ḥanina on the laws of prayer: low place, feet together, not eating first",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 474,
+      "end_ord": 478
+    },
+    {
+      "start": "Berakhot 10b:31",
+      "end": "Berakhot 10b:36",
+      "label": "Berakhot 10b:31-36",
+      "title": "Shema until three hours; reciting late 'loses nothing' and the blessings",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 479,
+      "end_ord": 484
+    },
+    {
+      "start": "Berakhot 10b:37",
+      "end": "Berakhot 11a:14",
+      "label": "Berakhot 10b:37-11a:14",
+      "title": "Mishna and Gemara: the body position for Shema according to Beit Shammai and Beit Hillel",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 485,
+      "end_ord": 503
+    },
+    {
+      "start": "Berakhot 11a:15",
+      "end": "Berakhot 11a:23",
+      "label": "Berakhot 11a:15-23",
+      "title": "Rabbi Yishmael and Rabbi Elazar; what it means to act like Beit Shammai",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 504,
+      "end_ord": 512
+    },
+    {
+      "start": "Berakhot 11a:24",
+      "end": "Berakhot 11b:9",
+      "label": "Berakhot 11a:24-11b:9",
+      "title": "Mishna and Gemara: the wording of the blessings before the morning Shema",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 513,
+      "end_ord": 525
+    },
+    {
+      "start": "Berakhot 11b:10",
+      "end": "Berakhot 11b:19",
+      "label": "Berakhot 11b:10-19",
+      "title": "The blessing over Torah study: what kind of study requires it and how it is worded",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 526,
+      "end_ord": 535
+    },
+    {
+      "start": "Berakhot 11b:20",
+      "end": "Berakhot 12a:3",
+      "label": "Berakhot 11b:20-12a:3",
+      "title": "Mishna Tamid: the single blessing the priests recited, and blessings not holding each other back",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 536,
+      "end_ord": 542
+    },
+    {
+      "start": "Berakhot 12a:4",
+      "end": "Berakhot 12a:9",
+      "label": "Berakhot 12a:4-9",
+      "title": "The Ten Commandments read in the Temple but dropped outside it; the Shabbat blessing for the outgoing priestly watch",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 543,
+      "end_ord": 548
+    },
+    {
+      "start": "Berakhot 12a:10",
+      "end": "Berakhot 12a:22",
+      "label": "Berakhot 12a:10-22",
+      "title": "A blessing begun for one item and finished for another: does the opening or the conclusion count?",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 549,
+      "end_ord": 561
+    },
+    {
+      "start": "Berakhot 12a:23",
+      "end": "Berakhot 12b:1",
+      "label": "Berakhot 12a:23-12b:1",
+      "title": "Rabba bar Ḥinnana Sava for Rav: 'True and Firm', and bowing during prayer",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 562,
+      "end_ord": 568
+    },
+    {
+      "start": "Berakhot 12b:2",
+      "end": "Berakhot 12b:5",
+      "label": "Berakhot 12b:2-5",
+      "title": "'The Holy King' and 'The King of justice' during the Ten Days of Repentance",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 569,
+      "end_ord": 572
+    },
+    {
+      "start": "Berakhot 12b:6",
+      "end": "Berakhot 12b:8",
+      "label": "Berakhot 12b:6-8",
+      "title": "The duty to pray for another person",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 573,
+      "end_ord": 575
+    },
+    {
+      "start": "Berakhot 12b:9",
+      "end": "Berakhot 12b:13",
+      "label": "Berakhot 12b:9-13",
+      "title": "Feeling shame over a sin brings forgiveness; Saul's pardon",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 576,
+      "end_ord": 580
+    },
+    {
+      "start": "Berakhot 12b:14",
+      "end": "Berakhot 12b:22",
+      "label": "Berakhot 12b:14-22",
+      "title": "Why Balak's portion was not added to Shema and why the fringes portion was",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 581,
+      "end_ord": 589
+    },
+    {
+      "start": "Berakhot 12b:23",
+      "end": "Berakhot 13a:3",
+      "label": "Berakhot 12b:23-13a:3",
+      "title": "Mishnah: mentioning the exodus at night; will the exodus still be mentioned in messianic times?",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 590,
+      "end_ord": 598
+    },
+    {
+      "start": "Berakhot 13a:4",
+      "end": "Berakhot 13a:15",
+      "label": "Berakhot 13a:4-15",
+      "title": "Changing the names of Abraham, Sarah and Jacob, and whether one may still use the old names",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 599,
+      "end_ord": 610
+    },
+    {
+      "start": "Berakhot 13a:16",
+      "end": "Berakhot 13a:24",
+      "label": "Berakhot 13a:16-24",
+      "title": "Mishnah on reading Shema while studying Torah and on interruptions; do mitzvot require intent?",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 611,
+      "end_ord": 619
+    },
+    {
+      "start": "Berakhot 13a:25",
+      "end": "Berakhot 13a:35",
+      "label": "Berakhot 13a:25-35",
+      "title": "May Shema be recited in any language? Rabbi and the Rabbis on 've-hayu' and 'shema'",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 620,
+      "end_ord": 630
+    },
+    {
+      "start": "Berakhot 13a:36",
+      "end": "Berakhot 13b:3",
+      "label": "Berakhot 13a:36-13b:3",
+      "title": "How much of Shema requires intent: the first verse or the whole first paragraph?",
+      "model": "claude-opus-5-5",
+      "created_at": "2026-10-14T16:53:38+00:00",
+      "start_ord": 631,
+      "end_ord": 635
+    }
+  ]
+}

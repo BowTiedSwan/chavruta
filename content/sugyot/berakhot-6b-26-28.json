@@ -1,0 +1,391 @@
+{
+  "ref": "Berakhot 6b:26-28",
+  "segments": [
+    "Berakhot 6b:26",
+    "Berakhot 6b:27",
+    "Berakhot 6b:28"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:10:11+00:00",
+  "topic": "Being careful with the afternoon prayer (Minḥa), and whether the evening and morning prayers need the same care",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 6b:26",
+      "kind": "statement",
+      "speaker": "Rav Huna",
+      "speaker_era": "amora",
+      "quote_aramaic": "לעולם יהא אדם זהיר בתפלת המנחה",
+      "quote_en": "One must always be vigilant with regard to the afternoon prayer",
+      "summary": "Rabbi Ḥelbo reports in Rav Huna's name that a person should always take particular care with the afternoon prayer, since Elijah was answered only at that prayer.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 6b:26",
+      "kind": "verse",
+      "speaker": "Rav Huna",
+      "speaker_era": "amora",
+      "quote_aramaic": "ויהי בעלות המנחה ויגש אליהו הנביא ויאמר",
+      "quote_en": "And it was at the time of the afternoon offering that Elijah the Prophet came near",
+      "summary": "Supports the statement with the verse showing that Elijah prayed, and was answered, at the time of the afternoon offering.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [
+        "I Kings 18:36-37"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 6b:27",
+      "kind": "statement",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ענני שתרד אש מן השמים וענני שלא יאמרו מעשה כשפים הם",
+      "quote_en": "answer me that fire descend from the heavens, while answer me that not say that was an act of sorcery.",
+      "summary": "As an aside, the Gemara explains why Elijah said 'answer me' twice: once for fire to come down from heaven, and once so the people would not call it sorcery.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 6b:28",
+      "kind": "statement",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "רבי יוחנן אמר אף בתפלת ערבית",
+      "quote_en": "Rabbi Yoḥanan with regard to the evening prayer as well",
+      "summary": "Rabbi Yoḥanan extends the call for care to the evening prayer as well.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 6b:28",
+      "kind": "verse",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "תכון תפלתי קטרת לפניך משאת כפי מנחת ערב",
+      "quote_en": "Let my prayer come forth as incense before You, the lifting of my hands as the evening offering",
+      "summary": "Supports Rabbi Yoḥanan with a verse that likens prayer to the evening offering.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [
+        "Psalms 141:2"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 6b:28",
+      "kind": "statement",
+      "speaker": "Rav Naḥman bar Yitzḥak",
+      "speaker_era": "amora",
+      "quote_aramaic": "רב נחמן בר יצחק אמר אף תפלת שחרית",
+      "quote_en": "Rav Naḥman bar Yitzḥak said: with regard to the morning prayer as well",
+      "summary": "Rav Naḥman bar Yitzḥak extends the call for care to the morning prayer as well.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 6b:28",
+      "kind": "verse",
+      "speaker": "Rav Naḥman bar Yitzḥak",
+      "speaker_era": "amora",
+      "quote_aramaic": "ה׳ בקר תשמע קולי בקר אערך לך ואצפה",
+      "quote_en": "Lord, in the morning You shall hear my voice; in the morning I will order my prayer unto You and will look forward",
+      "summary": "Supports Rav Naḥman bar Yitzḥak with a verse about praying in the morning and being heard.",
+      "responds_to": [
+        "M6"
+      ],
+      "cites": [
+        "Psalms 5:4"
+      ],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Which of the daily prayers call for special care: only the afternoon prayer, or also the evening and morning prayers?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M4",
+        "M5",
+        "M6",
+        "M7"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "Why did Elijah say 'answer me' twice?",
+      "move_ids": [
+        "M3"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "Which daily prayer calls for special care: only the afternoon prayer, or also the evening and morning prayers?",
+      "positions": [
+        {
+          "holder": "Rav Huna",
+          "holder_era": "amora",
+          "view": "One must always take special care with the afternoon prayer, since Elijah was answered only at the time of the afternoon offering (I Kings 18:36-37).",
+          "move_ids": [
+            "M1",
+            "M2"
+          ]
+        },
+        {
+          "holder": "Rabbi Yoḥanan",
+          "holder_era": "amora",
+          "view": "The evening prayer also calls for care. His proof is Psalms 141:2, which likens prayer to the evening offering.",
+          "move_ids": [
+            "M4",
+            "M5"
+          ]
+        },
+        {
+          "holder": "Rav Naḥman bar Yitzḥak",
+          "holder_era": "amora",
+          "view": "The morning prayer also calls for care. His proof is Psalms 5:4: 'in the morning You shall hear my voice.'",
+          "move_ids": [
+            "M6",
+            "M7"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The passage gives the three views one after another, each with its own verse, and does not decide between them. The later two views use the word 'also' (af), so they add to Rav Huna's view rather than reject it outright. They do, however, take away the afternoon prayer's unique status, which is implied by his reasoning that Elijah was answered 'only' then.",
+      "resolution_move_ids": [],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "zahir",
+      "kind": "concept",
+      "aramaic": "זהיר",
+      "meaning_here": "Vigilant: taking special care to say a given prayer properly and on time.",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "term": "tefillat ha-minḥa",
+      "kind": "concept",
+      "aramaic": "תפלת המנחה",
+      "meaning_here": "The afternoon prayer, linked to the time of the afternoon offering, when Elijah was answered.",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "term": "tefillat arvit",
+      "kind": "concept",
+      "aramaic": "תפלת ערבית",
+      "meaning_here": "The evening prayer, which Rabbi Yoḥanan says also calls for care.",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "term": "minḥat erev",
+      "kind": "concept",
+      "aramaic": "מנחת ערב",
+      "meaning_here": "The evening offering in Psalms 141:2. Prayer is likened to it, and this is the proof for the evening prayer.",
+      "move_ids": [
+        "M5"
+      ]
+    },
+    {
+      "term": "tefillat shaḥarit",
+      "kind": "concept",
+      "aramaic": "תפלת שחרית",
+      "meaning_here": "The morning prayer, which Rav Naḥman bar Yitzḥak says also calls for care.",
+      "move_ids": [
+        "M6"
+      ]
+    },
+    {
+      "term": "ma'aseh keshafim",
+      "kind": "concept",
+      "aramaic": "מעשה כשפים",
+      "meaning_here": "An act of sorcery. Elijah's second 'answer me' asked that the people not explain the fire from heaven away this way.",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "term": "le'olam yehe adam",
+      "kind": "formula",
+      "aramaic": "לעולם יהא אדם",
+      "meaning_here": "'A person should always...': a formula that introduces general advice on conduct, here Rav Huna's advice about the afternoon prayer.",
+      "move_ids": [
+        "M1"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "Rav Huna (reported by Rabbi Ḥelbo) bases a general rule on a narrative verse. Elijah was answered 'at the time of the afternoon offering' (I Kings 18:36), so the afternoon prayer has special force and calls for special care. The verse is read as setting a precedent for prayer at that hour. Nothing in the passage challenges this reading. Rabbi Yoḥanan and Rav Naḥman bar Yitzḥak (M4, M6) say 'as well' (אף), so they add to the rule without rejecting it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "The Gemara's anonymous voice reads the repeated 'answer me, answer me' (ענני ענני) as two separate requests: that fire come down from heaven, and that the people not call it sorcery. This rests on the rule that a repetition in a verse is not redundant and must teach something of its own. The passage raises no objection.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M5",
+        "M1"
+      ],
+      "explanation": "Rabbi Yoḥanan extends the call for care to the evening prayer. His proof is Psalms 141:2, where prayer is likened to 'the evening offering' (מנחת ערב). The verse links prayer to the evening hour and its offering, so evening prayer has a standing like the one M1 gives the afternoon prayer. The word 'as well' (אף) marks this as an addition to M1, not a dispute with it. The passage does not answer or challenge his reading.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M7",
+        "M1"
+      ],
+      "explanation": "Rav Naḥman bar Yitzḥak extends the call for care to the morning prayer. His proof is Psalms 5:4: 'in the morning You shall hear my voice; in the morning I will order my prayer'. The verse ties being heard to prayer in the morning, which parallels Elijah being answered at the afternoon prayer. Again 'as well' (אף) marks an extension of M1. Nothing in the passage questions it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 6b:26",
+      "target_ref": "Tur, Orach Chayim 232",
+      "target_work": "Tur",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "The passage asks which daily prayer calls for special care. Rabbi Ḥelbo reports in Rav Huna's name that a person must always be vigilant with the afternoon prayer (Minḥa). His reason is that Elijah was answered at the time of the afternoon offering (I Kings 18:36-37). In an aside, the Gemara's anonymous voice explains why Elijah said \"answer me\" twice: once for fire to come down from heaven, and once so the people would not call it sorcery. Rabbi Yoḥanan adds the evening prayer, citing Psalms 141:2, \"the evening offering\". Rav Naḥman bar Yitzḥak adds the morning prayer, citing Psalms 5:4, \"in the morning You shall hear my voice\". The passage lists the three views one after another and does not decide between them. Because the later two say \"as well\" (af), they add to Rav Huna's view rather than reject it.",
+    "open_questions": [
+      "If all three prayers call for care, is the afternoon prayer still special? Rav Huna's reason (Elijah was answered then) points to something unique about it, but the 'as well' statements seem to take that away. The passage does not say whether any of that special status remains.",
+      "Is this a real dispute or simply three statements that add up? The artifacts mark it as a dispute that 'stands', but the word 'as well' (af) points to building on one another rather than disagreeing. The passage never sets them against each other.",
+      "Do Rabbi Yoḥanan and Rav Naḥman bar Yitzḥak accept Rav Huna's reasoning (that a prayer at a time when someone was answered calls for care), or do they rely only on their own verses? The passage does not show whether they share his reasoning.",
+      "Why is the aside about Elijah's double 'answer me' placed here? It may only explain the verse just quoted, or it may also bear on why the afternoon prayer was so effective. The passage does not connect it to the main question."
+    ],
+    "reading_notes": [
+      "Who said what in M1: the artifacts list Rav Huna as the speaker, but the summary says Rabbi Ḥelbo reports the statement in his name. The view is Rav Huna's; Rabbi Ḥelbo passes it on.",
+      "The word 'only' (Elijah was answered only at the afternoon prayer) comes from the move summaries, not from a verified quote. Whether the afternoon prayer is presented as unique depends on that wording. Without it, the 'as well' statements read even more clearly as simple additions.",
+      "The English for M3 ('answer me that fire descend from the heavens, while answer me that not say that was an act of sorcery') is a stiff, word-for-word rendering. Reading the two halves as two separate requests is the analysis's own understanding of the doubled 'answer me' (anneni anneni). The rule invoked for it, that a repetition in a verse must teach something new, is the analysis's reconstruction. The passage does not state that rule.",
+      "Treating 'as well' (af) in M4 and M6 as an addition rather than a disagreement is an interpretive choice that leans on that single word. The artifacts' label 'stands' should be read with this in mind.",
+      "The phrase 'evening offering' (minḥat erev) in Psalms 141:2 is read here as linking prayer to the evening hour. The phrase could also be taken to mean the late-day afternoon offering. On that reading, Rabbi Yoḥanan's proof text would sit less clearly with the evening prayer. This tension is not raised in the passage.",
+      "Psalms 5:4 is read as tying being heard to praying in the morning, a parallel to Elijah being answered. That parallel is the analysis's own bridge; the passage does not spell it out.",
+      "The link to Tur, Orach Chayim 232 comes from the codification artifact and is not cited in the passage. It is noted only as a pointer, and nothing in this analysis rests on it."
+    ]
+  },
+  "verification": {
+    "moves": 7,
+    "verified": 7,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 3740,
+        "output": 2285,
+        "calls": 1,
+        "seconds": 17.2
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 5351,
+        "output": 1582,
+        "calls": 1,
+        "seconds": 13.6
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 4821,
+        "output": 1051,
+        "calls": 1,
+        "seconds": 9.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 4548,
+        "output": 1704,
+        "calls": 1,
+        "seconds": 16.8
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 7,
+    "verified_moves": 7,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 1,
+    "inferences": 4,
+    "tokens_in": 18460,
+    "tokens_out": 6622,
+    "calls": 4,
+    "seconds": 47.6
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

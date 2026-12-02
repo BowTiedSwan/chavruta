@@ -1,0 +1,768 @@
+{
+  "ref": "Berakhot 11a:24-11b:9",
+  "segments": [
+    "Berakhot 11a:24",
+    "Berakhot 11a:25",
+    "Berakhot 11a:26",
+    "Berakhot 11a:27",
+    "Berakhot 11b:1",
+    "Berakhot 11b:2",
+    "Berakhot 11b:3",
+    "Berakhot 11b:4",
+    "Berakhot 11b:5",
+    "Berakhot 11b:6",
+    "Berakhot 11b:7",
+    "Berakhot 11b:8",
+    "Berakhot 11b:9"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:25:06+00:00",
+  "topic": "The blessings surrounding Shema: the Mishnah's count and rules, and the Gemara's discussion of the wording of the two morning blessings before Shema (\"Who forms light\" and \"An abounding love\")",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 11a:24",
+      "kind": "mishnah",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "בשחר מברך שתים לפניה ואחת לאחריה ובערב מברך שתים לפניה ושתים לאחריה",
+      "quote_en": "In morning one recites two blessings beforehand, and one thereafter",
+      "summary": "The Mishnah sets the number of blessings: in the morning two before Shema and one after, and in the evening two before and two after, with mention of a long one and a short one.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 11a:25",
+      "kind": "mishnah",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "מקום שאמרו להאריך אינו רשאי לקצר לקצר אינו רשאי להאריך",
+      "quote_en": "Where said a long one may not shorten it, a short one may not lengthen it.",
+      "summary": "The Mishnah gives a general rule: a blessing set as long may not be shortened, one set as short may not be lengthened, and the rule about whether to add a concluding formula must be kept either way.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 11a:26",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "גמ׳ מאי מברך",
+      "quote_en": "What blessing does one recite?",
+      "summary": "The Gemara asks what the wording is of the blessings the Mishnah requires before the morning Shema.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 11b:1",
+      "kind": "answer",
+      "speaker": "Rabbi Ya’akov",
+      "speaker_era": "amora",
+      "quote_aramaic": "יוצר אור ובורא חשך",
+      "quote_en": "“Who forms light and creates darkness,",
+      "summary": "Rabbi Ya'akov, citing Rabbi Oshaya, gives the wording of the first blessing as \"Who forms light and creates darkness.\"",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 11b:2",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "לימא יוצר אור ובורא נוגה",
+      "quote_en": "Let him say Who forms light and creates brightness,",
+      "summary": "The Gemara proposes that the blessing should say \"creates brightness\" instead of \"creates darkness.\"",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 11b:3",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "כדכתיב קאמרינן",
+      "quote_en": "We say as is written",
+      "summary": "The Gemara answers that the blessing follows the verse's wording exactly.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 11b:4",
+      "kind": "refutation",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אלא מעתה עשה שלום ובורא רע מי קא אמרינן כדכתיב",
+      "quote_en": "But if so, “Who makes peace and creates evil”? Do we say as it is written",
+      "summary": "The Gemara rejects that answer: in the same verse \"creates evil\" is replaced by the more pleasant \"all things,\" so here too \"brightness\" should be said in place of darkness.",
+      "responds_to": [
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 11b:5",
+      "kind": "resolution",
+      "speaker": "Rava",
+      "speaker_era": "amora",
+      "quote_aramaic": "אלא אמר רבא כדי להזכיר מדת יום בלילה ומדת לילה ביום",
+      "quote_en": "Rather, Rava said: in order to mention the attribute of day at night and the attribute of night during the day,",
+      "summary": "Rava gives a different reason for keeping \"darkness\": the attribute of night is mentioned by day and the attribute of day by night.",
+      "responds_to": [
+        "M5",
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 11b:6",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אלא מדת יום בלילה היכי משכחת לה",
+      "quote_en": "but where do you find the attribute of day at night?",
+      "summary": "The Gemara accepts that the morning blessing mentions night through \"creates darkness,\" but asks where the evening liturgy mentions day.",
+      "responds_to": [
+        "M8"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 11b:7",
+      "kind": "answer",
+      "speaker": "Abaye",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר אביי גולל אור מפני חשך וחשך מפני אור",
+      "quote_en": "Abaye said: Rolling away light before the darkness and darkness before the light.",
+      "summary": "Abaye points to the evening phrase \"Rolling away light before the darkness and darkness before the light\" as the place where day is mentioned at night, which keeps Rava's reason standing.",
+      "responds_to": [
+        "M9"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 11b:8",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ואידך מאי היא",
+      "quote_en": "And what is the other",
+      "summary": "The Gemara asks for the wording of the second blessing before Shema.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M12",
+      "segment_ref": "Berakhot 11b:8",
+      "kind": "answer",
+      "speaker": "Rav Yehuda",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רב יהודה אמר שמואל אהבה רבה",
+      "quote_en": "Rav Yehuda said in the name of Shmuel: An abounding love [ahava rabba].",
+      "summary": "Rav Yehuda, citing Shmuel, says the second blessing is \"An abounding love.\"",
+      "responds_to": [
+        "M11"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M13",
+      "segment_ref": "Berakhot 11b:8",
+      "kind": "support",
+      "speaker": "Rabbi Elazar",
+      "speaker_era": "amora",
+      "quote_aramaic": "וכן אורי ליה רבי אלעזר לרבי פדת בריה אהבה רבה",
+      "quote_en": "And Rabbi Elazar instructed his son, Rabbi Pedat, also An abounding love.",
+      "summary": "As support, Rabbi Elazar is reported to have told his son Rabbi Pedat to say \"An abounding love.\"",
+      "responds_to": [
+        "M12"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M14",
+      "segment_ref": "Berakhot 11b:9",
+      "kind": "baraita",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "תניא נמי הכי אין אומרים אהבת עולם אלא אהבה רבה",
+      "quote_en": "One does not recite: An eternal love [ahavat olam]; rather, An abounding love.",
+      "summary": "A baraita supports Shmuel's view: one says \"An abounding love,\" not \"An eternal love.\"",
+      "responds_to": [
+        "M12"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M15",
+      "segment_ref": "Berakhot 11b:9",
+      "kind": "statement",
+      "speaker": "the Rabbis",
+      "speaker_era": "tanna",
+      "quote_aramaic": "ורבנן אמרי אהבת עולם",
+      "quote_en": "And the Rabbis say An eternal love,",
+      "summary": "In the same baraita the Rabbis disagree and hold that one says \"An eternal love.\"",
+      "responds_to": [
+        "M14"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M16",
+      "segment_ref": "Berakhot 11b:9",
+      "kind": "verse",
+      "speaker": "the Rabbis",
+      "speaker_era": "tanna",
+      "quote_aramaic": "וכן הוא אומר ואהבת עולם אהבתיך על כן משכתיך חסד",
+      "quote_en": "and so it says: “And an eternal love I have loved you, therefore I have drawn you with kindness”",
+      "summary": "The Rabbis base their wording on a verse that speaks of an \"eternal love\"; the passage ends with the dispute unresolved.",
+      "responds_to": [
+        "M15"
+      ],
+      "cites": [
+        "“And an eternal love I have loved you, therefore I have drawn you with kindness”"
+      ],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "How many blessings surround Shema morning and evening, and what are the rules about length and concluding formulas?",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "What is the wording of the first morning blessing, and why does it say \"creates darkness\"?",
+      "move_ids": [
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9",
+        "M10"
+      ]
+    },
+    {
+      "id": "T3",
+      "question": "What is the wording of the second blessing before Shema: \"An abounding love\" or \"An eternal love\"?",
+      "move_ids": [
+        "M11",
+        "M12",
+        "M13",
+        "M14",
+        "M15",
+        "M16"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "What is the wording of the second blessing before Shema: \"An abounding love\" (ahava rabba) or \"An eternal love\" (ahavat olam)?",
+      "positions": [
+        {
+          "holder": "Shmuel",
+          "holder_era": "amora",
+          "view": "One says \"An abounding love\" (Rav Yehuda reports this in Shmuel's name). Rabbi Elazar's instruction to his son, Rabbi Pedat, gives the same wording.",
+          "move_ids": [
+            "M12",
+            "M13"
+          ]
+        },
+        {
+          "holder": "stam",
+          "holder_era": "tanna",
+          "view": "The baraita's anonymous first opinion: one does not say \"An eternal love\"; one says \"An abounding love\".",
+          "move_ids": [
+            "M14"
+          ]
+        },
+        {
+          "holder": "the Rabbis",
+          "holder_era": "tanna",
+          "view": "One says \"An eternal love\", based on the verse \"And an eternal love I have loved you, therefore I have drawn you with kindness\".",
+          "move_ids": [
+            "M15",
+            "M16"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The Gemara brings the baraita in support of Shmuel's wording (\"That was also taught\"). The same baraita then gives the Rabbis' opposing view with its verse. The passage ends there without deciding between them.",
+      "resolution_move_ids": [
+        "M14",
+        "M15",
+        "M16"
+      ],
+      "distinction": ""
+    },
+    {
+      "id": "D2",
+      "question": "Why does the first morning blessing say \"creates darkness\" and not the euphemism \"creates brightness\"?",
+      "positions": [
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "First answer: the blessing follows the verse's wording exactly.",
+          "move_ids": [
+            "M6"
+          ]
+        },
+        {
+          "holder": "Rava",
+          "holder_era": "amora",
+          "view": "Darkness is mentioned so that the attribute of night is mentioned by day and the attribute of day by night.",
+          "move_ids": [
+            "M8"
+          ]
+        }
+      ],
+      "status": "resolved",
+      "resolution": "The first answer is refuted. The same verse's \"creates evil\" is replaced in the blessing by the euphemism \"all things\", so following the verse cannot be the reason. Rava's reason replaces it. When the Gemara asks where day is mentioned at night, Abaye points to \"Rolling away light before the darkness and darkness before the light\", and Rava's reason stands.",
+      "resolution_move_ids": [
+        "M7",
+        "M8",
+        "M9",
+        "M10"
+      ],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "lehaarikh / lekatzer",
+      "kind": "concept",
+      "aramaic": "מקום שאמרו להאריך אינו רשאי לקצר",
+      "meaning_here": "The rule that a blessing fixed as long may not be shortened, and one fixed as short may not be lengthened.",
+      "move_ids": [
+        "M2"
+      ]
+    },
+    {
+      "term": "lachtom",
+      "kind": "concept",
+      "aramaic": "לחתום אינו רשאי שלא לחתום",
+      "meaning_here": "Closing a blessing with a concluding \"Blessed are You\" formula. Where one is required it must be said, and where it is not, it may not be added.",
+      "move_ids": [
+        "M2"
+      ]
+    },
+    {
+      "term": "lishna me'alya",
+      "kind": "concept",
+      "aramaic": "לישנא מעליא",
+      "meaning_here": "Euphemistic, more pleasant wording. Here it replaces \"evil\" from the verse with \"all things\", and the Gemara proposes \"brightness\" in place of \"darkness\".",
+      "move_ids": [
+        "M7"
+      ]
+    },
+    {
+      "term": "middat yom ba-laylah u-middat laylah ba-yom",
+      "kind": "concept",
+      "aramaic": "להזכיר מדת יום בלילה ומדת לילה ביום",
+      "meaning_here": "Rava's reason: the morning blessing mentions night and the evening blessing mentions day.",
+      "move_ids": [
+        "M8",
+        "M9",
+        "M10"
+      ]
+    },
+    {
+      "term": "ahava rabba",
+      "kind": "concept",
+      "aramaic": "אהבה רבה",
+      "meaning_here": "\"An abounding love\": the opening wording of the second blessing before Shema according to Shmuel, Rabbi Elazar and the baraita's first opinion.",
+      "move_ids": [
+        "M12",
+        "M13",
+        "M14"
+      ]
+    },
+    {
+      "term": "ahavat olam",
+      "kind": "concept",
+      "aramaic": "אהבת עולם",
+      "meaning_here": "\"An eternal love\": the wording the Rabbis require, taken from Jeremiah's verse.",
+      "move_ids": [
+        "M14",
+        "M15",
+        "M16"
+      ]
+    },
+    {
+      "term": "kidkhtiv ka-amrinan",
+      "kind": "formula",
+      "aramaic": "כדכתיב קאמרינן",
+      "meaning_here": "The Gemara's first answer: the liturgy keeps the verse's exact wording. It is refuted at once.",
+      "move_ids": [
+        "M6",
+        "M7"
+      ]
+    },
+    {
+      "term": "ela me'ata",
+      "kind": "formula",
+      "aramaic": "אלא מעתה",
+      "meaning_here": "\"But if so\": this introduces the reductio against the claim that the blessing follows the verse exactly.",
+      "move_ids": [
+        "M7"
+      ]
+    },
+    {
+      "term": "tanya nami hakhi",
+      "kind": "formula",
+      "aramaic": "תניא נמי הכי",
+      "meaning_here": "\"That was also taught\": this introduces a baraita that supports Shmuel's wording.",
+      "move_ids": [
+        "M14"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M4",
+      "kind": "other",
+      "premise_move_ids": [
+        "M1",
+        "M3"
+      ],
+      "explanation": "Rabbi Ya'akov, citing Rabbi Oshaya, gives the wording of the first morning blessing as a received formula. The text gives no argument for it. M6's 'we say as is written' implies the phrase follows a verse, but the Aramaic of this segment only quotes the phrase. M5 challenges the word 'darkness'; M6's defense fails, but Rava (M8) gives a reason that keeps the formula, and Abaye (M10) answers the follow-up objection (M9). The formula is never withdrawn.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M4"
+      ],
+      "explanation": "The Gemara reasons that the blessing should avoid mentioning darkness and say 'creates brightness' instead. M7 strengthens the objection against M6's answer. M8 then defeats it: Rava gives a positive reason to mention darkness, namely mentioning the attribute of night by day. The proposed change does not stand.",
+      "valid_by_its_own_rules": "no",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M5"
+      ],
+      "explanation": "The Gemara answers that the blessing follows the wording of the verse. M7 refutes this from the same verse: 'creates evil' is not recited as written but is replaced by 'all things'. The passage accepts the refutation, since Rava's answer in M8 opens with 'Rather' (אלא). The answer is abandoned.",
+      "valid_by_its_own_rules": "no",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M6"
+      ],
+      "explanation": "A reductio drawn from practice. The second half of the same verse is softened from 'evil' to 'all things', so the principle 'we say as is written' cannot be the rule. By the same reasoning, 'darkness' could be softened to 'brightness'. The refutation succeeds and leads to Rava's new reason.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M8",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M5",
+        "M7",
+        "M4"
+      ],
+      "explanation": "Rava argues that 'darkness' is kept in order to mention the attribute of night by day and the attribute of day by night. M9 challenges the second half (where is day mentioned at night?), and Abaye answers it in M10. Rava's reason stands at the end of the thread.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M8"
+      ],
+      "explanation": "The Gemara accepts that the morning formula mentions night but asks where the evening liturgy mentions day. Abaye (M10) answers by pointing to an evening phrase, so the objection is resolved and does not stand.",
+      "valid_by_its_own_rules": "no",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M10",
+      "kind": "other",
+      "premise_move_ids": [
+        "M9",
+        "M8"
+      ],
+      "explanation": "Abaye points to an existing phrase in the evening liturgy: 'Rolling away light before the darkness and darkness before the light'. It mentions light at night, which satisfies the second half of Rava's reason. This argues from the wording of the established liturgy.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M12",
+      "kind": "other",
+      "premise_move_ids": [
+        "M11",
+        "M1"
+      ],
+      "explanation": "Rav Yehuda, citing Shmuel, gives 'An abounding love' as the wording of the second blessing. This is a transmitted ruling with no derivation given. In the baraita the Rabbis (M15, with their verse M16) hold 'An eternal love', and the passage ends with that dispute unresolved.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M13",
+      "kind": "other",
+      "premise_move_ids": [
+        "M12"
+      ],
+      "explanation": "Support from practice: Rabbi Elazar told his son, Rabbi Pedat, to say 'An abounding love'. It shows the same wording in another sage's instruction. It confirms that a tradition exists but adds no new argument.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M14",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M12"
+      ],
+      "explanation": "A baraita is brought as tannaitic support for Shmuel ('That was also taught'): one says 'An abounding love', not 'An eternal love'. The same baraita records the Rabbis' disagreement (M15), which is left standing. The baraita supports Shmuel only for the view of its anonymous first clause.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M15",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M14",
+        "M16"
+      ],
+      "explanation": "The Rabbis base the wording 'An eternal love' on Jeremiah 31:3 (M16), 'And an eternal love I have loved you', taking the blessing's wording from the verse's own phrase. The anonymous first clause of the baraita (M14) and Shmuel (M12) disagree. The passage does not resolve the dispute.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 11a:24",
+      "target_ref": "Mishneh Torah, Reading the Shema 1:5",
+      "target_work": "Mishneh Torah, Reading the Shema",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 11a:24",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 19",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 11a:24",
+      "target_ref": "Shulchan Arukh, Orach Chayim 236:1",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 11a:24",
+      "target_ref": "Tur, Orach Chayim 236",
+      "target_work": "Tur",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 11b:5",
+      "target_ref": "Mishneh Torah, Reading the Shema 1:6",
+      "target_work": "Mishneh Torah, Reading the Shema",
+      "move_ids": [
+        "M8"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 11b:5",
+      "target_ref": "Shulchan Arukh, Orach Chayim 59:1",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M8"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 11b:5",
+      "target_ref": "Tur, Orach Chayim 59",
+      "target_work": "Tur",
+      "move_ids": [
+        "M8"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 11b:9",
+      "target_ref": "Mishneh Torah, Reading the Shema 1:6",
+      "target_work": "Mishneh Torah, Reading the Shema",
+      "move_ids": [
+        "M14",
+        "M15",
+        "M16"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 11b:9",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 19",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M14",
+        "M15",
+        "M16"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 11b:9",
+      "target_ref": "Shulchan Arukh, Orach Chayim 60:1",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M14",
+        "M15",
+        "M16"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 11b:9",
+      "target_ref": "Tur, Orach Chayim 60",
+      "target_work": "Tur",
+      "move_ids": [
+        "M14",
+        "M15",
+        "M16"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "The Mishnah sets how many blessings surround Shema: two before and one after in the morning, and two before and two after in the evening. It adds that a blessing fixed as long may not be shortened, and one fixed as short may not be lengthened. The Gemara then asks what the two morning blessings before Shema actually say. For the first, Rabbi Ya'akov, citing Rabbi Oshaya, gives \"Who forms light and creates darkness.\" The Gemara asks why it does not say \"creates brightness\" instead. Its first answer, \"we say as it is written,\" is refuted from the same verse: there \"creates evil\" is replaced by a gentler phrase. Rava then explains that darkness is kept so that night is mentioned by day and day by night. Abaye shows where day is mentioned at night (\"Rolling away light before the darkness…\"), and Rava's reason stands. For the second blessing, Rav Yehuda, citing Shmuel, says \"An abounding love.\" Rabbi Elazar's instruction to his son Rabbi Pedat and the opening clause of a baraita support this wording. In the same baraita the Rabbis say \"An eternal love,\" based on a verse, and the passage ends without deciding between the two wordings.",
+    "open_questions": [
+      "Does the Mishnah's rule on long and short blessings (and on whether to add a closing formula) apply to particular blessings around Shema? The passage never says which blessings are 'long' and which are 'short'.",
+      "Rava's reason works in both directions: night mentioned by day and day mentioned by night. Is that a reason in its own right for the wording, or only an explanation after the fact of a wording already in use? The passage does not say.",
+      "Why does the Gemara drop 'we say as it is written' once one counterexample from the same verse is shown? Could a narrower version of that principle have survived?",
+      "The supports for 'An abounding love' (Rabbi Elazar to Rabbi Pedat, and the baraita's opening clause) do not answer the Rabbis' verse. Does the passage mean these supports to outweigh a verse-based argument, or does it simply leave both wordings in place?",
+      "The second blessing is discussed only for the morning. Does the 'abounding love' versus 'eternal love' dispute also cover the evening blessings? The passage does not address this."
+    ],
+    "reading_notes": [
+      "The verse behind 'Who forms light and creates darkness' is never quoted in these segments. That the blessing follows a verse comes from the Gemara's own answer ('we say as it is written'). Naming the verse, and the replacement of 'creates evil' with 'all things', relies on the reconstruction and the translation, not on a quotation here.",
+      "Rabbi Ya'akov citing Rabbi Oshaya comes from the move summary. The quoted Aramaic contains only the blessing formula itself.",
+      "The literal translation of Rava's statement ('the attribute of day at night and the attribute of night during the day') puts the morning half second. It is our reading that applies the morning half to 'creates darkness' and leaves the evening half to Abaye.",
+      "The inference table marks the challenges in moves M5 and M9 as 'no' (not valid). This should be read as 'answered within the passage', not as 'badly formed'. M5 in particular is never shown to be wrong; Rava simply gives a positive reason to keep 'darkness'.",
+      "In dispute D1, Shmuel and the baraita's anonymous opening clause hold the same view. They are listed separately only because one is an amora and the other a tanna. In substance this is a two-way dispute: 'abounding love' against 'eternal love'.",
+      "Identifying the Rabbis' verse as Jeremiah 31:3 comes from the analysis. The text introduces it only with 'and so it says'.",
+      "The codification references only show where later codes take up these segments. They are not used here to settle the dispute, and the passage itself leaves the second blessing's wording undecided."
+    ]
+  },
+  "verification": {
+    "moves": 16,
+    "verified": 16,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": [
+      "Berakhot 11a:27"
+    ]
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 5323,
+        "output": 4450,
+        "calls": 1,
+        "seconds": 34.3
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 8714,
+        "output": 2186,
+        "calls": 1,
+        "seconds": 18.4
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 8184,
+        "output": 3079,
+        "calls": 1,
+        "seconds": 29.1
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 8582,
+        "output": 1815,
+        "calls": 1,
+        "seconds": 18.8
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 16,
+    "verified_moves": 16,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 0.923,
+    "disputes": 2,
+    "inferences": 11,
+    "tokens_in": 30803,
+    "tokens_out": 11530,
+    "calls": 4,
+    "seconds": 82.2
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

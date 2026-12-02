@@ -1,0 +1,543 @@
+{
+  "ref": "Berakhot 4a:19-4b:5",
+  "segments": [
+    "Berakhot 4a:19",
+    "Berakhot 4b:1",
+    "Berakhot 4b:2",
+    "Berakhot 4b:3",
+    "Berakhot 4b:4",
+    "Berakhot 4b:5"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:04:10+00:00",
+  "topic": "Why the Rabbis set the evening Shema deadline at midnight, and why the baraita threatens death to anyone who transgresses",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 4a:19",
+      "kind": "mishnah",
+      "speaker": "the Rabbis",
+      "speaker_era": "tanna",
+      "quote_aramaic": "וחכמים אומרים עד חצות",
+      "quote_en": "And the Rabbis say: until midnight.",
+      "summary": "The Gemara quotes the Mishnah's ruling by the Rabbis that the evening Shema may be recited until midnight.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 4a:19",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "חכמים כמאן סבירא להו",
+      "quote_en": "In accordance with whose do they hold",
+      "summary": "The Gemara asks whose view of the verse the Rabbis follow.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 4a:19",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אי כרבי אליעזר סבירא להו לימרו כרבי אליעזר",
+      "quote_en": "If in accordance with Rabbi Eliezer, let say in accordance with Rabbi Eliezer,",
+      "summary": "If the Rabbis followed Rabbi Eliezer, they should have stated his time limit, not midnight.",
+      "responds_to": [
+        "M1",
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 4b:1",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ואי כרבן גמליאל סבירא להו לימרו כרבן גמליאל",
+      "quote_en": "And if in accordance with Rabban Gamliel let say in accordance with Rabban Gamliel.",
+      "summary": "If the Rabbis followed Rabban Gamliel, they should have stated his time limit, not midnight.",
+      "responds_to": [
+        "M1",
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 4b:2",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "לעולם כרבן גמליאל סבירא להו והא דקא אמרי עד חצות כדי להרחיק את האדם מן העבירה",
+      "quote_en": "Actually, hold in accordance with Rabban Gamliel, that they say until midnight is to distance a person from transgression.",
+      "summary": "The Rabbis actually agree with Rabban Gamliel; midnight is a protective limit meant to keep people away from transgression.",
+      "responds_to": [
+        "M2",
+        "M3",
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 4b:2",
+      "kind": "support",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "כדתניא חכמים עשו סייג לדבריהם כדי שלא יהא אדם בא מן השדה בערב",
+      "quote_en": "As it was taught the Rabbis created a “fence” for their pronouncements",
+      "summary": "A baraita supports the answer: the Sages made a fence so that a worker coming home would not put off Shema, fall asleep, and miss it. Instead he goes to the synagogue, studies, recites Shema and prays, and only then eats.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 4b:3",
+      "kind": "baraita",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "וכל העובר על דברי חכמים חייב מיתה",
+      "quote_en": "Anyone who transgresses the pronouncements of the Sages is liable to death",
+      "summary": "The baraita ends by saying that anyone who transgresses the Sages' words is liable to death.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 4b:4",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מאי שנא בכל דוכתא דלא קתני חייב מיתה ומאי שנא הכא דקתני חייב מיתה",
+      "quote_en": "What is different in all places that it is not taught that one is liable the death penalty and what is different here that it is taught that he is liable to death penalty?",
+      "summary": "The Gemara asks why this baraita threatens death when other places do not.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 4b:5",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "איבעית אימא משום דאיכא אונס שינה",
+      "quote_en": "If you wish, say overcome by sleep,",
+      "summary": "First answer: the risk of being overcome by sleep is real, so the warning is stronger.",
+      "responds_to": [
+        "M8"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 4b:5",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ואיבעית אימא לאפוקי ממאן דאמר תפלת ערבית רשות קא משמע לן דחובה",
+      "quote_en": "And if you wish, say to exclude he who says that the evening prayer is optional.",
+      "summary": "Second answer: the strong wording rejects the view that the evening prayer is optional and teaches that it is obligatory.",
+      "responds_to": [
+        "M8"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Whose reading of 'when you lie down' do the Rabbis follow, and why do they set the limit at midnight?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "Why does the baraita threaten death here when other places do not?",
+      "move_ids": [
+        "M7",
+        "M8",
+        "M9",
+        "M10"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "Do the Rabbis, who set the deadline for the evening Shema at midnight, follow Rabbi Eliezer's or Rabban Gamliel's reading of 'when you lie down'? Does their midnight limit disagree with both of them?",
+      "positions": [
+        {
+          "holder": "the Rabbis",
+          "holder_era": "tanna",
+          "view": "The evening Shema may be recited until midnight.",
+          "move_ids": [
+            "M1",
+            "M5"
+          ]
+        },
+        {
+          "holder": "Rabbi Eliezer",
+          "holder_era": "tanna",
+          "view": "According to the Gemara's challenge, his reading of 'when you lie down' would give a different time limit, not midnight.",
+          "move_ids": [
+            "M3"
+          ]
+        },
+        {
+          "holder": "Rabban Gamliel",
+          "holder_era": "tanna",
+          "view": "According to the Gemara's challenge, his reading of 'when you lie down' would give a different time limit, not midnight.",
+          "move_ids": [
+            "M4",
+            "M5"
+          ]
+        }
+      ],
+      "status": "reconciled_by_distinction",
+      "resolution": "The Gemara answers 'le'olam': the Rabbis actually hold like Rabban Gamliel. Midnight is a protective fence, and a baraita about the worker coming home from the field supports this.",
+      "resolution_move_ids": [
+        "M5",
+        "M6"
+      ],
+      "distinction": "The Rabbis hold like Rabban Gamliel on the underlying law. Their midnight limit is a fence (seyag) set to keep a person from transgression. It does not redefine the basic time limit."
+    },
+    {
+      "id": "D2",
+      "question": "Why does the baraita threaten death for transgressing the Sages' words here, when other places do not?",
+      "positions": [
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "First answer: the risk of being overcome by sleep is real, so the stronger warning is needed.",
+          "move_ids": [
+            "M9"
+          ]
+        },
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "Second answer: the strong wording rejects the view that the evening prayer is optional and teaches that it is obligatory.",
+          "move_ids": [
+            "M10"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The Gemara gives both explanations as alternatives ('if you wish, say...') and does not choose between them.",
+      "resolution_move_ids": [
+        "M9",
+        "M10"
+      ],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "chatzot",
+      "kind": "concept",
+      "aramaic": "עד חצות",
+      "meaning_here": "Until midnight: the Rabbis' deadline for reciting the evening Shema.",
+      "move_ids": [
+        "M1",
+        "M5"
+      ]
+    },
+    {
+      "term": "harchakah min ha-aveirah",
+      "kind": "concept",
+      "aramaic": "כדי להרחיק את האדם מן העבירה",
+      "meaning_here": "Keeping a person away from transgression. This is the reason for the earlier midnight limit.",
+      "move_ids": [
+        "M5"
+      ]
+    },
+    {
+      "term": "seyag",
+      "kind": "concept",
+      "aramaic": "סייג",
+      "meaning_here": "A fence the Sages put around their rulings: a stricter limit that protects the underlying obligation.",
+      "move_ids": [
+        "M6"
+      ]
+    },
+    {
+      "term": "chayav mitah",
+      "kind": "concept",
+      "aramaic": "חייב מיתה",
+      "meaning_here": "Liable to death: the baraita's warning against anyone who transgresses the Sages' words.",
+      "move_ids": [
+        "M7",
+        "M8"
+      ]
+    },
+    {
+      "term": "ones shena",
+      "kind": "concept",
+      "aramaic": "אונס שינה",
+      "meaning_here": "Being overcome by sleep against one's will. This is the first explanation for the severe warning.",
+      "move_ids": [
+        "M9"
+      ]
+    },
+    {
+      "term": "tefillat arvit reshut",
+      "kind": "concept",
+      "aramaic": "תפלת ערבית רשות",
+      "meaning_here": "The view that the evening prayer is optional. The second explanation rejects it and teaches that the prayer is obligatory (chova).",
+      "move_ids": [
+        "M10"
+      ]
+    },
+    {
+      "term": "le'olam",
+      "kind": "formula",
+      "aramaic": "לעולם",
+      "meaning_here": "'Actually': it opens the answer that the Rabbis really hold like Rabban Gamliel.",
+      "move_ids": [
+        "M5"
+      ]
+    },
+    {
+      "term": "i ba'it eima",
+      "kind": "formula",
+      "aramaic": "איבעית אימא",
+      "meaning_here": "'If you wish, say': it introduces two alternative answers that are left side by side.",
+      "move_ids": [
+        "M9",
+        "M10"
+      ]
+    },
+    {
+      "term": "ka mashma lan",
+      "kind": "formula",
+      "aramaic": "קא משמע לן",
+      "meaning_here": "'It teaches us': the strong wording comes to teach that the evening prayer is obligatory.",
+      "move_ids": [
+        "M10"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M3",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M1",
+        "M2"
+      ],
+      "explanation": "The first half of a dilemma. If the Rabbis read 'when you lie down' as Rabbi Eliezer does, they should have given his time limit, not midnight. Midnight matches neither known reading, so the Gemara assumes a ruling should follow from the reading it rests on. The objection is answered by M5.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M1",
+        "M2"
+      ],
+      "explanation": "The second half of the dilemma. If the Rabbis follow Rabban Gamliel's reading (the whole night), they should allow recitation until dawn. Together with M3, this means midnight cannot be explained as a reading of the verse alone. Answered by M5.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M1",
+        "M3",
+        "M4"
+      ],
+      "explanation": "Resolves the dilemma. The Rabbis really hold like Rabban Gamliel, so by the verse the time runs all night. Midnight is a protective limit set earlier, 'to distance a person from transgression.' The gap between the verse-based time and the stated time is explained as a rabbinic fence, not as a different reading of the verse.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M5"
+      ],
+      "explanation": "A baraita ('כדתניא') backs up M5. It says outright that the Sages made a fence so that a worker would not put off Shema, fall asleep and miss it all night. Instead he goes to the synagogue, recites Shema and prays, and only then eats. A tannaitic source thus confirms that midnight is a fence.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M6"
+      ],
+      "explanation": "The end of the baraita sets a severe penalty: anyone who transgresses the Sages' words is liable to death. The Gemara questions this wording in M8. The question is answered by M9 and M10, so it does not leave the statement contested.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M7",
+        "M8"
+      ],
+      "explanation": "First of two alternative answers ('איבעית אימא') to M8. Because the danger of being 'overcome by sleep' is real, this fence is more likely to be broken. That justifies a harsher warning here than elsewhere. The answer rests on reasoning about the case itself.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M10",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M7",
+        "M8"
+      ],
+      "explanation": "Second alternative answer to M8. The strong wording is there to exclude the view that the evening prayer is optional, teaching that it is obligatory. The unusual language is read as aimed at a rival opinion. The passage offers both answers and rejects neither.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 4b:2",
+      "target_ref": "Mishneh Torah, Prayer and the Priestly Blessing 6:7",
+      "target_work": "Mishneh Torah, Prayer and the Priestly Blessing",
+      "move_ids": [
+        "M5",
+        "M6"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 4b:2",
+      "target_ref": "Shulchan Arukh, Orach Chayim 235:2",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M5",
+        "M6"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 4b:2",
+      "target_ref": "Tur, Orach Chayim 235",
+      "target_work": "Tur",
+      "move_ids": [
+        "M5",
+        "M6"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "The Mishnah has the Rabbis say the evening Shema may be recited \"until midnight.\" The Gemara asks whose reading of the verse they follow. If they follow Rabbi Eliezer, they should give his time limit. If they follow Rabban Gamliel, they should give his. Midnight seems to match neither. The Gemara answers \"le'olam\": the Rabbis actually hold like Rabban Gamliel. They state midnight as a fence, \"to distance a person from transgression.\" A baraita supports this: a worker coming home from the field might put off the Shema, fall asleep and miss it, so he should go to the synagogue, recite and pray, and only then eat. So this is not a real three-way dispute. The two are reconciled by separating the underlying time limit from the protective fence. The baraita ends by saying that anyone who breaks the Sages' words is \"liable to death.\" The Gemara asks why such harsh language appears here and nowhere else. It gives two alternative answers (\"if you wish, say…\") and does not choose between them: either because being overcome by sleep is a real risk, or to exclude the view that the evening prayer is optional and teach that it is obligatory.",
+    "open_questions": [
+      "The moves never say what time limit Rabbi Eliezer's reading gives. They only say it is 'not midnight.' So the dilemma in M3 rests on a premise these artifacts do not spell out.",
+      "The second answer (M10) is about the evening prayer, not the Shema. Is the death threat aimed at the prayer step in the baraita's sequence rather than at the Shema deadline? And if so, how does that fit with the first answer, which seems aimed at the risk of sleeping through the Shema?",
+      "Are the two 'if you wish' answers meant to be competing explanations or compatible ones? The passage does not say, and the analysis here leaves D2 as 'stands' without choosing.",
+      "M8 contrasts this baraita with 'all places' that do not threaten death. The passage does not say which places those are, so we cannot judge how unusual this baraita really is.",
+      "The passage does not say whether 'liable to death' is a literal penalty or a rhetorical one. This analysis does not settle it."
+    ],
+    "reading_notes": [
+      "Inference M4 describes Rabban Gamliel's reading as 'the whole night' / until dawn. That content does not appear in the quoted literal text of M4. It is probably supplied from the explanatory gloss or the surrounding Mishnah, so it is not the Gemara's own wording in this segment.",
+      "In M6 the Aramaic quote and the English quote do not cover the same span. The Aramaic continues to 'so that a person would not come from the field in the evening,' but the English stops at 'created a fence for their pronouncements.' The details about falling asleep, going to the synagogue and eating come from the summary, not from a quoted span.",
+      "In M9 the literal translation reads only 'If you wish, say overcome by sleep.' The link 'because there is' and the reasoning that a fence likely to be broken needs a harsher warning are this analysis's reconstruction, not stated words.",
+      "M7 is listed with no responds_to and as a separate move. It is really the end of the same baraita cited in M6, and the inference graph treats it that way (premise M6). It is assigned to both threads because it closes the fence argument and also triggers the second question.",
+      "Treating D1 as 'reconciled_by_distinction' rather than a standing dispute depends on the 'le'olam' answer in M5. The Rabbis' midnight is read as a fence (seyag) on top of Rabban Gamliel's underlying limit, not as a third reading of the verse.",
+      "M10 has been rendered as 'the evening prayer' (tefillat arvit). If that term were taken more broadly, as the whole evening service including the Shema, the relation between the two answers in D2 would change.",
+      "The codification links (Mishneh Torah, Tur, Shulchan Arukh) are carried over from upstream metadata. The passage itself does not cite them, and they play no part in this reading."
+    ]
+  },
+  "verification": {
+    "moves": 10,
+    "verified": 10,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 4786,
+        "output": 3038,
+        "calls": 1,
+        "seconds": 23.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 6944,
+        "output": 2505,
+        "calls": 1,
+        "seconds": 25.1
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 6414,
+        "output": 1463,
+        "calls": 1,
+        "seconds": 15.6
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 5882,
+        "output": 1992,
+        "calls": 1,
+        "seconds": 20.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 10,
+    "verified_moves": 10,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 2,
+    "inferences": 7,
+    "tokens_in": 24026,
+    "tokens_out": 8998,
+    "calls": 4,
+    "seconds": 69.9
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

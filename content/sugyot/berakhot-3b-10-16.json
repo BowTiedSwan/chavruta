@@ -1,0 +1,615 @@
+{
+  "ref": "Berakhot 3b:10-16",
+  "segments": [
+    "Berakhot 3b:10",
+    "Berakhot 3b:11",
+    "Berakhot 3b:12",
+    "Berakhot 3b:13",
+    "Berakhot 3b:14",
+    "Berakhot 3b:15",
+    "Berakhot 3b:16"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:01:47+00:00",
+  "topic": "How many watches make up the night: four according to Rabbi, three according to Rabbi Natan, with each side's proof-texts and how the other side reads them",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 3b:10",
+      "kind": "baraita",
+      "speaker": "Rabbi",
+      "speaker_era": "tanna",
+      "quote_aramaic": "תנו רבנן ארבע משמרות הוי הלילה דברי רבי",
+      "quote_en": "The night is comprised of four watches; the statement of Rabbi",
+      "summary": "A baraita gives Rabbi's view that the night has four watches.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 3b:10",
+      "kind": "statement",
+      "speaker": "Rabbi Natan",
+      "speaker_era": "tanna",
+      "quote_aramaic": "רבי נתן אומר שלש",
+      "quote_en": "Rabbi Natan says: three",
+      "summary": "In the same baraita, Rabbi Natan disagrees and says the night has three watches.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 3b:11",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מאי טעמיה דרבי נתן",
+      "quote_en": "What is Rabbi Natan’s reasoning?",
+      "summary": "The Gemara asks what Rabbi Natan bases his view on.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 3b:11",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "דכתיב ויבא גדעון ומאה איש אשר אתו בקצה המחנה ראש האשמרת התיכונה",
+      "quote_en": "",
+      "summary": "The Gemara answers with the verse in which Gideon arrives at the beginning of 'the middle watch'.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [
+        "the verse about Gideon at the beginning of the middle watch"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 3b:11",
+      "kind": "support",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "תנא אין תיכונה אלא שיש לפניה ולאחריה",
+      "quote_en": "It was taught Middle means nothing other than there is one before it and one after it.",
+      "summary": "A tannaitic teaching adds that 'middle' means one watch before it and one after it, which implies three watches.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 3b:12",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ורבי מאי תיכונה אחת מן התיכונה שבתיכונות",
+      "quote_en": "And Rabbi what middle one of the middle",
+      "summary": "The Gemara gives Rabbi's reply that 'middle' could mean one of the two middle watches, so the verse proves nothing.",
+      "responds_to": [
+        "M4",
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 3b:13",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ורבי נתן מי כתיב תיכונה שבתיכונות תיכונה כתיב",
+      "quote_en": "The middle is written.",
+      "summary": "Rabbi Natan answers back that the verse says 'the middle' watch, not 'one of the middle' watches.",
+      "responds_to": [
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 3b:14",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מאי טעמיה דרבי",
+      "quote_en": "What is Rabbi reasoning?",
+      "summary": "The Gemara asks what Rabbi bases his view on.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 3b:14",
+      "kind": "answer",
+      "speaker": "Rabbi Yehoshua ben Levi",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רבי זריקא אמר רבי אמי אמר רבי יהושע בן לוי כתוב אחד אומר חצות לילה אקום להודות לך",
+      "quote_en": "Rabbi Zerika said Rabbi Ami said Rabbi Yehoshua ben Levi said",
+      "summary": "Through a chain of transmitters, Rabbi Yehoshua ben Levi sets two verses side by side, 'at midnight I rise' and 'my eyes forestall the watches', and concludes that they fit together only if the night has four watches.",
+      "responds_to": [
+        "M8"
+      ],
+      "cites": [
+        "At midnight I rise to give thanks for Your righteous laws",
+        "My eyes forestall the watches"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 3b:15",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ורבי נתן סבר לה כרבי יהושע",
+      "quote_en": "And Rabbi Natan holds in accordance with Rabbi Yehoshua",
+      "summary": "The Gemara answers for Rabbi Natan that he follows Rabbi Yehoshua, which lets him read the two verses together without four watches.",
+      "responds_to": [
+        "M9"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 3b:15",
+      "kind": "mishnah",
+      "speaker": "Rabbi Yehoshua",
+      "speaker_era": "tanna",
+      "quote_aramaic": "דתנן רבי יהושע אומר עד שלש שעות שכן דרך מלכים לעמוד בשלש שעות",
+      "quote_en": "Rabbi Yehoshua says: until the third hour as it is the custom of kings to rise during the third hour.",
+      "summary": "The Gemara quotes the Mishnah in which Rabbi Yehoshua says that kings rise at the third hour of the day.",
+      "responds_to": [
+        "M10"
+      ],
+      "cites": [
+        "the Mishnah"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M12",
+      "segment_ref": "Berakhot 3b:15",
+      "kind": "resolution",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "שית דליליא ותרתי דיממא הוו להו שתי משמרות",
+      "quote_en": "six hours of the night and two hours of the day, two watches.",
+      "summary": "Rising at midnight, David is up six hours of night and two of day before kings rise, which makes two four-hour watches, so the verses agree with three watches.",
+      "responds_to": [
+        "M9",
+        "M10",
+        "M11"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M13",
+      "segment_ref": "Berakhot 3b:16",
+      "kind": "answer",
+      "speaker": "Rav Ashi",
+      "speaker_era": "amora",
+      "quote_aramaic": "רב אשי אמר משמרה ופלגא נמי משמרות קרו להו",
+      "quote_en": "One and one-half watches are still called watches",
+      "summary": "Rav Ashi offers another answer for Rabbi Natan: a watch and a half can also be called 'watches' in the plural, so rising at midnight still fits.",
+      "responds_to": [
+        "M9"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "How many watches is the night divided into?",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "What is Rabbi Natan's source for three watches, and does the Gideon verse prove it?",
+      "move_ids": [
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7"
+      ]
+    },
+    {
+      "id": "T3",
+      "question": "What is Rabbi's source for four watches, and how does Rabbi Natan read the same verses?",
+      "move_ids": [
+        "M8",
+        "M9",
+        "M10",
+        "M11",
+        "M12",
+        "M13"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "Into how many watches is the night divided?",
+      "positions": [
+        {
+          "holder": "Rabbi",
+          "holder_era": "tanna",
+          "view": "The night has four watches. The Gemara grounds this in the two verses from Psalms ('at midnight I rise' and 'my eyes forestall the watches').",
+          "move_ids": [
+            "M1",
+            "M8",
+            "M9"
+          ]
+        },
+        {
+          "holder": "Rabbi Natan",
+          "holder_era": "tanna",
+          "view": "The night has three watches. The Gemara grounds this in the Gideon verse's 'middle watch'.",
+          "move_ids": [
+            "M2",
+            "M3",
+            "M4",
+            "M5"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The Gemara gives each side's reasoning and answers each side's verse from the other side's view. It does not decide between Rabbi and Rabbi Natan.",
+      "resolution_move_ids": [],
+      "distinction": ""
+    },
+    {
+      "id": "D2",
+      "question": "Does 'the middle watch' in the Gideon verse prove there are three watches?",
+      "positions": [
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "Speaking for Rabbi: 'middle' can mean one of the two middle watches out of four, so the verse proves nothing.",
+          "move_ids": [
+            "M6"
+          ]
+        },
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "Speaking for Rabbi Natan: the verse says 'the middle', not 'one of the middle ones'. 'Middle' means one watch before it and one after it, so there are three.",
+          "move_ids": [
+            "M5",
+            "M7"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The exchange ends with Rabbi Natan's reply that 'the middle' is what is written. The Gemara does not say whether Rabbi's reading has been refuted.",
+      "resolution_move_ids": [
+        "M7"
+      ],
+      "distinction": ""
+    },
+    {
+      "id": "D3",
+      "question": "Do the verses 'at midnight I rise' and 'my eyes forestall the watches' require four watches?",
+      "positions": [
+        {
+          "holder": "Rabbi Yehoshua ben Levi",
+          "holder_era": "amora",
+          "view": "Yes. Rising at midnight fits 'forestalling the watches' (two watches before dawn) only if the night has four watches.",
+          "move_ids": [
+            "M9"
+          ]
+        },
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "Speaking for Rabbi Natan, following Rabbi Yehoshua: kings rise at the third hour of the day. David, rising at midnight, has six night hours and two day hours, which make two four-hour watches.",
+          "move_ids": [
+            "M10",
+            "M11",
+            "M12"
+          ]
+        },
+        {
+          "holder": "Rav Ashi",
+          "holder_era": "amora",
+          "view": "Speaking for Rabbi Natan: a watch and a half can also be called 'watches', so rising at midnight still fits with three watches.",
+          "move_ids": [
+            "M13"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The Gemara gives two different ways for Rabbi Natan to read the verses, one anonymous and one from Rav Ashi, so the verses do not force four watches. The underlying disagreement is not decided.",
+      "resolution_move_ids": [
+        "M12",
+        "M13"
+      ],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "mishmarot",
+      "kind": "concept",
+      "aramaic": "משמרות",
+      "meaning_here": "The 'watches' into which the night is divided. The tannaim disagree on how many there are: four or three.",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M9",
+        "M12",
+        "M13"
+      ]
+    },
+    {
+      "term": "ashmoret ha-tikhona",
+      "kind": "concept",
+      "aramaic": "האשמרת התיכונה",
+      "meaning_here": "'The middle watch' in the Gideon verse. Rabbi Natan uses it to show there are three watches.",
+      "move_ids": [
+        "M4",
+        "M5",
+        "M6",
+        "M7"
+      ]
+    },
+    {
+      "term": "tikhona she-ba-tikhonot",
+      "kind": "concept",
+      "aramaic": "תיכונה שבתיכונות",
+      "meaning_here": "'One of the middle watches': Rabbi's reading, under which a four-watch night has two middle watches.",
+      "move_ids": [
+        "M6",
+        "M7"
+      ]
+    },
+    {
+      "term": "chatzot layla",
+      "kind": "concept",
+      "aramaic": "חצות לילה",
+      "meaning_here": "Midnight, the time David rose according to the Psalms verse. It is the basis for working out the number of watches.",
+      "move_ids": [
+        "M9",
+        "M12"
+      ]
+    },
+    {
+      "term": "derekh melakhim",
+      "kind": "concept",
+      "aramaic": "דרך מלכים",
+      "meaning_here": "The custom of kings to rise at the third hour of the day (Rabbi Yehoshua). It lets Rabbi Natan count David's 'watches' up to the time kings rise.",
+      "move_ids": [
+        "M11",
+        "M12"
+      ]
+    },
+    {
+      "term": "mishmara u-falga",
+      "kind": "concept",
+      "aramaic": "משמרה ופלגא",
+      "meaning_here": "A watch and a half. Rav Ashi says this span can also be called 'watches' in the plural.",
+      "move_ids": [
+        "M13"
+      ]
+    },
+    {
+      "term": "mi kativ ... kativ",
+      "kind": "formula",
+      "aramaic": "מי כתיב",
+      "meaning_here": "A rebuttal from the exact wording of the verse: 'Is X written? Y is written.'",
+      "move_ids": [
+        "M7"
+      ]
+    },
+    {
+      "term": "ha keitzad",
+      "kind": "formula",
+      "aramaic": "הא כיצד",
+      "meaning_here": "'How can this be?' It introduces the way two apparently conflicting verses are made to agree.",
+      "move_ids": [
+        "M9"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M4",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2",
+        "M3"
+      ],
+      "explanation": "The Gemara grounds Rabbi Natan's three watches in the verse's phrase 'the middle watch' (Judges 7:19). A single 'middle' implies an odd number of watches, with one on each side. M6 objects to this reading. M7 answers the objection from the verse's wording, and the passage does not reopen it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M4"
+      ],
+      "explanation": "A tannaitic teaching defines the term: 'middle' means only that one watch comes before it and one after it. This makes the verse fit exactly three watches. It backs up the reading in M4.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M4",
+        "M5"
+      ],
+      "explanation": "On Rabbi's behalf, the Gemara offers another reading of the same word: 'middle' could mean one of the two middle watches in a four-watch night, so the verse proves nothing. M7 rejects this because the verse says 'the middle', not 'the middle of the middle ones'. The passage gives no reply for Rabbi, so M7's objection stands.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M4",
+        "M6"
+      ],
+      "explanation": "This argument rests on the exact wording. The verse does not say 'the middle of the middle ones'; it says simply 'the middle'. That excludes Rabbi's alternative and restores the three-watch reading. The passage does not answer it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "contradiction_between_sources",
+      "premise_move_ids": [
+        "M8"
+      ],
+      "explanation": "Rabbi Yehoshua ben Levi sets two verses side by side. One says 'at midnight I rise'; the other says 'my eyes forestall the watches', which is plural, so at least two. He reconciles them by saying the night has four watches, so that midnight comes two watches before dawn. M10/M12 and M13 then reconcile the same verses under a three-watch night. Those alternative answers stand unanswered, so the claim that the verses require four watches is contested.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M10",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M9",
+        "M11"
+      ],
+      "explanation": "The Gemara reconciles the verses for Rabbi Natan by adopting Rabbi Yehoshua's Mishnah (M11): kings rise at the third hour of the day. This changes the point of comparison: the 'watches' are counted up to when kings rise, not up to dawn.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M12",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M9",
+        "M10",
+        "M11"
+      ],
+      "explanation": "This is a calculation. Rising at midnight, David is awake six hours of the night and two hours of the day before kings rise. That makes eight hours, or two four-hour watches under a three-watch night, so 'forestall the watches' fits Rabbi Natan.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M13",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M9"
+      ],
+      "explanation": "Rav Ashi argues from ordinary language that a watch and a half can also be called 'watches' in the plural. Rising at midnight in a three-watch night puts David a watch and a half before dawn, so the verses fit without four watches.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "The passage asks how many watches the night has. A baraita gives Rabbi's view of four watches and Rabbi Natan's view of three. The Gemara grounds Rabbi Natan's view in the Gideon verse's 'the middle watch'. A tannaitic teaching adds that 'middle' means one watch before it and one after it. On Rabbi's behalf, the Gemara replies that this could be one of the two middle watches. The reply for Rabbi Natan is that the verse says 'the middle', not 'the middle of the middle ones', and the passage gives no answer to that. For Rabbi, Rabbi Yehoshua ben Levi, through Rabbi Zerika and Rabbi Ami, pairs 'at midnight I rise' with 'my eyes forestall the watches', which fit together only if the night has four watches. The Gemara gives Rabbi Natan two ways to fit these verses to three watches. In the first, he follows Rabbi Yehoshua's Mishnah that kings rise at the third hour, so six night hours and two day hours make two watches. In the second, Rav Ashi says a watch and a half can also be called 'watches'. The basic dispute between Rabbi and Rabbi Natan is left undecided. Each side's proof-text is answered or neutralised, but no ruling is given.",
+    "open_questions": [
+      "After M7 ('the middle' is what is written), has Rabbi's reading of the Gideon verse been rejected, or has the exchange just stopped? The passage gives no further reply for Rabbi, but it also never says his position falls.",
+      "Does 'Rabbi Natan holds in accordance with Rabbi Yehoshua' (M10) report Rabbi Natan's actual view, or is it a link the Gemara builds so his position can survive the verses?",
+      "Is Rav Ashi's answer (M13) offered because the first answer (M10-M12) is weak, or is it simply a separate alternative? The passage does not say why a second answer is needed.",
+      "Once Rabbi Natan can reconcile the Psalms verses, does Rabbi have any remaining proof of four watches inside this passage, or does his view rest only on the baraita?"
+    ],
+    "reading_notes": [
+      "The calculations in M12 and M13 (four-hour watches; midnight falling halfway through the second watch, so 'a watch and a half' remains) assume a twelve-hour night of equal hours. That assumption is my reconstruction. The text quoted here does not state it.",
+      "M5 is a tannaitic teaching ('it was taught'). It is recorded with speaker 'stam' and era 'tanna', meaning an anonymous baraita voice, not the Gemara's own anonymous voice.",
+      "M6 and M7 are the Gemara's anonymous voice arguing for Rabbi and for Rabbi Natan. They are not statements by those tannaim. The same is true of the 'stam' positions in D2 and D3.",
+      "In D3, Rabbi Yehoshua ben Levi is explaining Rabbi's reasoning. His proof rests on reading the plural 'watches' as at least two full watches before dawn. Rav Ashi's answer challenges exactly that point.",
+      "'Forestall the watches' is a translation, and the argument depends on the plural. The verse 'my eyes forestall the watches' is cited in M9's summary but is not included in that move's Aramaic quote.",
+      "Several English quotes are fragmentary or empty. M4 has no English quote, M6's English is a partial phrase, and M9's English quote covers only the chain of transmission. So the English wording of the proof-verses is not directly backed by the quoted segments.",
+      "M11 quotes Rabbi Yehoshua's Mishnah only for its fact that kings rise at the third hour. Its original setting is not developed in this passage."
+    ]
+  },
+  "verification": {
+    "moves": 13,
+    "verified": 13,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 4569,
+        "output": 4282,
+        "calls": 1,
+        "seconds": 32.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 7359,
+        "output": 2355,
+        "calls": 1,
+        "seconds": 20.4
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 6829,
+        "output": 1703,
+        "calls": 1,
+        "seconds": 15.7
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 6749,
+        "output": 1878,
+        "calls": 1,
+        "seconds": 18.3
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 13,
+    "verified_moves": 13,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 3,
+    "inferences": 8,
+    "tokens_in": 25506,
+    "tokens_out": 10218,
+    "calls": 4,
+    "seconds": 71.2
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

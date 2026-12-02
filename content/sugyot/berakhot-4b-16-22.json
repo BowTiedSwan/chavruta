@@ -1,0 +1,560 @@
+{
+  "ref": "Berakhot 4b:16-22",
+  "segments": [
+    "Berakhot 4b:16",
+    "Berakhot 4b:17",
+    "Berakhot 4b:18",
+    "Berakhot 4b:19",
+    "Berakhot 4b:20",
+    "Berakhot 4b:21",
+    "Berakhot 4b:22"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:04:47+00:00",
+  "topic": "Why reciting Psalm 145 (tehilla leDavid / ashrei) three times daily is especially valued, and why it has no verse beginning with nun",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 4b:16",
+      "kind": "statement",
+      "speaker": "Rabbi Elazar",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רבי אלעזר אמר רבי אבינא כל האומר תהלה לדוד בכל יום שלש פעמים מובטח לו שהוא בן העולם הבא",
+      "quote_en": "Anyone who recites: “A Psalm of David” three times every day is assured of the World-to-Come.",
+      "summary": "Rabbi Elazar, citing Rabbi Avina, says that anyone who recites Psalm 145 three times every day is assured of the World-to-Come.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 4b:17",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מאי טעמא",
+      "quote_en": "What is the reason",
+      "summary": "The Gemara asks why this particular psalm carries such weight.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 4b:18",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אילימא משום דאתיא באלף בית",
+      "quote_en": "If you say that it is because it is arranged alphabetically,",
+      "summary": "The Gemara proposes that the reason is the psalm's alphabetical arrangement.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 4b:18",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "נימא אשרי תמימי דרך דאתיא בתמניא אפין",
+      "quote_en": "let us say: “Happy are they who are upright in the way” where appears eight times",
+      "summary": "The Gemara objects that if the alphabet were the reason, one should recite Psalm 119 instead, since its alphabetical order appears eight times.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 4b:19",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אלא משום דאית ביה פותח את ידך",
+      "quote_en": "Rather, because it contains “You open Your hand",
+      "summary": "The Gemara proposes instead that the reason is the verse \"You open Your hand,\" which praises God for feeding all creatures.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 4b:19",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "נימא הלל הגדול דכתיב ביה נתן לחם לכל בשר",
+      "quote_en": "let him recite the great hallel in which written, “Who provides food to all flesh,",
+      "summary": "The Gemara objects that if this were the reason, one should recite the Great Hallel, which also says God \"provides food to all flesh.\"",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 4b:20",
+      "kind": "resolution",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אלא משום דאית ביה תרתי",
+      "quote_en": "Rather, is because it contains both",
+      "summary": "The Gemara concludes that the psalm is preferred because it has both features: the alphabetical order and the praise of God for feeding all creatures.",
+      "responds_to": [
+        "M2",
+        "M4",
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 4b:21",
+      "kind": "question",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רבי יוחנן מפני מה לא נאמר נון באשרי",
+      "quote_en": "Rabbi Yoḥanan said: Why is there no nun in ashrei?",
+      "summary": "Rabbi Yoḥanan asks why ashrei has no verse beginning with the letter nun.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 4b:21",
+      "kind": "answer",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "מפני שיש בה מפלתן של שונאי ישראל",
+      "quote_en": "Because it contains the downfall of the enemies of Israel,",
+      "summary": "Rabbi Yoḥanan answers that the letter nun is linked to the downfall of \"the enemies of Israel.\"",
+      "responds_to": [
+        "M8"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 4b:21",
+      "kind": "verse",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "דכתיב נפלה לא תוסיף קום בתולת ישראל",
+      "quote_en": "As it is written: “The virgin of Israel has fallen and she will rise no more;",
+      "summary": "As support, Rabbi Yoḥanan cites a verse that begins with nun: \"The virgin of Israel has fallen and she will rise no more.\"",
+      "responds_to": [
+        "M9"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 4b:22",
+      "kind": "statement",
+      "speaker": "the Sages in the West",
+      "speaker_era": "amora",
+      "quote_aramaic": "במערבא מתרצי לה הכי נפלה ולא תוסיף לנפול עוד קום בתולת ישראל",
+      "quote_en": "in the West, they interpreted it “She has fallen but she shall fall no more; rise, virgin of Israel.”",
+      "summary": "In the West, they read the cited verse differently: she has fallen but will fall no more, so rise, virgin of Israel.",
+      "responds_to": [
+        "M10"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M12",
+      "segment_ref": "Berakhot 4b:22",
+      "kind": "statement",
+      "speaker": "Rav Naḥman bar Yitzḥak",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רב נחמן בר יצחק אפילו הכי חזר דוד וסמכן ברוח הקדש",
+      "quote_en": "Even so, David went and support, through divine inspiration.",
+      "summary": "Rav Naḥman bar Yitzḥak adds that even though David left out nun, through divine inspiration he went on to give support to those who had fallen.",
+      "responds_to": [
+        "M9",
+        "M10"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M13",
+      "segment_ref": "Berakhot 4b:22",
+      "kind": "verse",
+      "speaker": "Rav Naḥman bar Yitzḥak",
+      "speaker_era": "amora",
+      "quote_aramaic": "שנאמר סומך ה׳ לכל הנפלים",
+      "quote_en": "“The Lord upholds the fallen",
+      "summary": "As support, Rav Naḥman bar Yitzḥak cites the psalm's samekh verse: \"The Lord upholds the fallen.\"",
+      "responds_to": [
+        "M12"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Why does reciting Psalm 145 three times daily assure a place in the World-to-Come?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "Why does ashrei have no verse beginning with nun, and how does the psalm still respond to Israel's fall?",
+      "move_ids": [
+        "M8",
+        "M9",
+        "M10",
+        "M11",
+        "M12",
+        "M13"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "How should Amos 5:2 (the nun verse about the virgin of Israel) be read: as a permanent fall, or as a fall that will not happen again?",
+      "positions": [
+        {
+          "holder": "Rabbi Yoḥanan",
+          "holder_era": "amora",
+          "view": "He reads the verse at face value, as a fall with no rising: \"The virgin of Israel has fallen and she will rise no more.\" That harsh meaning is why ashrei leaves out the letter nun.",
+          "move_ids": [
+            "M9",
+            "M10"
+          ]
+        },
+        {
+          "holder": "the Sages in the West",
+          "holder_era": "amora",
+          "view": "They regroup the verse's words to soften it: \"She has fallen but she shall fall no more; rise, virgin of Israel.\"",
+          "move_ids": [
+            "M11"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The passage does not decide between the two readings. It simply records the Western reading after Rabbi Yoḥanan's. It then adds Rav Naḥman bar Yitzḥak's remark: even with nun left out, David, through divine inspiration, gave support to the fallen in the next verse, \"The Lord upholds the fallen.\" That remark builds on Rabbi Yoḥanan's explanation and does not settle how the verse should be read.",
+      "resolution_move_ids": [
+        "M12",
+        "M13"
+      ],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "ben ha-olam ha-ba",
+      "kind": "concept",
+      "aramaic": "בן העולם הבא",
+      "meaning_here": "Someone assured of a share in the World-to-Come. This is the promised reward for reciting Psalm 145 three times a day.",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "term": "tehilla leDavid / ashrei",
+      "kind": "concept",
+      "aramaic": "תהלה לדוד",
+      "meaning_here": "Psalm 145. The passage discusses why reciting it carries such weight and why it has no nun verse.",
+      "move_ids": [
+        "M1",
+        "M8"
+      ]
+    },
+    {
+      "term": "alef-beit",
+      "kind": "concept",
+      "aramaic": "באלף בית",
+      "meaning_here": "An alphabetical acrostic. It is the first reason proposed for the psalm's special status, and it is rejected by comparison with Psalm 119, whose acrostic runs eight times.",
+      "move_ids": [
+        "M3",
+        "M4",
+        "M7"
+      ]
+    },
+    {
+      "term": "hallel ha-gadol",
+      "kind": "concept",
+      "aramaic": "הלל הגדול",
+      "meaning_here": "The Great Hallel (Psalm 136). It is raised as a counterexample because it also praises God for providing food to all flesh.",
+      "move_ids": [
+        "M6"
+      ]
+    },
+    {
+      "term": "ruach ha-kodesh",
+      "kind": "concept",
+      "aramaic": "ברוח הקדש",
+      "meaning_here": "Divine inspiration. Through it, David foresaw the fall of Israel and placed a verse of support right after the missing nun.",
+      "move_ids": [
+        "M12"
+      ]
+    },
+    {
+      "term": "ilima ... ela",
+      "kind": "formula",
+      "aramaic": "אילימא",
+      "meaning_here": "\"If you say...\" This introduces a proposed reason that is then rejected and replaced by \"rather\" (ela). The Gemara uses this pattern to work its way to the conclusion that the psalm has both features.",
+      "move_ids": [
+        "M3",
+        "M5",
+        "M7"
+      ]
+    },
+    {
+      "term": "be-ma'arava matrtzei lah",
+      "kind": "formula",
+      "aramaic": "במערבא מתרצי לה הכי",
+      "meaning_here": "\"In the West [Eretz Yisrael] they interpreted it thus.\" This introduces the alternative, softer reading of the verse.",
+      "move_ids": [
+        "M11"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "other",
+      "premise_move_ids": [],
+      "explanation": "Rabbi Elazar, citing Rabbi Avina, states a reward with no derivation given. The passage does not reject the statement. Instead it treats it as given and asks for its reason in M2.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "First proposed reason: the psalm matters because it is arranged alphabetically. M4 refutes this as the only reason, and the Gemara drops it with 'Rather' (אלא). M7 later keeps the alphabet only as one of two features, so as an account on its own, M4's objection is left standing.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M3"
+      ],
+      "explanation": "A reductio. If the alphabet were the reason, Psalm 119 should be preferred, since its alphabetical arrangement appears eight times. The passage accepts this objection.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "Second proposed reason: the psalm contains 'You open Your hand.' M6 refutes this as the only reason, the Gemara drops it, and M7 keeps it only as one feature of a combined answer. As an account on its own, M6's objection is left standing.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M5"
+      ],
+      "explanation": "A reductio. If praise of God for feeding creatures were the reason, the Great Hallel should be preferred, since it says 'Who provides food to all flesh.' The passage accepts this objection.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6"
+      ],
+      "explanation": "The Gemara concludes that the psalm has 'both' features. Each rival text has only one: Psalm 119 has the alphabet, and the Great Hallel has praise for feeding creatures. This answers both M4 and M6, and nothing in the passage challenges it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M8",
+        "M10"
+      ],
+      "explanation": "Rabbi Yoḥanan explains why nun is missing from the psalm by pointing to a verse that begins with nun and speaks of the fall of 'the enemies of Israel' (M10). Explaining the absence by reference to that verse is an exegetical inference. Nothing in the passage rejects it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M11",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M10"
+      ],
+      "explanation": "The Sages in the West read the verse cited in M10 differently: 'She has fallen but she shall fall no more; rise, virgin of Israel.' This changes the verse's meaning. It does not explicitly reject Rabbi Yoḥanan's explanation for the missing nun.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M12",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M9",
+        "M10",
+        "M13"
+      ],
+      "explanation": "Rav Naḥman bar Yitzḥak accepts that nun was left out ('Even so'), but says David, through divine inspiration, gave support to the fallen. He proves this from the psalm's own verse 'The Lord upholds the fallen' (M13). The verse's wording about the fallen serves as the exegetical link.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 4b:16",
+      "target_ref": "Mishneh Torah, Prayer and the Priestly Blessing 7:12",
+      "target_work": "Mishneh Torah, Prayer and the Priestly Blessing",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 4b:16",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 19",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 4b:16",
+      "target_ref": "Shulchan Arukh, Orach Chayim 51:7",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 4b:16",
+      "target_ref": "Tur, Orach Chayim 51",
+      "target_work": "Tur",
+      "move_ids": [
+        "M1"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "Rabbi Elazar, citing Rabbi Avina, states that anyone who recites \"A Psalm of David\" (Psalm 145) three times every day is assured of the World-to-Come. The Gemara asks why. It first suggests the psalm's alphabetical order, but Psalm 119 repeats the alphabet eight times. It then suggests the verse \"You open Your hand,\" but the Great Hallel also says God \"provides food to all flesh.\" The Gemara drops both single reasons and concludes that the psalm is valued because it \"contains both.\" In a separate thread, Rabbi Yoḥanan asks why the psalm has no verse beginning with nun. He answers that nun recalls a fall, citing \"The virgin of Israel has fallen and she will rise no more.\" The Sages in the West read that verse more hopefully: \"She has fallen but she shall fall no more; rise, virgin of Israel.\" Rav Naḥman bar Yitzḥak adds that even so, David, through divine inspiration, supported the fallen with the samekh verse, \"The Lord upholds the fallen.\" The passage records the two readings of the nun verse but never decides between them.",
+    "open_questions": [
+      "The passage never says why the psalm should be recited three times a day, or why this earns the World-to-Come rather than some other reward. The Gemara only asks why this psalm is special.",
+      "If the Western reading is right and the verse promises Israel will not fall again, is there still a reason to leave out nun? The passage does not say whether the Western reading weakens Rabbi Yoḥanan's explanation or just sits beside it.",
+      "Is Rav Naḥman bar Yitzḥak responding only to Rabbi Yoḥanan, or does his remark also work as a third way of softening the harsh verse, alongside the Western reading? It comes right after the Western reading but opens with 'Even so,' which seems to accept that nun was left out.",
+      "Does M7's 'both' mean that alphabetical order and the praise of God for feeding creatures each matter only in combination? Or does it mean that only a psalm with both features stands out from Psalm 119 and the Great Hallel?"
+    ],
+    "reading_notes": [
+      "Which two features M7 means is my reconstruction. The text says only 'it contains both.' I read this as the alphabet (M3) and 'You open Your hand' (M5) because of how the argument is built, not because the sentence names them.",
+      "In M9, 'the downfall of the enemies of Israel' sits awkwardly next to the verse it cites, which is about the fall of the 'virgin of Israel.' The inference in M9 says the verse is about the enemies' fall. Reading the phrase as a euphemism for Israel's own fall fits the verse better, but that is an interpretation. The literal wording supports either reading.",
+      "The disagreement in M11 is about how to read the verse. The Western reading regroups the words so that 'rise' becomes a command to the virgin of Israel and no longer belongs to 'she will rise no more.' The literal English shows this only roughly. Calling it a dispute that 'stands' is my framing. The text simply records the Western reading and offers no explicit argument against Rabbi Yoḥanan.",
+      "The literal English of M12 is garbled ('David went and support, through divine inspiration'). Saying that David 'gave support to the fallen' fills in the meaning from the verse cited in M13, 'The Lord upholds the fallen.' This reading depends on the translation.",
+      "The Western reading in M11 is credited to 'the Sages in the West' as a group. The text names no individual sage.",
+      "The verse in M10 is cited without its book. Identifying it as Amos 5:2 comes from outside the passage.",
+      "Psalm 145 appears under two names, 'A Psalm of David' in M1 and ashrei in M8. Treating them as the same psalm is standard, but the passage does not say so outright.",
+      "The codification links point to later works. This analysis does not rely on them and draws no ruling from them."
+    ]
+  },
+  "verification": {
+    "moves": 13,
+    "verified": 13,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 4454,
+        "output": 3414,
+        "calls": 1,
+        "seconds": 33.0
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 7224,
+        "output": 1702,
+        "calls": 1,
+        "seconds": 16.0
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 6694,
+        "output": 1889,
+        "calls": 1,
+        "seconds": 17.7
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 6487,
+        "output": 1875,
+        "calls": 1,
+        "seconds": 20.3
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 13,
+    "verified_moves": 13,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 1,
+    "inferences": 9,
+    "tokens_in": 24859,
+    "tokens_out": 8880,
+    "calls": 4,
+    "seconds": 71.1
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

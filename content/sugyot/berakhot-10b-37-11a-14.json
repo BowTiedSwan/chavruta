@@ -1,0 +1,1128 @@
+{
+  "ref": "Berakhot 10b:37-11a:14",
+  "segments": [
+    "Berakhot 10b:37",
+    "Berakhot 10b:38",
+    "Berakhot 10b:39",
+    "Berakhot 10b:40",
+    "Berakhot 10b:41",
+    "Berakhot 11a:1",
+    "Berakhot 11a:2",
+    "Berakhot 11a:3",
+    "Berakhot 11a:4",
+    "Berakhot 11a:5",
+    "Berakhot 11a:6",
+    "Berakhot 11a:7",
+    "Berakhot 11a:8",
+    "Berakhot 11a:9",
+    "Berakhot 11a:10",
+    "Berakhot 11a:11",
+    "Berakhot 11a:12",
+    "Berakhot 11a:13",
+    "Berakhot 11a:14"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:25:16+00:00",
+  "topic": "The Beit Shammai–Beit Hillel dispute on the posture for reciting Shema, and the exemption of a groom and those engaged in a mitzva",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 10b:37",
+      "kind": "mishnah",
+      "speaker": "Beit Shammai",
+      "speaker_era": "tanna",
+      "quote_aramaic": "בית שמאי אומרים בערב כל אדם יטה ויקרא ובבקר יעמוד",
+      "quote_en": "Beit Shammai say: in the evening every person must recline and in the morning he must stand",
+      "summary": "Beit Shammai rule that one reclines to recite Shema in the evening and stands to recite it in the morning.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 10b:37",
+      "kind": "verse",
+      "speaker": "Beit Shammai",
+      "speaker_era": "tanna",
+      "quote_aramaic": "שנאמר ובשכבך ובקומך",
+      "quote_en": "as it is stated: “When you lie down, and when you rise.”",
+      "summary": "Beit Shammai ground their view in the verse 'when you lie down and when you rise'.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [
+        "Deuteronomy 6:7"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 10b:38",
+      "kind": "mishnah",
+      "speaker": "Beit Hillel",
+      "speaker_era": "tanna",
+      "quote_aramaic": "ובית הלל אומרים כל אדם קורא כדרכו",
+      "quote_en": "And Beit Hillel say: Every person recites as he is,",
+      "summary": "Beit Hillel rule that everyone recites Shema in whatever position he happens to be in.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 10b:38",
+      "kind": "verse",
+      "speaker": "Beit Hillel",
+      "speaker_era": "tanna",
+      "quote_aramaic": "שנאמר ובלכתך בדרך",
+      "quote_en": "as it is stated: “And when you walk along the way,”",
+      "summary": "Beit Hillel cite 'when you walk along the way' to show Shema may be recited in any posture.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [
+        "Deuteronomy 6:7"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 10b:39",
+      "kind": "answer",
+      "speaker": "Beit Hillel",
+      "speaker_era": "tanna",
+      "quote_aramaic": "אם כן למה נאמר ובשכבך ובקומך בשעה שבני אדם שוכבים ובשעה שבני אדם עומדים",
+      "quote_en": "If so, why was it stated: “When you lie down, and when you rise”? at the time when people lie down and the time when people rise.",
+      "summary": "Beit Hillel read 'when you lie down and when you rise' as marking the times of recitation, not the posture.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [
+        "Deuteronomy 6:7"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 10b:40",
+      "kind": "story",
+      "speaker": "Rabbi Tarfon",
+      "speaker_era": "tanna",
+      "quote_aramaic": "אני הייתי בא בדרך והטתי לקרות כדברי בית שמאי וסכנתי בעצמי מפני הלסטים",
+      "quote_en": "I was coming on the road reclined to recite in accordance with the statement of Beit Shammai. I endangered myself due to the highwaymen [listim]",
+      "summary": "Rabbi Tarfon tells how he reclined on the road to recite Shema as Beit Shammai rule, and so put himself in danger from highwaymen.",
+      "responds_to": [
+        "M1",
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 10b:41",
+      "kind": "refutation",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "כדי היית לחוב בעצמך שעברת על דברי בית הלל",
+      "quote_en": "You deserved liable with your life, as you transgressed the statement of Beit Hillel.",
+      "summary": "Rabbi Tarfon is rebuked: he deserved to forfeit his life because he went against Beit Hillel's ruling.",
+      "responds_to": [
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 11a:1",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אלא בית שמאי מאי טעמא לא אמרי כבית הלל",
+      "quote_en": "However, what is the reason that Beit Shammai do not state in accordance with Beit Hillel?",
+      "summary": "The Gemara notes that Beit Hillel explain both their own verse and Beit Shammai's, and asks why Beit Shammai reject Beit Hillel's reading.",
+      "responds_to": [
+        "M1",
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 11a:2",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אם כן נימא קרא בבקר ובערב מאי בשכבך ובקומך בשעת שכיבה שכיבה ממש ובשעת קימה קימה ממש",
+      "quote_en": "If so then let the verse say: “In the morning and in the evening.”",
+      "summary": "Beit Shammai would answer that if only time were meant, the verse would say 'morning and evening', so the wording must refer to actual lying down and rising.",
+      "responds_to": [
+        "M8"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 11a:3",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ובית שמאי האי ובלכתך בדרך מאי עביד להו",
+      "quote_en": "And what do Beit Shammai do with this “And when you walk along the way,”",
+      "summary": "The Gemara asks how Beit Shammai use the verse 'when you walk along the way'.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 11a:4",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ההוא מבעי להו לכדתניא",
+      "quote_en": "need this as it was taught",
+      "summary": "The Gemara answers that Beit Shammai need the verse for a law taught in a baraita.",
+      "responds_to": [
+        "M10"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M12",
+      "segment_ref": "Berakhot 11a:4",
+      "kind": "baraita",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "בשבתך בביתך פרט לעוסק במצוה ובלכתך בדרך פרט לחתן מכאן אמרו הכונס את הבתולה פטור ואת האלמנה חייב",
+      "quote_en": "when you sit in your home, to the exclusion of one who is engaged in a mitzva, and when you walk along the way, to the exclusion of a groom,",
+      "summary": "The baraita derives from the verse that one engaged in a mitzva and a groom are exempt, so a man who marries a virgin is exempt while a man who marries a widow is obligated.",
+      "responds_to": [
+        "M11"
+      ],
+      "cites": [
+        "Deuteronomy 6:7"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M13",
+      "segment_ref": "Berakhot 11a:5",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מאי משמע",
+      "quote_en": "From where may it be inferred",
+      "summary": "The Gemara asks how the verse implies that a groom is exempt.",
+      "responds_to": [
+        "M12"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M14",
+      "segment_ref": "Berakhot 11a:6",
+      "kind": "answer",
+      "speaker": "Rav Pappa",
+      "speaker_era": "amora",
+      "quote_aramaic": "כי דרך מה דרך רשות אף כל רשות",
+      "quote_en": "Like the way; just as way is voluntary so too all voluntary",
+      "summary": "Rav Pappa says the obligation compares to a journey: as the journey is optional, the obligation applies only during optional activity.",
+      "responds_to": [
+        "M13"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M15",
+      "segment_ref": "Berakhot 11a:7",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מי לא עסקינן דקא אזיל לדבר מצוה ואפילו הכי אמר רחמנא לקרי",
+      "quote_en": "Are we not dealing with one walks to perform a mitzva? nevertheless, the Torah said to recite",
+      "summary": "The Gemara objects that the verse could cover someone travelling for a mitzva, and the Torah still obligates him.",
+      "responds_to": [
+        "M14"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M16",
+      "segment_ref": "Berakhot 11a:7",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אם כן לכתוב רחמנא בשבת ובלכת מאי בשבתך ובלכתך בשבת דידך ובלכת דידך הוא דמחייבת הא דמצוה פטירת",
+      "quote_en": "If so, let the Torah write: When sitting and when walking.",
+      "summary": "The Gemara answers that the possessive 'your sitting' and 'your walking' limit the obligation to one's own activities, so someone engaged in a mitzva is exempt.",
+      "responds_to": [
+        "M15"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M17",
+      "segment_ref": "Berakhot 11a:8",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אי הכי אפילו כונס את האלמנה נמי",
+      "quote_en": "If so, even one who marries a widow should be",
+      "summary": "The Gemara objects that by this reasoning a man who marries a widow should also be exempt, against the baraita.",
+      "responds_to": [
+        "M16",
+        "M12"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M18",
+      "segment_ref": "Berakhot 11a:9",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "האי טריד והאי לא טריד",
+      "quote_en": "One is preoccupied one is not preoccupied.",
+      "summary": "The Gemara distinguishes the cases: the man marrying a virgin is preoccupied, while the man marrying a widow is not.",
+      "responds_to": [
+        "M17"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M19",
+      "segment_ref": "Berakhot 11a:10",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אי משום טרדא אפילו טבעה ספינתו בים נמי",
+      "quote_en": "If due to preoccupation, even one his ship sank at sea also",
+      "summary": "The Gemara objects that if preoccupation exempts, then someone whose ship sank should also be exempt.",
+      "responds_to": [
+        "M18"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M20",
+      "segment_ref": "Berakhot 11a:10",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "וכי תימא הכי נמי אלמה",
+      "quote_en": "And if you say in this case as well, why did",
+      "summary": "The Gemara heads off the reply 'yes, he is exempt' by pointing to a contrary statement of Rav.",
+      "responds_to": [
+        "M19"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M21",
+      "segment_ref": "Berakhot 11a:10",
+      "kind": "statement",
+      "speaker": "Rabbi Abba bar Zavda",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רבי אבא בר זבדא אמר רב אבל חייב בכל המצות האמורות בתורה חוץ מן התפילין",
+      "quote_en": "Rabbi Abba bar Zavda say Rav said: A mourner is obligated in all the mitzvot mentioned in the Torah except for phylacteries,",
+      "summary": "Rabbi Abba bar Zavda reports Rav's teaching that a mourner is bound by every mitzva except phylacteries, so preoccupation alone does not exempt.",
+      "responds_to": [
+        "M20"
+      ],
+      "cites": [
+        "Rav"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M22",
+      "segment_ref": "Berakhot 11a:10",
+      "kind": "verse",
+      "speaker": "Rabbi Abba bar Zavda",
+      "speaker_era": "amora",
+      "quote_aramaic": "שהרי נאמר בהם פאר שנאמר פארך חבוש עליך",
+      "quote_en": "as splendor is stated as it is stated: bind your splendor upon yourself”",
+      "summary": "The phylacteries exception rests on the verse calling them 'splendor': 'bind your splendor upon yourself'.",
+      "responds_to": [
+        "M21"
+      ],
+      "cites": [
+        "bind your splendor upon yourself"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M23",
+      "segment_ref": "Berakhot 11a:11",
+      "kind": "resolution",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "התם טריד טרדא דמצוה הכא טריד טרדא דרשות",
+      "quote_en": "there, he is preoccupied with the preoccupation of a mitzva here, he is preoccupied with the preoccupation of a voluntary",
+      "summary": "The Gemara distinguishes the cases: the groom is preoccupied with a mitzva, while the shipwrecked man's preoccupation is not tied to a mitzva.",
+      "responds_to": [
+        "M19",
+        "M20",
+        "M21"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M24",
+      "segment_ref": "Berakhot 11a:12",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ובית שמאי",
+      "quote_en": "And Beit Shammai",
+      "summary": "The Gemara returns to its question of how Beit Shammai use 'when you walk along the way'.",
+      "responds_to": [
+        "M10"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M25",
+      "segment_ref": "Berakhot 11a:13",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ההוא מבעי להו פרט לשלוחי מצוה",
+      "quote_en": "need this exclude one who is on the path a mitzva",
+      "summary": "The Gemara answers that Beit Shammai need the verse to exempt someone travelling on a mitzva errand.",
+      "responds_to": [
+        "M24"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M26",
+      "segment_ref": "Berakhot 11a:14",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ובית הלל אמרי ממילא שמע מינה דאפילו בדרך נמי קרי",
+      "quote_en": "And Beit Hillel say: Derive from this itself recites even along the way.",
+      "summary": "The Gemara explains that Beit Hillel infer from the same verse that someone not on a mitzva errand recites Shema even while travelling, so the verse serves both laws.",
+      "responds_to": [
+        "M25",
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "In what posture must Shema be recited, and how does each school read 'when you lie down and when you rise'?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "How do Beit Shammai and Beit Hillel each use the verse 'when you walk along the way'?",
+      "move_ids": [
+        "M10",
+        "M11",
+        "M12",
+        "M24",
+        "M25",
+        "M26"
+      ]
+    },
+    {
+      "id": "T3",
+      "question": "Why is a groom (who marries a virgin) or someone engaged in a mitzva exempt from Shema, while others are obligated?",
+      "move_ids": [
+        "M12",
+        "M13",
+        "M14",
+        "M15",
+        "M16",
+        "M17",
+        "M18",
+        "M19",
+        "M20",
+        "M21",
+        "M22",
+        "M23"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "In what posture must Shema be recited, and does 'when you lie down and when you rise' set the posture or the time?",
+      "positions": [
+        {
+          "holder": "Beit Shammai",
+          "holder_era": "tanna",
+          "view": "Recline in the evening and stand in the morning. Since the verse does not simply say 'morning and evening', 'lying down' and 'rising' must mean actually lying down and actually rising.",
+          "move_ids": [
+            "M1",
+            "M2",
+            "M9"
+          ]
+        },
+        {
+          "holder": "Beit Hillel",
+          "holder_era": "tanna",
+          "view": "Each person recites in whatever position he is in, as 'when you walk along the way' shows. 'When you lie down and when you rise' only marks the times when people lie down and get up.",
+          "move_ids": [
+            "M3",
+            "M4",
+            "M5"
+          ]
+        }
+      ],
+      "status": "resolved",
+      "resolution": "The Mishnah does not give a ruling in so many words. But it rebukes Rabbi Tarfon for reclining as Beit Shammai require: he deserved to forfeit his life for going against Beit Hillel. That treats Beit Hillel's view as binding. The Gemara then only explains Beit Shammai's reading (M9) and does not reopen the question.",
+      "resolution_move_ids": [
+        "M6",
+        "M7"
+      ],
+      "distinction": ""
+    },
+    {
+      "id": "D2",
+      "question": "What does each school learn from 'when you walk along the way'?",
+      "positions": [
+        {
+          "holder": "Beit Shammai",
+          "holder_era": "tanna",
+          "view": "The verse is needed to exempt someone travelling on a mitzva errand (and, as in the baraita, someone engaged in a mitzva and a groom). It says nothing about posture.",
+          "move_ids": [
+            "M10",
+            "M11",
+            "M12",
+            "M24",
+            "M25"
+          ]
+        },
+        {
+          "holder": "Beit Hillel",
+          "holder_era": "tanna",
+          "view": "The verse shows that Shema may be recited in any posture. From the same verse they also infer that someone not on a mitzva errand must recite Shema even while travelling.",
+          "move_ids": [
+            "M4",
+            "M26"
+          ]
+        }
+      ],
+      "status": "reconciled_by_distinction",
+      "resolution": "The Gemara shows that each school uses the verse fully. The two schools agree that a person engaged in a mitzva is exempt; the posture disagreement remains.",
+      "resolution_move_ids": [
+        "M25",
+        "M26"
+      ],
+      "distinction": "Both schools accept that someone on a mitzva errand is exempt. Beit Shammai use the verse only for that exemption. Beit Hillel draw the exemption and the posture rule from the same verse: a traveller who is not on a mitzva errand recites while walking."
+    },
+    {
+      "id": "D3",
+      "question": "If the groom is exempt because of mitzva activity, why is a man who marries a widow obligated, as the baraita says?",
+      "positions": [
+        {
+          "holder": "stam",
+          "holder_era": "tanna",
+          "view": "The baraita: a man who marries a virgin is exempt, and a man who marries a widow is obligated.",
+          "move_ids": [
+            "M12"
+          ]
+        },
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "The challenge: if any mitzva activity exempts, a man who marries a widow should be exempt too.",
+          "move_ids": [
+            "M17"
+          ]
+        }
+      ],
+      "status": "reconciled_by_distinction",
+      "resolution": "The baraita stands. A groom's exemption depends on his being preoccupied.",
+      "resolution_move_ids": [
+        "M18"
+      ],
+      "distinction": "The man who marries a virgin is preoccupied; the man who marries a widow is not."
+    },
+    {
+      "id": "D4",
+      "question": "Does preoccupation in itself exempt a person from Shema, so that someone whose ship sank would be exempt?",
+      "positions": [
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "If preoccupation is the reason, then anyone preoccupied, such as a man whose ship sank, should be exempt.",
+          "move_ids": [
+            "M18",
+            "M19",
+            "M20"
+          ]
+        },
+        {
+          "holder": "Rabbi Abba bar Zavda",
+          "holder_era": "amora",
+          "view": "Citing Rav: a mourner, though clearly preoccupied, is bound by every mitzva except phylacteries. So preoccupation alone does not exempt.",
+          "move_ids": [
+            "M21",
+            "M22"
+          ]
+        }
+      ],
+      "status": "reconciled_by_distinction",
+      "resolution": "Only preoccupation that comes from a mitzva exempts. A groom who marries a virgin is exempt; preoccupation from a voluntary matter does not exempt.",
+      "resolution_move_ids": [
+        "M23"
+      ],
+      "distinction": "The groom's preoccupation comes from a mitzva. The shipwrecked man's preoccupation comes from a voluntary matter, not a mitzva."
+    }
+  ],
+  "terms": [
+    {
+      "term": "kedarko",
+      "kind": "concept",
+      "aramaic": "כדרכו",
+      "meaning_here": "In one's usual manner, in whatever posture one is in. This is Beit Hillel's rule for reciting Shema.",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "term": "shekhiva mamash",
+      "kind": "concept",
+      "aramaic": "שכיבה ממש",
+      "meaning_here": "Actually lying down. This is Beit Shammai's reading of 'when you lie down' as a posture, not a time.",
+      "move_ids": [
+        "M9"
+      ]
+    },
+    {
+      "term": "osek ba-mitzva",
+      "kind": "concept",
+      "aramaic": "עוסק במצוה",
+      "meaning_here": "Someone currently engaged in performing a mitzva. He is exempt from reciting Shema.",
+      "move_ids": [
+        "M12"
+      ]
+    },
+    {
+      "term": "reshut",
+      "kind": "concept",
+      "aramaic": "רשות",
+      "meaning_here": "A voluntary, non-mitzva activity. The obligation of Shema applies during such activity, as with an optional journey.",
+      "move_ids": [
+        "M14"
+      ]
+    },
+    {
+      "term": "tirda de-mitzva / tirda de-reshut",
+      "kind": "concept",
+      "aramaic": "טרדא דמצוה",
+      "meaning_here": "Preoccupation that comes from a mitzva, which exempts, as opposed to preoccupation from a voluntary matter, which does not.",
+      "move_ids": [
+        "M19",
+        "M23"
+      ]
+    },
+    {
+      "term": "sheluchei mitzva",
+      "kind": "concept",
+      "aramaic": "שלוחי מצוה",
+      "meaning_here": "People travelling on a mitzva errand. They are exempt from reciting Shema.",
+      "move_ids": [
+        "M25"
+      ]
+    },
+    {
+      "term": "avel",
+      "kind": "concept",
+      "aramaic": "אבל",
+      "meaning_here": "A mourner. He is bound by all mitzvot except phylacteries, which shows that preoccupation alone does not exempt.",
+      "move_ids": [
+        "M21"
+      ]
+    },
+    {
+      "term": "pe'er",
+      "kind": "concept",
+      "aramaic": "פאר",
+      "meaning_here": "'Splendor', the verse's word for phylacteries. It is the reason a mourner does not wear them.",
+      "move_ids": [
+        "M22"
+      ]
+    },
+    {
+      "term": "hahu mibaei lehu",
+      "kind": "formula",
+      "aramaic": "ההוא מבעי להו",
+      "meaning_here": "'They need that verse for something else.' This explains why a school does not read the verse as its opponents do.",
+      "move_ids": [
+        "M11",
+        "M25"
+      ]
+    },
+    {
+      "term": "vekhi teima hakhi nami",
+      "kind": "formula",
+      "aramaic": "וכי תימא הכי נמי",
+      "meaning_here": "'And if you say that is indeed so'. This heads off the reply that someone whose ship sank is in fact exempt.",
+      "move_ids": [
+        "M20"
+      ]
+    },
+    {
+      "term": "mimeila shema mina",
+      "kind": "formula",
+      "aramaic": "ממילא שמע מינה",
+      "meaning_here": "'It follows by itself; infer from it.' Beit Hillel infer a second law from the same verse.",
+      "move_ids": [
+        "M26"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M5",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2",
+        "M4"
+      ],
+      "explanation": "Beit Hillel read 'when you lie down and when you rise' as marking the times of recitation, not the posture. Their support is 'when you walk along the way' (M4), which assumes a posture that is neither lying nor standing. In M9 Beit Shammai object that a verse meant only to mark time would say 'morning and evening'. The Gemara never answers that objection, so the reading stays contested.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M3",
+        "M6"
+      ],
+      "explanation": "The Sages reason that Rabbi Tarfon's danger was his own fault, because he followed Beit Shammai's practice against Beit Hillel's ruling (M3). Nothing in the passage challenges this rebuke.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2",
+        "M8"
+      ],
+      "explanation": "This argument rests on the verse's choice of words. If only time were meant, the verse would say 'morning and evening'. Since it says 'when you lie down and when you rise', it must mean actually lying down and actually rising. Beit Hillel's time reading (M5) stands against it, and the Gemara does not decide between the two readings, so this one is contested too.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M11",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M10",
+        "M12"
+      ],
+      "explanation": "The Gemara answers M10 by citing a baraita (M12). Beit Shammai need 'when you walk along the way' for the exemptions that the baraita derives from it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M12",
+      "kind": "derasha_other",
+      "premise_move_ids": [],
+      "explanation": "The baraita reads the verse to exempt someone engaged in a mitzva and a groom. From this it concludes that a man who marries a virgin is exempt and a man who marries a widow is obligated. M13 asks how the verse implies this. M14 and M16 answer, and the virgin/widow distinction survives through M18 and M23.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M14",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M12",
+        "M13"
+      ],
+      "explanation": "Rav Pappa argues from a feature of the verse: just as the journey is optional, the obligation applies only during optional activity. M15 objects that the journey might itself be for a mitzva. M16 answers from the possessive wording ('your sitting', 'your walking'), which limits the verse to one's own activities. The objection is therefore answered.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M15",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M14"
+      ],
+      "explanation": "The objection reasons that the verse does not say why the person is travelling, so it could cover someone travelling for a mitzva who is still obligated. M16 rebuts this from the possessive wording, so the challenge does not stand.",
+      "valid_by_its_own_rules": "no",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M16",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M15",
+        "M14"
+      ],
+      "explanation": "This reading turns on wording the verse did not need. The verse could have said 'when sitting and when walking' but says 'your sitting' and 'your walking'. The obligation is therefore limited to one's own optional activities, and someone engaged in a mitzva is exempt.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M17",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M16",
+        "M12"
+      ],
+      "explanation": "The objection applies M16's principle to the widow case. A man marrying a widow is also doing a mitzva, so he should be exempt, which contradicts the baraita (M12). M18 answers this by distinguishing the two cases.",
+      "valid_by_its_own_rules": "no",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M18",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M17",
+        "M12"
+      ],
+      "explanation": "The Gemara distinguishes the cases: the man marrying a virgin is preoccupied and the man marrying a widow is not. M19 and M20 challenge this. M23 keeps the distinction but narrows it to preoccupation connected with a mitzva.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M19",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M18"
+      ],
+      "explanation": "The objection extends M18's principle: if preoccupation exempts, someone whose ship sank should also be exempt. M23 answers that only preoccupation connected with a mitzva exempts, so the challenge does not stand.",
+      "valid_by_its_own_rules": "no",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M20",
+      "kind": "contradiction_between_sources",
+      "premise_move_ids": [
+        "M19",
+        "M21"
+      ],
+      "explanation": "This move heads off the reply that the shipwrecked man is indeed exempt. That reply would contradict Rav's teaching (M21) that a mourner, who is surely preoccupied, is bound by every mitzva except phylacteries. The contradiction stands: M23 accepts that the shipwrecked man is obligated and narrows the exemption instead.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M21",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M22"
+      ],
+      "explanation": "Rav's teaching makes a mourner bound by all mitzvot. The one exception, phylacteries, comes from the verse that calls them 'splendor' (M22). In this passage the teaching is an amoraic source that shows preoccupation alone does not exempt.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M23",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M19",
+        "M20",
+        "M21",
+        "M16"
+      ],
+      "explanation": "The Gemara resolves the problem by distinguishing the cases. The groom's preoccupation is connected with a mitzva; the shipwrecked man's and the mourner's are not. This fits M16's principle that mitzva activity exempts and keeps Rav's teaching intact. Nothing in the passage challenges it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M25",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M24",
+        "M12",
+        "M16"
+      ],
+      "explanation": "Beit Shammai need 'when you walk along the way' to exempt someone travelling on a mitzva errand. That explains why the verse is not available to them as a proof about posture.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M26",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M25",
+        "M4"
+      ],
+      "explanation": "Beit Hillel draw an implication from the same exclusion. If only someone on a mitzva errand is exempt, anyone else recites Shema even while travelling, so the verse serves both laws. This adds to M25 rather than rejecting it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 10b:38",
+      "target_ref": "Mishneh Torah, Reading the Shema 2:2",
+      "target_work": "Mishneh Torah, Reading the Shema",
+      "move_ids": [
+        "M3",
+        "M4"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 10b:38",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 18",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M3",
+        "M4"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 10b:38",
+      "target_ref": "Shulchan Arukh, Orach Chayim 63:1",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M3",
+        "M4"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 10b:38",
+      "target_ref": "Tur, Orach Chayim 63",
+      "target_work": "Tur",
+      "move_ids": [
+        "M3",
+        "M4"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 11a:10",
+      "target_ref": "Mishneh Torah, Mourning 4:9",
+      "target_work": "Mishneh Torah, Mourning",
+      "move_ids": [
+        "M19",
+        "M20",
+        "M21",
+        "M22"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 11a:10",
+      "target_ref": "Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll 4:13",
+      "target_work": "Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll",
+      "move_ids": [
+        "M19",
+        "M20",
+        "M21",
+        "M22"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 11a:10",
+      "target_ref": "Sefer Mitzvot Gadol, Rabbinic Commandments, Laws of Mourning 1",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M19",
+        "M20",
+        "M21",
+        "M22"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 11a:10",
+      "target_ref": "Shulchan Arukh, Orach Chayim 38:5",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M19",
+        "M20",
+        "M21",
+        "M22"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 11a:10",
+      "target_ref": "Shulchan Arukh, Yoreh De'ah 388:1",
+      "target_work": "Shulchan Arukh, Yoreh De'ah",
+      "move_ids": [
+        "M19",
+        "M20",
+        "M21",
+        "M22"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 11a:10",
+      "target_ref": "Tur, Orach Chayim 38",
+      "target_work": "Tur",
+      "move_ids": [
+        "M19",
+        "M20",
+        "M21",
+        "M22"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 11a:10",
+      "target_ref": "Tur, Yoreh De'ah 388",
+      "target_work": "Tur",
+      "move_ids": [
+        "M19",
+        "M20",
+        "M21",
+        "M22"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 11a:4",
+      "target_ref": "Mishneh Torah, Reading the Shema 4:1",
+      "target_work": "Mishneh Torah, Reading the Shema",
+      "move_ids": [
+        "M11",
+        "M12"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 11a:4",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 18",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M11",
+        "M12"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 11a:4",
+      "target_ref": "Shulchan Arukh, Orach Chayim 70:3",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M11",
+        "M12"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 11a:4",
+      "target_ref": "Tur, Orach Chayim 70",
+      "target_work": "Tur",
+      "move_ids": [
+        "M11",
+        "M12"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "The passage asks in what posture Shema must be recited, and how Deuteronomy 6:7 should be read. Beit Shammai say one reclines in the evening and stands in the morning, because \"when you lie down and when you rise\" means actually lying down and actually rising. Their support is that a verse marking only time would have said \"morning and evening.\" Beit Hillel say each person recites in whatever position he is in, citing \"when you walk along the way,\" and they read \"lie down / rise\" as marking the times when people lie down and get up. The Mishnah tells how Rabbi Tarfon reclined on the road, as Beit Shammai require, and endangered himself; he is rebuked for going against Beit Hillel, which treats their view as authoritative. The Gemara then asks what Beit Shammai do with \"when you walk along the way.\" Its answer is that they need the verse to exempt someone engaged in a mitzva, a groom, or someone on a mitzva errand. This opens a side discussion that narrows the groom's exemption, step by step, to preoccupation that comes from a mitzva: a man marrying a virgin is exempt, a man marrying a widow is not, and a man whose ship sank is not, with Rav's ruling on the mourner as the test case. The passage closes by showing that Beit Hillel draw both the posture rule and the mitzva-errand exemption from the same verse, so the two schools' uses of it overlap without resolving their disagreement over posture.",
+    "open_questions": [
+      "The Gemara explains Beit Shammai's reading of the verse (M9) but never answers it on Beit Hillel's behalf. Does the rebuke of Rabbi Tarfon settle only what one does in practice, or also which reading of the verse is right?",
+      "Why is a man marrying a widow 'not preoccupied' while a man marrying a virgin is? The passage states the distinction (M18) but gives no reason for it.",
+      "Why is the mourner's preoccupation classed as 'voluntary' rather than as connected with a mitzva? The resolution (M23) asserts this without explaining it.",
+      "Phylacteries are the one exception for a mourner, derived from the 'splendor' verse (M22). How does that exception relate to the preoccupation argument? The passage cites it but does not connect the two.",
+      "Is M25 (exemption for someone on a mitzva errand) a new answer to M10, or a restatement of the baraita's answer (M11–M12) after the side discussion? The passage asks the question twice (M10, M24)."
+    ],
+    "reading_notes": [
+      "The rebuke of Rabbi Tarfon (M7) belongs to the Mishnah. It is given the speaker label 'stam' but the era 'tanna': it is the anonymous voice of the Mishnah (the Sages addressing him), not the Gemara's anonymous voice. Treating it as settling the dispute in Beit Hillel's favour (D1 'resolved') is an inference from the rebuke. The Mishnah does not state a ruling in so many words.",
+      "The Gemara never settles which reading of 'when you lie down and when you rise' is correct. That is why both the time reading (M5) and the actual-posture reading (M9) are marked 'contested'.",
+      "In M23 it is unclear what 'there' and 'here' refer to. As translated, 'there' is the preoccupation of a mitzva and 'here' is voluntary preoccupation. The upstream analysis reads this as groom versus shipwrecked man (and mourner). Which case each word picks out depends on how the order of the cases is reconstructed.",
+      "Calling the mourner's or the shipwrecked man's preoccupation 'voluntary' (רשות) is the Gemara's own category. Applying it to the mourner is interpretive, because the passage only implies it by citing Rav's teaching against the preoccupation argument.",
+      "D2's statement that both schools agree a person on a mitzva errand is exempt is a reconstruction from M25–M26. The phrase 'derive from this itself' (ממילא) is read as Beit Hillel accepting the exemption and drawing the posture rule from the same verse.",
+      "Several `quote_en` fields are cut-off fragments of the literal translation (e.g. M12, M17, M19, M20). The wording of the baraita's exemptions (one engaged in a mitzva, a groom) depends on how those clipped phrases are rendered.",
+      "The inferences marked 'no' (M15, M17, M19) are challenges the Gemara answers. The label means the challenge does not stand within the passage, not that its reasoning was faulty."
+    ]
+  },
+  "verification": {
+    "moves": 26,
+    "verified": 26,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 7593,
+        "output": 6947,
+        "calls": 1,
+        "seconds": 52.0
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 13282,
+        "output": 3613,
+        "calls": 1,
+        "seconds": 32.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 12752,
+        "output": 3838,
+        "calls": 1,
+        "seconds": 36.3
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 12733,
+        "output": 2431,
+        "calls": 1,
+        "seconds": 24.3
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 26,
+    "verified_moves": 26,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 4,
+    "inferences": 16,
+    "tokens_in": 46360,
+    "tokens_out": 16829,
+    "calls": 4,
+    "seconds": 112.6
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

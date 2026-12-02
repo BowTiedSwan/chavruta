@@ -1,0 +1,587 @@
+{
+  "ref": "Berakhot 10b:31-36",
+  "segments": [
+    "Berakhot 10b:31",
+    "Berakhot 10b:32",
+    "Berakhot 10b:33",
+    "Berakhot 10b:34",
+    "Berakhot 10b:35",
+    "Berakhot 10b:36"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:23:44+00:00",
+  "topic": "The deadline for the morning Shema (Rabbi Yehoshua's three hours); whether one who recites it late still says its blessings; and Rabbi Mani's point that reciting Shema on time is greater than Torah study",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 10b:31",
+      "kind": "mishnah",
+      "speaker": "Rabbi Yehoshua",
+      "speaker_era": "tanna",
+      "quote_aramaic": "רבי יהושע אומר עד שלש שעות",
+      "quote_en": "Rabbi Yehoshua says: until three hours",
+      "summary": "The Mishnah quotes Rabbi Yehoshua: the morning Shema may be recited until three hours into the day.",
+      "responds_to": [],
+      "cites": [
+        "the Mishnah"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 10b:31",
+      "kind": "statement",
+      "speaker": "Rav Yehuda",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רב יהודה אמר שמואל הלכה כרבי יהושע",
+      "quote_en": "Rav Yehuda said Shmuel said: The halakha is in accordance with Rabbi Yehoshua.",
+      "summary": "Rav Yehuda reports Shmuel's statement that the halakha follows Rabbi Yehoshua.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 10b:32",
+      "kind": "mishnah",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "הקורא מכאן ואילך לא הפסיד",
+      "quote_en": "one who recites from that time onward loses nothing",
+      "summary": "The anonymous Mishnah rules that someone who recites Shema after that time loses nothing.",
+      "responds_to": [],
+      "cites": [
+        "the Mishnah"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 10b:33",
+      "kind": "statement",
+      "speaker": "Rav Ḥisda",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רב חסדא אמר מר עוקבא ובלבד שלא יאמר יוצר אור",
+      "quote_en": "Rav Ḥisda said Mar Ukva said: provided one does not recite: Who forms light [yotzer or]",
+      "summary": "Rav Ḥisda, citing Mar Ukva, limits the Mishnah's ruling: it applies only if the late reciter does not say the blessing 'Who forms light'.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 10b:34",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מיתיבי הקורא מכאן ואילך לא הפסיד כאדם שהוא קורא בתורה אבל מברך הוא שתים לפניה ואחת לאחריה",
+      "quote_en": "raises an objection to One who recites from that time onward loses nothing, and is considered like one who reads Torah, but he recites two blessings beforehand and one thereafter.",
+      "summary": "The Gemara challenges Rav Ḥisda with a baraita stating that the late reciter still says two blessings before Shema and one after it.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [
+        "baraita"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 10b:34",
+      "kind": "refutation",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "תיובתא דרב חסדא תיובתא",
+      "quote_en": "the refutation of Rav Ḥisda is a refutation",
+      "summary": "The Gemara concludes that the baraita conclusively refutes Rav Ḥisda's statement.",
+      "responds_to": [
+        "M4",
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 10b:35",
+      "kind": "statement",
+      "speaker": "Rav Ḥisda",
+      "speaker_era": "amora",
+      "quote_aramaic": "איכא דאמרי אמר רב חסדא אמר מר עוקבא מאי לא הפסיד שלא הפסיד ברכות",
+      "quote_en": "Some say that Rav Ḥisda said Mar Ukva said What is Loses nothing, does not lose the blessings",
+      "summary": "In another version, Rav Ḥisda, citing Mar Ukva, explains 'loses nothing' to mean that the late reciter does not lose the blessings.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 10b:35",
+      "kind": "support",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "תניא נמי הכי הקורא מכאן ואילך לא הפסיד כאדם שקורא בתורה אבל מברך הוא שתים לפניה ואחת לאחריה",
+      "quote_en": "That was also taught One who recites after this time loses nothing, and is considered like one who reads the Torah, but he recites two blessings beforehand and one thereafter.",
+      "summary": "The Gemara supports this version with the same baraita: the late reciter says two blessings before and one after.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [
+        "baraita"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 10b:36",
+      "kind": "statement",
+      "speaker": "Rabbi Mani",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רבי מני גדול הקורא קריאת שמע בעונתה יותר מהעוסק בתורה",
+      "quote_en": "Rabbi Mani said: Greater is one who recites Shema at its time than one who engages in Torah",
+      "summary": "Rabbi Mani says that one who recites Shema at its proper time is greater than one who studies Torah.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 10b:36",
+      "kind": "support",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מדקתני הקורא מכאן ואילך לא הפסיד כאדם הקורא בתורה מכלל דקורא בעונתה עדיף",
+      "quote_en": "what was taught One who recites after this time loses nothing and is like one who reads the Torah. by inference, one who recites at its time is greater",
+      "summary": "The Mishnah is cited as proof: because the late reciter is only 'like one who reads Torah', it follows that reciting on time is greater.",
+      "responds_to": [
+        "M9"
+      ],
+      "cites": [
+        "the Mishnah"
+      ],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "What is the deadline for the morning Shema, and whose view is the halakha?",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "Does someone who recites Shema after the deadline still say its blessings?",
+      "move_ids": [
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8"
+      ]
+    },
+    {
+      "id": "T3",
+      "question": "Is reciting Shema at its proper time greater than Torah study?",
+      "move_ids": [
+        "M9",
+        "M10"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "Does someone who recites Shema after the deadline (three hours) still say the blessings of Shema, such as 'Who forms light'?",
+      "positions": [
+        {
+          "holder": "Rav Ḥisda",
+          "holder_era": "amora",
+          "view": "First version, citing Mar Ukva: the Mishnah's 'loses nothing' applies only if the late reciter does not say 'Who forms light', so he does not say the blessings.",
+          "move_ids": [
+            "M4"
+          ]
+        },
+        {
+          "holder": "stam",
+          "holder_era": "tanna",
+          "view": "Baraita: the late reciter loses nothing, is like one who reads Torah, and still says two blessings before Shema and one after it.",
+          "move_ids": [
+            "M5",
+            "M8"
+          ]
+        },
+        {
+          "holder": "Rav Ḥisda",
+          "holder_era": "amora",
+          "view": "Second version ('some say'), citing Mar Ukva: 'loses nothing' means he does not lose the blessings, so he still says them.",
+          "move_ids": [
+            "M7"
+          ]
+        }
+      ],
+      "status": "resolved",
+      "resolution": "The Gemara refutes the first version of Rav Ḥisda's statement with the baraita and calls it a conclusive refutation (teyuvta). The alternative version has Rav Ḥisda agreeing with the baraita, and the same baraita is cited in support of it. Both versions end with the view that the late reciter still says the blessings.",
+      "resolution_move_ids": [
+        "M6",
+        "M7",
+        "M8"
+      ],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "lo hifsid",
+      "kind": "concept",
+      "aramaic": "לא הפסיד",
+      "meaning_here": "The late reciter 'loses nothing'. The sugya argues over whether this includes keeping the blessings.",
+      "move_ids": [
+        "M3",
+        "M4",
+        "M5",
+        "M7",
+        "M8",
+        "M10"
+      ]
+    },
+    {
+      "term": "yotzer or",
+      "kind": "concept",
+      "aramaic": "יוצר אור",
+      "meaning_here": "The first blessing before the morning Shema. In Rav Ḥisda's first version, the late reciter may not say it.",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "term": "shtayim lefaneha ve'achat le'achareha",
+      "kind": "concept",
+      "aramaic": "שתים לפניה ואחת לאחריה",
+      "meaning_here": "The blessings of the morning Shema: two said before it and one said after it.",
+      "move_ids": [
+        "M5",
+        "M8"
+      ]
+    },
+    {
+      "term": "be'onatah",
+      "kind": "concept",
+      "aramaic": "בעונתה",
+      "meaning_here": "Reciting Shema at its proper time. Rabbi Mani says this is greater than Torah study.",
+      "move_ids": [
+        "M9",
+        "M10"
+      ]
+    },
+    {
+      "term": "kore baTorah",
+      "kind": "concept",
+      "aramaic": "כאדם שהוא קורא בתורה",
+      "meaning_here": "The status of the late reciter: he counts as someone reading Torah, not as someone fulfilling Shema in its time.",
+      "move_ids": [
+        "M5"
+      ]
+    },
+    {
+      "term": "halakha ke-",
+      "kind": "formula",
+      "aramaic": "הלכה כרבי יהושע",
+      "meaning_here": "A ruling that the halakha follows Rabbi Yehoshua's three-hour deadline.",
+      "move_ids": [
+        "M2"
+      ]
+    },
+    {
+      "term": "meitivi",
+      "kind": "formula",
+      "aramaic": "מיתיבי",
+      "meaning_here": "Opens the challenge from a baraita against Rav Ḥisda.",
+      "move_ids": [
+        "M5"
+      ]
+    },
+    {
+      "term": "teyuvta",
+      "kind": "formula",
+      "aramaic": "תיובתא דרב חסדא תיובתא",
+      "meaning_here": "A conclusive refutation: Rav Ḥisda's first version is rejected.",
+      "move_ids": [
+        "M6"
+      ]
+    },
+    {
+      "term": "ika de'amri",
+      "kind": "formula",
+      "aramaic": "איכא דאמרי",
+      "meaning_here": "Introduces another version of Rav Ḥisda's statement.",
+      "move_ids": [
+        "M7"
+      ]
+    },
+    {
+      "term": "tanya nami hakhi",
+      "kind": "formula",
+      "aramaic": "תניא נמי הכי",
+      "meaning_here": "Cites a baraita in support of the second version.",
+      "move_ids": [
+        "M8"
+      ]
+    },
+    {
+      "term": "mikelal",
+      "kind": "formula",
+      "aramaic": "מכלל",
+      "meaning_here": "An inference drawn from the Mishnah's wording: if reciting late counts only as Torah reading, reciting on time is greater.",
+      "move_ids": [
+        "M10"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M2",
+      "kind": "other",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "Rav Yehuda, citing Shmuel, decides between the tannaitic views in the Mishnah (M1). This is a halakhic decision on a dispute (halakha ke-), not a derivation. The passage gives no reasoning for it and nothing in the passage challenges it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "ukimta",
+      "premise_move_ids": [
+        "M3"
+      ],
+      "explanation": "Rav Ḥisda, citing Mar Ukva, narrows the Mishnah's 'loses nothing' (M3) to the case where the late reciter does not say 'Who forms light'. The Gemara challenges this narrowing with a baraita (M5) and declares it conclusively refuted (M6). The objection stands. The passage then gives another version (M7) in which Rav Ḥisda never said this.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "contradiction_between_sources",
+      "premise_move_ids": [
+        "M4"
+      ],
+      "explanation": "The Gemara sets an explicit baraita, which says the late reciter still says two blessings before and one after, against Rav Ḥisda's amoraic restriction (M4). A tannaitic source outranks an amora's statement, so the objection follows the tradition's rules.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M4",
+        "M5"
+      ],
+      "explanation": "The Gemara rules that the baraita cited in M5 conclusively refutes Rav Ḥisda (teyuvta). No answer is given, so the amoraic statement falls in the face of the tannaitic source.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M3"
+      ],
+      "explanation": "In the alternative version, Rav Ḥisda, citing Mar Ukva, explains the Mishnah's 'loses nothing' (M3) as 'does not lose the blessings'. This is an interpretation of the Mishnah's wording, and the passage accepts it and supports it in M8.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M8",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M7"
+      ],
+      "explanation": "The Gemara backs the alternative version of Rav Ḥisda (M7) with the same baraita ('tanya nami hakhi'). The baraita says outright that the late reciter says the blessings, which matches M7.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M3"
+      ],
+      "explanation": "Rabbi Mani says that reciting Shema on time is greater than Torah study. In M10 the Gemara grounds this in the Mishnah's wording (M3).",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M10",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M3",
+        "M9"
+      ],
+      "explanation": "An inference by implication (mikhlal) from how the Mishnah is worded. The Mishnah rates the late reciter only 'like one who reads Torah' (M3), so the on-time reciter must rank higher, which supports Rabbi Mani (M9). Nothing in the passage challenges it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 10b:31",
+      "target_ref": "Mishneh Torah, Reading the Shema 1:11",
+      "target_work": "Mishneh Torah, Reading the Shema",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 10b:31",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 18",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 10b:31",
+      "target_ref": "Shulchan Arukh, Orach Chayim 58:1",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 10b:31",
+      "target_ref": "Tur, Orach Chayim 58",
+      "target_work": "Tur",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 10b:34",
+      "target_ref": "Mishneh Torah, Reading the Shema 1:13",
+      "target_work": "Mishneh Torah, Reading the Shema",
+      "move_ids": [
+        "M5",
+        "M6"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 10b:34",
+      "target_ref": "Shulchan Arukh, Orach Chayim 58:6",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M5",
+        "M6"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 10b:34",
+      "target_ref": "Tur, Orach Chayim 58",
+      "target_work": "Tur",
+      "move_ids": [
+        "M5",
+        "M6"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "The passage starts from the Mishnah. Rabbi Yehoshua says the morning Shema may be recited until three hours into the day, and Rav Yehuda, citing Shmuel, says the halakha follows him. The Mishnah then says that someone who recites after that time \"loses nothing.\" This raises the question of whether the late reciter still says the blessings of Shema. In one version, Rav Ḥisda, citing Mar Ukva, limits \"loses nothing\" to someone who does not say \"Who forms light.\" The Gemara answers with a baraita: the late reciter is like one who reads Torah but still says two blessings before Shema and one after it. It calls this a conclusive refutation (teyuvta) of Rav Ḥisda. In a second version (\"some say\"), Rav Ḥisda explains \"loses nothing\" as \"does not lose the blessings,\" and the same baraita is cited to support him. So both versions end with the view that the blessings are still said. Finally, Rabbi Mani says that reciting Shema at its proper time is greater than Torah study. The Gemara supports this by inference: if the late reciter is only \"like one who reads Torah,\" the on-time reciter must rank higher.",
+    "open_questions": [
+      "Rav Ḥisda's two versions are introduced with \"some say\" (ikka de-amrei). Should they be read as two competing reports of what Rav Ḥisda said, or as two positions in a live dispute? The passage does not say which report is correct. It only shows that the first one cannot stand against the baraita.",
+      "The baraita says \"two blessings before and one after\" but does not name the blessings. Does the refuted restriction about \"Who forms light\" fall away because that blessing is one of the two? The passage implies so but never says it.",
+      "Is the late reciter's lower standing only a matter of reward, or does it also affect whether he has fulfilled the obligation of Shema? \"Loses nothing\" and \"like one who reads Torah\" seem to pull in different directions. The passage does not settle this.",
+      "The passage does not define how \"three hours\" is measured, for example from what starting point.",
+      "Only Rabbi Yehoshua's view appears in this excerpt. The opposing tannaitic view that the halakha rejects is not shown here."
+    ],
+    "reading_notes": [
+      "The phrase \"like one who reads Torah\" does not appear in the Mishnah quotation M3 (\"loses nothing\"). It does appear in the baraita at M5 and M8, and in the clause the Gemara quotes at M10. The upstream data says M10 cites \"the Mishnah,\" but the source of that inference could be the baraita's wording. Whether the extra clause belongs to the Mishnah's text could not be checked from the moves alone.",
+      "M4 (\"provided one does not recite: Who forms light\") is read here as limiting \"loses nothing\": the late reciter loses nothing only if he leaves out that blessing, meaning he no longer says it. That reading depends on the translation of u-vilvad she-lo yomar. It could also be read as a narrower condition about that one blessing only.",
+      "Dispute D1 lists the first and second versions of Rav Ḥisda as separate positions. That is an analytical choice. In the text this is a variant transmission, not two sages disagreeing.",
+      "The baraita position is attributed to \"stam\" with era tanna, because it is an anonymous baraita brought by the Gemara's anonymous voice. The challenge itself (M5) belongs to the Gemara.",
+      "M9 is labelled \"from_authoritative_source\" with M3 as its premise. That grounding is supplied only by the Gemara at M10, not by Rabbi Mani himself. Rabbi Mani's statement as quoted gives no proof.",
+      "The codification entries are upstream cross-references. They were not used to interpret the passage, and no ruling is drawn from them."
+    ]
+  },
+  "verification": {
+    "moves": 10,
+    "verified": 10,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 4357,
+        "output": 3809,
+        "calls": 1,
+        "seconds": 27.4
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 6789,
+        "output": 1917,
+        "calls": 1,
+        "seconds": 16.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 6259,
+        "output": 1498,
+        "calls": 1,
+        "seconds": 13.0
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 6339,
+        "output": 1936,
+        "calls": 1,
+        "seconds": 20.2
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 10,
+    "verified_moves": 10,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 1,
+    "inferences": 8,
+    "tokens_in": 23744,
+    "tokens_out": 9160,
+    "calls": 4,
+    "seconds": 64.2
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

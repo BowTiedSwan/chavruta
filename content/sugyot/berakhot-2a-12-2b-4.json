@@ -1,0 +1,580 @@
+{
+  "ref": "Berakhot 2a:12-2b:4",
+  "segments": [
+    "Berakhot 2a:12",
+    "Berakhot 2a:13",
+    "Berakhot 2a:14",
+    "Berakhot 2b:1",
+    "Berakhot 2b:2",
+    "Berakhot 2b:3",
+    "Berakhot 2b:4"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T16:59:15+00:00",
+  "topic": "Why the Mishnah marks the start of the evening Shema by when priests eat teruma, and whether \"the sun sets and it is purified\" (Lev. 22:7) means full sunset or the first setting of the sun's light",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 2a:12",
+      "kind": "mishnah",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "אמר מר משעה שהכהנים נכנסים לאכול בתרומתן",
+      "quote_en": "The Master said when the priests enter to partake of their teruma.",
+      "summary": "The Gemara quotes the Mishnah's time marker for the evening Shema: when the priests go in to eat their teruma.",
+      "responds_to": [],
+      "cites": [
+        "the Mishnah"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 2a:12",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מכדי כהנים אימת קא אכלי תרומה משעת צאת הכוכבים לתני משעת צאת הכוכבים",
+      "quote_en": "When do the priests enter to partake of their teruma? From the time of the emergence of the stars. let teach from the time of the emergence of the stars.",
+      "summary": "The Gemara objects that priests eat teruma when the stars come out, so the Mishnah should simply have said 'from when the stars come out.'",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 2a:13",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מלתא אגב אורחיה קמשמע לן כהנים אימת קא אכלי בתרומה משעת צאת הכוכבים",
+      "quote_en": "teaches us matter in passing: When do priests partake of their teruma? From the time of the emergence of the stars.",
+      "summary": "The answer: the Mishnah's wording also teaches, in passing, that priests eat teruma from when the stars come out.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 2a:13",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "והא קמשמע לן דכפרה לא מעכבא",
+      "quote_en": "And teaches us atonement does not prevent",
+      "summary": "The wording also teaches that a missing atonement offering does not stop a priest from eating teruma.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 2a:13",
+      "kind": "baraita",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "כדתניא ובא השמש וטהר ביאת שמשו מעכבתו מלאכול בתרומה ואין כפרתו מעכבתו מלאכול בתרומה",
+      "quote_en": "As it was taught “And the sun sets and it is purified,” the setting of his sun prevents him from partaking of teruma, but the atonement does not prevent him from partaking of teruma,",
+      "summary": "A baraita reads 'and the sun sets and it is purified' to mean that sunset is required before eating teruma but the atonement offering is not.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [
+        "Leviticus 22:7"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 2a:14",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "וממאי דהאי ובא השמש ביאת השמש והאי וטהר טהר יומא",
+      "quote_en": "From where that the “And the sun sets” the setting of the sun, “and it is purified” the day is pure,",
+      "summary": "The Gemara asks how we know the verse means full sunset, with 'it is purified' referring to the day becoming clear.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [
+        "Leviticus 22:7"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 2b:1",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "דילמא ביאת אורו הוא ומאי וטהר טהר גברא",
+      "quote_en": "Perhaps the setting of light. what does and it is purified mean? the person will become purified.",
+      "summary": "The Gemara suggests another reading: the verse may mean the first setting of the sun's light, with 'it is purified' referring to the person.",
+      "responds_to": [
+        "M6",
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 2b:2",
+      "kind": "answer",
+      "speaker": "Rabba bar Rav Sheila",
+      "speaker_era": "amora",
+      "quote_aramaic": "אם כן לימא קרא ויטהר מאי וטהר טהר יומא",
+      "quote_en": "If so, let the verse say And he will become purified. What is And it is purified? the day is pure,",
+      "summary": "Rabba bar Rav Sheila argues from wording: if the verse meant the person, it would say 'and he will become purified,' so 'it is purified' must refer to the day.",
+      "responds_to": [
+        "M7",
+        "M6"
+      ],
+      "cites": [
+        "Leviticus 22:7"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 2b:2",
+      "kind": "support",
+      "speaker": "Rabba bar Rav Sheila",
+      "speaker_era": "amora",
+      "quote_aramaic": "כדאמרי אינשי איערב שמשא ואדכי יומא",
+      "quote_en": "as people say The sun has set and the day is purified.",
+      "summary": "He backs this up with a common saying: 'the sun has set and the day is purified.'",
+      "responds_to": [
+        "M8"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 2b:3",
+      "kind": "question",
+      "speaker": "the West",
+      "speaker_era": "amora",
+      "quote_aramaic": "ובעו לה מיבעיא האי ובא השמש ביאת שמשו הוא ומאי וטהר טהר יומא או דילמא ביאת אורו הוא",
+      "quote_en": "They raised the dilemma:",
+      "summary": "The sages in the West, who had not heard Rabba bar Rav Sheila's argument, left open whether the verse means full sunset or the setting of the sun's light.",
+      "responds_to": [
+        "M6"
+      ],
+      "cites": [
+        "Leviticus 22:7"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 2b:4",
+      "kind": "baraita",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "מדקתני בברייתא סימן לדבר צאת הכוכבים",
+      "quote_en": "It was taught in a baraita a sign for which is the emergence of the stars.",
+      "summary": "They cite a baraita that gives the coming out of the stars as the sign for this time.",
+      "responds_to": [
+        "M10"
+      ],
+      "cites": [
+        "a baraita"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M12",
+      "segment_ref": "Berakhot 2b:4",
+      "kind": "resolution",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "שמע מינה ביאת שמשו הוא ומאי וטהר טהר יומא",
+      "quote_en": "derive from here the complete sunset, and the expression “and it is purified” the day clears away,",
+      "summary": "From the baraita they conclude that the verse means full sunset and that 'it is purified' refers to the day becoming clear.",
+      "responds_to": [
+        "M10",
+        "M11"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Why does the Mishnah mark the evening Shema by when priests eat teruma instead of by the stars coming out?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "Does 'and the sun sets and it is purified' mean full sunset with the day becoming clear, or the first setting of the sun's light with the person becoming pure?",
+      "move_ids": [
+        "M6",
+        "M7",
+        "M8",
+        "M9",
+        "M10",
+        "M11",
+        "M12"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "In Leviticus 22:7, does 'and the sun sets and it is purified' (ובא השמש וטהר) mean full sunset, with 'it is purified' referring to the day becoming clear? Or does it mean the first setting of the sun's light, with 'it is purified' referring to the person?",
+      "positions": [
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "Perhaps the verse means the setting of the sun's light (ביאת אורו), and 'it is purified' means the person becomes pure (טהר גברא). The Gemara raises this as a possible reading, and the sages of the West also leave it open as one side of their dilemma.",
+          "move_ids": [
+            "M7",
+            "M10"
+          ]
+        },
+        {
+          "holder": "Rabba bar Rav Sheila",
+          "holder_era": "amora",
+          "view": "The verse means full sunset, and 'it is purified' refers to the day (טהר יומא). If the person were meant, the verse would have said ויטהר, 'and he will become purified.' He supports this with the common saying 'the sun has set and the day is purified.'",
+          "move_ids": [
+            "M8",
+            "M9"
+          ]
+        }
+      ],
+      "status": "resolved",
+      "resolution": "Rabba bar Rav Sheila settles the question from the verse's wording: it refers to the day becoming pure. The sages of the West had not heard his argument and treated the question as an open dilemma. They later resolved it from a baraita that gives the coming out of the stars as the sign. They concluded that the verse means full sunset and that 'it is purified' refers to the day becoming clear.",
+      "resolution_move_ids": [
+        "M8",
+        "M11",
+        "M12"
+      ],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "teruma",
+      "kind": "concept",
+      "aramaic": "תרומה",
+      "meaning_here": "The priestly portion of produce. A priest may eat it only once he is ritually pure. The time when priests begin eating it is the Mishnah's marker for the evening Shema.",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M5"
+      ]
+    },
+    {
+      "term": "tzeit hakokhavim",
+      "kind": "concept",
+      "aramaic": "צאת הכוכבים",
+      "meaning_here": "When the stars come out. This is when priests begin eating teruma, and the baraita gives it as the sign for that time.",
+      "move_ids": [
+        "M2",
+        "M3",
+        "M11"
+      ]
+    },
+    {
+      "term": "kapparah",
+      "kind": "concept",
+      "aramaic": "כפרה",
+      "meaning_here": "The atonement offering a purifying person must bring. The passage teaches that not having brought it yet does not prevent a priest from eating teruma.",
+      "move_ids": [
+        "M4",
+        "M5"
+      ]
+    },
+    {
+      "term": "me'akev",
+      "kind": "concept",
+      "aramaic": "מעכבתו",
+      "meaning_here": "Holds him back: a requirement that must be met before the priest may eat teruma. Sunset is such a requirement; the atonement offering is not.",
+      "move_ids": [
+        "M5"
+      ]
+    },
+    {
+      "term": "bi'at shimsho",
+      "kind": "concept",
+      "aramaic": "ביאת שמשו",
+      "meaning_here": "The full setting of his sun, meaning complete sunset.",
+      "move_ids": [
+        "M5",
+        "M10",
+        "M12"
+      ]
+    },
+    {
+      "term": "bi'at oro",
+      "kind": "concept",
+      "aramaic": "ביאת אורו",
+      "meaning_here": "The setting of the sun's light. This is the proposed alternative reading: the start of sunset.",
+      "move_ids": [
+        "M7",
+        "M10"
+      ]
+    },
+    {
+      "term": "tehar yoma",
+      "kind": "concept",
+      "aramaic": "טהר יומא",
+      "meaning_here": "'The day is pure': no daylight is left. This reading takes 'it is purified' to refer to the day.",
+      "move_ids": [
+        "M6",
+        "M8",
+        "M12"
+      ]
+    },
+    {
+      "term": "tehar gavra",
+      "kind": "concept",
+      "aramaic": "טהר גברא",
+      "meaning_here": "'The person is purified.' This reading takes 'it is purified' to refer to the person.",
+      "move_ids": [
+        "M7"
+      ]
+    },
+    {
+      "term": "milta agav orcheih ka mashma lan",
+      "kind": "formula",
+      "aramaic": "מלתא אגב אורחיה קמשמע לן",
+      "meaning_here": "'It teaches us something in passing.' This explains the Mishnah's roundabout wording: it also teaches when priests eat teruma.",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "term": "simana lemilta",
+      "kind": "formula",
+      "aramaic": "סימן לדבר",
+      "meaning_here": "'A sign for the matter': the baraita gives the coming out of the stars as the sign for the time. The Gemara uses this to resolve the dilemma.",
+      "move_ids": [
+        "M11"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M2",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "The Gemara reasons from economy of wording. Priests eat teruma from when the stars come out, so the Mishnah could have named that time directly, and the roundabout phrasing needs explaining. This is a standard challenge about a redundant formulation. M3 and M4 answer it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M1",
+        "M2"
+      ],
+      "explanation": "The answer explains the indirect wording by the principle that the Mishnah teaches something in passing ('milta agav orchei'). By choosing the priests' time to eat teruma as its marker, the Mishnah also tells us when priests eat teruma: when the stars come out.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M1",
+        "M2",
+        "M5"
+      ],
+      "explanation": "This is a second lesson drawn from the same wording. Because the Mishnah links teruma eating to nightfall alone, it implies that a missing atonement offering does not hold the priest back. The point is then grounded in the baraita, M5.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M4"
+      ],
+      "explanation": "The baraita reads the verse 'and the sun sets and it is purified', followed by 'afterwards he may eat'. Because the verse names only sunset before the permission to eat, sunset is required and the atonement offering is not. M6 and M7 question how the verse is read, but M8 and M12 uphold the baraita's reading.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M5",
+        "M6"
+      ],
+      "explanation": "This 'perhaps' proposes another reading of the verse. On this reading the verse means the first setting of the sun's light, and 'it is purified' refers to the person. As a challenge it is properly formed, but the passage does not let the reading stand: M8 rejects it from the verb form, and M12 rejects it from the baraita.",
+      "valid_by_its_own_rules": "no",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M8",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M6",
+        "M7"
+      ],
+      "explanation": "Rabba bar Rav Sheila argues from the exact wording of the verse. If the person were the subject, the verse would say 've-yitaher' ('and he will become purified'). Since it says 've-taher' instead, 'it is purified' must refer to the day becoming clear, which means full sunset.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "other",
+      "premise_move_ids": [
+        "M8"
+      ],
+      "explanation": "This support comes from everyday speech ('as people say'). The common phrase 'the sun has set and the day is purified' shows that 'purified' is normally said of the day, which backs the linguistic reading in M8.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M11",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M10"
+      ],
+      "explanation": "A baraita gives the coming out of the stars as the sign for when priests may eat teruma. This tannaitic source supplies the fixed time point the sages of the West needed to settle their dilemma.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M12",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M10",
+        "M11"
+      ],
+      "explanation": "The resolution works back from the halakhic time to the meaning of the verse. The baraita ties teruma eating to the stars coming out, and the first setting of the sun's light comes earlier than that. So the verse must mean full sunset, and 'it is purified' must refer to the day. This settles the West's dilemma and reaches the same conclusion as Rabba bar Rav Sheila.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 2a:13",
+      "target_ref": "Mishneh Torah, Heave Offerings 7:2",
+      "target_work": "Mishneh Torah, Heave Offerings",
+      "move_ids": [
+        "M3",
+        "M4",
+        "M5"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 2a:13",
+      "target_ref": "Sefer Mitzvot Gadol, Negative Commandments 257",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M3",
+        "M4",
+        "M5"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "The Gemara asks why the Mishnah dates the evening Shema by when priests go in to eat their teruma, rather than simply saying \"when the stars come out.\" Its answer is that the wording teaches two things in passing. First, priests eat teruma once the stars come out. Second, a priest's missing atonement offering does not stop him from eating teruma. A baraita grounds the second point in \"and the sun sets and it is purified\" (Lev. 22:7). The Gemara then asks what that verse means. One option is full sunset, with \"it is purified\" referring to the day becoming clear. The other is the first setting of the sun's light, with \"it is purified\" referring to the person. Rabba bar Rav Sheila settles it from the wording: if the person were meant, the verse would say ve-yitaher. He supports this with the common saying \"the sun has set and the day is purified.\" The sages in the West, who did not have his argument, treated the question as an open dilemma. They resolved it from a baraita that gives the stars coming out as the sign, and concluded that the verse means full sunset and \"it is purified\" refers to the day. So both lines of argument reach the same reading.",
+    "open_questions": [
+      "Does the baraita's 'sign' (siman) of the stars coming out make the stars the actual legal moment? Or is it only a sign that the sun has fully set, which would be a separate event?",
+      "Why does a teruma time that is fixed at the stars coming out exclude the 'setting of the light' reading? The upstream inference (M12) supplies a step the text does not state: that the setting of the light comes before the stars come out.",
+      "Does the dispute record treat the light-setting reading as a position anyone actually held? The passage presents it only as the Gemara's 'perhaps' and as one side of the West's dilemma. No named sage holds it.",
+      "The two answers about the Mishnah's wording (M3 and M4) are joined by 'and it teaches us.' Are they two separate lessons, or does the second depend on the first?"
+    ],
+    "reading_notes": [
+      "Rabba bar Rav Sheila's argument (M8) depends on a Hebrew verb form: ve-taher versus ve-yitaher. The English pair 'and it is purified' / 'and he will become purified' only roughly conveys the difference. The argument cannot be judged from the English alone.",
+      "The phrases 'the day is pure' and 'the day clears away' (both translating tehar yoma) and 'complete sunset' (biat shimsho) are translation choices. 'The day is cleared of light' is an interpretation of the idiom, not a literal rendering.",
+      "M1 is labelled 'mishnah' with era tanna. The words 'amar mar' are actually the Gemara's anonymous voice quoting the Mishnah. In the same way, M11's words 'midekatani bevaraita' are the Gemara's own phrasing as it cites a tannaitic source. Only the content quoted inside is tannaitic.",
+      "M10 is attributed to 'the West' (the sages of the Land of Israel). The point that they had not heard Rabba bar Rav Sheila's argument is reported by the Gemara. They do not say it themselves. Its quote_en ('They raised the dilemma:') covers only the opening words of the Aramaic quoted.",
+      "The inference record marks M7 as 'valid_by_its_own_rules: no.' This is better read as a properly formed challenge that the passage rejects (by M8 and M12), not as a reading that is invalid in itself.",
+      "The upstream codification links (to Mishneh Torah and Sefer Mitzvot Gadol) are metadata. The passage does not cite them, and they play no part in this synthesis. No halakhic conclusion is drawn here."
+    ]
+  },
+  "verification": {
+    "moves": 12,
+    "verified": 12,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 5139,
+        "output": 3986,
+        "calls": 1,
+        "seconds": 31.8
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 7930,
+        "output": 2101,
+        "calls": 1,
+        "seconds": 18.8
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 7400,
+        "output": 2247,
+        "calls": 1,
+        "seconds": 20.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 6549,
+        "output": 1885,
+        "calls": 1,
+        "seconds": 21.7
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 12,
+    "verified_moves": 12,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 1,
+    "inferences": 9,
+    "tokens_in": 27018,
+    "tokens_out": 10219,
+    "calls": 4,
+    "seconds": 74.4
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

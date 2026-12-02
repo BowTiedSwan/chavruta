@@ -1,0 +1,570 @@
+{
+  "ref": "Berakhot 11b:20-12a:3",
+  "segments": [
+    "Berakhot 11b:20",
+    "Berakhot 11b:21",
+    "Berakhot 11b:22",
+    "Berakhot 11b:23",
+    "Berakhot 12a:1",
+    "Berakhot 12a:2",
+    "Berakhot 12a:3"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:26:23+00:00",
+  "topic": "Which single blessing the priestly watch said before Shema in the Temple (Mishnah Tamid), and whether Reish Lakish's answer, \"Who creates light\", was stated outright or only inferred",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 11b:20",
+      "kind": "mishnah",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "תנן התם אמר להם הממונה ברכו ברכה אחת והם ברכו וקראו עשרת הדברות",
+      "quote_en": "We learned there, the appointed said to Recite a single blessing.",
+      "summary": "Quotes the Mishnah describing the Temple morning service. The appointed official tells the priests to say a single blessing, followed by the Ten Commandments, the three Shema passages, three further blessings, and an extra blessing on Shabbat for the outgoing watch.",
+      "responds_to": [],
+      "cites": [
+        "the Mishnah (Tamid)"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 11b:21",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מאי ברכה אחת",
+      "quote_en": "what is the single blessing",
+      "summary": "Asks which blessing the Mishnah means by 'a single blessing'.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 11b:21",
+      "kind": "story",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "כי הא דרבי אבא ורבי יוסי בר אבא אקלעו לההוא אתרא בעו מנייהו מאי ברכה אחת",
+      "quote_en": "like where Rabbi Abba and Rabbi Yosei bar Abba happened to a certain place",
+      "summary": "Tells how Rabbi Abba and Rabbi Yosei bar Abba were asked this question somewhere and could not answer, and how Rav Mattana could not answer either, so they went to Rav Yehuda.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 11b:21",
+      "kind": "answer",
+      "speaker": "Shmuel",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר להו הכי אמר שמואל אהבה רבה",
+      "quote_en": "he told them: Shmuel said as follows: An abounding love",
+      "summary": "Rav Yehuda reports Shmuel's answer: the single blessing is 'An abounding love'.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 11b:22",
+      "kind": "answer",
+      "speaker": "Rabbi Shimon ben Lakish",
+      "speaker_era": "amora",
+      "quote_aramaic": "ואמר רבי זריקא אמר רבי אמי אמר רבי שמעון בן לקיש יוצר אור",
+      "quote_en": "Rabbi Zerika said Rabbi Ami said Rabbi Shimon ben Lakish said Who creates light.",
+      "summary": "Gives a different answer, passed down through Rabbi Zerika and Rabbi Ami in the name of Rabbi Shimon ben Lakish: the single blessing is 'Who creates light'.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 11b:22",
+      "kind": "challenge",
+      "speaker": "Rav Yitzḥak bar Yosef",
+      "speaker_era": "amora",
+      "quote_aramaic": "כי אתא רב יצחק בר יוסף אמר הא דרבי זריקא לאו בפירוש אתמר אלא מכללא אתמר",
+      "quote_en": "when Rav Yitzḥak bar Yosef came he said That which Rabbi Zerika said was not stated explicitly rather it was inferred from",
+      "summary": "Rav Yitzḥak bar Yosef corrects the report: Rabbi Shimon ben Lakish never said 'Who creates light' outright; it was inferred from another statement of his.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 11b:22",
+      "kind": "statement",
+      "speaker": "Rabbi Shimon ben Lakish",
+      "speaker_era": "amora",
+      "quote_aramaic": "זאת אומרת ברכות אין מעכבות זו את זו",
+      "quote_en": "it follows blessings does not prevent other.",
+      "summary": "The original statement the inference came from: Rabbi Shimon ben Lakish reads the Mishnah as showing that the blessings do not hold each other back.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [
+        "the Mishnah (Tamid)"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 11b:23",
+      "kind": "support",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אי אמרת בשלמא יוצר אור הוו אמרי היינו דברכות אין מעכבות זו את זו",
+      "quote_en": "Granted, if you say that they would recite: Who creates light,",
+      "summary": "Rebuilds the inference: if the priests said 'Who creates light' and left out 'An abounding love', that explains why the blessings do not hold each other back.",
+      "responds_to": [
+        "M6",
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 12a:1",
+      "kind": "support",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אלא אי אמרת אהבה רבה הוו אמרי מאי ברכות אין מעכבות זו את זו",
+      "quote_en": "However, if you say that they would recite: An abounding love, what blessings does not prevent other?",
+      "summary": "Continues the inference: if they said 'An abounding love', leaving out 'Who creates light' could just mean its time had not yet come, so nothing would follow about the blessings not holding each other back.",
+      "responds_to": [
+        "M8"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 12a:2",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ואי מכללא מאי",
+      "quote_en": "And if based on inference, what",
+      "summary": "Asks what difference it makes that the ruling was only inferred, since the inference seems sound.",
+      "responds_to": [
+        "M6",
+        "M9"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 12a:3",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "לעולם אהבה רבה הוו אמרי וכי מטא זמן יוצר אור הוו אמרי ליה ומאי ברכות אין מעכבות זו את זו סדר ברכות",
+      "quote_en": "actually they recited: An abounding love, and when the time Who creates light arrived, they would recite it.",
+      "summary": "Answers that the inference can be undone: maybe the priests said 'An abounding love' and later 'Who creates light' when its time came, and 'the blessings do not hold each other back' refers only to their order. If so, nothing can be inferred about which blessing was the single one.",
+      "responds_to": [
+        "M10",
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Which blessing is the 'single blessing' the priestly watch said before Shema?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "Was Reish Lakish's identification of the blessing as 'Who creates light' stated outright or only inferred, and does the inference hold?",
+      "move_ids": [
+        "M6",
+        "M7",
+        "M8",
+        "M9",
+        "M10",
+        "M11"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "Which blessing is the 'single blessing' the priests recited before the Ten Commandments and Shema?",
+      "positions": [
+        {
+          "holder": "Shmuel",
+          "holder_era": "amora",
+          "view": "The single blessing is 'An abounding love' (Ahava rabba). Rav Yehuda reports this in Shmuel's name.",
+          "move_ids": [
+            "M4"
+          ]
+        },
+        {
+          "holder": "Rabbi Shimon ben Lakish",
+          "holder_era": "amora",
+          "view": "The single blessing is 'Who creates light' (Yotzer or). Rabbi Zerika reports this in his name, through Rabbi Ami.",
+          "move_ids": [
+            "M5"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The sugya never decides between the two identifications. It shows that the 'Who creates light' view was never said outright by Reish Lakish. It was drawn from his statement that the blessings do not hold each other back, and that statement can be read as being about order only. So the attribution to Reish Lakish is weakened, but the passage does not rule for Shmuel either.",
+      "resolution_move_ids": [
+        "M6",
+        "M10",
+        "M11"
+      ],
+      "distinction": ""
+    },
+    {
+      "id": "D2",
+      "question": "Did Reish Lakish say outright that the single blessing was 'Who creates light', and does his statement 'the blessings do not hold each other back' require that?",
+      "positions": [
+        {
+          "holder": "Rabbi Zerika",
+          "holder_era": "amora",
+          "view": "As first received, Reish Lakish said outright that the single blessing is 'Who creates light'.",
+          "move_ids": [
+            "M5"
+          ]
+        },
+        {
+          "holder": "Rav Yitzḥak bar Yosef",
+          "holder_era": "amora",
+          "view": "It was not said outright. It was inferred from Reish Lakish's statement that the blessings do not hold each other back. The Gemara rebuilds the inference: if the priests said 'An abounding love', leaving out 'Who creates light' could simply mean its time had not come.",
+          "move_ids": [
+            "M6",
+            "M7",
+            "M8",
+            "M9"
+          ]
+        }
+      ],
+      "status": "resolved",
+      "resolution": "The sugya accepts Rav Yitzḥak bar Yosef's correction that the view was inferred. It then asks what difference that makes, and answers that the inference can be undone. Perhaps the priests said 'An abounding love' and later said 'Who creates light' when its time came. In that case 'the blessings do not hold each other back' refers only to the order of the blessings, and nothing follows about which blessing was the single one.",
+      "resolution_move_ids": [
+        "M10",
+        "M11"
+      ],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "berakha achat",
+      "kind": "concept",
+      "aramaic": "ברכה אחת",
+      "meaning_here": "The 'single blessing' the appointed official told the priests to say before the Ten Commandments and Shema. Which blessing it is, is the question the sugya asks.",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "term": "berakhot ein me'akvot zo et zo",
+      "kind": "concept",
+      "aramaic": "ברכות אין מעכבות זו את זו",
+      "meaning_here": "Reish Lakish's principle that the Shema blessings do not hold each other back. It is read first as 'leaving one out does not invalidate the other' and finally as 'getting their order wrong does not invalidate them'.",
+      "move_ids": [
+        "M7",
+        "M8",
+        "M9",
+        "M11"
+      ]
+    },
+    {
+      "term": "seder berakhot",
+      "kind": "concept",
+      "aramaic": "סדר ברכות",
+      "meaning_here": "The order of the blessings. The final reading says the 'do not hold each other back' principle refers to this.",
+      "move_ids": [
+        "M11"
+      ]
+    },
+    {
+      "term": "zeman yotzer or",
+      "kind": "concept",
+      "aramaic": "דלא מטא זמן יוצר אור",
+      "meaning_here": "'Who creates light' has its own proper time, and it had not yet come when the priests said their single blessing. This offers another reason why it was left out.",
+      "move_ids": [
+        "M9",
+        "M11"
+      ]
+    },
+    {
+      "term": "mishmar",
+      "kind": "concept",
+      "aramaic": "למשמר היוצא",
+      "meaning_here": "The priestly watch. On Shabbat an extra blessing was added for the outgoing watch.",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "term": "be-ferush / mi-kelala",
+      "kind": "formula",
+      "aramaic": "לאו בפירוש אתמר אלא מכללא אתמר",
+      "meaning_here": "Separates a ruling a sage stated outright from one only inferred from another statement of his. An inferred ruling can be undone if the source statement can be read another way.",
+      "move_ids": [
+        "M6",
+        "M10",
+        "M11"
+      ]
+    },
+    {
+      "term": "zot omeret",
+      "kind": "formula",
+      "aramaic": "זאת אומרת",
+      "meaning_here": "'It follows': introduces a principle drawn from the wording of the Mishnah.",
+      "move_ids": [
+        "M7"
+      ]
+    },
+    {
+      "term": "i amart bi-shlama",
+      "kind": "formula",
+      "aramaic": "אי אמרת בשלמא",
+      "meaning_here": "'Granted, if you say...': begins a two-sided argument showing that only one reading fits the principle.",
+      "move_ids": [
+        "M8",
+        "M9"
+      ]
+    },
+    {
+      "term": "le-olam",
+      "kind": "formula",
+      "aramaic": "לעולם",
+      "meaning_here": "'Actually': brings back the reading the argument had set aside, while reinterpreting the principle.",
+      "move_ids": [
+        "M11"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M4",
+      "kind": "other",
+      "premise_move_ids": [
+        "M1",
+        "M2"
+      ],
+      "explanation": "Rav Yehuda passes on Shmuel's identification of the Mishnah's 'single blessing' as 'An abounding love'. It is a received tradition, and the text shows no derivation for it. The passage offers a rival answer (M5), but it never rejects Shmuel. M11 then removes the support for the rival answer, which leaves Shmuel's identification unchallenged.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M7",
+        "M8",
+        "M9"
+      ],
+      "explanation": "The report presents Reish Lakish as saying 'Who creates light' outright. M6 shows it was actually inferred from his statement in M7, using the reasoning rebuilt in M8 and M9. M11 then shows that M7 can be read as being about the order of the blessings, so the inference does not hold. The passage leaves M11's objection unanswered, so this identification has no solid basis.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "other",
+      "premise_move_ids": [
+        "M5"
+      ],
+      "explanation": "A correction about how the teaching was passed down. Rav Yitzhak bar Yosef reports that Reish Lakish's ruling was inferred, not stated outright. M10 asks what difference that makes, and M11 shows that it matters, so the correction stands.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "Reish Lakish draws a rule from the Mishnah's wording 'Recite a single blessing' ('this tells us'): the blessings do not hold each other back. M11 does not reject this. It only reinterprets what 'hold each other back' means, taking it to refer to the order of the blessings.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M8",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M7",
+        "M1"
+      ],
+      "explanation": "This reasoning assumes M7 is about leaving a blessing out. On that reading, the priests saying 'Who creates light' without 'An abounding love' explains the rule, so the single blessing must be 'Who creates light'. M11 undermines the assumption by reading M7 as being about the order of the blessings, and the passage leaves that reading standing.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M7",
+        "M8"
+      ],
+      "explanation": "This completes the elimination argument. If the priests said 'An abounding love', leaving out 'Who creates light' could just mean its time had not yet come, so nothing would follow from M7. The point about timing is kept, and M11 even uses it. But the conclusion this move supports, that the single blessing must be 'Who creates light', depends on reading M7 as being about leaving a blessing out. M11 undoes that reading and the passage leaves it standing.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M11",
+      "kind": "ukimta",
+      "premise_move_ids": [
+        "M7",
+        "M9",
+        "M10",
+        "M6"
+      ],
+      "explanation": "This narrows what Reish Lakish's 'the blessings do not hold each other back' (M7) means: it refers only to their order. That allows the priests to have said 'An abounding love' first and 'Who creates light' later, when its time came. So nothing about the single blessing can be inferred, which is why it matters that the ruling was inferred and not stated outright (answering M10). The passage does not challenge this answer.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 11b:20",
+      "target_ref": "Mishneh Torah, Daily Offerings and Additional Offerings 6:4",
+      "target_work": "Mishneh Torah, Daily Offerings and Additional Offerings",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 12a:3",
+      "target_ref": "Mishneh Torah, Reading the Shema 1:8",
+      "target_work": "Mishneh Torah, Reading the Shema",
+      "move_ids": [
+        "M11"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 12a:3",
+      "target_ref": "Shulchan Arukh, Orach Chayim 60:3",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M11"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 12a:3",
+      "target_ref": "Tur, Orach Chayim 60",
+      "target_work": "Tur",
+      "move_ids": [
+        "M11"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "The Gemara quotes a Mishnah (Tamid) in which the appointed official tells the priests to \"recite a single blessing\" before the Ten Commandments and Shema, and asks which blessing that was. Rav Yehuda reports Shmuel's answer, \"An abounding love\". Rabbi Zerika reports, through Rabbi Ami, that Rabbi Shimon ben Lakish (Reish Lakish) answered \"Who creates light\". Rav Yitzḥak bar Yosef then says Reish Lakish never stated this outright. It was inferred from his remark that \"the blessings do not hold each other back\". The Gemara rebuilds that inference and asks what difference it makes that the view was only inferred. Its answer is that the inference can be undone: the priests may have said \"An abounding love\" and later said \"Who creates light\" when its time came, with \"do not hold each other back\" referring only to the order of the blessings. So the support for attributing \"Who creates light\" to Reish Lakish falls away. The passage never formally decides between the two identifications, though it leaves Shmuel's answer unchallenged.",
+    "open_questions": [
+      "The passage leaves the two identifications standing side by side. Does undoing Reish Lakish's inference effectively favour Shmuel, or does it only remove one argument for the rival view?",
+      "Under M11's reading, does 'the blessings do not hold each other back' still teach anything about leaving a blessing out entirely, or is it limited to order alone?",
+      "If the priests said 'Who creates light' later 'when its time came', the passage does not say when that time is in relation to the Temple service.",
+      "The story of Rabbi Abba, Rabbi Yosei bar Abba and Rav Mattana not knowing the answer is told but not explained. Its purpose beyond setting up Rav Yehuda's report is unclear.",
+      "Was Rabbi Zerika's report wrong, or did he simply pass on as explicit what others had inferred? The passage records the correction but not how the error arose."
+    ],
+    "reading_notes": [
+      "The literal translation of Reish Lakish's statement (M7, 'it follows blessings does not prevent other') is garbled. This analysis reads it as 'the blessings do not hold each other back'. Whether that means each blessing is not required for the others, or is only about their order, is exactly the point the passage turns on.",
+      "M4 names Shmuel as the speaker, but the words in the text are Rav Yehuda's, reporting Shmuel. Likewise, Rabbi Zerika in D2 passes on a tradition rather than holding a position of his own. Treating these as 'positions' is a convenience of the analysis.",
+      "D2 is marked 'resolved' because the passage accepts that the view was inferred and then shows the inference can be undone. D1 is marked 'stands' because the Gemara never rules between Shmuel and Reish Lakish. Saying that Shmuel's view is 'left unchallenged' is an interpretive reading, not a conclusion the text states.",
+      "M8 and M9 rebuild the inference, and M11 undoes it. The Gemara speaks anonymously in both, and labelling M8 and M9 as 'support' and M11 as an 'answer' that narrows the scope is an analytical framing.",
+      "The summary of M1 includes details (the three Shema passages, the three further blessings, the extra Shabbat blessing for the outgoing watch) that go beyond the quoted words. They depend on the fuller text of the Mishnah and its translation.",
+      "The codification links (Mishneh Torah, Tur, Shulchan Arukh) are later works that the passage does not cite. They are not used here to settle anything."
+    ]
+  },
+  "verification": {
+    "moves": 11,
+    "verified": 11,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 5812,
+        "output": 3542,
+        "calls": 1,
+        "seconds": 28.7
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 8497,
+        "output": 2450,
+        "calls": 1,
+        "seconds": 23.0
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 7967,
+        "output": 2134,
+        "calls": 1,
+        "seconds": 20.8
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 6763,
+        "output": 1511,
+        "calls": 1,
+        "seconds": 15.2
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 11,
+    "verified_moves": 11,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 2,
+    "inferences": 7,
+    "tokens_in": 29039,
+    "tokens_out": 9637,
+    "calls": 4,
+    "seconds": 67.0
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

@@ -1,0 +1,646 @@
+{
+  "ref": "Berakhot 5a:4-8",
+  "segments": [
+    "Berakhot 5a:4",
+    "Berakhot 5a:5",
+    "Berakhot 5a:6",
+    "Berakhot 5a:7",
+    "Berakhot 5a:8"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:06:18+00:00",
+  "topic": "The protective power of reciting Shema at bedtime and of Torah study, the suffering that comes from neglecting Torah, and God's joy in giving the Torah",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 5a:4",
+      "kind": "statement",
+      "speaker": "Rabbi Yitzḥak",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רבי יצחק כל הקורא קריאת שמע על מטתו כאלו אוחז חרב של שתי פיות בידו",
+      "quote_en": "Anyone who recites Shema on his bed, it is as if he holds a double-edged sword",
+      "summary": "Rabbi Yitzḥak says that reciting Shema in bed is like holding a double-edged sword.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 5a:4",
+      "kind": "verse",
+      "speaker": "Rabbi Yitzḥak",
+      "speaker_era": "amora",
+      "quote_aramaic": "שנאמר רוממות אל בגרונם וחרב פיפיות בידם",
+      "quote_en": "“High praises of God in their mouths, and a double-edged sword in their hands”",
+      "summary": "He supports this with a verse that pairs praise of God with a double-edged sword.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [
+        "Psalms 149:6"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 5a:4",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מאי משמע",
+      "quote_en": "From where is it inferred",
+      "summary": "The Gemara asks how we know the verse is about reciting Shema in bed.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 5a:4",
+      "kind": "answer",
+      "speaker": "Mar Zutra",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר מר זוטרא ואיתימא רב אשי מרישא דענינא דכתיב יעלזו חסידים בכבוד ירננו על משכבותם",
+      "quote_en": "Mar Zutra, and some say Rav Ashi, said: from the preceding",
+      "summary": "Mar Zutra (or Rav Ashi) answers from the verse just before it, which speaks of singing on one's bed, so the praise that follows is the praise said in bed.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [
+        "Psalms 149:5",
+        "Psalms 149:6"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 5a:5",
+      "kind": "statement",
+      "speaker": "Rabbi Yitzḥak",
+      "speaker_era": "amora",
+      "quote_aramaic": "ואמר רבי יצחק כל הקורא קריאת שמע על מטתו מזיקין בדילין הימנו",
+      "quote_en": "Anyone who recites Shema upon his bed, demons stay away from him.",
+      "summary": "Rabbi Yitzḥak says that demons stay away from anyone who recites Shema in bed.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 5a:5",
+      "kind": "verse",
+      "speaker": "Rabbi Yitzḥak",
+      "speaker_era": "amora",
+      "quote_aramaic": "שנאמר ובני רשף יגביהו עוף ואין עוף אלא תורה שנאמר התעיף עיניך בו ואיננו",
+      "quote_en": "fly [uf ] nothing other than Torah, as it is stated: “Will you set your eyes upon it? It is gone;",
+      "summary": "He cites Job 5:7 and reads 'fly' as Torah, using Proverbs 23:5 as proof.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [
+        "Job 5:7",
+        "Proverbs 23:5"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 5a:5",
+      "kind": "support",
+      "speaker": "Rabbi Yitzḥak",
+      "speaker_era": "amora",
+      "quote_aramaic": "ואין רשף אלא מזיקין שנאמר מזי רעב ולחמי רשף וקטב מרירי",
+      "quote_en": "“sparks” nothing other than demons",
+      "summary": "He reads 'sparks' (reshef) as demons, citing Deuteronomy 32:24.",
+      "responds_to": [
+        "M6"
+      ],
+      "cites": [
+        "Deuteronomy 32:24"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 5a:6",
+      "kind": "statement",
+      "speaker": "Rabbi Shimon ben Lakish",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רבי שמעון בן לקיש כל העוסק בתורה יסורין בדילין הימנו",
+      "quote_en": "If one engages in Torah suffering stays away from him",
+      "summary": "Rabbi Shimon ben Lakish says that suffering stays away from anyone who engages in Torah.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 5a:6",
+      "kind": "verse",
+      "speaker": "Rabbi Shimon ben Lakish",
+      "speaker_era": "amora",
+      "quote_aramaic": "ואין רשף אלא יסורין שנאמר מזי רעב ולחמי רשף",
+      "quote_en": "sparks nothing other than suffering",
+      "summary": "He reads the same Job verse with 'fly' as Torah and 'sparks' as suffering.",
+      "responds_to": [
+        "M8"
+      ],
+      "cites": [
+        "Job 5:7",
+        "Proverbs 23:5",
+        "Deuteronomy 32:24"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 5a:7",
+      "kind": "challenge",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר ליה רבי יוחנן הא אפילו תינוקות של בית רבן יודעין אותו",
+      "quote_en": "Rabbi Yoḥanan said to him: Even schoolchildren, know this",
+      "summary": "Rabbi Yoḥanan objects that even schoolchildren know this, so it needs no derivation from an obscure verse.",
+      "responds_to": [
+        "M8",
+        "M9"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 5a:7",
+      "kind": "verse",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "כל המחלה אשר שמתי במצרים לא אשים עליך כי אני ה׳ רופאך",
+      "quote_en": "any disease that I have placed upon Egypt I will not place upon you for I am the Lord your healer",
+      "summary": "He shows that Exodus 15:26 already states openly that listening to God's mitzvot protects one from disease.",
+      "responds_to": [
+        "M10"
+      ],
+      "cites": [
+        "Exodus 15:26"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M12",
+      "segment_ref": "Berakhot 5a:7",
+      "kind": "resolution",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "אלא כל שאפשר לו לעסוק בתורה ואינו עוסק הקדוש ברוך הוא מביא עליו יסורין מכוערין ועוכרין אותו",
+      "quote_en": "Rather, Anyone who is able to engage in Torah yet does not engage the Holy One, Blessed be He, brings upon him hideous afflictions, and trouble him",
+      "summary": "Instead, Rabbi Yoḥanan teaches that God brings hideous, troubling afflictions on anyone who could engage in Torah but does not.",
+      "responds_to": [
+        "M10",
+        "M8"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M13",
+      "segment_ref": "Berakhot 5a:7",
+      "kind": "verse",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "שנאמר נאלמתי דומיה החשיתי מטוב וכאבי נעכר",
+      "quote_en": "“I was mute with silence; I was silent from good, and my pain was strong”",
+      "summary": "He supports this with Psalms 39:3, where being silent from 'good' brings strong pain.",
+      "responds_to": [
+        "M12"
+      ],
+      "cites": [
+        "Psalms 39:3"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M14",
+      "segment_ref": "Berakhot 5a:7",
+      "kind": "support",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "ואין טוב אלא תורה שנאמר כי לקח טוב נתתי לכם תורתי אל תעזבו",
+      "quote_en": "good nothing other than Torah",
+      "summary": "He identifies 'good' as Torah, citing Proverbs 4:2.",
+      "responds_to": [
+        "M13"
+      ],
+      "cites": [
+        "Proverbs 4:2"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M15",
+      "segment_ref": "Berakhot 5a:8",
+      "kind": "statement",
+      "speaker": "Rabbi Zeira",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רבי זירא ואיתימא רבי חנינא בר פפא בא וראה שלא כמדת הקדוש ברוך הוא מדת בשר ודם",
+      "quote_en": "Come and see how the characteristics of the Holy One, Blessed be He, are unlike the characteristics of flesh and blood.",
+      "summary": "Rabbi Zeira (or Rabbi Ḥanina bar Pappa) contrasts people with God: a human seller grieves while the buyer rejoices, but God rejoiced when He gave the Torah.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M16",
+      "segment_ref": "Berakhot 5a:8",
+      "kind": "verse",
+      "speaker": "Rabbi Zeira",
+      "speaker_era": "amora",
+      "quote_aramaic": "נתן להם תורה לישראל ושמח שנאמר כי לקח טוב נתתי לכם תורתי אל תעזבו",
+      "quote_en": "He gave the Torah to Israel and rejoiced, as it is stated: “For I have given you a good portion, My Torah, do not abandon it.”",
+      "summary": "He proves God's joy from Proverbs 4:2, where God calls the Torah He gave a 'good portion.'",
+      "responds_to": [
+        "M15"
+      ],
+      "cites": [
+        "Proverbs 4:2"
+      ],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Why is reciting Shema in bed like holding a double-edged sword, and how do we know the verse is about Shema?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "Does reciting Shema in bed keep demons away?",
+      "move_ids": [
+        "M5",
+        "M6",
+        "M7"
+      ]
+    },
+    {
+      "id": "T3",
+      "question": "How is Torah study related to suffering: does studying protect from it, or does neglecting study bring it?",
+      "move_ids": [
+        "M8",
+        "M9",
+        "M10",
+        "M11",
+        "M12",
+        "M13",
+        "M14"
+      ]
+    },
+    {
+      "id": "T4",
+      "question": "How is God's giving of the Torah different from a human sale?",
+      "move_ids": [
+        "M15",
+        "M16"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "What does Job 5:7 ('the sparks fly upward') teach about Torah and suffering, and is a derivation from this verse needed?",
+      "positions": [
+        {
+          "holder": "Rabbi Shimon ben Lakish",
+          "holder_era": "amora",
+          "view": "Reads 'fly' as Torah and 'sparks' as suffering, so whoever engages in Torah is kept away from suffering.",
+          "move_ids": [
+            "M8",
+            "M9"
+          ]
+        },
+        {
+          "holder": "Rabbi Yoḥanan",
+          "holder_era": "amora",
+          "view": "Even schoolchildren know that keeping God's mitzvot protects from disease, because Exodus 15:26 says so openly. No obscure verse is needed. He teaches instead that God brings hideous afflictions on whoever is able to engage in Torah and does not, citing Psalms 39:3 with Proverbs 4:2.",
+          "move_ids": [
+            "M10",
+            "M11",
+            "M12",
+            "M13",
+            "M14"
+          ]
+        }
+      ],
+      "status": "resolved",
+      "resolution": "Rabbi Yoḥanan's objection gets no answer, and his 'rather' (אלא) teaching ends the exchange. The passage leaves his version in place: affliction comes to someone who could engage in Torah and does not.",
+      "resolution_move_ids": [
+        "M12"
+      ],
+      "distinction": ""
+    },
+    {
+      "id": "D2",
+      "question": "What does 'reshef' (sparks) in Job 5:7 refer to?",
+      "positions": [
+        {
+          "holder": "Rabbi Yitzḥak",
+          "holder_era": "amora",
+          "view": "Reshef means demons (Deuteronomy 32:24, where it appears next to ketev meriri). So Torah, here the recitation of Shema in bed, keeps demons away.",
+          "move_ids": [
+            "M5",
+            "M6",
+            "M7"
+          ]
+        },
+        {
+          "holder": "Rabbi Shimon ben Lakish",
+          "holder_era": "amora",
+          "view": "Reshef means suffering (Deuteronomy 32:24, where it appears next to wasting hunger). So engaging in Torah keeps suffering away.",
+          "move_ids": [
+            "M8",
+            "M9"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "Both readings are given one after the other. The passage never weighs them against each other or chooses between them.",
+      "resolution_move_ids": [],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "keriat shema al ha-mita",
+      "kind": "concept",
+      "aramaic": "קריאת שמע על מטתו",
+      "meaning_here": "Reciting Shema in bed before sleep. Rabbi Yitzḥak says it is like holding a double-edged sword and that it keeps demons away.",
+      "move_ids": [
+        "M1",
+        "M5"
+      ]
+    },
+    {
+      "term": "mazikin",
+      "kind": "concept",
+      "aramaic": "מזיקין",
+      "meaning_here": "Demons, or harmful spirits. Rabbi Yitzḥak finds them in the word reshef.",
+      "move_ids": [
+        "M5",
+        "M7"
+      ]
+    },
+    {
+      "term": "yissurin",
+      "kind": "concept",
+      "aramaic": "יסורין",
+      "meaning_here": "Suffering or afflictions. Reish Lakish says Torah study keeps them away; Rabbi Yoḥanan says neglecting Torah brings them.",
+      "move_ids": [
+        "M8",
+        "M9",
+        "M12"
+      ]
+    },
+    {
+      "term": "osek ba-Torah",
+      "kind": "concept",
+      "aramaic": "העוסק בתורה",
+      "meaning_here": "Engaging in Torah study. This is the act that protects from suffering, and neglecting it when one is able brings affliction.",
+      "move_ids": [
+        "M8",
+        "M12"
+      ]
+    },
+    {
+      "term": "tinokot shel beit rabban",
+      "kind": "concept",
+      "aramaic": "תינוקות של בית רבן",
+      "meaning_here": "Schoolchildren. Rabbi Yoḥanan uses them to say that Reish Lakish's point is already plain from Scripture and needs no obscure derivation.",
+      "move_ids": [
+        "M10"
+      ]
+    },
+    {
+      "term": "ein X ela Y",
+      "kind": "formula",
+      "aramaic": "ואין עוף אלא תורה",
+      "meaning_here": "An exegetical formula that fixes a word's meaning by showing how it is used in another verse.",
+      "move_ids": [
+        "M6",
+        "M7",
+        "M9",
+        "M14"
+      ]
+    },
+    {
+      "term": "mai mashma",
+      "kind": "formula",
+      "aramaic": "מאי משמע",
+      "meaning_here": "'From where is it inferred?' The Gemara asks how the proof verse shows the claim about Shema in bed.",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "term": "bo u-re'eh",
+      "kind": "formula",
+      "aramaic": "בא וראה",
+      "meaning_here": "'Come and see.' It opens the homiletic contrast between God's ways and human ways.",
+      "move_ids": [
+        "M15"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "Rabbi Yitzḥak reads Psalms 149:6 (M2) as a verse about reciting Shema in bed. The 'high praises of God' that go with a 'double-edged sword' become Shema, which works like a sword in the hand. On its own the verse does not mention a bed. The Gemara asks about this gap (M3) and M4 answers it, so the derasha holds by the passage's own standards.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M3",
+        "M2"
+      ],
+      "explanation": "Mar Zutra (or Rav Ashi) argues from context, 'from the beginning of the passage' (מרישא דענינא). Psalms 149:5 speaks of the pious singing 'upon their beds,' so the praise in the next verse (149:6) is understood as praise said in bed, which is Shema. This reads a verse in light of the verse right before it. It is not a formal semukhim derivation. It answers M3 and nothing in the passage challenges it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M6",
+        "M7"
+      ],
+      "explanation": "Rabbi Yitzḥak's claim that demons stay away from someone who recites Shema in bed comes from Job 5:7. Each key word is decoded through a verse elsewhere ('there is no X but Y'): עוף ('fly') is Torah, and רשף ('sparks') is demons. The upward flight of 'fly' is then read as Torah sending the demons away. The step linking Torah to Shema in bed is not spelled out in the literal text.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M6"
+      ],
+      "explanation": "Identifies רשף as demons by citing Deuteronomy 32:24 (ולחמי רשף וקטב מרירי), where the word appears in a list of destructive forces. This is a word-meaning derivation from another verse, the 'there is no X but Y' form. The literal text simply cites the verse. Treating ketev meriri as a demon is Steinsaltz's gloss, not something a sage says here.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M8",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M9"
+      ],
+      "explanation": "Resh Lakish decodes Job 5:7 the same way, but reads רשף as suffering. 'Wasting of hunger' and 'devouring of reshef' appear together in Deuteronomy 32:24, so engaging in Torah ('fly') keeps suffering away. Rabbi Yoḥanan challenges this in M10, saying the point is already plain in Exodus 15:26, so an obscure derivation is pointless. Resh Lakish never answers. Rabbi Yoḥanan replaces the teaching with a different one (M12, 'Rather...'). The challenge stays standing, so this inference is contested.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M10",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M11"
+      ],
+      "explanation": "Rabbi Yoḥanan argues that the idea is so basic even schoolchildren know it, because Exodus 15:26 says it openly: whoever obeys God's mitzvot is spared disease. A cryptic derasha from Job is therefore unnecessary. He does not deny the content. He objects that the derivation adds nothing. Nobody in the passage disputes the objection.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M12",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M10",
+        "M13",
+        "M14"
+      ],
+      "explanation": "Rabbi Yoḥanan restates the teaching as something new: God brings ugly, troubling afflictions on a person who could engage in Torah but does not. He derives it from Psalms 39:3, 'silent from good, and my pain was strong,' together with 'there is no good but Torah' from Proverbs 4:2. Being silent from Torah is what causes the pain. The passage accepts this resolution and does not challenge it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M14",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M13"
+      ],
+      "explanation": "Identifies 'good' (טוב) in Psalms 39:3 as Torah, because Proverbs 4:2 calls the Torah God gave a 'good portion.' This is a word-meaning derivation from another verse, the 'there is no X but Y' form.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M15",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M16"
+      ],
+      "explanation": "Rabbi Zeira (or Rabbi Ḥanina bar Pappa) contrasts an ordinary human sale, where the seller grieves and the buyer rejoices, with God's giving of the Torah, which made Him rejoice. The proof is Proverbs 4:2, where God calls the Torah He gave a 'good portion.' The literal text only cites the verse. The reading of לקח as a 'purchase' that God praises to its new owner is Steinsaltz's gloss, not the sage's words. Nothing in the passage challenges this teaching.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "The passage collects aggadic teachings on what reciting Shema and engaging in Torah protect against. Rabbi Yitzḥak teaches that reciting Shema in bed is like holding a double-edged sword (Psalms 149:6). When the Gemara asks how that verse refers to the bed, Mar Zutra (or Rav Ashi) points to the verse before it, 149:5. Rabbi Yitzḥak also reads Job 5:7 to say that demons stay away from whoever recites Shema in bed. Rabbi Shimon ben Lakish reads the same verse to say that suffering stays away from whoever engages in Torah. Rabbi Yoḥanan objects that even schoolchildren know this from Exodus 15:26. With a 'rather' (אלא) he replaces it with his own teaching: God brings hideous afflictions on whoever is able to engage in Torah and does not (Psalms 39:3 with Proverbs 4:2). His objection is never answered, and his version closes the exchange. The passage ends with Rabbi Zeira (or Rabbi Ḥanina bar Pappa), who contrasts a human seller's grief with God's joy in giving the Torah, also proved from Proverbs 4:2.",
+    "open_questions": [
+      "Does Rabbi Yoḥanan reject Rabbi Shimon ben Lakish's claim itself, or only his derivation from Job 5:7? His objection says the point is already obvious, which suggests he accepts the content but sees no need for the derasha. Yet his 'rather' (אלא) puts a different claim in its place: affliction for neglecting Torah, not protection for studying it.",
+      "Exodus 15:26, as quoted, speaks of God sparing Israel the diseases of Egypt. It does not mention Torah study by name. The passage never says how Rabbi Yoḥanan connects that verse to engaging in Torah.",
+      "Rabbi Yitzḥak reads 'fly' as Torah but then applies the verse to reciting Shema in bed. The passage never explains why Shema counts as Torah for this purpose.",
+      "Are Rabbi Yitzḥak's reading of reshef as demons and Rabbi Shimon ben Lakish's reading of it as suffering really in conflict? They could just as well be two compatible readings of one verse. The passage never compares them.",
+      "Two attributions are left open: Mar Zutra or Rav Ashi, and Rabbi Zeira or Rabbi Ḥanina bar Pappa. The passage does not settle either one.",
+      "Proverbs 4:2 is the proof text for both Rabbi Yoḥanan's 'there is no good but Torah' and Rabbi Zeira's teaching about God's joy. Is the repeated verse what ties the two units together, or is the Rabbi Zeira unit simply a separate teaching placed next to it?"
+    ],
+    "reading_notes": [
+      "Calling D1 'resolved' is an interpretive call. Rabbi Shimon ben Lakish never answers, and Rabbi Yoḥanan's 'rather' teaching is the last word. But the passage does not say that Rabbi Shimon ben Lakish's claim is wrong. The inference record marks his derivation as 'contested', so the two upstream labels do not fully agree.",
+      "D2 is a dispute built by the analysis. Rabbi Yitzḥak and Rabbi Shimon ben Lakish never speak to each other. Their readings of reshef simply appear one after the other, so it is a reading choice to treat them as opposing positions rather than parallel derashot.",
+      "Treating ketev meriri in Deuteronomy 32:24 as a demon comes from Steinsaltz's gloss. Rabbi Yitzḥak only cites the verse.",
+      "Rabbi Zeira cites Proverbs 4:2 as proof that God rejoiced. The explanation of how it proves this, by reading לקח as a 'purchase' that God praises to the people receiving it, comes from Steinsaltz's gloss and not from the sage.",
+      "Mar Zutra's answer reads Psalms 149:6 in light of the verse before it, 'from the beginning of the passage' (מרישא דענינא). Describing this as a contextual reading rather than a formal derivation from adjacent verses (semukhim) is the analysis's own label.",
+      "The English quotes for Rabbi Shimon ben Lakish's derasha ('sparks nothing other than suffering') and for Rabbi Yoḥanan's 'hideous afflictions, and trouble him' are short excerpts from the literal translation. How the steps of the derasha connect has been filled in by the analysis.",
+      "The moves call Rabbi Yoḥanan's 'schoolchildren' objection a challenge to how necessary the derivation is. That is a reading of 'even schoolchildren know this', and the text does not spell out what kind of objection it is."
+    ]
+  },
+  "verification": {
+    "moves": 16,
+    "verified": 16,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 6000,
+        "output": 5315,
+        "calls": 1,
+        "seconds": 39.6
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 9901,
+        "output": 2121,
+        "calls": 1,
+        "seconds": 18.7
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 9371,
+        "output": 2613,
+        "calls": 1,
+        "seconds": 25.8
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 8158,
+        "output": 2519,
+        "calls": 1,
+        "seconds": 25.0
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 16,
+    "verified_moves": 16,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 2,
+    "inferences": 9,
+    "tokens_in": 33430,
+    "tokens_out": 12568,
+    "calls": 4,
+    "seconds": 90.5
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

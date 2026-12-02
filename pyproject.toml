@@ -6,10 +6,14 @@ requires-python = ">=3.10"
 dependencies = [
   "psycopg[binary]>=3.2",
   "httpx>=0.27",
+  "pydantic>=2.6",
 ]
 
 [project.optional-dependencies]
-dev = ["pytest>=8"]
+server = ["mcp>=1.13,<2", "uvicorn[standard]>=0.32", "starlette>=0.46", "anyio>=4"]
+dev = ["pytest>=8", "mcp>=1.13,<2", "uvicorn[standard]>=0.32", "starlette>=0.46", "anyio>=4"]
+# local Meivin-Embed-0.1 (ONNX); weights are gated and non-commercial, see chavruta/embedders.py
+meivin = ["numpy>=1.26", "onnxruntime>=1.17", "tokenizers>=0.15", "huggingface_hub>=0.23"]
 
 [build-system]
 requires = ["setuptools>=68"]

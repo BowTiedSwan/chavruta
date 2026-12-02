@@ -1,0 +1,506 @@
+{
+  "ref": "Berakhot 5b:17-20",
+  "segments": [
+    "Berakhot 5b:17",
+    "Berakhot 5b:18",
+    "Berakhot 5b:19",
+    "Berakhot 5b:20"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:07:19+00:00",
+  "topic": "Rav Huna's 400 barrels of wine turn to vinegar; the Sages urge him to examine his deeds and expose his withholding of his tenant's share.",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 5b:17",
+      "kind": "story",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "רב הונא תקיפו ליה ארבע מאה דני דחמרא",
+      "quote_en": "Four hundred barrels of Rav Huna’s wine fermented",
+      "summary": "The Gemara tells how four hundred barrels of Rav Huna's wine went sour, and Rav Yehuda (some say Rav Adda bar Ahava) came with the Sages to visit him.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 5b:17",
+      "kind": "statement",
+      "speaker": "Rav Yehuda",
+      "speaker_era": "amora",
+      "quote_aramaic": "לעיין מר במיליה",
+      "quote_en": "The Master should examine his actions",
+      "summary": "The visitors (Rav Yehuda and the Sages, or in another version Rav Adda bar Ahava) tell Rav Huna to examine his conduct because of the loss.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 5b:17",
+      "kind": "challenge",
+      "speaker": "Rav Huna",
+      "speaker_era": "amora",
+      "quote_aramaic": "ומי חשידנא בעינייכו",
+      "quote_en": "Am I suspect in your eyes?",
+      "summary": "Rav Huna objects to their advice and asks whether they suspect him of wrongdoing.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 5b:17",
+      "kind": "answer",
+      "speaker": "Rav Yehuda",
+      "speaker_era": "amora",
+      "quote_aramaic": "מי חשיד קודשא בריך הוא דעביד דינא בלא דינא",
+      "quote_en": "Is the Holy One, Blessed be He, suspect that He exacts punishment without justice?",
+      "summary": "The visitors answer that God does not punish without justice, so the loss must have a cause.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 5b:18",
+      "kind": "question",
+      "speaker": "Rav Huna",
+      "speaker_era": "amora",
+      "quote_aramaic": "אי איכא מאן דשמיע עלי מלתא לימא",
+      "quote_en": "If someone has heard something let him say so.",
+      "summary": "Rav Huna asks anyone who has heard something against him to say it.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 5b:18",
+      "kind": "answer",
+      "speaker": "Rav Yehuda",
+      "speaker_era": "amora",
+      "quote_aramaic": "הכי שמיע לן דלא יהיב מר שבישא לאריסיה",
+      "quote_en": "We have heard that the Master does not give grapevines to his tenant farmers.",
+      "summary": "The visitors report that they heard Rav Huna does not give his tenant farmer his share of the vine shoots.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 5b:19",
+      "kind": "answer",
+      "speaker": "Rav Huna",
+      "speaker_era": "amora",
+      "quote_aramaic": "מי קא שביק לי מידי מיניה הא קא גניב ליה כוליה",
+      "quote_en": "He steals it all.",
+      "summary": "Rav Huna defends himself: the tenant steals everything from him anyway, so withholding the share only makes up for that theft.",
+      "responds_to": [
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 5b:20",
+      "kind": "refutation",
+      "speaker": "Rav Yehuda",
+      "speaker_era": "amora",
+      "quote_aramaic": "היינו דאמרי אינשי בתר גנבא גנוב וטעמא טעים",
+      "quote_en": "That is the folk saying: One who steals from a thief has a taste of theft.",
+      "summary": "The visitors reject his defense with a folk saying: stealing from a thief still has a taste of theft.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 5b:20",
+      "kind": "resolution",
+      "speaker": "Rav Huna",
+      "speaker_era": "amora",
+      "quote_aramaic": "קבילנא עלי דיהיבנא ליה",
+      "quote_en": "I accept upon myself to give",
+      "summary": "Rav Huna accepts the criticism and commits to giving the tenant his share.",
+      "responds_to": [
+        "M8"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 5b:20",
+      "kind": "story",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "איכא דאמרי הדר חלא והוה חמרא ואיכא דאמרי אייקר חלא ואיזדבן בדמי דחמרא",
+      "quote_en": "Some say his vinegar turned back into wine, and some say that the price of vinegar rose and it was sold at the price of wine.",
+      "summary": "The story ends with two versions of how the loss was made good: the vinegar turned back into wine, or vinegar went up in price and sold for the price of wine.",
+      "responds_to": [
+        "M9"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Why did Rav Huna's wine sour, and what must he do to set things right?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9",
+        "M10"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "May one hold back what one owes a person who steals from him?",
+      "move_ids": [
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "Does Rav Huna's loss show that he did something wrong and needs to examine his conduct?",
+      "positions": [
+        {
+          "holder": "Rav Huna",
+          "holder_era": "amora",
+          "view": "He objects to being suspected of wrongdoing and rejects the suggestion that he should examine his deeds.",
+          "move_ids": [
+            "M3"
+          ]
+        },
+        {
+          "holder": "Rav Yehuda",
+          "holder_era": "amora",
+          "view": "God does not punish without justice, so the loss must have a cause. Rav Huna should examine his actions. (Another version names Rav Adda bar Ahava, together with the Sages.)",
+          "move_ids": [
+            "M2",
+            "M4"
+          ]
+        }
+      ],
+      "status": "resolved",
+      "resolution": "Rav Huna gives way and asks anyone who has heard something against him to say it. This accepts the visitors' premise that the loss has a cause.",
+      "resolution_move_ids": [
+        "M5"
+      ],
+      "distinction": ""
+    },
+    {
+      "id": "D2",
+      "question": "May Rav Huna hold back his tenant farmer's share of the vine shoots because the tenant steals everything from him?",
+      "positions": [
+        {
+          "holder": "Rav Huna",
+          "holder_era": "amora",
+          "view": "The tenant steals all of it, so holding back the share only makes up for what was taken.",
+          "move_ids": [
+            "M7"
+          ]
+        },
+        {
+          "holder": "Rav Yehuda",
+          "holder_era": "amora",
+          "view": "Stealing from a thief still has a taste of theft, so the self-help is not justified.",
+          "move_ids": [
+            "M6",
+            "M8"
+          ]
+        }
+      ],
+      "status": "resolved",
+      "resolution": "Rav Huna accepts the criticism and undertakes to give the tenant his share. His loss is then made good.",
+      "resolution_move_ids": [
+        "M9",
+        "M10"
+      ],
+      "distinction": ""
+    },
+    {
+      "id": "D3",
+      "question": "How was Rav Huna's loss made good after he repented?",
+      "positions": [
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "One version (\"some say\"): the vinegar turned back into wine.",
+          "move_ids": [
+            "M10"
+          ]
+        },
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "Another version (\"some say\"): the price of vinegar rose and it sold for the price of wine.",
+          "move_ids": [
+            "M10"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The Gemara gives both versions and does not choose between them.",
+      "resolution_move_ids": [],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "din belo din",
+      "kind": "concept",
+      "aramaic": "דעביד דינא בלא דינא",
+      "meaning_here": "Punishment without justice. The visitors deny that God does this, so Rav Huna's loss must have a cause.",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "term": "le'ayein bemilei",
+      "kind": "concept",
+      "aramaic": "לעיין מר במיליה",
+      "meaning_here": "Examining one's deeds after suffering, to find the wrong that caused it.",
+      "move_ids": [
+        "M2"
+      ]
+    },
+    {
+      "term": "aris",
+      "kind": "concept",
+      "aramaic": "לאריסיה",
+      "meaning_here": "A tenant farmer who works the owner's land for a share of what it produces.",
+      "move_ids": [
+        "M6"
+      ]
+    },
+    {
+      "term": "shevisha",
+      "kind": "concept",
+      "aramaic": "שבישא",
+      "meaning_here": "Vine shoots or cuttings. Rav Huna held back the tenant's share of these.",
+      "move_ids": [
+        "M6"
+      ]
+    },
+    {
+      "term": "batar ganava ganuv ve-ta'ama ta'im",
+      "kind": "concept",
+      "aramaic": "בתר גנבא גנוב וטעמא טעים",
+      "meaning_here": "A folk saying: one who steals from a thief still has a taste of theft. It is used to reject Rav Huna's self-help.",
+      "move_ids": [
+        "M8"
+      ]
+    },
+    {
+      "term": "haynu de-amrei inshei",
+      "kind": "formula",
+      "aramaic": "היינו דאמרי אינשי",
+      "meaning_here": "\"That is what people say.\" It introduces a popular proverb as support for an argument.",
+      "move_ids": [
+        "M8"
+      ]
+    },
+    {
+      "term": "ika de-amrei",
+      "kind": "formula",
+      "aramaic": "איכא דאמרי",
+      "meaning_here": "\"Some say.\" It introduces alternative versions of how the story ended.",
+      "move_ids": [
+        "M10"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M2",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "The visitors reason from the loss (M1) to a duty of self-examination: a calamity like this suggests a possible transgression. The text gives no source for this. It is the reasoning that M4 then states outright.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "Rav Huna implicitly reasons that his known character puts him beyond suspicion, so their advice to examine his conduct is out of place. M4 rejects this, and the passage leaves the rejection standing. In M5 Rav Huna effectively concedes by asking to hear what has been said about him. The passage itself treats the objection as defeated.",
+      "valid_by_its_own_rules": "no",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M1",
+        "M3"
+      ],
+      "explanation": "The visitors argue from a premise about God: the Holy One does not exact punishment without justice. So the loss in M1 must have a cause in Rav Huna's conduct, whatever his reputation. This answers M3. Rav Huna accepts it in M5, and the story's ending in M10 bears it out.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "other",
+      "premise_move_ids": [
+        "M4",
+        "M5"
+      ],
+      "explanation": "In answer to Rav Huna's invitation (M5), the visitors report what they have heard: he does not give his tenant farmer his share of the vine shoots. This identifies the cause that M4 says must exist. It rests on a report, not on a source or reasoning.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M6"
+      ],
+      "explanation": "Rav Huna justifies himself: the tenant steals everything, so holding back the tenant's share only makes up for that theft. M8 rejects this with a folk saying, and the rejection stands. In M9 Rav Huna accepts it and undertakes to give the share. The passage therefore treats this justification as failing.",
+      "valid_by_its_own_rules": "no",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M8",
+      "kind": "other",
+      "premise_move_ids": [
+        "M7"
+      ],
+      "explanation": "The visitors refute M7 by citing a folk saying: one who steals from a thief still has a taste of theft. The popular proverb serves as the authority that makes self-help against a thief still count as theft. Rav Huna accepts it (M9).",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "other",
+      "premise_move_ids": [
+        "M8",
+        "M4"
+      ],
+      "explanation": "Rav Huna accepts the visitors' reproof and undertakes to give his tenant his share. This settles the exchange on the visitors' side. The narrative ending (M10) confirms it: the loss is made good after his undertaking.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "Four hundred barrels of Rav Huna's wine turn to vinegar. Rav Yehuda and the Sages come to see him (one version names Rav Adda bar Ahava). They tell him to examine his deeds. He asks whether they suspect him, and they answer that the Holy One does not punish without justice. Rav Huna then asks to hear any report against him. They say he does not give his tenant farmer his share of the vine shoots. He defends himself on the grounds that the tenant steals everything anyway. They reply with a folk saying: one who steals from a thief also has a taste of theft. Rav Huna accepts this and undertakes to give the share. The story ends with two unresolved versions of how his loss was made good: either the vinegar turned back into wine, or vinegar rose in price and sold for the price of wine. Both disputed points end on the visitors' side, and the passage presents this as a story, not as a stated rule.",
+    "open_questions": [
+      "Does the folk saying in M8 mean that self-help against a thief is simply forbidden? Or does it only say that such self-help is tainted, or falls short of the standard expected of someone like Rav Huna? The passage applies it to Rav Huna's case without stating a general rule.",
+      "Does M7 claim that the tenant actually stole, or only that Rav Huna suspects it? The passage never tests the claim. M8 rejects the self-help without denying the theft.",
+      "Is the loss presented as a measure-for-measure punishment, since the withheld share comes from the vineyard and the wine is lost? The passage does not draw this link itself.",
+      "Are the two endings in M10 meant to differ in meaning, a miracle versus a natural turn in the market? The passage records both and does not choose between them."
+    ],
+    "reading_notes": [
+      "Who speaks for the visitors depends on interpretation. The story names Rav Yehuda, or in another version Rav Adda bar Ahava, together with the Sages. The artifacts give the visitors' lines (M2, M4, M6, M8) to Rav Yehuda as a convenience. The text itself presents the group as speaking.",
+      "D1 is counted as resolved at M5 because Rav Huna asks to hear any report against him. That is a reading. The text does not say outright that he gives up his objection; it shows him inviting the report.",
+      "The 'no' assessments for M3 and M7 reflect how the narrative treats those arguments: each is answered and then dropped or accepted by Rav Huna. They are not independent judgments on whether the arguments are sound.",
+      "The translation of shevisha varies. The literal English quote says 'grapevines', while the summaries say 'vine shoots' or the tenant's 'share'. Reading the withheld item as the tenant's share of the cuttings depends on how that word is understood.",
+      "The literal translation of Rav Huna's defense (M7) keeps only 'He steals it all.' The fuller sense ('does he leave me anything? he steals all of it') is a reconstruction from the Aramaic.",
+      "The folk saying in M8 is translated as 'has a taste of theft'. The Aramaic image (stealing after a thief, and tasting the taste) can be read with different strength: as forbidding the act, or as saying it leaves a stain.",
+      "T2 is phrased as a general question about holding back what one owes a thief. The passage answers it only within this story, and no codification is recorded."
+    ]
+  },
+  "verification": {
+    "moves": 10,
+    "verified": 10,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 4081,
+        "output": 2726,
+        "calls": 1,
+        "seconds": 21.6
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 6142,
+        "output": 1880,
+        "calls": 1,
+        "seconds": 17.3
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 5612,
+        "output": 1664,
+        "calls": 1,
+        "seconds": 16.3
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 5500,
+        "output": 1424,
+        "calls": 1,
+        "seconds": 15.3
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 10,
+    "verified_moves": 10,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 3,
+    "inferences": 7,
+    "tokens_in": 21335,
+    "tokens_out": 7694,
+    "calls": 4,
+    "seconds": 54.2
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

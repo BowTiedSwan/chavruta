@@ -1,0 +1,742 @@
+{
+  "ref": "Berakhot 7a:22-33",
+  "segments": [
+    "Berakhot 7a:22",
+    "Berakhot 7a:23",
+    "Berakhot 7a:24",
+    "Berakhot 7a:25",
+    "Berakhot 7a:26",
+    "Berakhot 7a:27",
+    "Berakhot 7a:28",
+    "Berakhot 7a:29",
+    "Berakhot 7a:30",
+    "Berakhot 7a:31",
+    "Berakhot 7a:32",
+    "Berakhot 7a:33"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:12:29+00:00",
+  "topic": "The power of inner regret, Moses' three requests (including why the righteous suffer), and what Moses was or was not shown of God",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 7a:22",
+      "kind": "statement",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "טובה מרדות אחת בלבו של אדם יותר מכמה מלקיות",
+      "quote_en": "A single regret in one’s heart is preferable to many lashes",
+      "summary": "Rabbi Yoḥanan, citing Rabbi Yosei, says that one pang of regret in a person's heart works better than many lashes.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 7a:22",
+      "kind": "verse",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "ורדפה את מאהביה וגו׳ ואמרה אלכה ואשובה אל אישי הראשון",
+      "quote_en": "",
+      "summary": "He supports this with the verse from Hosea, where the unfaithful wife decides on her own to go back to her first husband.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [
+        "Hosea 2:9"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 7a:22",
+      "kind": "statement",
+      "speaker": "Reish Lakish",
+      "speaker_era": "amora",
+      "quote_aramaic": "וריש לקיש אמר יותר ממאה מלקיות שנאמר תחת גערה במבין מהכות כסיל מאה",
+      "quote_en": "And Reish Lakish said preferable to one hundred lashes",
+      "summary": "Reish Lakish puts the figure at more than a hundred lashes, citing the verse that a rebuke goes deeper into a man of understanding than a hundred blows into a fool.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [
+        "Proverbs 17:10"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 7a:23",
+      "kind": "statement",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "שלשה דברים בקש משה מלפני הקדוש ברוך הוא ונתן לו",
+      "quote_en": "requested three things from the Holy One, Blessed be He, all of which were granted him",
+      "summary": "Rabbi Yoḥanan, citing Rabbi Yosei, says Moses made three requests of God and all three were granted.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 7a:23",
+      "kind": "verse",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "בקש שתשרה שכינה על ישראל ונתן לו שנאמר הלוא בלכתך עמנו",
+      "quote_en": "He requested that the Divine Presence rest upon Israel and He granted to him",
+      "summary": "First request: that the Divine Presence rest on Israel, drawn from 'Is it not in that You go with us.'",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [
+        "Exodus 33:16"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 7a:24",
+      "kind": "verse",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "בקש שלא תשרה שכינה על אומות העולם ונתן לו שנאמר ונפלינו אני ועמך",
+      "quote_en": "requested that the Divine Presence not rest upon the nations of the world",
+      "summary": "Second request: that the Divine Presence not rest on the nations, drawn from 'so that we are distinguished.'",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [
+        "Exodus 33:16"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 7a:25",
+      "kind": "verse",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "בקש להודיעו דרכיו של הקדוש ברוך הוא ונתן לו שנאמר הודיעני נא את דרכיך",
+      "quote_en": "requested that the ways God world be revealed to him",
+      "summary": "Third request: to be shown God's ways. Moses asks why some righteous people prosper and others suffer, and likewise with the wicked.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [
+        "Exodus 33:13"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 7a:25",
+      "kind": "answer",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר לו משה צדיק וטוב לו צדיק בן צדיק צדיק ורע לו צדיק בן רשע",
+      "quote_en": "the righteous who prospers is a righteous the son of a righteous",
+      "summary": "In God's reply as Rabbi Yoḥanan reports it, the difference depends on the parents: a righteous or wicked person who prospers had a righteous father, and one who suffers had a wicked father.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 7a:26",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "איני והא כתיב פקד עון אבות על בנים וכתיב ובנים לא יומתו על אבות",
+      "quote_en": "Is it so Isn’t it written:",
+      "summary": "The Gemara objects that being punished for one's father's sins is not straightforward: one verse has God visiting the fathers' sins on the children, but another says children are not put to death for their fathers.",
+      "responds_to": [
+        "M8"
+      ],
+      "cites": [
+        "Exodus 34:7",
+        "Deuteronomy 24:16"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 7a:27",
+      "kind": "resolution",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "לא קשיא הא כשאוחזין מעשה אבותיהם בידיהם הא כשאין אוחזין מעשה אבותיהם בידיהם",
+      "quote_en": "This is not difficult.",
+      "summary": "The two verses are reconciled by separating cases: children are punished when they keep up their fathers' deeds and not when they do not. So a righteous son would not be punished for a wicked father.",
+      "responds_to": [
+        "M9"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 7a:28",
+      "kind": "resolution",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אלא הכי קאמר ליה צדיק וטוב לו צדיק גמור צדיק ורע לו צדיק שאינו גמור",
+      "quote_en": "The righteous who prospers is completely righteous",
+      "summary": "Instead, the Gemara rereads God's answer: the righteous person who prospers is completely righteous and the one who suffers is not; the wicked person who prospers is not completely wicked and the one who suffers is.",
+      "responds_to": [
+        "M8",
+        "M10"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M12",
+      "segment_ref": "Berakhot 7a:29",
+      "kind": "statement",
+      "speaker": "Rabbi Meir",
+      "speaker_era": "tanna",
+      "quote_aramaic": "דאמר רבי מאיר שתים נתנו לו ואחת לא נתנו לו",
+      "quote_en": "Two were granted to him, and one was not granted to him.",
+      "summary": "The Gemara notes this conflicts with Rabbi Meir, who says only two requests were granted. He reads 'I will be gracious to whom I will be gracious' as grace given even to the unworthy.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [
+        "Exodus 33:19"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M13",
+      "segment_ref": "Berakhot 7a:30",
+      "kind": "baraita",
+      "speaker": "Rabbi Yehoshua ben Korḥa",
+      "speaker_era": "tanna",
+      "quote_aramaic": "כשרציתי לא רצית עכשיו שאתה רוצה איני רוצה",
+      "quote_en": "When I wanted you did not want now that you want I do not want",
+      "summary": "A baraita in Rabbi Yehoshua ben Korḥa's name explains 'You cannot see My face': God tells Moses that when God wanted to show him, Moses did not want to see, and now that Moses wants to, God does not.",
+      "responds_to": [],
+      "cites": [
+        "Exodus 33:20"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M14",
+      "segment_ref": "Berakhot 7a:31",
+      "kind": "statement",
+      "speaker": "Rabbi Yonatan",
+      "speaker_era": "amora",
+      "quote_aramaic": "בשכר שלש זכה לשלש",
+      "quote_en": "as a reward for three was privileged three",
+      "summary": "The Gemara contrasts this with Rabbi Yonatan, reported by Rabbi Shmuel bar Naḥmani: Moses received three rewards in return for three acts. This casts his holding back in a positive light.",
+      "responds_to": [
+        "M13"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M15",
+      "segment_ref": "Berakhot 7a:32",
+      "kind": "support",
+      "speaker": "Rabbi Yonatan",
+      "speaker_era": "amora",
+      "quote_aramaic": "בשכר ויסתר משה פניו זכה לקלסתר פנים בשכר כי ירא זכה לוייראו מגשת אליו",
+      "quote_en": "concealed his face, he was privileged to countenance",
+      "summary": "He pairs each act with its reward: hiding his face earned him a glowing countenance, fearing earned that others feared to approach him, and not gazing earned him to behold the likeness of the Lord.",
+      "responds_to": [
+        "M14"
+      ],
+      "cites": [
+        "Exodus 3:6",
+        "Exodus 34:30",
+        "Numbers 12:8"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M16",
+      "segment_ref": "Berakhot 7a:33",
+      "kind": "statement",
+      "speaker": "Rav Ḥana bar Bizna",
+      "speaker_era": "amora",
+      "quote_aramaic": "מלמד שהראה הקדוש ברוך הוא למשה קשר של תפילין",
+      "quote_en": "showed him the knot of the phylacteries",
+      "summary": "Rav Ḥana bar Bizna, citing Rabbi Shimon Ḥasida, reads 'you will see My back' as God showing Moses the knot of His tefillin.",
+      "responds_to": [],
+      "cites": [
+        "Exodus 33:23"
+      ],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "How much more effective is inner regret than lashes?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "What did Moses ask of God, and were all his requests granted?",
+      "move_ids": [
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M12"
+      ]
+    },
+    {
+      "id": "T3",
+      "question": "Why do some righteous people suffer and some wicked people prosper?",
+      "move_ids": [
+        "M7",
+        "M8",
+        "M9",
+        "M10",
+        "M11"
+      ]
+    },
+    {
+      "id": "T4",
+      "question": "Why was Moses not allowed to see God's face, and what was he shown?",
+      "move_ids": [
+        "M13",
+        "M14",
+        "M15",
+        "M16"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "How much more effective is one pang of inner regret than lashes?",
+      "positions": [
+        {
+          "holder": "Rabbi Yoḥanan",
+          "holder_era": "amora",
+          "view": "Citing Rabbi Yosei: one regret in the heart is worth more than many lashes. He draws this from Hosea 2:9, where the wife decides on her own to return to her first husband.",
+          "move_ids": [
+            "M1",
+            "M2"
+          ]
+        },
+        {
+          "holder": "Reish Lakish",
+          "holder_era": "amora",
+          "view": "Regret is worth more than a hundred lashes. He draws this from Proverbs 17:10: a rebuke goes deeper into a man of understanding than a hundred blows into a fool.",
+          "move_ids": [
+            "M3"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "Both statements are given side by side. The Gemara neither discusses nor decides between them.",
+      "resolution_move_ids": [],
+      "distinction": ""
+    },
+    {
+      "id": "D2",
+      "question": "Were all three of Moses' requests granted?",
+      "positions": [
+        {
+          "holder": "Rabbi Yoḥanan",
+          "holder_era": "amora",
+          "view": "Citing Rabbi Yosei: all three were granted. These were that the Divine Presence rest on Israel, that it not rest on the nations, and that God's ways be made known to him.",
+          "move_ids": [
+            "M4",
+            "M5",
+            "M6",
+            "M7"
+          ]
+        },
+        {
+          "holder": "Rabbi Meir",
+          "holder_era": "tanna",
+          "view": "Two were granted and one was not. He reads 'I will be gracious to whom I will be gracious' (Exodus 33:19) as grace given even to someone who is not worthy.",
+          "move_ids": [
+            "M12"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The Gemara notes that Rabbi Yoḥanan's statement disagrees with Rabbi Meir (ופליגא דרבי מאיר) and leaves the disagreement unresolved.",
+      "resolution_move_ids": [],
+      "distinction": ""
+    },
+    {
+      "id": "D3",
+      "question": "Why does a righteous person sometimes suffer and a wicked person sometimes prosper?",
+      "positions": [
+        {
+          "holder": "Rabbi Yoḥanan",
+          "holder_era": "amora",
+          "view": "In God's answer as first reported, it depends on the parent: a righteous father brings prosperity and a wicked father brings suffering.",
+          "move_ids": [
+            "M8"
+          ]
+        },
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "The Gemara objects that children are punished for their fathers' deeds only when they continue those deeds, so a righteous son would not suffer for a wicked father. It therefore rereads the answer: the difference is between someone completely righteous or wicked and someone who is not completely so.",
+          "move_ids": [
+            "M9",
+            "M10",
+            "M11"
+          ]
+        }
+      ],
+      "status": "resolved",
+      "resolution": "The Gemara sets aside the parentage reading with 'אלא הכי קאמר ליה' and adopts the complete/incomplete reading. On the way, it reconciles Exodus 34:7 with Deuteronomy 24:16 by distinguishing cases.",
+      "resolution_move_ids": [
+        "M10",
+        "M11"
+      ],
+      "distinction": "Exodus 34:7 (fathers' sins visited on children) applies when the children continue their fathers' deeds. Deuteronomy 24:16 (children not put to death for fathers) applies when they do not."
+    },
+    {
+      "id": "D4",
+      "question": "Was Moses right or wrong to hide his face at the burning bush?",
+      "positions": [
+        {
+          "holder": "Rabbi Yehoshua ben Korḥa",
+          "holder_era": "tanna",
+          "view": "It was wrong. When God wanted to show him, Moses did not want to see, so now that Moses wants to see, God does not want to show him. This is why he is told 'You cannot see My face.'",
+          "move_ids": [
+            "M13"
+          ]
+        },
+        {
+          "holder": "Rabbi Yonatan",
+          "holder_era": "amora",
+          "view": "Reported by Rabbi Shmuel bar Naḥmani: it was praiseworthy. Moses received three rewards for three acts: hiding his face, fearing, and not gazing.",
+          "move_ids": [
+            "M14",
+            "M15"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The Gemara says Rabbi Yonatan disagrees (ופליגא) with the baraita and does not decide between them.",
+      "resolution_move_ids": [],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "mardut",
+      "kind": "concept",
+      "aramaic": "מרדות",
+      "meaning_here": "Inner regret or self-rebuke, contrasted with lashes imposed from outside.",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "term": "malkiyot",
+      "kind": "concept",
+      "aramaic": "מלקיות",
+      "meaning_here": "Lashes, used as the yardstick for how much inner regret is worth.",
+      "move_ids": [
+        "M1",
+        "M3"
+      ]
+    },
+    {
+      "term": "hashra'at Shekhina",
+      "kind": "concept",
+      "aramaic": "שתשרה שכינה",
+      "meaning_here": "The Divine Presence resting on Israel, which was Moses' first request.",
+      "move_ids": [
+        "M5",
+        "M6"
+      ]
+    },
+    {
+      "term": "tzaddik gamur / she'eino gamur",
+      "kind": "concept",
+      "aramaic": "צדיק גמור",
+      "meaning_here": "A completely righteous person versus one who is not completely righteous. This is the Gemara's final explanation of why the righteous suffer and the wicked prosper.",
+      "move_ids": [
+        "M11"
+      ]
+    },
+    {
+      "term": "ochazin ma'aseh avoteihem bideihem",
+      "kind": "concept",
+      "aramaic": "אוחזין מעשה אבותיהם בידיהם",
+      "meaning_here": "Children who continue their fathers' deeds. Only they are punished for the fathers' sins.",
+      "move_ids": [
+        "M10"
+      ]
+    },
+    {
+      "term": "kesher shel tefillin",
+      "kind": "concept",
+      "aramaic": "קשר של תפילין",
+      "meaning_here": "The knot of God's tefillin, which is how 'you will see My back' is explained.",
+      "move_ids": [
+        "M16"
+      ]
+    },
+    {
+      "term": "ramina kerai ahadadei",
+      "kind": "formula",
+      "aramaic": "ורמינן קראי אהדדי",
+      "meaning_here": "The Gemara sets two verses against each other as a contradiction.",
+      "move_ids": [
+        "M9"
+      ]
+    },
+    {
+      "term": "lo kashya",
+      "kind": "formula",
+      "aramaic": "לא קשיא",
+      "meaning_here": "'This is not difficult': the contradiction is resolved by distinguishing cases.",
+      "move_ids": [
+        "M10"
+      ]
+    },
+    {
+      "term": "ela hakhi ka'amar",
+      "kind": "formula",
+      "aramaic": "אלא הכי קאמר ליה",
+      "meaning_here": "'Rather, this is what He said': the Gemara rejects the earlier reading of God's answer and gives a new one.",
+      "move_ids": [
+        "M11"
+      ]
+    },
+    {
+      "term": "ufliga",
+      "kind": "formula",
+      "aramaic": "ופליגא",
+      "meaning_here": "Marks that a statement disagrees with another sage's view.",
+      "move_ids": [
+        "M12",
+        "M14"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "Rabbi Yoḥanan, citing Rabbi Yosei, draws his claim from Hosea 2:9. The wife decides on her own to go back to her first husband ('it was better for me then than now'). He reads her inner regret as doing what the many punishments described around the verse could not.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "Reish Lakish fixes the measure at 'more than one hundred lashes', reading Proverbs 17:10 directly: a rebuke goes deeper into a man of understanding than a hundred blows into a fool. He gives a different number, but his reading accepts M1's basic claim.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M5",
+        "M6",
+        "M7"
+      ],
+      "explanation": "The claim that Moses made three requests and all three were granted rests on reading Exodus 33:13 and 33:16 as three separate requests (M5, M6, M7), each with God's assent. Rabbi Meir rejects this in M12, holding that only two were granted. The passage flags the disagreement ('ופליגא') and does not settle it, so the inference is contested.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M8",
+      "kind": "other",
+      "premise_move_ids": [
+        "M7"
+      ],
+      "explanation": "This is God's answer as Rabbi Yoḥanan reports it: whether a person prospers or suffers depends on whether his father was righteous or wicked. M9 challenges it from two verses that seem to conflict. M10's reconciliation shows that a righteous son is not punished for a wicked father, and M11 ('אלא') replaces this explanation with complete versus incomplete righteousness or wickedness. The passage drops this version, so it is contested by M9, M10 and M11 and not restored.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "contradiction_between_sources",
+      "premise_move_ids": [
+        "M8"
+      ],
+      "explanation": "The Gemara questions M8's idea of punishment for the fathers' sins. It sets Exodus 34:7 ('visits the iniquity of the fathers upon the children') against Deuteronomy 24:16 ('children shall not be put to death for the fathers').",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M10",
+      "kind": "ukimta",
+      "premise_move_ids": [
+        "M9"
+      ],
+      "explanation": "The Gemara reconciles the verses by limiting each to a case. Exodus 34:7 applies when the children keep up their fathers' deeds; Deuteronomy 24:16 applies when they do not. This is a distinction between cases, not a standing dispute. It also means a righteous son of a wicked father would not be punished, which undercuts M8.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M11",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M8",
+        "M10"
+      ],
+      "explanation": "Following M10, the Gemara reasons that God's answer cannot have been about ancestry. It rereads the four cases instead: a completely righteous person prospers, an incompletely righteous person suffers, an incompletely wicked person prospers, and a completely wicked person suffers. The passage ends on this reading.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M12",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M4"
+      ],
+      "explanation": "Rabbi Meir reads Exodus 33:19 ('I will be gracious to whom I will be gracious… have mercy upon whom I will have mercy') as grace and mercy given even to the unworthy. From this he concludes that the request to know God's ways was not granted, so only two of the three requests were. The passage leaves this as an open disagreement with M4.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M13",
+      "kind": "derasha_other",
+      "premise_move_ids": [],
+      "explanation": "The baraita in Rabbi Yehoshua ben Korḥa's name explains 'You cannot see My face' (Exodus 33:20). God refuses now because Moses refused earlier ('when I wanted, you did not want'), which treats Moses' earlier holding back as a fault. M14 is introduced as disagreeing ('ופליגא'), and the passage does not resolve the disagreement, so this reading is contested by M14.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M14",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M15"
+      ],
+      "explanation": "Rabbi Shmuel bar Naḥmani, citing Rabbi Yonatan, says that Moses received three rewards for three acts of restraint. This treats his holding back as worthy of reward. The Gemara notes that it disagrees with M13 and leaves both views in place.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M15",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M14"
+      ],
+      "explanation": "Rabbi Yonatan matches each act to its reward through shared wording across verses. 'ויסתר' (concealed, Exodus 3:6) is paired with 'קלסתר' (countenance). 'ירא' (feared, Exodus 3:6) is paired with 'וייראו' (they feared, Exodus 34:30). 'מהביט' (from gazing) is paired with 'יביט' (he beholds, Numbers 12:8). This is wordplay matching act to reward, not a formal gezeirah shavah.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M16",
+      "kind": "derasha_other",
+      "premise_move_ids": [],
+      "explanation": "Rav Ḥana bar Bizna, citing Rabbi Shimon Ḥasida, reads 'you will see My back' (Exodus 33:23). He says it teaches that God showed Moses the knot of His tefillin. Nothing in the passage challenges this reading.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "The passage collects aggadic teachings, most of them given by Rabbi Yoḥanan in the name of Rabbi Yosei. On inner regret, Rabbi Yoḥanan (from Hosea 2:9) says one pang of regret is worth more than many lashes, and Reish Lakish (from Proverbs 17:10) says more than a hundred. The two statements stand side by side and nothing decides between them. Rabbi Yoḥanan then says Moses made three requests and all three were granted. The third was to know God's ways, meaning why some righteous people suffer and some wicked people prosper. God's first reported answer ties this to the father: a righteous or wicked father. The Gemara objects by setting Exodus 34:7 against Deuteronomy 24:16. It reconciles those verses by distinguishing cases: children are punished only when they continue their fathers' deeds. That undercuts the parentage answer, so the Gemara replaces it ('אלא הכי קאמר ליה') with completely versus not completely righteous or wicked. The Gemara also notes that Rabbi Meir disagrees, holding that only two requests were granted. It likewise notes that Rabbi Yonatan's view, that Moses was rewarded for holding back at the bush, disagrees with Rabbi Yehoshua ben Korḥa's baraita, which treats that holding back as the reason he could not see God's face. Neither of these two disagreements is settled. The passage ends with Rabbi Shimon Ḥasida's reading, reported by Rav Ḥana bar Bizna, that 'you will see My back' means Moses was shown the knot of God's tefillin.",
+    "open_questions": [
+      "If only two requests were granted, as Rabbi Meir holds, the complete/incomplete answer in M11 cannot be a full answer to Moses' third request. How does the passage mean the theodicy material to sit alongside Rabbi Meir's view?",
+      "Does the complete/incomplete reading fully replace the parentage reading? Or is parentage still relevant where the son continues his father's deeds, as M10 allows?",
+      "How does Rabbi Shimon Ḥasida's teaching that Moses was shown the knot of the tefillin (M16) fit with the dispute between Rabbi Yehoshua ben Korḥa and Rabbi Yonatan over what Moses lost or earned by not gazing? The passage itself does not link them.",
+      "The difference between 'many lashes' and 'more than one hundred lashes' (D1) may be a real disagreement or only a difference in wording. The passage does not say which."
+    ],
+    "reading_notes": [
+      "D3 is set up as Rabbi Yoḥanan against the stam. But both the parentage answer and the complete/incomplete answer are offered as readings of the same divine reply, so it is better described as the Gemara revising its own reading than as a dispute between sages. The Exodus 34:7 / Deuteronomy 24:16 tension is settled by distinguishing cases (M10), not left as a standing dispute.",
+      "M2 has no quote_en, and the quote_en for M7 contains an apparent typo ('the ways God world be revealed'). The English quotes should be checked against en_literal.",
+      "The inference record gives M15 as the premise of M14 and M14 as the premise of M15, which is circular. M15 is better read as filling in the content of the claim in M14.",
+      "M4 is marked 'contested', but its premises (M5–M7) do support it on its own terms. The contest comes only from Rabbi Meir (M12).",
+      "Calling M15 wordplay rather than a formal gezeirah shavah is the analyst's description. The passage itself does not name its method.",
+      "In D4, the view that Moses' holding back was 'wrong' is drawn from the baraita's 'when I wanted, you did not want'. That the earlier refusal refers to the burning bush (Exodus 3:6) rests on Rabbi Yonatan's verses and is an interpretive link.",
+      "Rabbi Meir's reading of Exodus 33:19 as grace 'even to the unworthy' is taken here to mean the request to know God's ways was the one refused. That identification is inferred from the context."
+    ]
+  },
+  "verification": {
+    "moves": 16,
+    "verified": 16,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 7895,
+        "output": 5542,
+        "calls": 1,
+        "seconds": 43.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 11827,
+        "output": 2982,
+        "calls": 1,
+        "seconds": 25.7
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 11297,
+        "output": 3099,
+        "calls": 1,
+        "seconds": 27.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 9150,
+        "output": 2026,
+        "calls": 1,
+        "seconds": 20.2
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 16,
+    "verified_moves": 16,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 4,
+    "inferences": 12,
+    "tokens_in": 40169,
+    "tokens_out": 13649,
+    "calls": 4,
+    "seconds": 91.6
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

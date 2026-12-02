@@ -2,6 +2,15 @@
 
     python -m chavruta.eval.retrieval                    # both sets, all methods available
     python -m chavruta.eval.retrieval --set ein_mishpat --methods fts,vector,rrf
+    python -m chavruta.eval.retrieval --set ein_mishpat --methods vector \
+        --vectors en:en en:en,he_plain he_plain:he_plain,en     # language comparison
+    python -m chavruta.eval.retrieval --methods vector --label meivin-vs-bge \
+        --vectors he_plain:he_plain he_plain:he_plain@meivin \
+        --fuse en:en he_plain:he_plain@meivin                   # embedding models side by side
+
+Every run is logged to runs/ (chavruta.runs): metrics plus a manifest with the git commit,
+dataset version, eval file checksums and the full spec of every embedding model used. Compare
+runs with `python -m chavruta.runs compare <run> <run>`.
 
 Task per set:
   ein_mishpat     Gemara segment -> where it is codified. Candidates: Halakhah works only.
@@ -12,8 +21,17 @@ Methods:
   fts     English keyword search: the query's rarest stemmed terms (document frequency
           over kg.segments) OR-ed, ranked by ts_rank_cd
   vector  exact cosine search (index disabled so filters cannot starve the result list)
-          using the query segment's stored embedding
-  rrf     reciprocal-rank fusion of the two (k configurable)
+          using the query segment's stored embedding. Each --vectors config "q:c1,c2" embeds
+          the query from field q and scores a candidate by its best match across fields c1,c2,
+          so "en:en,he_plain" lets an English query reach Hebrew-only texts (Tur, SMaG).
+          An embedder alias picks the model: "he_plain:he_plain@meivin" (both sides Meivin),
+          "he_plain@meivin-query:he_plain@meivin" (query side with the [QUERY] prefix). No alias
+          means bge. Query and candidate models must share dimensions.
+  rrf     reciprocal-rank fusion of fts and the first vector config; --fts-weight scales the
+          keyword list (1.0 = plain RRF)
+  fuse    reciprocal-rank fusion of the vector configs named in --fuse, e.g. en:en he_plain:he_plain:
+          two monolingual rankings merged (bge-m3 matches English to rabbinic Hebrew poorly, so
+          one cross-lingual index underperforms two single-language ones)
 
 A retrieved segment is a hit when its ref equals a segment target or its section equals a
 section target (Tur and SMaG are linked at siman/mitzvah level). Reported: hit@k (share of
@@ -27,12 +45,12 @@ import argparse
 import json
 import time
 from collections import defaultdict
+from dataclasses import dataclass
 from pathlib import Path
 
 import psycopg
 
-from chavruta import config
-from chavruta.embed import settings
+from chavruta import config, embedders, runs
 
 KS = (1, 5, 10, 20)
 POOL = 50
@@ -53,15 +71,50 @@ limit %(pool)s
 """
 
 VEC_SQL = """
-select s.ref, s.section
+select s.ref, s.section, min(e.embedding <=> %(qvec)s::vector) as d
 from kg.embeddings e
 join kg.segments s on s.ref = e.ref
 join kg.works w on w.title = s.work
-where e.model = %(model)s and e.field = %(field)s and {scope} {exclude}
-order by e.embedding <=> (select embedding from kg.embeddings
-                          where ref = %(qref)s and model = %(model)s and field = %(field)s)
+where e.model = %(model)s and e.field = any(%(fields)s) and {scope} {exclude}
+group by s.ref, s.section
+order by d, s.ref
 limit %(pool)s
 """
+
+
+@dataclass(frozen=True)
+class VecCfg:
+    qfield: str
+    qmodel: str
+    cfields: tuple[str, ...]
+    cmodel: str
+    qalias: str = ""
+    calias: str = ""
+
+    @property
+    def inner(self) -> str:
+        q = self.qfield + (f"@{self.qalias}" if self.qalias else "")
+        c = "+".join(self.cfields) + (f"@{self.calias}" if self.calias else "")
+        return f"{q}>{c}"
+
+
+def parse_vector_config(spec: str) -> VecCfg:
+    """'q[@alias]:c1,c2[@alias]'. No candidate alias = bge; no query alias = the candidate's model."""
+    left, _, right = spec.partition(":")
+    right = right or left.split("@")[0]
+    qf, _, qa = left.strip().partition("@")
+    cf, _, ca = right.strip().partition("@")
+    cspec = embedders.get(ca or "bge")
+    qspec = embedders.get(qa) if qa else cspec
+    if qspec.dims != cspec.dims:
+        raise SystemExit(f"{spec}: query model {qspec.model} ({qspec.dims}-d) and candidate model "
+                         f"{cspec.model} ({cspec.dims}-d) are different vector spaces")
+    return VecCfg(qf.strip(), qspec.model, tuple(x.strip() for x in cf.split(",") if x.strip()), cspec.model,
+                  qa.strip(), ca.strip())
+
+
+def vector_label(cfg: VecCfg) -> str:
+    return f"vector[{cfg.inner}]"
 
 
 def load_set(path: Path) -> list[dict]:
@@ -72,11 +125,12 @@ def is_hit(ref: str, section: str, target: dict) -> bool:
     return ref == target["id"] if target["level"] == "segment" else section == target["id"]
 
 
-def rrf(lists: list[list[tuple[str, str]]], k: int) -> list[tuple[str, str]]:
+def rrf(lists: list[list[tuple[str, str]]], k: int, weights: list[float] | None = None) -> list[tuple[str, str]]:
     score: dict[tuple[str, str], float] = defaultdict(float)
-    for lst in lists:
+    for i, lst in enumerate(lists):
+        w = weights[i] if weights else 1.0
         for rank, item in enumerate(lst, 1):
-            score[item] += 1 / (k + rank)
+            score[item] += w / (k + rank)
     return sorted(score, key=lambda x: (-score[x], x[0]))[:POOL]
 
 
@@ -122,54 +176,80 @@ def rare_terms(conn, text: str, df: dict[str, int], n: int) -> list[str]:
     return sorted(lex, key=lambda x: (df[x], x))[:n]
 
 
-def run(conn, name: str, queries: list[dict], methods: list[str], field: str, model: str, rrf_k: int,
-        df: dict[str, int], fts_terms: int) -> dict:
+def run(conn, name: str, queries: list[dict], methods: list[str], vectors: list[VecCfg],
+        rrf_k: int, fts_weight: float, df: dict[str, int], fts_terms: int,
+        fuse: list[VecCfg] | None = None) -> dict:
     scope, exclude_own_section = SCOPES[name]
     exclude = "and s.section <> %(qsection)s and s.ref <> %(qref)s" if exclude_own_section else "and s.ref <> %(qref)s"
-    sections = dict(conn.execute("select ref, section from kg.segments where ref = any(%s)",
-                                 [[q["query_ref"] for q in queries]]).fetchall())
-    embedded = {r[0] for r in conn.execute(
-        "select ref from kg.embeddings where model = %s and field = %s and ref = any(%s)",
-        [model, field, [q["query_ref"] for q in queries]]).fetchall()}
-    has_vectors = conn.execute(
-        """select count(*) from kg.embeddings e join kg.segments s on s.ref = e.ref
-           join kg.works w on w.title = s.work where e.model = %s and e.field = %s and """ + scope,
-        [model, field]).fetchone()[0]
-    want_vec = any(m in ("vector", "rrf") for m in methods)
-    if want_vec and (not embedded or not has_vectors):
-        print(f"  {name}: no '{field}' embeddings for queries ({len(embedded)}) or candidates ({has_vectors}); "
-              "vector and rrf skipped")
-        methods = [m for m in methods if m == "fts"]
-    if want_vec and embedded:
-        missing = len(queries) - len(embedded)
-        if missing:
-            print(f"  {name}: {missing} queries have no embedding; vector/rrf are scored on the "
-                  f"{len(embedded)} that do (fts on all)")
-    per_method: dict[str, list] = {m: [] for m in methods}
+    qrefs = [q["query_ref"] for q in queries]
+    sections = dict(conn.execute("select ref, section from kg.segments where ref = any(%s)", [qrefs]).fetchall())
+
+    # which vector configs can run: query vectors exist and candidates have vectors
+    usable: list[VecCfg] = []
+    qvecs: dict[tuple[str, str], dict[str, str]] = {}
+    fuse = fuse or []
+    all_configs = vectors + [f for f in fuse if f not in vectors]
+    coverage: dict[str, dict] = {}
+    if any(m in ("vector", "rrf") for m in methods) or fuse:
+        for cfg in all_configs:
+            label = vector_label(cfg)
+            key = (cfg.qfield, cfg.qmodel)
+            if key not in qvecs:
+                qvecs[key] = dict(conn.execute(
+                    "select ref, embedding::text from kg.embeddings where model = %s and field = %s and ref = any(%s)",
+                    [cfg.qmodel, cfg.qfield, qrefs]).fetchall())
+            n_cand = conn.execute(
+                """select count(distinct e.ref) from kg.embeddings e join kg.segments s on s.ref = e.ref
+                   join kg.works w on w.title = s.work where e.model = %s and e.field = any(%s) and """ + scope,
+                [cfg.cmodel, list(cfg.cfields)]).fetchone()[0]
+            coverage[label] = {"query_vectors": len(qvecs[key]), "candidate_vectors": n_cand}
+            if not qvecs[key] or not n_cand:
+                print(f"  {name}: {label} skipped: {len(qvecs[key])} query vectors, {n_cand} candidate vectors")
+                continue
+            if len(qvecs[key]) < len(queries):
+                print(f"  {name}: {label} scored on {len(qvecs[key])} of {len(queries)} queries "
+                      f"(the rest lack '{cfg.qfield}' vectors from {cfg.qmodel})")
+            usable.append(cfg)
+    want_rrf = "rrf" in methods and any(u in vectors for u in usable)
+    first_vec = next((u for u in usable if u in vectors), None)
+    rrf_label = f"rrf[fts x{fts_weight:g} + {vector_label(first_vec)}]" if want_rrf else ""
+    fuse_ok = [f for f in fuse if f in usable]
+    fuse_label = "fuse[" + " | ".join(f.inner for f in fuse_ok) + "]" if len(fuse_ok) >= 2 else ""
+
+    per_method: dict[str, list] = defaultdict(list)
     t0 = time.time()
     with conn.transaction():
         conn.execute("set local enable_indexscan = off")  # exact vector search under filters
         for q in queries:
-            params = {"qref": q["query_ref"], "qsection": sections.get(q["query_ref"], ""),
-                      "pool": POOL, "model": model, "field": field}
-            fts = []
-            if ("fts" in methods or "rrf" in methods) and q.get("en"):
+            params = {"qref": q["query_ref"], "qsection": sections.get(q["query_ref"], ""), "pool": POOL}
+            fts: list[tuple[str, str]] = []
+            if ("fts" in methods or want_rrf) and q.get("en"):
                 terms = rare_terms(conn, q["en"], df, fts_terms)
                 if terms:
                     fts = [tuple(r) for r in conn.execute(FTS_SQL.format(scope=scope, exclude=exclude),
                                                           {**params, "terms": terms}).fetchall()]
-            vec = []
-            if q["query_ref"] in embedded and ("vector" in methods or "rrf" in methods):
-                vec = [tuple(r) for r in conn.execute(VEC_SQL.format(scope=scope, exclude=exclude), params).fetchall()]
             if "fts" in methods:
                 per_method["fts"].append((q, fts))
-            if q["query_ref"] in embedded:
-                if "vector" in methods:
-                    per_method["vector"].append((q, vec))
-                if "rrf" in methods:
-                    per_method["rrf"].append((q, rrf([fts, vec], rrf_k)))
+            ranked: dict[VecCfg, list[tuple[str, str]]] = {}
+            for cfg in usable:
+                qv = qvecs[(cfg.qfield, cfg.qmodel)].get(q["query_ref"])
+                if qv is None:
+                    continue
+                vec = [(r[0], r[1]) for r in conn.execute(
+                    VEC_SQL.format(scope=scope, exclude=exclude),
+                    {**params, "qvec": qv, "fields": list(cfg.cfields), "model": cfg.cmodel}).fetchall()]
+                ranked[cfg] = vec
+                if "vector" in methods and cfg in vectors:
+                    per_method[vector_label(cfg)].append((q, vec))
+                if want_rrf and cfg == first_vec:
+                    per_method[rrf_label].append((q, rrf([fts, vec], rrf_k, [fts_weight, 1.0])))
+            if fuse_label:
+                lists = [ranked[f] for f in fuse_ok if f in ranked]
+                if len(lists) == len(fuse_ok):
+                    per_method[fuse_label].append((q, rrf(lists, rrf_k)))
     out = {m: metrics(r) for m, r in per_method.items()}
     out["_seconds"] = round(time.time() - t0, 1)
+    out["_coverage"] = coverage
     return out
 
 
@@ -191,28 +271,36 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--database-url")
     ap.add_argument("--set", action="append", choices=list(SCOPES), help="default: both")
     ap.add_argument("--methods", default="fts,vector,rrf")
-    ap.add_argument("--field", default="en", help="embedding field used for the vector method")
+    ap.add_argument("--vectors", nargs="+", default=["en:en"],
+                    help='vector configs "queryfield:candfield[,candfield]", e.g. en:en en:en,he_plain')
+    ap.add_argument("--field", help="shorthand for --vectors FIELD:FIELD")
     ap.add_argument("--rrf-k", type=int, default=60)
+    ap.add_argument("--fts-weight", type=float, default=1.0, help="weight of the keyword list in rrf")
+    ap.add_argument("--fuse", nargs="+", default=[], help='vector configs to fuse, e.g. en:en he_plain:he_plain')
     ap.add_argument("--fts-terms", type=int, default=16, help="rarest query terms used by fts")
     ap.add_argument("--limit", type=int, help="first N queries per set (quick runs)")
     ap.add_argument("--data", default=str(config.REPO / "eval" / "data"))
-    ap.add_argument("--out", default=str(config.REPO / "eval" / "results"))
+    ap.add_argument("--label", help="name for the run log, e.g. meivin-vs-bge")
+    ap.add_argument("--runs-dir", help="where run logs go (default runs/)")
     a = ap.parse_args(argv)
     methods = [m.strip() for m in a.methods.split(",") if m.strip()]
-    model = settings()["model"]
+    vectors = [parse_vector_config(f"{a.field}:{a.field}")] if a.field else [parse_vector_config(v) for v in a.vectors]
+    fuse = [parse_vector_config(f) for f in a.fuse]
+    models = sorted({m for c in vectors + fuse for m in (c.qmodel, c.cmodel)})
+    sets = a.set or list(SCOPES)
     results = {}
     with psycopg.connect(config.database_url(a.database_url)) as conn:
         df = document_frequencies(conn)
-        for name in a.set or list(SCOPES):
+        for name in sets:
             queries = load_set(Path(a.data) / f"{name}.jsonl")[: a.limit]
-            results[name] = run(conn, name, queries, methods, a.field, model, a.rrf_k, df, a.fts_terms)
+            results[name] = run(conn, name, queries, methods, vectors, a.rrf_k, a.fts_weight, df, a.fts_terms, fuse)
             print(table(name, results[name]))
-    out = Path(a.out)
-    out.mkdir(parents=True, exist_ok=True)
-    path = out / f"retrieval-{time.strftime('%Y%m%d-%H%M%S')}.json"
-    path.write_text(json.dumps({"model": model, "field": a.field, "rrf_k": a.rrf_k, "fts_terms": a.fts_terms,
-                                "limit": a.limit, "results": results}, indent=2))
-    print(f"\nresults: {path}")
+        path = runs.save(conn, "eval", results, label=a.label, models=models,
+                         params={**vars(a), "vectors": [vector_label(c) for c in vectors],
+                                 "fuse": [vector_label(c) for c in fuse]},
+                         files=[Path(a.data) / f"{n}.jsonl" for n in sets],
+                         runs_dir=Path(a.runs_dir) if a.runs_dir else None)
+    print(f"\nrun log: {path.relative_to(config.REPO) if path.is_relative_to(config.REPO) else path}")
     return 0
 
 

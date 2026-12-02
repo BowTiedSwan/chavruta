@@ -1,0 +1,674 @@
+{
+  "ref": "Berakhot 6a:17-6b:1",
+  "segments": [
+    "Berakhot 6a:17",
+    "Berakhot 6a:18",
+    "Berakhot 6a:19",
+    "Berakhot 6a:20",
+    "Berakhot 6a:21",
+    "Berakhot 6a:22",
+    "Berakhot 6a:23",
+    "Berakhot 6a:24",
+    "Berakhot 6a:25",
+    "Berakhot 6b:1"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:09:15+00:00",
+  "topic": "Aggadah on God's tefillin: the verse showing that God wears tefillin, and what is written in them, compartment by compartment",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 6a:17",
+      "kind": "statement",
+      "speaker": "Rabbi Yitzḥak",
+      "speaker_era": "amora",
+      "quote_aramaic": "מנין שהקדוש ברוך הוא מניח תפילין",
+      "quote_en": "From where that the Holy One, Blessed be He, wears phylacteries?",
+      "summary": "Rabbi Yitzḥak, as reported by Rabbi Avin bar Rav Adda, asks for the scriptural source showing that God wears tefillin.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 6a:17",
+      "kind": "verse",
+      "speaker": "Rabbi Yitzḥak",
+      "speaker_era": "amora",
+      "quote_aramaic": "שנאמר נשבע ה׳ בימינו ובזרוע עזו",
+      "quote_en": "“The Lord has sworn by His right hand, and by the arm of His strength”",
+      "summary": "He answers with the verse in which God swears by His right hand and by the arm of His strength.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [
+        "Isaiah 62:8"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 6a:18",
+      "kind": "statement",
+      "speaker": "Rabbi Yitzḥak",
+      "speaker_era": "amora",
+      "quote_aramaic": "בימינו זו תורה שנאמר מימינו אש דת למו",
+      "quote_en": "“His right hand” refers to the Torah, as it is stated “From His right hand, a fiery law for His people”",
+      "summary": "He reads 'His right hand' as the Torah, based on a verse linking God's right hand to the fiery law.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [
+        "Deuteronomy 33:2"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 6a:18",
+      "kind": "statement",
+      "speaker": "Rabbi Yitzḥak",
+      "speaker_era": "amora",
+      "quote_aramaic": "ובזרוע עזו אלו תפילין שנאמר ה׳ עז לעמו יתן",
+      "quote_en": "“The arm of His strength,” refers to phylacteries, as it is stated: “The Lord gave strength to His nation”",
+      "summary": "He reads 'the arm of His strength' as tefillin, based on the verse that the Lord gives strength to His nation.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [
+        "Psalms 29:11"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 6a:19",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ומנין שהתפילין עוז הם לישראל",
+      "quote_en": "And from where that phylacteries provide strength for Israel?",
+      "summary": "The passage asks where it is shown that tefillin are a source of strength for Israel, since the reading in M4 depends on this.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 6a:19",
+      "kind": "verse",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "דכתיב וראו כל עמי הארץ כי שם ה׳ נקרא עליך ויראו ממך",
+      "quote_en": "As it is written: “And all the nations of the land shall see that the name of the Lord is called upon you, and they will fear you”",
+      "summary": "It answers with the verse saying the nations will see that the Lord's name is called upon Israel and will fear them.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [
+        "Deuteronomy 28:10"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 6a:19",
+      "kind": "baraita",
+      "speaker": "Rabbi Eliezer the Great",
+      "speaker_era": "tanna",
+      "quote_aramaic": "ותניא רבי אליעזר הגדול אומר אלו תפילין שבראש",
+      "quote_en": "It was taught Rabbi Eliezer the Great says: This is the phylacteries of the head,",
+      "summary": "A baraita in which Rabbi Eliezer the Great identifies the verse's 'name of the Lord called upon you' with the head tefillin, which completes the proof.",
+      "responds_to": [
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 6a:20",
+      "kind": "question",
+      "speaker": "Rav Naḥman bar Yitzḥak",
+      "speaker_era": "amora",
+      "quote_aramaic": "הני תפילין דמרי עלמא מה כתיב בהו",
+      "quote_en": "What is written in the phylacteries of the Master of the world?",
+      "summary": "Rav Naḥman bar Yitzḥak asks Rav Ḥiyya bar Avin what is written in God's tefillin.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 6a:20",
+      "kind": "answer",
+      "speaker": "Rav Ḥiyya bar Avin",
+      "speaker_era": "amora",
+      "quote_aramaic": "ומי כעמך ישראל גוי אחד בארץ",
+      "quote_en": "“Who is like Your people, Israel, one nation in the land?”",
+      "summary": "Rav Ḥiyya bar Avin answers that God's tefillin contain the verse praising Israel as one unique nation in the land.",
+      "responds_to": [
+        "M8"
+      ],
+      "cites": [
+        "I Chronicles 17:21"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 6a:21",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ומי משתבח קודשא בריך הוא בשבחייהו דישראל",
+      "quote_en": "Is the Holy One, Blessed be He, glorified through the glory of Israel?",
+      "summary": "A follow-up question, not attributed to a speaker in the text, asks whether God is really glorified through the praise of Israel.",
+      "responds_to": [
+        "M9"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 6a:21",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אין דכתיב את ה׳ האמרת היום וכתיב וה׳ האמירך היום",
+      "quote_en": "Yes, as it is stated: “You have affirmed, this day, the Lord And the verse states: “And the Lord has affirmed, this day, you",
+      "summary": "The answer is yes, based on two side-by-side verses: Israel affirms God, and God affirms Israel.",
+      "responds_to": [
+        "M10"
+      ],
+      "cites": [
+        "Deuteronomy 26:17",
+        "Deuteronomy 26:18"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M12",
+      "segment_ref": "Berakhot 6a:21",
+      "kind": "statement",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אמר להם הקדוש ברוך הוא לישראל אתם עשיתוני חטיבה אחת בעולם ואני אעשה אתכם חטיבה אחת בעולם",
+      "quote_en": "the Holy One, Blessed be He, said to Israel: You have made Me a single entity [ḥativa] in the world, And I will make you a single entity in the world,",
+      "summary": "It interprets the two verses as an exchange: since Israel made God a single entity (ḥativa) in the world, God will make Israel a single entity in the world.",
+      "responds_to": [
+        "M11"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M13",
+      "segment_ref": "Berakhot 6a:22",
+      "kind": "support",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "שנאמר שמע ישראל ה׳ אלהינו ה׳ אחד ואני אעשה אתכם חטיבה אחת בעולם שנאמר ומי כעמך ישראל גוי אחד בארץ",
+      "quote_en": "as it is stated “Hear, Israel, the Lord is our God, the Lord is One” And I will make you a single entity in the world, “Who is like Your people, Israel, one nation in the land?”",
+      "summary": "A verse supports each half of the exchange: the Shema shows Israel declaring God one, and 'one nation in the land' shows God singling out Israel. This ties back to the verse in God's tefillin.",
+      "responds_to": [
+        "M12",
+        "M9"
+      ],
+      "cites": [
+        "Deuteronomy 6:4",
+        "I Chronicles 17:21"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M14",
+      "segment_ref": "Berakhot 6a:23",
+      "kind": "question",
+      "speaker": "Rav Aḥa, son of Rava",
+      "speaker_era": "amora",
+      "quote_aramaic": "תינח בחד ביתא בשאר בתי מאי",
+      "quote_en": "It works out well one compartments What the rest of the compartments",
+      "summary": "Rav Aḥa, son of Rava, asks Rav Ashi: that verse accounts for one compartment, so what is in the other compartments?",
+      "responds_to": [
+        "M9"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M15",
+      "segment_ref": "Berakhot 6a:24",
+      "kind": "answer",
+      "speaker": "Rav Ashi",
+      "speaker_era": "amora",
+      "quote_aramaic": "כי מי גוי גדול ומי גוי גדול אשריך ישראל או הנסה אלהים ולתתך עליון",
+      "quote_en": "“For who is a great nation, “And who is a great nation, “Happy are you, Israel, “Or has God attempted “And to elevate you",
+      "summary": "Rav Ashi lists five more verses praising Israel that are written in the other compartments.",
+      "responds_to": [
+        "M14"
+      ],
+      "cites": [
+        "Deuteronomy 4:7",
+        "Deuteronomy 4:8",
+        "Deuteronomy 33:29",
+        "Deuteronomy 4:34",
+        "Deuteronomy 26:19"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M16",
+      "segment_ref": "Berakhot 6a:25",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אי הכי נפישי להו טובי בתי",
+      "quote_en": "If there are too many compartments",
+      "summary": "The challenge: if so, there are too many passages for the number of compartments.",
+      "responds_to": [
+        "M15"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M17",
+      "segment_ref": "Berakhot 6a:25",
+      "kind": "resolution",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אלא כי מי גוי גדול ומי גוי גדול דדמיין להדדי בחד ביתא",
+      "quote_en": "Rather, “For who is a great nation” and “And who is a great nation” in one compartment,",
+      "summary": "It resolves the problem by grouping similar verses into one compartment: the two 'great nation' verses together, the two 'Israel' verses together, and 'Or has God attempted' and 'And to elevate you' each in its own compartment, making four.",
+      "responds_to": [
+        "M16",
+        "M15"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M18",
+      "segment_ref": "Berakhot 6b:1",
+      "kind": "statement",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "וכולהו כתיבי באדרעיה:",
+      "quote_en": "And all are written in arm,",
+      "summary": "It adds that in God's arm tefillin all the verses are written together.",
+      "responds_to": [
+        "M17"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "From where do we know that God wears tefillin, and that tefillin are Israel's strength?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "What is written in God's tefillin, and how can God be glorified through the praise of Israel?",
+      "move_ids": [
+        "M8",
+        "M9",
+        "M10",
+        "M11",
+        "M12",
+        "M13"
+      ]
+    },
+    {
+      "id": "T3",
+      "question": "What is in the other compartments of God's tefillin, and how do the verses fit four compartments?",
+      "move_ids": [
+        "M14",
+        "M15",
+        "M16",
+        "M17",
+        "M18"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "How are the verses praising Israel arranged in the compartments of God's head tefillin?",
+      "positions": [
+        {
+          "holder": "Rav Ashi",
+          "holder_era": "amora",
+          "view": "The remaining compartments hold five verses: 'For who is a great nation', 'And who is a great nation', 'Happy are you, Israel', 'Or has God attempted' and 'And to elevate you'. Read as a plain list, that is more passages than there are compartments.",
+          "move_ids": [
+            "M15"
+          ]
+        },
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "That gives too many compartments. Instead, verses that resemble each other share a compartment: the two 'great nation' verses go together, 'Happy are you, Israel' goes with 'Who is like Your people, Israel', and 'Or has God attempted' and 'And to elevate you' each get their own. That makes four. In the arm tefillin all the verses are written together.",
+          "move_ids": [
+            "M16",
+            "M17",
+            "M18"
+          ]
+        }
+      ],
+      "status": "resolved",
+      "resolution": "The Gemara accepts Rav Ashi's verses but objects that, as listed, they overflow the compartments. It concludes with a regrouping: similar verses share a compartment, giving four compartments for the head tefillin, and all the verses are written together in the arm tefillin.",
+      "resolution_move_ids": [
+        "M17",
+        "M18"
+      ],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "tefillin",
+      "kind": "concept",
+      "aramaic": "תפילין",
+      "meaning_here": "Phylacteries. The passage applies the term to God, who is said to wear them, and to Israel, for whom tefillin are a source of strength.",
+      "move_ids": [
+        "M1",
+        "M4",
+        "M5",
+        "M7",
+        "M8"
+      ]
+    },
+    {
+      "term": "tefillin shebarosh",
+      "kind": "concept",
+      "aramaic": "תפילין שבראש",
+      "meaning_here": "The head tefillin. Rabbi Eliezer the Great identifies them with 'the name of the Lord is called upon you'.",
+      "move_ids": [
+        "M7"
+      ]
+    },
+    {
+      "term": "oz",
+      "kind": "concept",
+      "aramaic": "עוז",
+      "meaning_here": "Strength. 'The arm of His strength' and 'the Lord gives strength to His nation' are read as referring to tefillin.",
+      "move_ids": [
+        "M4",
+        "M5"
+      ]
+    },
+    {
+      "term": "ḥativa aḥat",
+      "kind": "concept",
+      "aramaic": "חטיבה אחת",
+      "meaning_here": "A single, unique entity. Israel makes God unique in the world through the Shema, and in return God makes Israel unique ('one nation in the land').",
+      "move_ids": [
+        "M12",
+        "M13"
+      ]
+    },
+    {
+      "term": "bayit / batei",
+      "kind": "concept",
+      "aramaic": "בחד ביתא",
+      "meaning_here": "A compartment of the head tefillin, which has four. The question is which verses go in each one.",
+      "move_ids": [
+        "M14",
+        "M17"
+      ]
+    },
+    {
+      "term": "adra'a",
+      "kind": "concept",
+      "aramaic": "באדרעיה",
+      "meaning_here": "The arm tefillin, which has one compartment, so all the verses are written there together.",
+      "move_ids": [
+        "M18"
+      ]
+    },
+    {
+      "term": "tinaḥ",
+      "kind": "formula",
+      "aramaic": "תינח",
+      "meaning_here": "'That works for X, but what about Y?' Rav Aḥa uses it to say the earlier answer covers only one compartment.",
+      "move_ids": [
+        "M14"
+      ]
+    },
+    {
+      "term": "nafishei lehu",
+      "kind": "formula",
+      "aramaic": "נפישי להו",
+      "meaning_here": "'There are too many.' The objection that the listed verses outnumber the compartments.",
+      "move_ids": [
+        "M16"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M3",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "Rabbi Yitzḥak reads 'His right hand' in Isaiah 62:8 as the Torah. He does this by matching it with Deuteronomy 33:2, where a fiery law comes 'from His right hand.' The shared phrase 'right hand' is the link between the two verses. This is exegesis that ties one verse to another through a common term. It is not a formal gezeirah shavah.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2",
+        "M5",
+        "M6",
+        "M7"
+      ],
+      "explanation": "Rabbi Yitzḥak reads 'the arm of His strength' as tefillin, linking 'strength' (oz) to Psalms 29:11, 'The Lord gives strength to His nation.' This reading assumes that tefillin are Israel's strength. The Gemara asks for proof of that assumption (M5) and supplies it in M6–M7, so the reading stands supported in the passage.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M5",
+        "M6"
+      ],
+      "explanation": "A baraita in which Rabbi Eliezer the Great says the head tefillin are what Deuteronomy 28:10 means by 'the name of the Lord is called upon you.' That verse ends 'and they will fear you,' so tefillin are shown to be Israel's strength. This answers M5 and grounds M4.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "other",
+      "premise_move_ids": [
+        "M8"
+      ],
+      "explanation": "Rav Ḥiyya bar Avin names a verse, I Chronicles 17:21, as the content of God's tefillin. The text gives no derivation here. It is an aggadic claim, and M10–M13 later justify it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M11",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M10"
+      ],
+      "explanation": "The Gemara answers M10 by pairing two consecutive verses. In Deuteronomy 26:17, Israel affirms the Lord. In 26:18, the Lord affirms Israel. Placing the two verses side by side shows a reciprocal relationship, so God can be praised through Israel's praise.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M12",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M11"
+      ],
+      "explanation": "The Gemara turns the paired verses of M11 into God's words: Israel made God one unique entity (ḥativa), so God makes Israel one unique entity. This is an exegetical expansion of the mutual 'affirming' in the two verses.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M13",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M12",
+        "M9"
+      ],
+      "explanation": "Each half of the exchange gets a supporting verse. The Shema ('the Lord is One') shows Israel declaring God unique. 'One nation in the land' shows God singling out Israel. The shared word 'one' links the two verses, and this explains why the verse from M9 belongs in God's tefillin.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M15",
+      "kind": "other",
+      "premise_move_ids": [
+        "M14"
+      ],
+      "explanation": "Rav Ashi fills the other compartments by listing five more verses that praise Israel. He offers no derivation, only a list. Whether the list fits the compartments is challenged in M16 and settled by regrouping in M17, so the list itself is kept.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M16",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M15",
+        "M9"
+      ],
+      "explanation": "A counting argument. Rav Ashi's verses plus the verse from M9 are more than the head tefillin's compartments can hold, so the proposed layout cannot be right as it stands.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M17",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M16",
+        "M15",
+        "M9"
+      ],
+      "explanation": "The Gemara resolves the excess by putting similar verses together. The two 'great nation' verses share one compartment. 'Happy are you, Israel' and 'Who is like Your people, Israel' share another. 'Or has God attempted' and 'And to elevate you' each get their own. That makes four compartments, and the stated reason for grouping is similarity (דדמיין להדדי). This answers M16.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M18",
+      "kind": "other",
+      "premise_move_ids": [
+        "M17"
+      ],
+      "explanation": "The Gemara adds that all the verses are written together in God's arm tefillin. The text gives no derivation for this. It completes the picture next to the four-compartment arrangement of M17.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "The passage asks two aggadic questions. First, where does Scripture show that God wears tefillin? Second, what is written in them? Rabbi Yitzḥak, reported by Rabbi Avin bar Rav Adda, reads 'His right hand' in Isaiah 62:8 as the Torah and 'the arm of His strength' as tefillin. The stam then shows that tefillin are Israel's strength, using Deuteronomy 28:10 and a baraita in which Rabbi Eliezer the Great identifies that verse with the head tefillin. Rav Ḥiyya bar Avin says God's tefillin contain 'Who is like Your people, Israel, one nation in the land.' The stam explains this through a reciprocal exchange: Israel made God one entity (ḥativa) through the Shema, so God makes Israel one entity. Asked by Rav Aḥa, son of Rava, what fills the other compartments, Rav Ashi lists five more verses praising Israel. The stam objects that this gives too many passages and resolves it by putting similar verses in the same compartment. That fits the head tefillin's compartments, and all the verses are written together in the arm tefillin. The passage ends with that regrouping and does not leave the question open.",
+    "open_questions": [
+      "The passage never states how many compartments the head tefillin has. The objection 'too many compartments' (M16) only works if a fixed number, four, is assumed. Is that assumption taken from human tefillin, and does the text ever say so?",
+      "Rav Ashi's answer (M14–M15) is aimed at 'the rest of the compartments.' Did he mean his five verses to fill those compartments one by one, or was the grouping already in his view? If the second, the stam's correction in M16–M17 would be clarifying him rather than revising him.",
+      "M18 says all the verses are written together in the arm tefillin. Does that rest on a single-compartment arm tefillin, mirroring the human practice? Or is it simply an aggadic statement? The passage gives no reason for it.",
+      "Why does the stam ask whether tefillin are Israel's strength (M5) in order to support Rabbi Yitzḥak's reading? Does the reading of Psalms 29:11 need that premise, or is the stam adding extra support for a reading that already works?",
+      "How does the 'ḥativa' exchange (M12–M13) relate to the content of God's tefillin? Is the first half, the Shema, meant to mirror what is in human tefillin, so that the two sets of tefillin hold each other's praise? The passage suggests this but never says it outright."
+    ],
+    "reading_notes": [
+      "D1 is recorded as a 'dispute' between Rav Ashi and the stam. It is better read as a challenge and a refinement. The stam keeps all of Rav Ashi's verses and only changes how they are grouped (M17: 'Rather…'). So there is no standing disagreement about what the verses are, only about how they fit the compartments.",
+      "The full four-compartment layout comes from the M17 summary, not the quote. That layout is: the two 'great nation' verses together, 'Happy are you, Israel' with 'Who is like Your people, Israel', and 'Or has God attempted' and 'And to elevate you' each on their own. The verified quote in M17 covers only the first pairing ('For who is a great nation' and 'And who is a great nation' in one compartment). The rest of the arrangement, and the count of four, cannot be checked against the quoted span.",
+      "M1 is credited to Rabbi Yitzḥak 'as reported by Rabbi Avin bar Rav Adda.' The quoted span itself contains only the question. The chain of transmission comes from the surrounding segment and is not part of the quote.",
+      "M10–M13 are given to the stam. In the flow of the conversation they could be read as Rav Ḥiyya bar Avin continuing his answer to Rav Naḥman bar Yitzḥak. The upstream analysis treats the follow-up as unattributed, and I have kept that.",
+      "In M5–M7, saying that tefillin are Israel's 'strength' because the nations 'will fear you' is a reconstruction of the argument. The quoted verse supplies the fear, the baraita links the head tefillin to 'the name of the Lord called upon you', and the step to 'strength' is inferred from both.",
+      "Calling M3, M4 and M13 'derasha_other' exegesis based on shared terms ('right hand', 'strength/oz', 'one') rather than a formal gezeirah shavah is an analytical choice. The text does not name the hermeneutic it uses.",
+      "Several points depend on translation. 'ḥativa' is rendered 'single entity'; it can also suggest something uniquely praised or singled out. 'האמרת / האמירך' is rendered 'affirmed'; other renderings, such as 'praised' or 'singled out', would change how the two verses relate. The literal English of M14 ('It works out well one compartments…') and M16 ('If there are too many compartments') is garbled, so the analysis relies on the Aramaic: 'תינח בחד ביתא' ('fine for one compartment') and 'נפישי להו טובי בתי' ('the compartments are too many')."
+    ]
+  },
+  "verification": {
+    "moves": 18,
+    "verified": 18,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 6217,
+        "output": 5353,
+        "calls": 1,
+        "seconds": 38.7
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 10486,
+        "output": 1659,
+        "calls": 1,
+        "seconds": 16.2
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 9956,
+        "output": 2250,
+        "calls": 1,
+        "seconds": 21.1
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 8100,
+        "output": 2485,
+        "calls": 1,
+        "seconds": 24.3
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 18,
+    "verified_moves": 18,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 1,
+    "inferences": 11,
+    "tokens_in": 34759,
+    "tokens_out": 11747,
+    "calls": 4,
+    "seconds": 84.1
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

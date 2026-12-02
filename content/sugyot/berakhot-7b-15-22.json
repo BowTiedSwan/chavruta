@@ -1,0 +1,697 @@
+{
+  "ref": "Berakhot 7b:15-22",
+  "segments": [
+    "Berakhot 7b:15",
+    "Berakhot 7b:16",
+    "Berakhot 7b:17",
+    "Berakhot 7b:18",
+    "Berakhot 7b:19",
+    "Berakhot 7b:20",
+    "Berakhot 7b:21",
+    "Berakhot 7b:22"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:14:11+00:00",
+  "topic": "Whether one may provoke (confront) the wicked in this world, and how to reconcile the sources that permit it with those that forbid it",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 7b:15",
+      "kind": "statement",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "ואמר רבי יוחנן משום רבי שמעון בן יוחי מותר להתגרות ברשעים בעולם הזה",
+      "quote_en": "One is permitted to provoke the wicked in this world.",
+      "summary": "Rabbi Yoḥanan, in the name of Rabbi Shimon ben Yoḥai, rules that it is permitted to provoke the wicked in this world.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 7b:15",
+      "kind": "verse",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "עזבי תורה יהללו רשע ושמרי תורה יתגרו בם",
+      "quote_en": "“Those who abandon the Torah will praise wickedness, and the keepers of the Torah will fight them”",
+      "summary": "He proves it from Proverbs 28:4: those who keep the Torah fight the wicked.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 7b:16",
+      "kind": "baraita",
+      "speaker": "Rabbi Dostai, son of Rabbi Matun",
+      "speaker_era": "tanna",
+      "quote_aramaic": "תניא נמי הכי רבי דוסתאי ברבי מתון אומר מותר להתגרות ברשעים בעולם הזה",
+      "quote_en": "That was also taught Rabbi Dostai, son of Rabbi Matun, says: One is permitted to provoke the wicked in this world",
+      "summary": "A baraita supports the ruling: Rabbi Dostai, son of Rabbi Matun, also permits provoking the wicked and cites the same verse.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 7b:16",
+      "kind": "challenge",
+      "speaker": "Rabbi Dostai, son of Rabbi Matun",
+      "speaker_era": "tanna",
+      "quote_aramaic": "ואם לחשך אדם לומר והא כתיב אל תתחר במרעים אל תקנא בעשי עולה",
+      "quote_en": "And if someone whispered to you, saying, isn’t it written: “Do not compete with evil-doers, and do not envy the unjust”",
+      "summary": "The baraita anticipates an objection from Psalms 37:1, which seems to forbid competing with evil-doers.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 7b:16",
+      "kind": "answer",
+      "speaker": "Rabbi Dostai, son of Rabbi Matun",
+      "speaker_era": "tanna",
+      "quote_aramaic": "אמור לו מי שלבו נוקפו אומר כן אלא אל תתחר במרעים להיות כמרעים",
+      "quote_en": "say to him: one whose heart strikes him says this. Rather, Do not compete with evil-doers, to be like the evil-doers",
+      "summary": "He answers that only someone with a guilty conscience reads the verse that way; it actually means do not try to be like evil-doers.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 7b:17",
+      "kind": "support",
+      "speaker": "Rabbi Dostai, son of Rabbi Matun",
+      "speaker_era": "tanna",
+      "quote_aramaic": "ואומר אל יקנא לבך בחטאים כי אם ביראת ה׳ כל היום",
+      "quote_en": "And it says: “One shall not envy the unjust, but be in fear of the Lord all the day”",
+      "summary": "Proverbs 23:17 is brought to support this reading: envying the unjust means wanting to be like them.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 7b:18",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "איני והאמר רבי יצחק אם ראית רשע שהשעה משחקת לו אל תתגרה בו",
+      "quote_en": "Is this so? Didn’t Rabbi Yitzḥak say: If you see a wicked person upon whom the hour is smiling, do not provoke him.",
+      "summary": "The Gemara challenges the permission using Rabbi Yitzḥak's statement that one should not provoke a wicked person whose fortune is good.",
+      "responds_to": [
+        "M1",
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 7b:18",
+      "kind": "verse",
+      "speaker": "Rabbi Yitzḥak",
+      "speaker_era": "amora",
+      "quote_aramaic": "שנאמר יחילו דרכיו בכל עת",
+      "quote_en": "As it is stated: “His ways prosper at all times;",
+      "summary": "Rabbi Yitzḥak grounds his statement in Psalms 10:5: the ways of the wicked prosper at all times.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 7b:18",
+      "kind": "statement",
+      "speaker": "Rabbi Yitzḥak",
+      "speaker_era": "amora",
+      "quote_aramaic": "ולא עוד אלא שזוכה בדין שנאמר מרום משפטיך מנגדו ולא עוד אלא שרואה בצריו",
+      "quote_en": "And not only that, but he emerges victorious in judgment",
+      "summary": "He adds from the same verse that a fortunate wicked person also wins in judgment and sees his enemies fall.",
+      "responds_to": [
+        "M8"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 7b:19",
+      "kind": "resolution",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "לא קשיא הא במילי דידיה הא במילי דשמיא",
+      "quote_en": "This is not difficult, this, to his matters, while that, to matters of Heaven.",
+      "summary": "First resolution: the ban on provoking applies to personal matters, and the permission applies to matters of Heaven.",
+      "responds_to": [
+        "M7",
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 7b:20",
+      "kind": "resolution",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ואיבעית אימא הא והא במילי דשמיא ולא קשיא הא ברשע שהשעה משחקת לו הא ברשע שאין השעה משחקת לו",
+      "quote_en": "This, to a wicked person upon whom the hour is smiling, While that, to a wicked person upon whom the hour is not smiling.",
+      "summary": "Second resolution: both sources concern matters of Heaven; the ban applies when the wicked person is fortunate, and the permission when he is not.",
+      "responds_to": [
+        "M7",
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M12",
+      "segment_ref": "Berakhot 7b:21",
+      "kind": "resolution",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ואיבעית אימא הא והא ברשע שהשעה משחקת לו ולא קשיא הא בצדיק גמור הא בצדיק שאינו גמור",
+      "quote_en": "This, to a completely righteous person, while this, to one who is not completely righteous",
+      "summary": "Third resolution: both sources concern a fortunate wicked person; a completely righteous person may provoke him, but one who is not completely righteous may not.",
+      "responds_to": [
+        "M7",
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M13",
+      "segment_ref": "Berakhot 7b:21",
+      "kind": "support",
+      "speaker": "Rav Huna",
+      "speaker_era": "amora",
+      "quote_aramaic": "דאמר רב הונא מאי דכתיב למה תביט בוגדים תחריש בבלע רשע צדיק ממנו",
+      "quote_en": "as Rav Huna said: What is that which is written: “Why do You look on those who deal treacherously and hold Your peace? When the wicked swallows the man more righteous than he?”",
+      "summary": "The third resolution is supported by Rav Huna's reading of Habakkuk 1:13, about the wicked swallowing one more righteous than he.",
+      "responds_to": [
+        "M12"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M14",
+      "segment_ref": "Berakhot 7b:21",
+      "kind": "challenge",
+      "speaker": "Rav Huna",
+      "speaker_era": "amora",
+      "quote_aramaic": "וכי רשע בולע צדיק והא כתיב ה׳ לא יעזבנו בידו וכתיב לא יאנה לצדיק כל און",
+      "quote_en": "Do the wicked swallow the righteous? Isn’t it written: the Lord will not leave him in his hand, and it is written: “No mischief shall befall the righteous”",
+      "summary": "The verse is challenged by other verses saying the righteous are not handed over to the wicked and no harm comes to them.",
+      "responds_to": [
+        "M13"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M15",
+      "segment_ref": "Berakhot 7b:21",
+      "kind": "answer",
+      "speaker": "Rav Huna",
+      "speaker_era": "amora",
+      "quote_aramaic": "אלא צדיק ממנו בולע צדיק גמור אינו בולע",
+      "quote_en": "Rather, The more righteous than he, he swallows. The completely righteous he does not swallow.",
+      "summary": "Answer: the wicked can swallow someone merely more righteous than himself, but not someone completely righteous. This supports the third resolution.",
+      "responds_to": [
+        "M14",
+        "M12"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M16",
+      "segment_ref": "Berakhot 7b:22",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ואיבעית אימא שעה משחקת לו שאני:",
+      "quote_en": "And if you wish, say: when the hour is smiling upon him, it is different.",
+      "summary": "Alternative answer to the contradiction between the verses: a wicked person whose fortune is good is a different case.",
+      "responds_to": [
+        "M14"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Is one permitted to provoke the wicked in this world, and how is the permission reconciled with Rabbi Yitzḥak's prohibition?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9",
+        "M10",
+        "M11",
+        "M12"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "How can Habakkuk say the wicked swallows the righteous, given verses saying the righteous are not harmed?",
+      "move_ids": [
+        "M13",
+        "M14",
+        "M15",
+        "M16"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "Is one permitted to provoke the wicked in this world?",
+      "positions": [
+        {
+          "holder": "Rabbi Yoḥanan",
+          "holder_era": "amora",
+          "view": "Speaking in the name of Rabbi Shimon ben Yoḥai, he holds that it is permitted to provoke the wicked in this world. His proof is Proverbs 28:4: 'the keepers of the Torah will fight them.'",
+          "move_ids": [
+            "M1",
+            "M2"
+          ]
+        },
+        {
+          "holder": "Rabbi Dostai, son of Rabbi Matun",
+          "holder_era": "tanna",
+          "view": "A baraita holds the same view and cites the same verse. It answers the objection from Psalms 37:1 by reading that verse as 'do not compete with evil-doers to be like them.' It brings Proverbs 23:17 as further support.",
+          "move_ids": [
+            "M3",
+            "M4",
+            "M5",
+            "M6"
+          ]
+        },
+        {
+          "holder": "Rabbi Yitzḥak",
+          "holder_era": "amora",
+          "view": "If a wicked person's hour is smiling on him, one should not provoke him. His ways prosper, he wins in judgment, and he sees his enemies fall (Psalms 10:5).",
+          "move_ids": [
+            "M7",
+            "M8",
+            "M9"
+          ]
+        }
+      ],
+      "status": "reconciled_by_distinction",
+      "resolution": "The Gemara says 'it is not difficult' and resolves the contradiction by distinguishing cases. It offers three alternatives joined by 'and if you wish, say' and does not choose between them.",
+      "resolution_move_ids": [
+        "M10",
+        "M11",
+        "M12"
+      ],
+      "distinction": "The Gemara gives three alternative distinctions. (1) Rabbi Yitzḥak's ban is about one's personal matters; the permission is about matters of Heaven. (2) Both are about matters of Heaven: the ban applies to a wicked person whose hour is smiling, and the permission to one whose hour is not smiling. (3) Both are about a wicked person whose hour is smiling: a completely righteous person may provoke him, but one who is not completely righteous may not. Rav Huna's reading of Habakkuk 1:13 supports the third distinction."
+    },
+    {
+      "id": "D2",
+      "question": "How can Habakkuk 1:13 say that the wicked swallows the righteous, when other verses say the righteous are not given into the hand of the wicked and no harm befalls them?",
+      "positions": [
+        {
+          "holder": "Rav Huna",
+          "holder_era": "amora",
+          "view": "The wicked swallows someone who is only 'more righteous than he.' He does not swallow someone who is completely righteous.",
+          "move_ids": [
+            "M13",
+            "M14",
+            "M15"
+          ]
+        },
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "Alternatively, the case where the hour is smiling on the wicked person is different.",
+          "move_ids": [
+            "M16"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The Gemara gives both explanations, the second introduced by 'and if you wish, say.' It does not decide between them.",
+      "resolution_move_ids": [
+        "M15",
+        "M16"
+      ],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "lehitgarot ba-resha'im",
+      "kind": "concept",
+      "aramaic": "מותר להתגרות ברשעים",
+      "meaning_here": "Permission to provoke or confront the wicked in this world. This is the subject of the whole sugya.",
+      "move_ids": [
+        "M1",
+        "M3",
+        "M7"
+      ]
+    },
+    {
+      "term": "sha'ah mesacheket lo",
+      "kind": "concept",
+      "aramaic": "שהשעה משחקת לו",
+      "meaning_here": "The hour is smiling on him: a wicked person who is currently enjoying good fortune. It is the condition for Rabbi Yitzḥak's ban, and the Gemara uses it in its second and third distinctions and in the final alternative answer.",
+      "move_ids": [
+        "M7",
+        "M11",
+        "M12",
+        "M16"
+      ]
+    },
+    {
+      "term": "milei di-shmaya / milei dideih",
+      "kind": "concept",
+      "aramaic": "במילי דשמיא",
+      "meaning_here": "Matters of Heaven, as opposed to one's personal matters ('במילי דידיה'). This contrast is the first distinction.",
+      "move_ids": [
+        "M10",
+        "M11"
+      ]
+    },
+    {
+      "term": "tzaddik gamur",
+      "kind": "concept",
+      "aramaic": "צדיק גמור",
+      "meaning_here": "A completely righteous person. Unlike someone who is merely 'more righteous than' the wicked, such a person may provoke the wicked and cannot be swallowed by them.",
+      "move_ids": [
+        "M12",
+        "M15"
+      ]
+    },
+    {
+      "term": "mi she-libo nokfo",
+      "kind": "concept",
+      "aramaic": "מי שלבו נוקפו",
+      "meaning_here": "One whose heart strikes him, meaning a person with a guilty conscience. The baraita says only such a person reads Psalms 37:1 as forbidding confrontation with the wicked.",
+      "move_ids": [
+        "M5"
+      ]
+    },
+    {
+      "term": "ini",
+      "kind": "formula",
+      "aramaic": "איני",
+      "meaning_here": "'Is this so?' It introduces the challenge from Rabbi Yitzḥak's statement against the permission.",
+      "move_ids": [
+        "M7"
+      ]
+    },
+    {
+      "term": "la kashya",
+      "kind": "formula",
+      "aramaic": "לא קשיא",
+      "meaning_here": "'It is not difficult.' It introduces a resolution that distinguishes cases.",
+      "move_ids": [
+        "M10",
+        "M11",
+        "M12"
+      ]
+    },
+    {
+      "term": "i ba'it eima",
+      "kind": "formula",
+      "aramaic": "ואיבעית אימא",
+      "meaning_here": "'And if you wish, say.' It introduces each alternative resolution.",
+      "move_ids": [
+        "M11",
+        "M12",
+        "M16"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "Rabbi Yoḥanan, citing Rabbi Shimon ben Yoḥai, reads Proverbs 28:4 (M2), \"the keepers of the Torah will fight them,\" as permission to provoke the wicked in this world. This is plain verse exegesis, not one of the formal hermeneutic rules.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M1",
+        "M2"
+      ],
+      "explanation": "The phrase \"tanya nami hakhi\" (\"that was also taught\") introduces a baraita. In it the tanna Rabbi Dostai, son of Rabbi Matun, states the same permission and bases it on the same verse. A tannaitic source therefore backs the amoraic statement.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "contradiction_between_sources",
+      "premise_move_ids": [
+        "M3"
+      ],
+      "explanation": "The baraita expects an objection: Psalms 37:1, \"Do not compete with evil-doers,\" seems to forbid what Proverbs 28:4 allows. The objection is raised legitimately, and M5 answers it inside the baraita, so it is not left standing.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M4"
+      ],
+      "explanation": "The answer removes the conflict by rereading Psalms 37:1. \"Do not compete\" means do not try to be like the evil-doers; it does not forbid opposing them. The remark that only someone with a guilty conscience reads it otherwise is a rhetorical dismissal. The real work is done by the new reading of the verse.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M5"
+      ],
+      "explanation": "The words \"ve-omer\" (\"and it says\") bring in Proverbs 23:17, \"One shall not envy the unjust, but be in fear of the Lord.\" This verse supports the reading in M5 that \"envying\" the wicked means wanting to be like them.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M8"
+      ],
+      "explanation": "Rabbi Yitzḥak draws out the clauses of Psalms 10:5 one after another (M8). A wicked person who is enjoying good fortune prospers, wins in judgment and sees his enemies fall, so one should not provoke him.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "contradiction_between_sources",
+      "premise_move_ids": [
+        "M1",
+        "M3",
+        "M8",
+        "M9"
+      ],
+      "explanation": "With \"Is this so?\" (\"ini\"), the Gemara sets Rabbi Yitzḥak's warning against the permission of Rabbi Yoḥanan and the baraita. The contradiction is real, and the passage settles it with three alternative resolutions (M10, M11, M12), so it is not left standing.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M10",
+      "kind": "ukimta",
+      "premise_move_ids": [
+        "M7",
+        "M1",
+        "M9"
+      ],
+      "explanation": "First resolution: each source is limited to a different area. Rabbi Yitzḥak's ban covers the person's own affairs; the permission covers matters of Heaven.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M11",
+      "kind": "ukimta",
+      "premise_move_ids": [
+        "M7",
+        "M1",
+        "M9"
+      ],
+      "explanation": "Second resolution (\"and if you wish, say\"): both sources concern matters of Heaven, but they apply to different wicked people. The ban applies when the wicked person is enjoying good fortune; the permission applies when he is not.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M12",
+      "kind": "ukimta",
+      "premise_move_ids": [
+        "M7",
+        "M1",
+        "M9",
+        "M15"
+      ],
+      "explanation": "Third resolution: both sources concern a wicked person enjoying good fortune. The difference lies in who confronts him: a completely righteous person may, and one who is not completely righteous may not. Rav Huna's reading (M13 to M15) is brought to support this.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M13",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M12"
+      ],
+      "explanation": "Rav Huna's teaching on Habakkuk 1:13, \"the wicked swallows the man more righteous than he,\" is brought as the verse that supports the third resolution. It opens his exegesis, which M14 and M15 finish.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M14",
+      "kind": "contradiction_between_sources",
+      "premise_move_ids": [
+        "M13"
+      ],
+      "explanation": "Habakkuk 1:13 is set against Psalms 37:33, \"the Lord will not leave him in his hand,\" and Proverbs 12:21, \"No mischief shall befall the righteous.\" Both say the righteous are not given over to the wicked. M15 and M16 each resolve the conflict.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M15",
+      "kind": "ukimta",
+      "premise_move_ids": [
+        "M14",
+        "M13"
+      ],
+      "explanation": "The answer narrows \"tzaddik mimmenu\" (\"more righteous than he\") to someone who is only relatively righteous. The wicked can swallow such a person but cannot swallow someone completely righteous. This distinction is what supports the third resolution (M12).",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M16",
+      "kind": "ukimta",
+      "premise_move_ids": [
+        "M14"
+      ],
+      "explanation": "Alternative answer (\"and if you wish, say\") to the conflict between the verses: when the wicked person is enjoying good fortune, the situation is different. It is offered alongside M15 and does not reject it; the passage leaves both answers standing.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "The passage asks whether a person may provoke or confront the wicked in this world. Rabbi Yoḥanan, in the name of Rabbi Shimon ben Yoḥai, says it is permitted, based on Proverbs 28:4. A baraita of Rabbi Dostai, son of Rabbi Matun, agrees and cites the same verse. It deals with Psalms 37:1 by reading \"do not compete with evil-doers\" as \"do not try to be like them,\" and adds Proverbs 23:17 as support. The Gemara then raises Rabbi Yitzḥak's warning against provoking a wicked person \"upon whom the hour is smiling\" (Psalms 10:5). It says the conflict \"is not difficult\" and offers three alternative distinctions without choosing among them: (1) personal matters versus matters of Heaven; (2) a wicked person who is fortunate versus one who is not; (3) a completely righteous person versus one who is not completely righteous. Rav Huna's reading of Habakkuk 1:13 supports the third: the wicked can \"swallow\" someone who is only \"more righteous than he,\" but not someone completely righteous. A further \"and if you wish, say\" gives another answer: the case where the hour smiles on the wicked person is different. Both answers stand side by side, so this is a choice between explanations, not a real dispute.",
+    "open_questions": [
+      "Does the last answer (M16, 'when the hour is smiling upon him, it is different') still support the third resolution? If the wicked can harm even the righteous because his fortune is good, Habakkuk 1:13 no longer proves the line between completely and partly righteous. In that case M16 would fit better with the second resolution (M11).",
+      "The three distinctions (M10–M12) are given as alternatives. The passage does not say whether they exclude each other or can be combined, for example a wicked person whose hour is smiling in a personal matter.",
+      "Does the first resolution (M10) mean the ban covers only one's own affairs, so that confronting the wicked over matters of Heaven is allowed even when he is fortunate? The second and third resolutions limit that permission, which suggests they read the case differently.",
+      "The passage does not define what 'completely righteous' means, or how a person would know whether he qualifies.",
+      "The passage does not explain what 'in this world' (be-olam ha-zeh) adds, or what it contrasts with."
+    ],
+    "reading_notes": [
+      "The word translated 'provoke' (lehitgarot) can also mean confront, fight or challenge. Proverbs 28:4 uses the same root ('will fight them'). How much the permission covers depends on which meaning is chosen.",
+      "'The hour is smiling upon him' (ha-sha'ah meshaḥeket lo) is an idiom for being fortunate or successful. Calling it 'good fortune' is an interpretation of the idiom.",
+      "'One whose heart strikes him' (mi she-libbo nokfo) is read here as someone with a guilty conscience. That is an idiomatic reading. In the baraita it works as a rhetorical dismissal, while the rereading of the verse does the actual work.",
+      "The upstream analysis gives the challenge in M14 ('Do the wicked swallow the righteous?') and its answer in M15 to Rav Huna. The structure leaves open whether that exchange belongs to Rav Huna's teaching or to the Gemara's anonymous voice.",
+      "The verses in M14 are identified as Psalms 37:33 and Proverbs 12:21 by the upstream analysis. The quoted text gives only the wording, not the references.",
+      "Upstream marks D2 as 'stands'. Really it is two alternative explanations joined by 'and if you wish, say' (ve-iba'it eima), not a disagreement between named positions. Calling the anonymous alternative a 'position' is a structural convenience.",
+      "M12's support (M13–M15) comes after it in the text. The supporting link is the analysis's reconstruction of what 'as Rav Huna said' does here."
+    ]
+  },
+  "verification": {
+    "moves": 16,
+    "verified": 16,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 5908,
+        "output": 5128,
+        "calls": 1,
+        "seconds": 38.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 9788,
+        "output": 2601,
+        "calls": 1,
+        "seconds": 27.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 9258,
+        "output": 2577,
+        "calls": 1,
+        "seconds": 22.3
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 8711,
+        "output": 1862,
+        "calls": 1,
+        "seconds": 20.0
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 16,
+    "verified_moves": 16,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 2,
+    "inferences": 14,
+    "tokens_in": 33665,
+    "tokens_out": 12168,
+    "calls": 4,
+    "seconds": 86.4
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

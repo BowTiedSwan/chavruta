@@ -1,0 +1,817 @@
+{
+  "ref": "Berakhot 12a:10-22",
+  "segments": [
+    "Berakhot 12a:10",
+    "Berakhot 12a:11",
+    "Berakhot 12a:12",
+    "Berakhot 12a:13",
+    "Berakhot 12a:14",
+    "Berakhot 12a:15",
+    "Berakhot 12a:16",
+    "Berakhot 12a:17",
+    "Berakhot 12a:18",
+    "Berakhot 12a:19",
+    "Berakhot 12a:20",
+    "Berakhot 12a:21",
+    "Berakhot 12a:22"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:27:51+00:00",
+  "topic": "A blessing that opens with the wrong formula and ends with the right one: does the opening or the ending decide?",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 12a:10",
+      "kind": "mishnah",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "מקום שאמרו להאריך",
+      "quote_en": "Where said a long",
+      "summary": "Quotes the Mishnah's clause that a blessing the Sages set as long may not be shortened, which starts the discussion.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 12a:10",
+      "kind": "statement",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "פשיטא היכא דקא נקיט כסא דחמרא בידיה וקסבר דשכרא הוא",
+      "quote_en": "Obviously, in a case where one took a cup of wine in his hand and thought it was beer",
+      "summary": "Says the easy case is plain: someone holding wine who thinks it is beer, starts the beer blessing and ends with the wine blessing has fulfilled his obligation.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 12a:10",
+      "kind": "support",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "דהא תנן על כולם אם אמר שהכל נהיה בדברו יצא",
+      "quote_en": "as we learned If one By Whose word all things came to be, over all he fulfilled",
+      "summary": "Backs this up with a mishnah: 'By Whose word all things came to be' works after the fact for any food, so the wine-drinker would have fulfilled his obligation even with the beer formula alone.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 12a:11",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אלא היכא דקא נקיט כסא דשכרא בידיה וקסבר דחמרא הוא",
+      "quote_en": "However in a case where one took a cup of beer in his hand and thought it was wine",
+      "summary": "Asks about the reverse case: someone holding beer who thinks it is wine starts the wine blessing and ends with the beer blessing.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 12a:12",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "בתר עיקר ברכה אזלינן או בתר חתימה אזלינן",
+      "quote_en": "Do we follow the essence or do we follow the conclusion",
+      "summary": "States the dilemma: does the main opening of the blessing decide, or its conclusion?",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 12a:13",
+      "kind": "baraita",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "תא שמע שחרית פתח ביוצר אור וסיים במעריב ערבים לא יצא",
+      "quote_en": "Come and hear the morning prayer began with: Who creates light, and concluded with Who brings on evenings, he did not fulfill",
+      "summary": "Brings a baraita as proof: in the morning, opening with 'Who creates light' and ending with 'Who brings on evenings' does not count, but the reverse order does.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 12a:14",
+      "kind": "baraita",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "ערבית פתח במעריב ערבים וסיים ביוצר אור לא יצא",
+      "quote_en": "the evening prayer one commenced with: Who brings on evenings and concluded with: Who creates light, he did not fulfill",
+      "summary": "The baraita continues with the matching evening rules: what counts depends on whether the ending fits the time of day.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 12a:15",
+      "kind": "baraita",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "כללו של דבר הכל הולך אחר החתום",
+      "quote_en": "the general principle is: Everything follows the conclusion",
+      "summary": "The baraita sums up its rule: everything follows the conclusion, which seems to settle the dilemma.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 12a:16",
+      "kind": "refutation",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "שאני התם דקאמר ברוך יוצר המאורות",
+      "quote_en": "There, it is different, as one recites: Blessed forms the radiant lights,",
+      "summary": "Rejects the proof: the light blessings end with a full closing formula ('Blessed... Who forms the radiant lights'), so they are not like short blessings over food.",
+      "responds_to": [
+        "M6",
+        "M8"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 12a:17",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אלא לרבי יוחנן דאמר כל ברכה שאין בה מלכות אינה ברכה מאי איכא למימר",
+      "quote_en": "However, according to Rabbi Yoḥanan, who said: Any blessing that does not include mention of sovereignty, is not a blessing, what can be said",
+      "summary": "Challenges that rejection: it works for Rav, who requires only God's name in a blessing, but not for Rabbi Yoḥanan, who also requires mention of God's kingship, which the closing formula lacks.",
+      "responds_to": [
+        "M9"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 12a:18",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "כי קאמר ברכה ומלכות מעיקרא אתרוייהו קאמר",
+      "quote_en": "when one recites the blessing and sovereignty at the beginning of the blessing, to both",
+      "summary": "Answers using Rabba bar Ulla: the blessing mentions day at night and night by day, so the opening with God's name and kingship covers both, and the light blessings still differ from food blessings.",
+      "responds_to": [
+        "M10"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M12",
+      "segment_ref": "Berakhot 12a:19",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "כללו של דבר לאתויי מאי לאו לאתויי הא דאמרן",
+      "quote_en": "What does to include Does it not come to include that we stated,",
+      "summary": "Tries a new proof: the words 'the general principle' must add a further case, presumably the dilemma at hand, so the conclusion decides there too.",
+      "responds_to": [
+        "M5",
+        "M8"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M13",
+      "segment_ref": "Berakhot 12a:20",
+      "kind": "refutation",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "לא לאתויי נהמא ותמרי",
+      "quote_en": "No, to include bread and dates.",
+      "summary": "Rejects that proof: the principle is there to add a case about bread and dates.",
+      "responds_to": [
+        "M12"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M14",
+      "segment_ref": "Berakhot 12a:20",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אילימא דאכל נהמא וקסבר דתמרי אכל ופתח אדעתא דתמרי וסיים בדנהמא היינו בעיין",
+      "quote_en": "If you say that where one ate bread and thought that he ate dates, and commenced thinking it was dates; he concluded with that over bread, isn’t that our dilemma,",
+      "summary": "Objects: if the bread-and-dates case means eating bread thought to be dates, it is the same as the open dilemma.",
+      "responds_to": [
+        "M13"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M15",
+      "segment_ref": "Berakhot 12a:21",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "לא צריכא כגון דאכל תמרי וקסבר נהמא אכל ופתח בדנהמא וסיים בדתמרי",
+      "quote_en": "No; this is necessary case where one ate dates and thought that he ate bread, and commenced thinking they were bread. he concluded with that over dates.",
+      "summary": "Answers that the case is the reverse: eating dates thought to be bread, opening with the bread blessing and ending with the dates blessing, which counts because even the bread ending would have counted.",
+      "responds_to": [
+        "M14"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M16",
+      "segment_ref": "Berakhot 12a:22",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מאי טעמא",
+      "quote_en": "What is the reason",
+      "summary": "Asks why the bread blessing would have counted for dates.",
+      "responds_to": [
+        "M15"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M17",
+      "segment_ref": "Berakhot 12a:22",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "דתמרי נמי מיזן זייני",
+      "quote_en": "because dates also provide sustenance.",
+      "summary": "Answers that dates also nourish. So the principle covers only this case, and the main dilemma is left without a resolution.",
+      "responds_to": [
+        "M16"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Has someone fulfilled his obligation if he holds wine, thinks it is beer, opens with the beer blessing and ends with the wine blessing?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "When someone holding beer opens with the wine blessing and ends with the beer blessing, does the opening or the conclusion decide?",
+      "move_ids": [
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9",
+        "M12",
+        "M13"
+      ]
+    },
+    {
+      "id": "T3",
+      "question": "Are the light blessings before Shema different from short food blessings, and does that hold for both Rav and Rabbi Yoḥanan?",
+      "move_ids": [
+        "M9",
+        "M10",
+        "M11"
+      ]
+    },
+    {
+      "id": "T4",
+      "question": "What extra case does the baraita's phrase 'the general principle' add?",
+      "move_ids": [
+        "M12",
+        "M13",
+        "M14",
+        "M15",
+        "M16",
+        "M17"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "What is the minimum a text needs to count as a blessing: mention of God's name, or also mention of God's kingship?",
+      "positions": [
+        {
+          "holder": "Rav",
+          "holder_era": "amora",
+          "view": "Any blessing that does not include mention of God's name is not a blessing. So the closing 'Blessed... Who forms the radiant lights' counts as a blessing of its own.",
+          "move_ids": [
+            "M10"
+          ]
+        },
+        {
+          "holder": "Rabbi Yochanan",
+          "holder_era": "amora",
+          "view": "Any blessing that does not include mention of kingship is not a blessing. So the closing formula alone, which lacks kingship, would not count as a blessing of its own.",
+          "move_ids": [
+            "M10"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The passage does not decide between Rav and Rabbi Yochanan. It only shows that the distinction in M9 also works for Rabbi Yochanan. Following Rabba bar Ulla, the opening's blessing and kingship cover both day and night (M11).",
+      "resolution_move_ids": [
+        "M11"
+      ],
+      "distinction": ""
+    },
+    {
+      "id": "D2",
+      "question": "Someone opens with the wrong blessing and ends with the right one, as when he opens with the wine blessing over beer. Does the opening decide (ikar berakha) or the conclusion (chatima)?",
+      "positions": [
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "Proposed proofs: the baraita about the morning and evening blessings, and its summary 'everything follows the conclusion', suggest that the conclusion decides. The phrase 'the general principle' would then add this very case.",
+          "move_ids": [
+            "M6",
+            "M7",
+            "M8",
+            "M12"
+          ]
+        },
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "Rejections: the light blessings are different because they have a full closing formula and an opening that fits both times of day. The phrase 'the general principle' adds only the dates-thought-to-be-bread case, so no proof follows for short food blessings.",
+          "move_ids": [
+            "M9",
+            "M11",
+            "M13",
+            "M15",
+            "M17"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "Every proof is turned back. Each time the Gemara limits the baraita's principle to a different case, and the dilemma itself stays unresolved in the passage.",
+      "resolution_move_ids": [
+        "M9",
+        "M13",
+        "M15",
+        "M17"
+      ],
+      "distinction": "The baraita's principle is limited to long blessings with their own closing formula (the light blessings). Its phrase 'the general principle' is limited to the case where the closing would have counted even without the change (dates thought to be bread). The short-blessing case with a wrong opening is not covered."
+    }
+  ],
+  "terms": [
+    {
+      "term": "ikar berakha",
+      "kind": "concept",
+      "aramaic": "עיקר ברכה",
+      "meaning_here": "The opening, main part of a blessing, set against its conclusion.",
+      "move_ids": [
+        "M5"
+      ]
+    },
+    {
+      "term": "chatima / ha-chatum",
+      "kind": "concept",
+      "aramaic": "החתום",
+      "meaning_here": "The concluding formula of a blessing. The baraita says everything follows it.",
+      "move_ids": [
+        "M5",
+        "M8",
+        "M12"
+      ]
+    },
+    {
+      "term": "shehakol nihyeh bidvaro",
+      "kind": "concept",
+      "aramaic": "שהכל נהיה בדברו",
+      "meaning_here": "The general blessing ('By Whose word all things came to be'). Said after the fact over any food, it counts.",
+      "move_ids": [
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "term": "hazkarat ha-shem",
+      "kind": "concept",
+      "aramaic": "הזכרת השם",
+      "meaning_here": "Mention of God's name, which Rav requires for a text to count as a blessing.",
+      "move_ids": [
+        "M10"
+      ]
+    },
+    {
+      "term": "malkhut",
+      "kind": "concept",
+      "aramaic": "מלכות",
+      "meaning_here": "Mention of God's kingship, which Rabbi Yochanan requires for a text to count as a blessing.",
+      "move_ids": [
+        "M10",
+        "M11"
+      ]
+    },
+    {
+      "term": "middat yom ba-laila",
+      "kind": "concept",
+      "aramaic": "מדת יום בלילה",
+      "meaning_here": "Rabba bar Ulla's point that the light blessing mentions day at night and night by day. So its opening applies to both times.",
+      "move_ids": [
+        "M11"
+      ]
+    },
+    {
+      "term": "mezan zayni",
+      "kind": "concept",
+      "aramaic": "מיזן זייני",
+      "meaning_here": "Dates also nourish, so the bread blessing would count over them after the fact.",
+      "move_ids": [
+        "M17"
+      ]
+    },
+    {
+      "term": "ta shema",
+      "kind": "formula",
+      "aramaic": "תא שמע",
+      "meaning_here": "Introduces a proposed proof from a source that is then turned back.",
+      "move_ids": [
+        "M6",
+        "M12"
+      ]
+    },
+    {
+      "term": "shani hatam",
+      "kind": "formula",
+      "aramaic": "שאני התם",
+      "meaning_here": "Rejects a proof by saying the cited case is different.",
+      "move_ids": [
+        "M9"
+      ]
+    },
+    {
+      "term": "haniḥa",
+      "kind": "formula",
+      "aramaic": "הניחא",
+      "meaning_here": "'This works for one view, but what about the other?': challenges an answer that fits only one opinion.",
+      "move_ids": [
+        "M10"
+      ]
+    },
+    {
+      "term": "le-atuyei mai",
+      "kind": "formula",
+      "aramaic": "לאתויי מאי",
+      "meaning_here": "Asks what extra case a summary phrase adds.",
+      "move_ids": [
+        "M12",
+        "M13"
+      ]
+    },
+    {
+      "term": "lo tzerikha",
+      "kind": "formula",
+      "aramaic": "לא צריכא",
+      "meaning_here": "Limits the principle to a specific case where it is still needed.",
+      "move_ids": [
+        "M15"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M2",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M1",
+        "M3"
+      ],
+      "explanation": "The Gemara calls the wine-thought-beer case obvious. Its reasoning: the man ended with the right blessing for wine, and even the beer formula he started with would have been valid. The basis for that second point is supplied by the mishnah cited in M3.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "Cites a mishnah: anyone who says 'By Whose word all things came to be' over any food has fulfilled the obligation. So the beer formula would have worked for wine on its own, and ending with the wine blessing can only help.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M5"
+      ],
+      "explanation": "Brings a baraita on the blessings before Shema as proof for the dilemma in M5. A blessing that opens with the wrong formula but ends with the right one counts, so the conclusion decides. M9 rejects this proof by setting long blessings apart from short ones. M10 challenges M9, but M11 answers that challenge, so M9's rejection stands.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M5"
+      ],
+      "explanation": "The same baraita gives the matching evening case. Whether the blessing counts depends on whether its ending fits the time of day. This is part of the proof attempt that M9 rejects, and the rejection stands.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M8",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M5",
+        "M6",
+        "M7"
+      ],
+      "explanation": "The baraita's general principle, 'everything follows the conclusion', is offered as settling M5. M9 limits it to long blessings that close with their own full formula, and that limitation is never overturned in the passage.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M6",
+        "M8"
+      ],
+      "explanation": "Separates the cases. The light blessings end with their own closing formula, 'Blessed... Who forms the radiant lights', so the conclusion can stand as a blessing by itself. Short food blessings have no separate closing. M10 challenges this distinction and M11 answers the challenge, so the distinction stands.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M10",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M9"
+      ],
+      "explanation": "Uses the two definitions of a blessing. For Rav, who requires only God's name, the closing formula is a full blessing. For Rabbi Yoḥanan, who also requires mention of God's kingship, it is not, so M9's distinction seems to fail. M11 answers this, so the challenge does not hold.",
+      "valid_by_its_own_rules": "no",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M11",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M10"
+      ],
+      "explanation": "Relies on Rabba bar Ulla's statement that the blessing mentions the quality of day at night and of night by day. It follows that the opening, which has God's name and kingship, applies to both day and night. So even for Rabbi Yoḥanan the light blessings differ from food blessings, and M9 is saved.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M12",
+      "kind": "other",
+      "premise_move_ids": [
+        "M5",
+        "M8"
+      ],
+      "explanation": "Reads the inclusive words 'the general principle' in the baraita as adding a case beyond the examples it lists, and suggests that case is the open dilemma. M13 rejects this by assigning the added case to bread and dates. M14 challenges M13, but M15 answers, so M13's rejection stands.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M13",
+      "kind": "ukimta",
+      "premise_move_ids": [
+        "M12"
+      ],
+      "explanation": "Assigns what the general principle adds to a different case, bread and dates, rather than the dilemma. Once M15 specifies which bread-and-dates case is meant, this holds.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M14",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M13"
+      ],
+      "explanation": "Objects that if the case is bread mistaken for dates, it is the same as the open dilemma, so it gives no new case. M15 answers by giving the reverse case.",
+      "valid_by_its_own_rules": "no",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M15",
+      "kind": "ukimta",
+      "premise_move_ids": [
+        "M14"
+      ],
+      "explanation": "Limits the added case to dates mistaken for bread, opened with the bread blessing and ended with the dates blessing. The blessing counts because even a bread ending would have counted. This parallels the obvious case in M2 and leaves the dilemma untouched.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M17",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M16",
+        "M15"
+      ],
+      "explanation": "Gives the reason: dates also nourish, so the bread blessing would work for them after the fact. This explains M15 and leaves the main dilemma (M5) without a resolution.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 12a:10",
+      "target_ref": "Mishneh Torah, Blessings 8:11",
+      "target_work": "Mishneh Torah, Blessings",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 12a:10",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 27",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 12a:10",
+      "target_ref": "Shulchan Arukh, Orach Chayim 209:1",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 12a:10",
+      "target_ref": "Shulchan Arukh, Orach Chayim 209:2",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 12a:10",
+      "target_ref": "Tur, Orach Chayim 209",
+      "target_work": "Tur",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 12a:13",
+      "target_ref": "Mishneh Torah, Reading the Shema 1:8",
+      "target_work": "Mishneh Torah, Reading the Shema",
+      "move_ids": [
+        "M6"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 12a:13",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 18",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M6"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 12a:13",
+      "target_ref": "Shulchan Arukh, Orach Chayim 59:2",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M6"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 12a:13",
+      "target_ref": "Tur, Orach Chayim 59",
+      "target_work": "Tur",
+      "move_ids": [
+        "M6"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "The passage starts from the Mishnah's rule that a blessing set as long may not be shortened. The Gemara then asks about a short blessing that opens with the wrong formula and closes with the right one, such as holding beer, thinking it is wine, opening with the wine blessing and closing with the beer blessing. Does the main opening (ikar berakha) decide, or the conclusion? The reverse case, wine mistaken for beer, is called obvious: the mishnah on 'By Whose word all things came to be' shows the beer formula would have counted for wine anyway. The Gemara tries two proofs from a baraita about the morning and evening blessings before Shema, which says 'everything follows the conclusion'. The first is turned back because those long blessings are different: they have their own closing formula, and their opening, which mentions God's name and kingship, covers both day and night. That answer keeps the distinction valid even under Rabbi Yoḥanan's view that a blessing needs mention of kingship. The second proof reads the phrase 'the general principle' as adding the dilemma itself. It is turned back by assigning the added case to dates mistaken for bread, which counts because dates also nourish. The passage ends with the dilemma unresolved.",
+    "open_questions": [
+      "For short food blessings, what actually decides a blessing that opens with the wrong formula and closes with the right one? The passage leaves this open, and nothing in the supplied moves settles it.",
+      "Does M9's distinction rest mainly on the closing formula standing as a blessing by itself, or (after M11) on the opening covering both times of day? The two explanations are related but not identical, and the moves give both.",
+      "Is the Rav vs. Rabbi Yoḥanan disagreement (D1) a real dispute within this passage, or only a framework the Gemara uses to test M9? The passage never decides between them.",
+      "Why does the baraita need the words 'the general principle' just to add the dates-thought-to-be-bread case, when that case seems to follow from the same reasoning as the 'obvious' case in M2?"
+    ],
+    "reading_notes": [
+      "M11 relies on Rabba bar Ulla's statement, according to the move summary. The quoted Aramaic span does not name him, though. The attribution comes from the upstream summary and not from the quoted words, and the anonymous Gemara (stam) is the one who brings his statement.",
+      "The upstream analysis translates 'עיקר ברכה' (M5) as 'essence' of the blessing and reads it as the opening formula. The dilemma turns on that reading of opening versus conclusion.",
+      "M3's quote_en reads as a broken or abridged excerpt ('If one By Whose word all things came to be, over all he fulfilled'). How it maps onto the Aramaic span should be checked.",
+      "M7 has no responds_to link, but it reads as the second half of the baraita begun in M6 and belongs to the same proof attempt.",
+      "In D2, both positions are given to the anonymous Gemara (stam). They are proof attempts and rejections, not views held by named sages, so the 'dispute' is a dialectical structure and not a disagreement between people.",
+      "D1 lists Rav as a holder through M10. In the quoted text, though, only Rabbi Yoḥanan's dictum appears explicitly. Rav's position comes from the move summary.",
+      "M15 and M17 explain that the bread blessing would have counted for dates because dates 'also provide sustenance'. They do not spell out which bread blessing is meant (the blessing before eating or the one after), and the reading depends on context the moves do not give.",
+      "The codification entries are listed only as links to later works. This analysis does not draw any ruling from them."
+    ]
+  },
+  "verification": {
+    "moves": 17,
+    "verified": 17,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 6990,
+        "output": 5254,
+        "calls": 1,
+        "seconds": 43.2
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 10801,
+        "output": 2710,
+        "calls": 1,
+        "seconds": 38.1
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 10271,
+        "output": 2628,
+        "calls": 1,
+        "seconds": 25.4
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 8961,
+        "output": 1806,
+        "calls": 1,
+        "seconds": 18.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 17,
+    "verified_moves": 17,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 2,
+    "inferences": 13,
+    "tokens_in": 37023,
+    "tokens_out": 12398,
+    "calls": 4,
+    "seconds": 100.1
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

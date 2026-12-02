@@ -1,0 +1,271 @@
+{
+  "ref": "Berakhot 10a:5-7",
+  "segments": [
+    "Berakhot 10a:5",
+    "Berakhot 10a:6",
+    "Berakhot 10a:7"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:20:38+00:00",
+  "topic": "A heretic mocks Isaiah 54:1 (\"Sing, barren woman\") and Berurya answers by reading the whole verse.",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 10a:5",
+      "kind": "challenge",
+      "speaker": "a certain heretic",
+      "speaker_era": "unknown",
+      "quote_aramaic": "אמר לה ההוא מינא לברוריא כתיב רני עקרה לא ילדה משום דלא ילדה רני",
+      "quote_en": "A certain heretic said to Berurya",
+      "summary": "A heretic mocks Isaiah 54:1 by asking why a barren woman should sing just because she has not given birth.",
+      "responds_to": [],
+      "cites": [
+        "Isaiah 54:1"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 10a:6",
+      "kind": "answer",
+      "speaker": "Berurya",
+      "speaker_era": "tanna",
+      "quote_aramaic": "אמרה ליה שטיא שפיל לסיפיה דקרא דכתיב כי רבים בני שוממה מבני בעולה אמר ה׳",
+      "quote_en": "Fool! Go to the end of the verse",
+      "summary": "Berurya calls him a fool and points him to the end of the verse, which promises that the desolate woman will have more children than the married wife.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [
+        "Isaiah 54:1"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 10a:7",
+      "kind": "resolution",
+      "speaker": "Berurya",
+      "speaker_era": "tanna",
+      "quote_aramaic": "אלא מאי עקרה לא ילדה רני כנסת ישראל שדומה לאשה עקרה שלא ילדה בנים לגיהנם כותייכו",
+      "quote_en": "Sing congregation of Israel",
+      "summary": "Berurya explains that the 'barren woman' is the congregation of Israel, which sings because it has not given birth to children destined for Gehenna like the heretic.",
+      "responds_to": [
+        "M1",
+        "M2"
+      ],
+      "cites": [
+        "Isaiah 54:1"
+      ],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Why would Isaiah 54:1 tell a barren woman to sing because she has not given birth?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "Is Isaiah 54:1 coherent when it tells a barren woman to sing because she has not given birth, and what does it mean?",
+      "positions": [
+        {
+          "holder": "a certain heretic",
+          "holder_era": "unknown",
+          "view": "Mockingly reads the verse literally: a woman would rejoice just because she has not given birth, which makes the verse look absurd.",
+          "move_ids": [
+            "M1"
+          ]
+        },
+        {
+          "holder": "Berurya",
+          "holder_era": "tanna",
+          "view": "Reading to the end of the verse shows that the 'barren woman' is the congregation of Israel. It sings because it has not given birth to children destined for Gehenna, like the heretic.",
+          "move_ids": [
+            "M2",
+            "M3"
+          ]
+        }
+      ],
+      "status": "resolved",
+      "resolution": "The passage gives Berurya the last word. She calls the heretic a fool, sends him to the end of the verse, and reads the barren woman as the congregation of Israel, who did not bear children destined for Gehenna. The heretic does not reply.",
+      "resolution_move_ids": [
+        "M2",
+        "M3"
+      ],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "mina",
+      "kind": "concept",
+      "aramaic": "מינא",
+      "meaning_here": "A heretic (sectarian) who challenges the meaning of scripture to mock it.",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "term": "shefil le-seifeih dikra",
+      "kind": "formula",
+      "aramaic": "שפיל לסיפיה דקרא",
+      "meaning_here": "\"Go down to the end of the verse\": a way of reading in which the end of a verse explains its opening.",
+      "move_ids": [
+        "M2"
+      ]
+    },
+    {
+      "term": "ela mai",
+      "kind": "formula",
+      "aramaic": "אלא מאי",
+      "meaning_here": "\"Rather, what [does it mean]?\": brings in the correct reading after the literal one has been rejected.",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "term": "Knesset Yisrael",
+      "kind": "concept",
+      "aramaic": "כנסת ישראל",
+      "meaning_here": "The congregation of Israel, which Berurya reads as the 'barren woman' of the verse.",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "term": "Gehinnom",
+      "kind": "concept",
+      "aramaic": "לגיהנם",
+      "meaning_here": "Gehenna, the place of punishment. The barren woman rejoices because she did not bear children destined for it.",
+      "move_ids": [
+        "M3"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "derasha_other",
+      "premise_move_ids": [],
+      "explanation": "The heretic reads the opening clause of Isaiah 54:1 literally and alone, so that the barren woman sings because she has not given birth. He then mocks the result as absurd. This is an exegetical challenge built on one isolated phrase. Berurya rejects it at M2 and replaces it at M3, and the passage does not let the challenge stand. By the passage's own standard, which reads a verse in context, the challenge fails.",
+      "valid_by_its_own_rules": "no",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M2",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "Berurya answers from context. She sends the heretic to the end of the same verse: 'For the children of the desolate shall be more numerous than the children of the married wife.' That clause shows the verse is not praising barrenness as such, so the literal reading at M1 cannot be right. Her move is to read the opening clause together with the rest of the verse. Nothing in the passage questions this.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M1",
+        "M2"
+      ],
+      "explanation": "After M2 rules out the literal reading, Berurya asks 'Rather, what is \"Sing, barren woman who has not given birth\"?' and answers with a figurative reading. The barren woman is the congregation of Israel, which is like a barren woman because it has not borne children destined for Gehenna like the heretic. This reading fits the verse's promise of many children and explains why she sings. The passage ends with it and raises no objection, so it settles the thread.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "A heretic challenges Berurya over Isaiah 54:1. If the verse is read literally, it tells a barren woman to sing just because she has not given birth, and he mocks this as absurd. Berurya calls him a fool and sends him to the end of the verse: \"for the children of the desolate shall be more numerous than the children of the married wife.\" That clause shows the verse is not praising barrenness for its own sake. She then gives her own reading. The \"barren woman\" is the congregation of Israel, which is like a barren woman because it has not borne children destined for Gehenna, like the heretic. The passage ends with her answer and the heretic does not reply, so Berurya's contextual and figurative reading has the last word.",
+    "open_questions": [
+      "The analysis does not spell out how exactly the end of the verse rules out the heretic's literal reading. Does the promise of many children contradict a praise of barrenness, or does it only show that the 'barren woman' must be a figure for something else?",
+      "Does Berurya's reading imply a matching identity for the 'married wife' (בעולה), whose children are fewer? Nothing in the moves says who she is.",
+      "M3 opens with 'Rather, what is...', which suggests that M2 on its own does not finish the answer. Is the end of the verse a refutation, with M3 as the real interpretation, or are the two one continuous argument?",
+      "Is 'like you' (כותייכו) aimed at the heretic personally, or at the heretic's whole group?"
+    ],
+    "reading_notes": [
+      "Berurya's era is given as 'tanna' upstream. Nothing in the moves supports or questions that label, so it is taken as given.",
+      "The quote_en for M1 ('A certain heretic said to Berurya') is only the narrative introduction, not the challenge itself. The content of the heretic's argument rests on the Aramaic quote and the upstream summary.",
+      "Rendering מינא as 'heretic', שטיא as 'fool', שוממה as 'desolate' and בעולה as 'married wife' depends on the translation. The force of the contrast between 'barren' and 'desolate' rests on these choices.",
+      "Treating 'the barren woman' as the congregation of Israel, and 'not given birth' as 'not given birth to children for Gehenna', is Berurya's figurative reading as the passage presents it. The claim that this settles the thread comes from the heretic's silence, not from any explicit statement of approval in the text.",
+      "The inference labels ('derasha_other') and the judgment that the heretic's challenge fails 'by its own rules' are upstream reconstructions, not the passage's own terms."
+    ]
+  },
+  "verification": {
+    "moves": 3,
+    "verified": 3,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 3265,
+        "output": 1163,
+        "calls": 1,
+        "seconds": 9.6
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 4013,
+        "output": 1210,
+        "calls": 1,
+        "seconds": 11.1
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 3483,
+        "output": 868,
+        "calls": 1,
+        "seconds": 9.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 3257,
+        "output": 1289,
+        "calls": 1,
+        "seconds": 14.1
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 3,
+    "verified_moves": 3,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 1,
+    "inferences": 3,
+    "tokens_in": 14018,
+    "tokens_out": 4530,
+    "calls": 4,
+    "seconds": 34.8
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

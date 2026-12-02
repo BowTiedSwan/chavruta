@@ -1,0 +1,471 @@
+{
+  "ref": "Berakhot 6b:18-25",
+  "segments": [
+    "Berakhot 6b:18",
+    "Berakhot 6b:19",
+    "Berakhot 6b:20",
+    "Berakhot 6b:21",
+    "Berakhot 6b:22",
+    "Berakhot 6b:23",
+    "Berakhot 6b:24",
+    "Berakhot 6b:25"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:10:05+00:00",
+  "topic": "Praying behind the synagogue (Psalms 12:9) and the meaning of \"when vileness is exalted among the sons of men\"",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 6b:18",
+      "kind": "statement",
+      "speaker": "Rav Huna",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רב הונא כל המתפלל אחורי בית הכנסת נקרא רשע",
+      "quote_en": "Rav Huna said: One who prays behind the synagogue is called wicked,",
+      "summary": "Rav Huna declares that one who prays behind the synagogue is called wicked.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 6b:18",
+      "kind": "verse",
+      "speaker": "Rav Huna",
+      "speaker_era": "amora",
+      "quote_aramaic": "שנאמר סביב רשעים יתהלכון",
+      "quote_en": "As it is stated: “The wicked walk round about,",
+      "summary": "Rav Huna supports his statement from the verse 'The wicked walk round about.'",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 6b:19",
+      "kind": "statement",
+      "speaker": "Abaye",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר אביי לא אמרן אלא דלא מהדר אפיה לבי כנישתא אבל מהדר אפיה לבי כנישתא לית לן בה",
+      "quote_en": "Abaye said: This was said only where one does not turn his face toward the synagogue.",
+      "summary": "Abaye limits Rav Huna's statement to one who does not turn to face the synagogue; facing it is unproblematic.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 6b:20",
+      "kind": "story",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ההוא גברא דקא מצלי אחורי בי כנישתא ולא מהדר אפיה לבי כנישתא",
+      "quote_en": "A certain individual prayed behind the synagogue and did not turn to face the synagogue.",
+      "summary": "A story: Elijah, appearing as an Arab, rebuked and killed a man who prayed behind the synagogue without facing it, showing the gravity of the matter.",
+      "responds_to": [
+        "M1",
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 6b:21",
+      "kind": "question",
+      "speaker": "one of the Sages",
+      "speaker_era": "amora",
+      "quote_aramaic": "מאי כרם זלת לבני אדם",
+      "quote_en": "What is “When vileness is exalted among the sons of men”?",
+      "summary": "One of the Sages asks Rav Beivai bar Abaye (or Rav Beivai asks Rav Naḥman bar Yitzḥak) about the meaning of the end of the verse.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 6b:22",
+      "kind": "answer",
+      "speaker": "Rav Beivai bar Abaye",
+      "speaker_era": "amora",
+      "quote_aramaic": "אלו דברים שעומדים ברומו של עולם ובני אדם מזלזלין בהן",
+      "quote_en": "These are matters of utmost importance, which people treat with contempt,",
+      "summary": "The answer: the phrase refers to matters of utmost importance that people treat with contempt.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 6b:23",
+      "kind": "statement",
+      "speaker": "Rabbi Yoḥanan and Rabbi Elazar",
+      "speaker_era": "amora",
+      "quote_aramaic": "כיון שנצטרך אדם לבריות פניו משתנות ככרום שנאמר כרם זלת לבני אדם",
+      "quote_en": "Once a person needs others his face changes like a kerum,",
+      "summary": "Rabbi Yoḥanan and Rabbi Elazar read the verse as saying that one who depends on others has his face change like a kerum.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 6b:24",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מאי כרום",
+      "quote_en": "What is kerum",
+      "summary": "The Gemara asks what a kerum is.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 6b:24",
+      "kind": "answer",
+      "speaker": "Rav Dimi",
+      "speaker_era": "amora",
+      "quote_aramaic": "עוף אחד יש בכרכי הים וכרום שמו וכיון שחמה זורחת מתהפך לכמה גוונין",
+      "quote_en": "There is a bird in the cities by the sea called kerum and when the sun rises, changes several colors.",
+      "summary": "Rav Dimi explains that the kerum is a seaside bird that changes into several colors when the sun rises.",
+      "responds_to": [
+        "M8"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 6b:25",
+      "kind": "statement",
+      "speaker": "Rabbi Ami and Rabbi Asi",
+      "speaker_era": "amora",
+      "quote_aramaic": "כאלו נדון בשני דינים אש ומים שנאמר הרכבת אנוש לראשנו באנו באש ובמים",
+      "quote_en": "it is as if he was punished with two punishments: Fire and water.",
+      "summary": "Rabbi Ami and Rabbi Asi say that one dependent on others is as if punished with fire and water, citing Psalms 66:12.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Is praying behind the synagogue forbidden, and in what case?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "What does 'when vileness is exalted among the sons of men' mean?",
+      "move_ids": [
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ]
+    },
+    {
+      "id": "T3",
+      "question": "What is the plight of one who becomes dependent on others?",
+      "move_ids": [
+        "M7",
+        "M10"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "What does the end of the verse, 'When vileness [kerum zulut] is exalted among the sons of men' (Psalms 12:9), refer to?",
+      "positions": [
+        {
+          "holder": "Rav Beivai bar Abaye (or, in the alternate version, Rav Naḥman bar Yitzḥak)",
+          "holder_era": "amora",
+          "view": "It refers to matters of utmost importance, standing at the height of the world, which people nonetheless treat with contempt.",
+          "move_ids": [
+            "M5",
+            "M6"
+          ]
+        },
+        {
+          "holder": "Rabbi Yoḥanan and Rabbi Elazar",
+          "holder_era": "amora",
+          "view": "It refers to a person who comes to need others: his face changes like a kerum. Rav Dimi explains that the kerum is a bird that changes colors when the sun rises.",
+          "move_ids": [
+            "M7",
+            "M8",
+            "M9"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The passage sets the two readings side by side and does not choose between them. It goes on to develop the second reading, explaining what a kerum is (Rav Dimi) and quoting Rabbi Ami and Rabbi Asi on the plight of a dependent person. It never rejects the first reading.",
+      "resolution_move_ids": [],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "achorei beit ha-kneset",
+      "kind": "concept",
+      "aramaic": "אחורי בית הכנסת",
+      "meaning_here": "Behind the synagogue: praying outside, behind the synagogue building. Rav Huna says one who does this is called wicked.",
+      "move_ids": [
+        "M1",
+        "M4"
+      ]
+    },
+    {
+      "term": "mehadar apei le-bei kenishta",
+      "kind": "concept",
+      "aramaic": "מהדר אפיה לבי כנישתא",
+      "meaning_here": "Turning one's face toward the synagogue. Abaye uses this to set the limit of Rav Huna's statement: if one faces the synagogue while praying behind it, there is no problem.",
+      "move_ids": [
+        "M3",
+        "M4"
+      ]
+    },
+    {
+      "term": "lo amran ela",
+      "kind": "formula",
+      "aramaic": "לא אמרן אלא",
+      "meaning_here": "'This was said only…': Abaye's formula for narrowing Rav Huna's statement to a particular case.",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "term": "kerum",
+      "kind": "concept",
+      "aramaic": "כרום",
+      "meaning_here": "A seaside bird that changes colors at sunrise. It is the image for how the face of a person who depends on others changes, read into the word kerum in the verse.",
+      "move_ids": [
+        "M7",
+        "M8",
+        "M9"
+      ]
+    },
+    {
+      "term": "nitztarekh la-briyot",
+      "kind": "concept",
+      "aramaic": "שנצטרך אדם לבריות",
+      "meaning_here": "Coming to need other people, i.e. becoming dependent on them. Rabbi Yoḥanan and Rabbi Elazar describe it as humiliating, and Rabbi Ami and Rabbi Asi compare it to being punished with fire and water.",
+      "move_ids": [
+        "M7",
+        "M10"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "Rav Huna supports the label 'wicked' for one who prays behind the synagogue with Psalms 12:9, 'The wicked walk round about' (M2). He reads 'round about' as going around to the back of the synagogue to pray. The text gives only the verse. The point that this person faces away from the congregation comes from Steinsaltz's gloss, not from Rav Huna. Nothing in the passage rejects this reading.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "ukimta",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "Abaye limits Rav Huna's statement (M1) to someone behind the synagogue who does not turn his face toward it. If he does turn toward it, 'we have no problem with it.' He narrows the case and does not dispute Rav Huna. The story that follows (M4) uses exactly this case: a man 'did not turn to face the synagogue.' It illustrates the narrowed rule rather than challenging it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M5",
+        "M2"
+      ],
+      "explanation": "The answer to M5 takes 'kerum' (כרם) in the sense of being exalted, matters 'at the height of the world.' It takes 'zulut' (זלת) in the sense of contempt (מזלזלין). The phrase then means things of the highest importance that people treat with contempt. This fits the verse into Rav Huna's theme. Rabbi Yoḥanan and Rabbi Elazar offer a different reading (M7), but nothing in the passage refutes this one, so they stand as alternatives.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M5"
+      ],
+      "explanation": "Rabbi Yoḥanan and Rabbi Elazar read 'kerum' as the name of a creature, the kerum, whose face changes. They read 'zulut among the sons of men' as a person brought low by needing others. So the verse means that one who depends on others has his face change like a kerum. This is an alternative reading alongside M6, not a refutation of it. Rav Dimi's account of the kerum (M9) explains the term without challenging the reading.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "other",
+      "premise_move_ids": [
+        "M8",
+        "M7"
+      ],
+      "explanation": "Rav Dimi answers the question about the term (M8) with a report about a real bird: a seaside bird called kerum that changes into several colors when the sun rises. This gives the realia behind M7's comparison. It is a factual identification, not a derivation from a verse or from reasoning.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M10",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M7"
+      ],
+      "explanation": "Rabbi Ami and Rabbi Asi carry on the theme of M7 about a person dependent on others. They cite Psalms 66:12, 'You have caused men to ride over our heads; we have gone through fire and water.' Having people ride over one's head is read as dependence on others, and 'fire and water' as two punishments. So dependence is like being punished with both. Nothing in the passage objects to this reading.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 6b:18",
+      "target_ref": "Mishneh Torah, Prayer and the Priestly Blessing 5:6",
+      "target_work": "Mishneh Torah, Prayer and the Priestly Blessing",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 6b:18",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 19",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 6b:18",
+      "target_ref": "Shulchan Arukh, Orach Chayim 90:7",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 6b:18",
+      "target_ref": "Tur, Orach Chayim 90",
+      "target_work": "Tur",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "The passage asks whether praying behind the synagogue is wrong. Rav Huna says that one who prays there is called wicked, citing 'The wicked walk round about' (Psalms 12:9). Abaye narrows this to someone who does not turn his face toward the synagogue: if he faces it, 'we have no problem with it.' A story about a man who prayed behind the synagogue without facing it, and was rebuked and killed by Elijah in the guise of an Arab, illustrates exactly the case Abaye narrowed the rule to. It is not a rival view, so this thread ends in a limit on the rule, not a dispute. The passage then asks what the end of the verse means, 'when vileness [kerum zulut] is exalted among the sons of men,' and gives two readings. In the first, attributed to Rav Beivai bar Abaye or, in another version, Rav Naḥman bar Yitzḥak, it means matters at the height of the world that people treat with contempt. In the second, Rabbi Yoḥanan and Rabbi Elazar say that a person who needs others has his face change like a kerum, which Rav Dimi explains is a seaside bird that changes colors at sunrise. The passage builds on the second reading, adding Rabbi Ami and Rabbi Asi's saying that such dependence is like being punished with fire and water (Psalms 66:12). It never rejects the first reading, so the two readings stand side by side.",
+    "open_questions": [
+      "Does the passage mean the two readings of 'kerum zulut' to compete, or to sit together as two layers of the same verse? It sets them next to each other without saying.",
+      "How do the two halves of Psalms 12:9 relate? The first reading (contempt for matters of utmost importance) fits Rav Huna's point about prayer. The second (dependence on others) seems to move to a separate theme. Does the passage see a link between them?",
+      "Under Abaye's limit, what exactly makes the act acceptable: facing the synagogue, or facing the same way as the congregation? The artifacts give only 'turn his face toward the synagogue.'",
+      "Does Rabbi Ami and Rabbi Asi's 'fire and water' saying explain the kerum reading of Psalms 12:9, or is it a separate saying grouped here only because it shares the theme of dependence?"
+    ],
+    "reading_notes": [
+      "Who asks and who answers in M5–M6 is uncertain. The artifacts give two versions: one of the Sages asking Rav Beivai bar Abaye, or a version involving Rav Naḥman bar Yitzḥak. M5's summary words the alternate as Rav Beivai asking Rav Naḥman bar Yitzḥak, while D1 names Rav Naḥman bar Yitzḥak as the answerer in that version. Treat the attribution of the first reading as not settled.",
+      "Both readings of 'kerum zulut' turn on wordplay that an English translation hides. The first takes kerum as 'exalted' (the height of the world) and zulut as contempt (mezalzelin). The second takes kerum as the name of a bird. 'Vileness is exalted' already takes one side.",
+      "Rav Huna's reading of 'round about' as going around to the back of the synagogue is a reconstruction. The text gives only the verse. The idea that such a person turns his back on the congregation comes from Steinsaltz's gloss, not from Rav Huna or Abaye.",
+      "The story's details (Elijah, the Arab guise, the killing) come from the move summary. Only the opening line is quoted in the artifacts. Calling the story an illustration of Abaye's limit rests on its wording, 'did not turn to face the synagogue.'",
+      "The quoted English for Abaye (M3) gives only the first half of his statement. The second half, that facing the synagogue is unproblematic ('לית לן בה'), appears in the Aramaic and the summary but is not in the quoted English.",
+      "Rabbi Ami and Rabbi Asi's derasha reads 'You have caused men to ride over our heads' as dependence on others, and 'fire and water' as two punishments. The quoted portion does not spell out how the verse supports this. The analysis fills that in.",
+      "The passage itself is followed only as far as move M10. The codification entries listed in the artifacts are not used here to reach any ruling."
+    ]
+  },
+  "verification": {
+    "moves": 10,
+    "verified": 10,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 4744,
+        "output": 2139,
+        "calls": 1,
+        "seconds": 15.4
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 6959,
+        "output": 1507,
+        "calls": 1,
+        "seconds": 14.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 6429,
+        "output": 1484,
+        "calls": 1,
+        "seconds": 13.8
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 5759,
+        "output": 1909,
+        "calls": 1,
+        "seconds": 19.3
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 10,
+    "verified_moves": 10,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 1,
+    "inferences": 6,
+    "tokens_in": 23891,
+    "tokens_out": 7039,
+    "calls": 4,
+    "seconds": 49.6
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

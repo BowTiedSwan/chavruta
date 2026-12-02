@@ -1,0 +1,367 @@
+{
+  "ref": "Berakhot 10a:2-4",
+  "segments": [
+    "Berakhot 10a:2",
+    "Berakhot 10a:3",
+    "Berakhot 10a:4"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:20:07+00:00",
+  "topic": "Rabbi Meir prays for the death of the hooligans who torment him. Berurya reads Psalms 104:35 as asking for sins to end, not sinners, and he prays for their repentance instead.",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 10a:2",
+      "kind": "story",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "הנהו בריוני דהוו בשבבותיה דרבי מאיר והוו קא מצערו ליה טובא",
+      "quote_en": "There were these hooligans in Rabbi Meir’s neighborhood who caused him a great deal of anguish.",
+      "summary": "The Gemara tells of hooligans living near Rabbi Meir who caused him great distress.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 10a:2",
+      "kind": "other",
+      "speaker": "Rabbi Meir",
+      "speaker_era": "tanna",
+      "quote_aramaic": "הוה קא בעי רבי מאיר רחמי עלויהו כי היכי דלימותו",
+      "quote_en": "Rabbi Meir prayed for mercy on them, that they should die",
+      "summary": "Rabbi Meir prays that the hooligans die.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 10a:2",
+      "kind": "challenge",
+      "speaker": "Berurya",
+      "speaker_era": "tanna",
+      "quote_aramaic": "אמרה ליה ברוריא דביתהו מאי דעתך",
+      "quote_en": "What is your thinking?",
+      "summary": "His wife Berurya challenges him to explain why he prays for their death.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 10a:2",
+      "kind": "verse",
+      "speaker": "Berurya",
+      "speaker_era": "tanna",
+      "quote_aramaic": "משום דכתיב יתמו חטאים",
+      "quote_en": "Let sins cease from the land",
+      "summary": "Berurya names the verse she supposes he relies on: 'Let sins cease from the land.'",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [
+        "Psalms 104:35"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 10a:2",
+      "kind": "refutation",
+      "speaker": "Berurya",
+      "speaker_era": "tanna",
+      "quote_aramaic": "מי כתיב חוטאים חטאים כתיב",
+      "quote_en": "is it written, sinners sins is written",
+      "summary": "She knocks down that reading: the verse says 'sins' (chata'im), not 'sinners' (chot'im), so it asks for transgressions to end, not the people who commit them.",
+      "responds_to": [
+        "M2",
+        "M4"
+      ],
+      "cites": [
+        "Psalms 104:35"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 10a:3",
+      "kind": "support",
+      "speaker": "Berurya",
+      "speaker_era": "tanna",
+      "quote_aramaic": "ועוד שפיל לסיפיה דקרא ורשעים עוד אינם כיון דיתמו חטאים ורשעים עוד אינם",
+      "quote_en": "Moreover, go to the end of the verse",
+      "summary": "She adds a second argument from the end of the verse, 'and the wicked will be no more': once sins cease, the wicked are wicked no longer.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [
+        "Psalms 104:35"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 10a:3",
+      "kind": "resolution",
+      "speaker": "Berurya",
+      "speaker_era": "tanna",
+      "quote_aramaic": "אלא בעי רחמי עלויהו דלהדרו בתשובה ורשעים עוד אינם",
+      "quote_en": "Rather, pray for mercy on them, that they should repent",
+      "summary": "Berurya tells him to pray instead that they repent, which is how 'the wicked will be no more' comes true.",
+      "responds_to": [
+        "M2",
+        "M5",
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 10a:4",
+      "kind": "story",
+      "speaker": "Rabbi Meir",
+      "speaker_era": "tanna",
+      "quote_aramaic": "בעא רחמי עלויהו והדרו בתשובה",
+      "quote_en": "and he prayed for mercy on them, and they repented.",
+      "summary": "Rabbi Meir prays for them as she advised, and they repent.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Should a person pray for wicked people to die, or for them to repent, based on 'Let sins cease from the land' (Psalms 104:35)?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "When wicked people cause harm, should one pray for them to die or for them to repent? This turns on how to read 'Let sins cease from the land' (Psalms 104:35).",
+      "positions": [
+        {
+          "holder": "Rabbi Meir",
+          "holder_era": "tanna",
+          "view": "His conduct shows that he prayed for the hooligans to die. Berurya assumes he relies on the verse, read as asking that sinners cease.",
+          "move_ids": [
+            "M2"
+          ]
+        },
+        {
+          "holder": "Berurya",
+          "holder_era": "tanna",
+          "view": "The verse says chata'im (sins), not chot'im (sinners). Its ending, 'and the wicked will be no more', means the wicked stop being wicked once their sins cease. So one should pray that they repent.",
+          "move_ids": [
+            "M3",
+            "M4",
+            "M5",
+            "M6",
+            "M7"
+          ]
+        }
+      ],
+      "status": "resolved",
+      "resolution": "Rabbi Meir takes up Berurya's view. He prays that they repent, and they do. The story ends in her favor.",
+      "resolution_move_ids": [
+        "M7",
+        "M8"
+      ],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "teshuva",
+      "kind": "concept",
+      "aramaic": "דלהדרו בתשובה",
+      "meaning_here": "Repentance: the wicked turning back from their sins. This is what Berurya says one should pray for.",
+      "move_ids": [
+        "M7",
+        "M8"
+      ]
+    },
+    {
+      "term": "bakashat rachamim",
+      "kind": "concept",
+      "aramaic": "בעי רחמי עלויהו",
+      "meaning_here": "Praying for (divine) mercy on someone. Rabbi Meir first uses it to ask for the hooligans' death; afterwards he uses it to ask for their repentance.",
+      "move_ids": [
+        "M2",
+        "M7",
+        "M8"
+      ]
+    },
+    {
+      "term": "chata'im / chot'im",
+      "kind": "concept",
+      "aramaic": "מי כתיב חוטאים חטאים כתיב",
+      "meaning_here": "The distinction between sins and sinners. It rests on how the verse's word is spelled: the verse asks for sins to end, not the people who commit them.",
+      "move_ids": [
+        "M5"
+      ]
+    },
+    {
+      "term": "mi ketiv ... ketiv",
+      "kind": "formula",
+      "aramaic": "מי כתיב חוטאים חטאים כתיב",
+      "meaning_here": "'Is X written? Y is written': a refutation that holds a proposed reading against the exact wording of the verse.",
+      "move_ids": [
+        "M5"
+      ]
+    },
+    {
+      "term": "shefil lesefei dikra",
+      "kind": "formula",
+      "aramaic": "שפיל לסיפיה דקרא",
+      "meaning_here": "'Go down to the end of the verse': adding a second proof from the verse's ending.",
+      "move_ids": [
+        "M6"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M5",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2",
+        "M4"
+      ],
+      "explanation": "Berurya reads the exact written form of Psalms 104:35 (M4), which Rabbi Meir is presumed to rely on for his prayer (M2). The verse is written חטאים ('sins'), not חוטאים ('sinners'), so it asks for transgressions to end, not the people who commit them. The verse therefore cannot support praying for the hooligans' deaths. This is precise exegesis of the verse's wording, a standard method, and nothing in the passage challenges it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M4",
+        "M5"
+      ],
+      "explanation": "A second argument from the same verse: read its first half alongside its end, 'and the wicked will be no more'. Berurya's Aramaic only says 'once sins cease, the wicked will be no more'. The full logic is my reconstruction: if the first half meant the sinners' deaths, the second half would add nothing. Read as the end of sin, it means people who stop sinning are no longer wicked. Reading a verse so its parts fit together is accepted exegesis, and the passage leaves this argument unchallenged.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2",
+        "M4",
+        "M5",
+        "M6"
+      ],
+      "explanation": "From her readings in M5 and M6, Berurya concludes what the right prayer is. Rabbi Meir should pray for mercy that the hooligans repent, because that is how 'the wicked will be no more' comes true. The practical conclusion follows directly from the exegesis. The passage accepts it: in M8 Rabbi Meir prays as she advised and the hooligans repent.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "Some hooligans living near Rabbi Meir cause him a great deal of anguish, and he prays that they die. The question is whether one should pray for wicked people to die or to repent, and it turns on how to read Psalms 104:35, 'Let sins cease from the land.' His wife Berurya assumes he is relying on that verse. She points out that it says chata'im ('sins'), not chot'im ('sinners'), and that its ending, 'and the wicked will be no more,' fits a reading in which sin ends, not the sinners. She tells him to pray that they repent. He does, they repent, and the passage ends in her favor. Rabbi Meir's view only shows in what he does. He never argues for it.",
+    "open_questions": [
+      "Did Rabbi Meir actually rely on Psalms 104:35? Berurya assigns him the verse ('because it is written...'), but he never cites it or defends his prayer. Was his prayer based on scripture at all, or just a reaction to his distress?",
+      "Is the story's ending (M8, they repent) meant as proof that Berurya read the verse correctly, or only as a narrative ending? The passage keeps the argument and the outcome separate.",
+      "Does Berurya's reasoning rule out praying against wrongdoers in every case, or only in this one? The passage applies it only to these hooligans and does not state a general rule.",
+      "Rabbi Meir never answers her argument. The passage moves straight to his new prayer, so we can't tell whether he was persuaded by the argument or simply took her advice."
+    ],
+    "reading_notes": [
+      "Rabbi Meir's 'position' (D1) is my reconstruction from his conduct (M2) and from Berurya's guess about his reasoning (M4). He never states a view or quotes a verse in his own voice.",
+      "The argument in M5 depends on the written form of the word: חטאים ('sins') against חוטאים ('sinners'). The two words are spelled almost the same and differ in vowels and in a mater lectionis. Berurya argues from what is written ('is it written... ? ... is written'). How strong the point seems depends on noticing that contrast, and an English translation can easily hide it.",
+      "M6 is only a short statement in the text: 'once sins cease, the wicked will be no more.' The fuller reasoning, that the second half of the verse would add nothing if the first half meant the sinners' deaths, is my reconstruction and is not in the passage.",
+      "M8 is labeled with Rabbi Meir as speaker, but it is narration describing what he did and what happened. Rabbi Meir does not say it.",
+      "'Hooligans' translates biryonei. The word could also be rendered 'thugs' or 'ruffians.' The passage only says they caused him great anguish and does not say what they did.",
+      "M3's 'What is your thinking?' (literally 'what is your mind') could be a real question or a rebuke. Classifying it as a challenge is my reading.",
+      "The dispute is labeled 'resolved' because of how the story ends: Rabbi Meir follows Berurya's advice. That is a narrative resolution, not a ruling."
+    ]
+  },
+  "verification": {
+    "moves": 8,
+    "verified": 8,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 3582,
+        "output": 2749,
+        "calls": 1,
+        "seconds": 22.0
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 5223,
+        "output": 948,
+        "calls": 1,
+        "seconds": 10.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 4693,
+        "output": 953,
+        "calls": 1,
+        "seconds": 11.1
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 4231,
+        "output": 1317,
+        "calls": 1,
+        "seconds": 14.2
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 8,
+    "verified_moves": 8,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 1,
+    "inferences": 3,
+    "tokens_in": 17729,
+    "tokens_out": 5967,
+    "calls": 4,
+    "seconds": 47.3
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

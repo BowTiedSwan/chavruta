@@ -1,0 +1,293 @@
+{
+  "ref": "Berakhot 6b:6-8",
+  "segments": [
+    "Berakhot 6b:6",
+    "Berakhot 6b:7",
+    "Berakhot 6b:8"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:09:24+00:00",
+  "topic": "The merit of setting a fixed place for prayer, and how we know Abraham did so",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 6b:6",
+      "kind": "statement",
+      "speaker": "Rav Huna",
+      "speaker_era": "amora",
+      "quote_aramaic": "כל הקובע מקום לתפלתו אלהי אברהם בעזרו",
+      "quote_en": "One who sets a fixed place for his prayer, the God of Abraham assists him.",
+      "summary": "Rav Huna, as transmitted by Rabbi Ḥelbo, teaches that the God of Abraham assists anyone who sets a fixed place for his prayer.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 6b:7",
+      "kind": "statement",
+      "speaker": "Rav Huna",
+      "speaker_era": "amora",
+      "quote_aramaic": "וכשמת אומרים לו אי עניו אי חסיד מתלמידיו של אברהם אבינו",
+      "quote_en": "When he dies, say about him",
+      "summary": "The same teaching goes on: when such a person dies, he is mourned as a humble and pious disciple of Abraham.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 6b:8",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ואברהם אבינו מנא לן דקבע מקום",
+      "quote_en": "From where do we that Abraham our father set a fixed place",
+      "summary": "The Gemara asks how we know that Abraham himself set a fixed place for prayer, since the teaching assumes he did.",
+      "responds_to": [
+        "M1",
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 6b:8",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "דכתיב וישכם אברהם בבקר אל המקום אשר עמד שם",
+      "quote_en": "And Abraham rose in the morning to the place where he had stood",
+      "summary": "The Gemara answers from the verse saying that Abraham returned in the morning to the place where he had stood, which shows he went back to a set place.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [
+        "Genesis 19:27"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 6b:8",
+      "kind": "support",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ואין עמידה אלא תפלה שנאמר ויעמד פינחס ויפלל",
+      "quote_en": "means nothing other than prayer, as it is stated",
+      "summary": "The Gemara supports reading 'standing' as prayer with the verse 'And Pinehas stood and prayed,' so Abraham's fixed place was a place of prayer.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [
+        "Psalms 106:30"
+      ],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "What is the merit of setting a fixed place for prayer?",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "How do we know that Abraham set a fixed place for prayer?",
+      "move_ids": [
+        "M3",
+        "M4",
+        "M5"
+      ]
+    }
+  ],
+  "disputes": [],
+  "terms": [
+    {
+      "term": "kove'a makom litefillato",
+      "kind": "concept",
+      "aramaic": "הקובע מקום לתפלתו",
+      "meaning_here": "Setting a fixed place for one's prayer. It is the practice Rav Huna praises and the one the Gemara traces back to Abraham.",
+      "move_ids": [
+        "M1",
+        "M3"
+      ]
+    },
+    {
+      "term": "ein amida ela tefilla",
+      "kind": "concept",
+      "aramaic": "ואין עמידה אלא תפלה",
+      "meaning_here": "\"Standing\" means prayer. This reading of the verb, supported by \"And Pinehas stood and prayed,\" lets Genesis 19:27 show that Abraham had a fixed place for prayer.",
+      "move_ids": [
+        "M5"
+      ]
+    },
+    {
+      "term": "mena lan",
+      "kind": "formula",
+      "aramaic": "מנא לן",
+      "meaning_here": "\"From where do we know?\" The Gemara asks for the scriptural source behind Rav Huna's assumption that Abraham set a fixed place for prayer.",
+      "move_ids": [
+        "M3"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "other",
+      "premise_move_ids": [],
+      "explanation": "Rav Huna's dictum, transmitted by Rabbi Ḥelbo, is stated without any reasoning. The link to 'the God of Abraham' assumes that Abraham set a fixed place for prayer. The Gemara takes up that assumption in M3 and supplies its basis in M4–M5, so within the passage the dictum's premise is grounded rather than challenged.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M3"
+      ],
+      "explanation": "This is exegesis of Genesis 19:27. 'Abraham rose in the morning to the place where he had stood' is read to mean that he went back to the very place where he had stood before. That return shows a fixed place. The verse alone shows a fixed place of 'standing'. Saying it was a place of prayer depends on M5's reading of 'standing'.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M4",
+        "M3"
+      ],
+      "explanation": "This is a lexical derasha: 'standing' means nothing other than prayer. It is proved from how the verb is used in Psalms 106:30, 'And Pinehas stood and prayed', which puts standing next to prayer. It is not a formal gezeirah shavah: no matching word in two legal contexts is used to carry a law across. It defines a term from its use elsewhere in Scripture. With this, M4's 'place where he had stood' becomes the place where he prayed, which answers M3. No move in the passage challenges it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 6b:6",
+      "target_ref": "Mishneh Torah, Prayer and the Priestly Blessing 5:6",
+      "target_work": "Mishneh Torah, Prayer and the Priestly Blessing",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 6b:6",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 19",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 6b:6",
+      "target_ref": "Shulchan Arukh, Orach Chayim 90:19",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 6b:6",
+      "target_ref": "Tur, Orach Chayim 90",
+      "target_work": "Tur",
+      "move_ids": [
+        "M1"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "The passage opens with a dictum by Rav Huna, passed on by Rabbi Ḥelbo: the God of Abraham helps anyone who sets a fixed place for his prayer. When such a person dies, he is mourned as a humble and pious disciple of Abraham our father. The Gemara's anonymous voice (stam) then asks how we know that Abraham himself set a fixed place, since the dictum assumes he did. It answers from Genesis 19:27, where Abraham rose in the morning and went \"to the place where he had stood.\" That verse shows he returned to a set place. It then reads \"standing\" as nothing other than prayer, citing Psalms 106:30, \"And Pinehas stood and prayed.\" So Abraham's fixed place was a place of prayer. No dispute arises: the passage supplies the basis for the dictum's assumption and ends without any challenge.",
+    "open_questions": [
+      "Is 'God of Abraham' in the dictum an exact parallel (the one who helped Abraham, who kept a fixed place, helps whoever does the same), or simply a common way of naming God that the Gemara then chose to ground? The stam question in M3 treats it as a substantive claim about Abraham.",
+      "Does Genesis 19:27 show a habit (a fixed place), or only one return to a particular spot? The proof depends on reading the return as evidence of a set practice.",
+      "Does the rule 'standing means nothing other than prayer' apply to every use of the verb, or only to this context? The single proof-text (Psalms 106:30) puts standing next to prayer but does not on its own define the word everywhere.",
+      "The passage does not say how 'humble and pious' in M2 connect to fixing a place for prayer."
+    ],
+    "reading_notes": [
+      "M2 is credited to Rav Huna as a continuation of M1. This rests on reading it as part of the same dictum, not as a separate statement.",
+      "The English quotes in M2 and M3 are truncated or garbled. M2's quote_en ('When he dies, say about him') leaves out the lament itself. M3's quote_en ('From where do we that...') is missing a word, probably 'know'. The Aramaic quotes carry the full sense.",
+      "In M2, 'אי עניו אי חסיד' is read as a lament ('alas, the humble one, alas, the pious one'). That reading is interpretive and depends on the translation of 'אי'.",
+      "The inference notes classify M5 as a lexical derasha, not a gezeirah shavah. That classification is the analyst's, not something the passage says.",
+      "M4 reads 'the place where he had stood' as 'the very place he stood before'. The passage cites the verse but does not explain which earlier standing it refers to, so tying it to a particular earlier episode would go beyond the text.",
+      "The codification entries (Mishneh Torah, Sefer Mitzvot Gadol, Tur, Shulchan Arukh) are only listed as later sources that take up M1. They were not analysed here and do not shape the reading of the passage."
+    ]
+  },
+  "verification": {
+    "moves": 5,
+    "verified": 5,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 3402,
+        "output": 1761,
+        "calls": 1,
+        "seconds": 15.6
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 4522,
+        "output": 600,
+        "calls": 1,
+        "seconds": 6.2
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 3992,
+        "output": 1025,
+        "calls": 1,
+        "seconds": 10.8
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 3579,
+        "output": 1405,
+        "calls": 1,
+        "seconds": 15.0
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 5,
+    "verified_moves": 5,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 0,
+    "inferences": 3,
+    "tokens_in": 15495,
+    "tokens_out": 4791,
+    "calls": 4,
+    "seconds": 41.3
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

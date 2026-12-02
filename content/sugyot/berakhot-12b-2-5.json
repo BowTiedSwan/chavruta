@@ -1,0 +1,461 @@
+{
+  "ref": "Berakhot 12b:2-5",
+  "segments": [
+    "Berakhot 12b:2",
+    "Berakhot 12b:3",
+    "Berakhot 12b:4",
+    "Berakhot 12b:5"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:27:26+00:00",
+  "topic": "Whether the conclusions of the Amida's blessings change to \"the holy King\" and \"the King of justice\" during the Ten Days between Rosh HaShana and Yom Kippur",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 12b:2",
+      "kind": "statement",
+      "speaker": "Rabba bar Ḥinnana Sava",
+      "speaker_era": "amora",
+      "quote_aramaic": "ואמר רבה בר חיננא סבא משמיה דרב כל השנה כולה אדם מתפלל האל הקדוש",
+      "quote_en": "Throughout the year a person prays The holy God",
+      "summary": "In Rav's name: all year one says 'the holy God' and 'King who loves righteousness and justice', but during the ten days from Rosh HaShana to Yom Kippur one says 'the holy King' and 'the King of justice'.",
+      "responds_to": [],
+      "cites": [
+        "Rav"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 12b:3",
+      "kind": "statement",
+      "speaker": "Rabbi Elazar",
+      "speaker_era": "amora",
+      "quote_aramaic": "ורבי אלעזר אמר אפילו אמר האל הקדוש יצא",
+      "quote_en": "Rabbi Elazar said even he said: The holy God",
+      "summary": "Rabbi Elazar disagrees: even if one says 'the holy God' during those days, he has fulfilled his obligation.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 12b:3",
+      "kind": "verse",
+      "speaker": "Rabbi Elazar",
+      "speaker_era": "amora",
+      "quote_aramaic": "שנאמר ויגבה ה׳ צבאות במשפט והאל הקדוש נקדש בצדקה",
+      "quote_en": "“And the Lord of Hosts is exalted through justice, and the holy God is sanctified through righteousness”",
+      "summary": "Rabbi Elazar cites Isaiah 5:16 as the source for his view.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [
+        "Isaiah 5:16"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 12b:3",
+      "kind": "support",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אימתי ויגבה ה׳ צבאות במשפט אלו עשרה ימים שמראש השנה ועד יום הכפורים וקאמר האל הקדוש",
+      "quote_en": "When And the Lord of Hosts is exalted through justice? during the ten days between Rosh HaShana and Yom Kippur, says: The holy God.",
+      "summary": "The verse is explained: God is exalted through justice during the Ten Days, and yet the verse still says 'the holy God', so that wording is acceptable then too.",
+      "responds_to": [
+        "M3",
+        "M2"
+      ],
+      "cites": [
+        "Isaiah 5:16"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 12b:4",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מאי הוה עלה",
+      "quote_en": "What is about this",
+      "summary": "The Gemara asks what conclusion was reached on this question.",
+      "responds_to": [
+        "M1",
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 12b:5",
+      "kind": "answer",
+      "speaker": "Rav Yosef",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רב יוסף האל הקדוש ומלך אוהב צדקה ומשפט",
+      "quote_en": "Rav Yosef said The holy God and: King Who loves righteousness and justice.",
+      "summary": "Rav Yosef holds that the usual wording, 'the holy God' and 'King who loves righteousness and justice', is kept.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 12b:5",
+      "kind": "answer",
+      "speaker": "Rabba",
+      "speaker_era": "amora",
+      "quote_aramaic": "רבה אמר המלך הקדוש והמלך המשפט",
+      "quote_en": "Rabba said The holy King and: The King of justice.",
+      "summary": "Rabba holds that during the Ten Days one says 'the holy King' and 'the King of justice'.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 12b:5",
+      "kind": "resolution",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "והלכתא כרבה",
+      "quote_en": "The halakha is with Rabba.",
+      "summary": "The passage ends by stating that the halakha follows Rabba.",
+      "responds_to": [
+        "M6",
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Must the conclusions of the third blessing and the justice blessing change to 'the holy King' / 'the King of justice' during the Ten Days, or is the year-round wording enough?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "What was the final conclusion on this question?",
+      "move_ids": [
+        "M5",
+        "M6",
+        "M7",
+        "M8"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "During the ten days between Rosh HaShana and Yom Kippur, must one change the endings to 'the holy King' and 'the King of justice', or does the year-round 'the holy God' still count?",
+      "positions": [
+        {
+          "holder": "Rav",
+          "holder_era": "amora",
+          "view": "During the Ten Days one says 'the holy King' and 'the King of justice' instead of the year-round 'the holy God' and 'King who loves righteousness and justice' (transmitted by Rabba bar Ḥinnana Sava).",
+          "move_ids": [
+            "M1"
+          ]
+        },
+        {
+          "holder": "Rabbi Elazar",
+          "holder_era": "amora",
+          "view": "Even if one says 'the holy God' during those days, he has fulfilled his obligation (yatza). Isaiah 5:16 uses 'the holy God' for the time when God is exalted through justice, which is the Ten Days.",
+          "move_ids": [
+            "M2",
+            "M3",
+            "M4"
+          ]
+        }
+      ],
+      "status": "resolved",
+      "resolution": "The Gemara asks what conclusion was reached. The same split reappears between Rav Yosef, who keeps the usual wording, and Rabba, who says 'the holy King' and 'the King of justice'. The passage closes with 'the halakha is with Rabba', whose wording matches Rav's.",
+      "resolution_move_ids": [
+        "M5",
+        "M6",
+        "M7",
+        "M8"
+      ],
+      "distinction": ""
+    },
+    {
+      "id": "D2",
+      "question": "What was the conclusion on the wording during the Ten Days?",
+      "positions": [
+        {
+          "holder": "Rav Yosef",
+          "holder_era": "amora",
+          "view": "One says 'the holy God' and 'King who loves righteousness and justice'.",
+          "move_ids": [
+            "M6"
+          ]
+        },
+        {
+          "holder": "Rabba",
+          "holder_era": "amora",
+          "view": "One says 'the holy King' and 'the King of justice'.",
+          "move_ids": [
+            "M7"
+          ]
+        }
+      ],
+      "status": "resolved",
+      "resolution": "The passage states: 'the halakha is with Rabba.'",
+      "resolution_move_ids": [
+        "M8"
+      ],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "asara yamim shebein Rosh HaShana veYom HaKippurim",
+      "kind": "concept",
+      "aramaic": "עשרה ימים שבין ראש השנה ויום הכפורים",
+      "meaning_here": "The ten days from Rosh HaShana to Yom Kippur, when the blessing endings are in question.",
+      "move_ids": [
+        "M1",
+        "M4"
+      ]
+    },
+    {
+      "term": "HaMelekh HaKadosh",
+      "kind": "concept",
+      "aramaic": "המלך הקדוש",
+      "meaning_here": "'The holy King': the ending of the third Amida blessing used during the Ten Days in place of 'the holy God'.",
+      "move_ids": [
+        "M1",
+        "M7"
+      ]
+    },
+    {
+      "term": "HaMelekh HaMishpat",
+      "kind": "concept",
+      "aramaic": "והמלך המשפט",
+      "meaning_here": "'The King of justice': the ending of the justice blessing used during the Ten Days in place of 'King who loves righteousness and justice'.",
+      "move_ids": [
+        "M1",
+        "M7"
+      ]
+    },
+    {
+      "term": "yatza",
+      "kind": "concept",
+      "aramaic": "יצא",
+      "meaning_here": "He has fulfilled his obligation. Rabbi Elazar uses it to say that the year-round wording is still valid during the Ten Days.",
+      "move_ids": [
+        "M2"
+      ]
+    },
+    {
+      "term": "mai hava ala",
+      "kind": "formula",
+      "aramaic": "מאי הוה עלה",
+      "meaning_here": "'What was concluded about it?': the Gemara's question asking for the final outcome of the dispute.",
+      "move_ids": [
+        "M5"
+      ]
+    },
+    {
+      "term": "vehilkheta",
+      "kind": "formula",
+      "aramaic": "והלכתא כרבה",
+      "meaning_here": "'And the halakha is with Rabba': the Gemara's closing statement deciding the dispute.",
+      "move_ids": [
+        "M8"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "other",
+      "premise_move_ids": [],
+      "explanation": "Rabba bar Ḥinnana Sava passes on a ruling in Rav's name: during the Ten Days the endings change to 'the holy King' and 'the King of justice'. The text gives no verse or reasoning. It stands on the authority of the transmitted tradition. Any idea that the change reflects God's kingship showing itself through judgement comes from the gloss, not from Rav.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M2",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M3",
+        "M1"
+      ],
+      "explanation": "Rabbi Elazar holds that saying 'the holy God' during the Ten Days still fulfils the obligation. He grounds this in Isaiah 5:16 (M3). M4 spells out how he reads the verse. The derivation is a reading of a verse. It is not a gezeirah shavah or any other named rule. It answers Rav's ruling in M1 by not requiring the changed wording. No move in the passage challenges the derivation itself. M8 later rules for Rabba, whose wording matches Rav's in M1, but it does not address the exegesis.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M3",
+        "M2"
+      ],
+      "explanation": "The Gemara explains the verse. 'Exalted through justice' refers to the ten days from Rosh HaShana to Yom Kippur, and in that very context the verse says 'the holy God'. So the year-round wording fits those days too. This links a phrase of the verse to a time of year and draws a liturgical point from the wording that sits next to it. That is ordinary verse exegesis, and nothing in the passage objects to it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "other",
+      "premise_move_ids": [
+        "M5"
+      ],
+      "explanation": "Rav Yosef answers the question in M5 by stating the year-round wording, 'the holy God' and 'King who loves righteousness and justice'. He gives no reason in the text. Linking his view to Rabbi Elazar's comes from the gloss only. The resolution in M8 ('the halakha is with Rabba') decides against his position, and the passage leaves that decision standing.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "other",
+      "premise_move_ids": [
+        "M5"
+      ],
+      "explanation": "Rabba answers the question in M5 with the changed wording, 'the holy King' and 'the King of justice'. He gives no reason in the text. His wording is the same as Rav's in M1, but the text does not cite Rav. The resolution in M8 accepts his position.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M8",
+      "kind": "other",
+      "premise_move_ids": [
+        "M6",
+        "M7"
+      ],
+      "explanation": "The anonymous voice of the Gemara closes the dispute between Rav Yosef and Rabba with a decision formula, 'the halakha is with Rabba'. It gives no argument. It simply decides between the two stated positions, which is the Talmud's own standard way of closing a dispute.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 12b:2",
+      "target_ref": "Mishneh Torah, Prayer and the Priestly Blessing 2:18",
+      "target_work": "Mishneh Torah, Prayer and the Priestly Blessing",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 12b:2",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 19",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 12b:2",
+      "target_ref": "Shulchan Arukh, Orach Chayim 118:1",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 12b:2",
+      "target_ref": "Tur, Orach Chayim 118",
+      "target_work": "Tur",
+      "move_ids": [
+        "M1"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "The passage asks whether, during the ten days from Rosh HaShana to Yom Kippur, the endings of the Amida's blessings must change from 'the holy God' and 'King who loves righteousness and justice' to 'the holy King' and 'the King of justice'. Rabba bar Ḥinnana Sava reports in Rav's name that during those days one says the changed wording. Rabbi Elazar replies that even someone who says 'the holy God' has fulfilled his obligation. He bases this on Isaiah 5:16. The Gemara reads that verse as follows: God is 'exalted through justice' during the Ten Days, and in that same verse He is still called 'the holy God'. The Gemara then asks what the conclusion was. Rav Yosef keeps the usual wording and Rabba gives the changed wording. The passage closes with its own formula, 'the halakha is with Rabba', whose wording matches the tradition from Rav.",
+    "open_questions": [
+      "Do Rav and Rabbi Elazar really disagree? Rav describes how one prays during the Ten Days. Rabbi Elazar's 'even if he said… he has fulfilled his obligation' looks like it addresses someone who has already used the wrong wording. The two statements might fit together: change the wording if you can, but you are still covered if you didn't. Rabba's answer might likewise be about what one should say, not about whether a lapse invalidates the prayer.",
+      "Rav Yosef and Rabba answer the question 'what is the conclusion about this', but the text does not tie either of them to Rav or to Rabbi Elazar. Lining Rav Yosef up with Rabbi Elazar, and Rabba with Rav, is an inference from matching wording. The passage never says so.",
+      "Does 'the halakha is with Rabba' settle only which wording to use, or does it also settle whether 'the holy God' still counts once it has been said? The passage does not say."
+    ],
+    "reading_notes": []
+  },
+  "verification": {
+    "moves": 8,
+    "verified": 8,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 3930,
+        "output": 2541,
+        "calls": 1,
+        "seconds": 19.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 5716,
+        "output": 1652,
+        "calls": 1,
+        "seconds": 14.8
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 5186,
+        "output": 1826,
+        "calls": 1,
+        "seconds": 18.3
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 5523,
+        "output": 1884,
+        "calls": 1,
+        "seconds": 19.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 8,
+    "verified_moves": 8,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 2,
+    "inferences": 6,
+    "tokens_in": 20355,
+    "tokens_out": 7903,
+    "calls": 4,
+    "seconds": 57.8
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

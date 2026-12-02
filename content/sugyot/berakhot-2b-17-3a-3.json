@@ -1,0 +1,553 @@
+{
+  "ref": "Berakhot 2b:17-3a:3",
+  "segments": [
+    "Berakhot 2b:17",
+    "Berakhot 2b:18",
+    "Berakhot 2b:19",
+    "Berakhot 3a:1",
+    "Berakhot 3a:2",
+    "Berakhot 3a:3"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:00:25+00:00",
+  "topic": "How Rabbi Meir answers Rabbi Yehuda's objection about the priests' immersion, and how the Gemara reconciles conflicting rulings attributed to Rabbi Meir and to Rabbi Eliezer on when the evening Shema may first be recited",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 2b:17",
+      "kind": "challenge",
+      "speaker": "Rabbi Yehuda",
+      "speaker_era": "tanna",
+      "quote_aramaic": "אמר ליה רבי יהודה והלא כהנים מבעוד יום הם טובלים",
+      "quote_en": "Rabbi Yehuda said Do the priests not immerse themselves during the day?",
+      "summary": "The Gemara quotes a baraita in which Rabbi Yehuda objects to Rabbi Meir that the priests immerse while it is still day, so their immersion cannot mark the start of the evening Shema.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 2b:18",
+      "kind": "statement",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "שפיר קאמר ליה רבי יהודה לרבי מאיר",
+      "quote_en": "What Rabbi Yehuda said to Rabbi Meir seems correct,",
+      "summary": "The Gemara says Rabbi Yehuda's objection seems correct, which leaves open how Rabbi Meir could answer it.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 2b:19",
+      "kind": "answer",
+      "speaker": "Rabbi Meir",
+      "speaker_era": "tanna",
+      "quote_aramaic": "ורבי מאיר הכי קאמר ליה מי סברת דאנא אבין השמשות דידך קא אמינא אנא אבין השמשות דרבי יוסי קא אמינא",
+      "quote_en": "Rabbi Meir said as follows Do you maintain that I am speaking of your twilight? I am speaking of Rabbi Yosei’s twilight,",
+      "summary": "The Gemara gives Rabbi Meir's reply: he means Rabbi Yosei's definition of twilight, not Rabbi Yehuda's, so the immersion he has in mind is not during the day.",
+      "responds_to": [
+        "M1",
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 2b:19",
+      "kind": "support",
+      "speaker": "Rabbi Yosei",
+      "speaker_era": "tanna",
+      "quote_aramaic": "דאמר רבי יוסי בין השמשות כהרף עין זה נכנס וזה יוצא ואי אפשר לעמוד עליו",
+      "quote_en": "as Rabbi Yosei said: Twilight is like the blink of an eye; begins and ends and it is impossible to quantify.",
+      "summary": "Rabbi Yosei's view is cited as backing: twilight lasts only the blink of an eye and cannot be measured.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 3a:1",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "קשיא דרבי מאיר אדרבי מאיר",
+      "quote_en": "Rabbi Meir contradict Rabbi Meir",
+      "summary": "The Gemara raises a contradiction between two statements attributed to Rabbi Meir about when the evening Shema begins.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 3a:1",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "תרי תנאי אליבא דרבי מאיר",
+      "quote_en": "Two tanna’im, in accordance with Rabbi Meir’s",
+      "summary": "The Gemara answers that two tanna'im transmitted Rabbi Meir's view differently.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 3a:2",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "קשיא דרבי אליעזר אדרבי אליעזר",
+      "quote_en": "of Rabbi Eliezer contradicts of Rabbi Eliezer",
+      "summary": "The Gemara likewise raises a contradiction between two statements attributed to Rabbi Eliezer.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 3a:3",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "תרי תנאי אליבא דרבי אליעזר",
+      "quote_en": "two in accordance with Rabbi Eliezer’s",
+      "summary": "First answer: two tanna'im transmitted Rabbi Eliezer's view differently.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 3a:3",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ואיבעית אימא רישא לאו רבי אליעזר היא",
+      "quote_en": "or if you wish, say the first clause is not Rabbi Eliezer’s",
+      "summary": "Second answer: the first clause of the Mishnah is not Rabbi Eliezer's at all, so the two statements do not clash.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "How can Rabbi Meir answer Rabbi Yehuda's objection that the priests immerse while it is still day?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "How can the two conflicting statements attributed to Rabbi Meir be reconciled?",
+      "move_ids": [
+        "M5",
+        "M6"
+      ]
+    },
+    {
+      "id": "T3",
+      "question": "How can the two conflicting statements attributed to Rabbi Eliezer be reconciled?",
+      "move_ids": [
+        "M7",
+        "M8",
+        "M9"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "Can the priests' immersion mark the start of the time for the evening Shema, given Rabbi Yehuda's objection that the priests immerse while it is still day?",
+      "positions": [
+        {
+          "holder": "Rabbi Yehuda",
+          "holder_era": "tanna",
+          "view": "The priests immerse while it is still day, so their immersion cannot mark the start of the evening Shema.",
+          "move_ids": [
+            "M1",
+            "M2"
+          ]
+        },
+        {
+          "holder": "Rabbi Meir",
+          "holder_era": "tanna",
+          "view": "The objection does not apply. He means twilight as Rabbi Yosei defines it, not as Rabbi Yehuda does, so the immersion he has in mind is not during the day.",
+          "move_ids": [
+            "M3",
+            "M4"
+          ]
+        }
+      ],
+      "status": "reconciled_by_distinction",
+      "resolution": "The Gemara first grants that Rabbi Yehuda's objection seems correct. It then answers for Rabbi Meir that he was speaking of Rabbi Yosei's twilight, which removes the objection. The passage does not decide which definition of twilight is right.",
+      "resolution_move_ids": [
+        "M2",
+        "M3",
+        "M4"
+      ],
+      "distinction": "Rabbi Yehuda's objection uses his own definition of twilight. Rabbi Meir's statement assumes Rabbi Yosei's definition, under which twilight is only the blink of an eye."
+    },
+    {
+      "id": "D2",
+      "question": "How should twilight (bein hashemashot) be defined?",
+      "positions": [
+        {
+          "holder": "Rabbi Yehuda",
+          "holder_era": "tanna",
+          "view": "Twilight follows his own definition (\"your twilight\"). By that definition the priests' immersion falls during the day.",
+          "move_ids": [
+            "M1",
+            "M3"
+          ]
+        },
+        {
+          "holder": "Rabbi Yosei",
+          "holder_era": "tanna",
+          "view": "Twilight is like the blink of an eye: one begins and the other ends, and it cannot be measured.",
+          "move_ids": [
+            "M4"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The passage uses this disagreement to answer for Rabbi Meir. It does not decide between Rabbi Yehuda's twilight and Rabbi Yosei's.",
+      "resolution_move_ids": [
+        "M3",
+        "M4"
+      ],
+      "distinction": ""
+    },
+    {
+      "id": "D3",
+      "question": "How can two contradictory statements attributed to Rabbi Meir about when the evening Shema begins be reconciled?",
+      "positions": [
+        {
+          "holder": "Rabbi Meir",
+          "holder_era": "tanna",
+          "view": "One tradition of Rabbi Meir's view on when the evening Shema begins, as one tanna transmits it.",
+          "move_ids": [
+            "M5",
+            "M6"
+          ]
+        },
+        {
+          "holder": "Rabbi Meir",
+          "holder_era": "tanna",
+          "view": "A different tradition of Rabbi Meir's view on when the evening Shema begins, as another tanna transmits it.",
+          "move_ids": [
+            "M5",
+            "M6"
+          ]
+        }
+      ],
+      "status": "resolved",
+      "resolution": "The Gemara says that two tanna'im transmitted Rabbi Meir's view differently. The contradiction lies between the people passing on his view, not in Rabbi Meir himself.",
+      "resolution_move_ids": [
+        "M6"
+      ],
+      "distinction": ""
+    },
+    {
+      "id": "D4",
+      "question": "How can two contradictory statements attributed to Rabbi Eliezer about when the evening Shema begins be reconciled?",
+      "positions": [
+        {
+          "holder": "Rabbi Eliezer",
+          "holder_era": "tanna",
+          "view": "The view attributed to Rabbi Eliezer in the first clause of the Mishnah.",
+          "move_ids": [
+            "M7",
+            "M9"
+          ]
+        },
+        {
+          "holder": "Rabbi Eliezer",
+          "holder_era": "tanna",
+          "view": "The other, conflicting statement attributed to Rabbi Eliezer.",
+          "move_ids": [
+            "M7",
+            "M8"
+          ]
+        }
+      ],
+      "status": "resolved",
+      "resolution": "The Gemara gives two answers. First, two tanna'im transmitted Rabbi Eliezer's view differently. Alternatively (ve-i ba'it eima), the first clause of the Mishnah is not Rabbi Eliezer's at all, so the two statements do not clash. The passage does not choose between these answers.",
+      "resolution_move_ids": [
+        "M8",
+        "M9"
+      ],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "bein hashemashot",
+      "kind": "concept",
+      "aramaic": "בין השמשות",
+      "meaning_here": "Twilight, the period between day and night. Rabbi Yehuda and Rabbi Yosei define it differently, and Rabbi Meir's answer depends on which definition is used.",
+      "move_ids": [
+        "M3",
+        "M4"
+      ]
+    },
+    {
+      "term": "ke-heref ayin",
+      "kind": "concept",
+      "aramaic": "כהרף עין",
+      "meaning_here": "\"Like the blink of an eye\": Rabbi Yosei's description of twilight as a moment too short to measure.",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "term": "mi-be'od yom",
+      "kind": "concept",
+      "aramaic": "מבעוד יום",
+      "meaning_here": "\"While it is still day\": Rabbi Yehuda's claim about when the priests immerse.",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "term": "tevilat kohanim",
+      "kind": "concept",
+      "aramaic": "כהנים מבעוד יום הם טובלים",
+      "meaning_here": "The priests' immersion, which Rabbi Meir uses to mark the start of the time for the evening Shema.",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "term": "kashya de-X a-de-X",
+      "kind": "formula",
+      "aramaic": "קשיא דרבי מאיר אדרבי מאיר",
+      "meaning_here": "A challenge that one sage's statement contradicts another statement by the same sage.",
+      "move_ids": [
+        "M5",
+        "M7"
+      ]
+    },
+    {
+      "term": "trei tannai aliba de-X",
+      "kind": "formula",
+      "aramaic": "תרי תנאי אליבא דרבי מאיר",
+      "meaning_here": "\"Two tanna'im according to X\": answers a contradiction by saying that two transmitters reported the sage's view differently.",
+      "move_ids": [
+        "M6",
+        "M8"
+      ]
+    },
+    {
+      "term": "i ba'it eima",
+      "kind": "formula",
+      "aramaic": "ואיבעית אימא",
+      "meaning_here": "Introduces a second, alternative answer to the contradiction in Rabbi Eliezer's statements.",
+      "move_ids": [
+        "M9"
+      ]
+    },
+    {
+      "term": "reisha lav X hi",
+      "kind": "formula",
+      "aramaic": "רישא לאו רבי אליעזר היא",
+      "meaning_here": "Answers the contradiction by saying the first clause of the Mishnah is not Rabbi Eliezer's at all.",
+      "move_ids": [
+        "M9"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "sevara",
+      "premise_move_ids": [],
+      "explanation": "Rabbi Yehuda's objection rests on reasoning about the facts. If the priests immerse while it is still day, their immersion cannot mark the start of the time for the evening Shema. The objection is not left standing, because M3 answers it, so it is not marked contested.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M2",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "The Gemara's own judgement: it agrees that Rabbi Yehuda's objection is reasonable, which sets up the need for Rabbi Meir's reply.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M1",
+        "M2",
+        "M4"
+      ],
+      "explanation": "Rabbi Meir answers by redefining the key term. The objection only works if twilight means what Rabbi Yehuda says it means. If twilight is understood as Rabbi Yosei defines it, the immersion Rabbi Meir has in mind is not during the day. The answer depends on the tannaitic definition quoted in M4.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [],
+      "explanation": "A tannaitic statement of Rabbi Yosei is quoted: twilight is like the blink of an eye and cannot be measured. This gives Rabbi Meir's reply its basis in an accepted authority.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "contradiction_between_sources",
+      "premise_move_ids": [],
+      "explanation": "The Gemara sets two statements attributed to Rabbi Meir against each other on when the evening Shema begins.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "other",
+      "premise_move_ids": [
+        "M5"
+      ],
+      "explanation": "The contradiction is resolved by attribution. Two tanna'im reported Rabbi Meir's view differently, so the conflict lies between the reports, not within Rabbi Meir's own view. The passage accepts this resolution without further challenge.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "contradiction_between_sources",
+      "premise_move_ids": [],
+      "explanation": "In the same way, the Gemara sets two statements attributed to Rabbi Eliezer against each other.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M8",
+      "kind": "other",
+      "premise_move_ids": [
+        "M7"
+      ],
+      "explanation": "First resolution, by attribution: two tanna'im reported Rabbi Eliezer's view differently. The passage leaves this answer unchallenged, offering M9 as an alternative ('or if you wish'), not as a rejection.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "other",
+      "premise_move_ids": [
+        "M7"
+      ],
+      "explanation": "Second resolution, which splits the source. The first clause is said not to be Rabbi Eliezer's, so only the remaining part is his and no contradiction is left. This narrows who said which part of the source rather than limiting it to a particular case, so it is classified as 'other' and not as ukimta. It stands as an equally valid alternative to M8.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "The passage first takes up an objection Rabbi Yehuda raises against Rabbi Meir, quoted from a baraita. Rabbi Yehuda points out that the priests immerse while it is still day, so their immersion cannot mark when the evening Shema may first be recited. The Gemara grants that the objection seems correct. It then explains that Rabbi Meir meant twilight as Rabbi Yosei defines it, not as Rabbi Yehuda does. Rabbi Yosei says twilight is like the blink of an eye and cannot be measured. That removes the objection without deciding which definition of twilight is right. Next the Gemara points out that two statements attributed to Rabbi Meir contradict each other. It resolves this by saying two tanna'im passed on his view differently. It then finds the same kind of contradiction in statements attributed to Rabbi Eliezer and gives two answers side by side: either two tanna'im passed on his view differently, or the first clause of the Mishnah is not his at all. The passage does not choose between these two answers.",
+    "open_questions": [
+      "The analysis does not say what the two conflicting statements attributed to Rabbi Meir actually rule, or the two attributed to Rabbi Eliezer. They are only described as being about when the evening Shema begins, so the size of each contradiction cannot be judged from the analysis alone.",
+      "Rabbi Yehuda's own definition of twilight ('your twilight') is mentioned but never spelled out. So it is unclear exactly how his definition puts the priests' immersion during the day.",
+      "It is not stated exactly how Rabbi Yosei's 'blink of an eye' twilight places the immersion Rabbi Meir has in mind outside the day. One possibility is that the immersion counts as effectively at nightfall, but this is a reconstruction.",
+      "If the first clause of the Mishnah is not Rabbi Eliezer's (the second answer), the analysis does not say whose it is.",
+      "The passage leaves both answers to the Rabbi Eliezer contradiction standing. It does not say whether one is preferred."
+    ],
+    "reading_notes": [
+      "Speaker for the reply: 'Rabbi Meir said as follows' (הכי קאמר ליה) is the Gemara explaining what Rabbi Meir meant. Listing Rabbi Meir as the speaker of the reply follows the wording, but the answer is the anonymous Gemara voice's reconstruction, not something Rabbi Meir is quoted as saying directly.",
+      "Translation of שפיר קאמר: 'What Rabbi Yehuda said to Rabbi Meir seems correct' grants the objection's force so that the Gemara can then answer it. It is not a final endorsement of Rabbi Yehuda. Reading it as a ruling for him would misread the flow of the argument.",
+      "Rabbi Yosei's wording: the English 'begins and ends' compresses the Aramaic זה נכנס וזה יוצא (literally 'this enters and this leaves'). This is probably day leaving and night arriving, but that identification is interpretive.",
+      "Status labels: the Rabbi Meir–Rabbi Yehuda exchange is labelled 'reconciled by distinction'. The distinction is a matter of which definition of twilight is assumed, not a difference of cases. The underlying disagreement over twilight (Rabbi Yehuda against Rabbi Yosei) is marked as still standing, because the passage only uses it and does not settle it.",
+      "Both answers that 'two tanna'im transmitted his view differently' treat the conflict as one between the people reporting the view, not a conflict within the sage's own position. Putting both sides of each of these disputes under the same sage reflects that the conflict is between reports, not two real holders of opposing views.",
+      "Classifying the second answer for Rabbi Eliezer ('the first clause is not Rabbi Eliezer's') as 'other' rather than as a limiting of the source to a particular case is a judgement call. It reassigns who said that clause instead of narrowing the case it covers.",
+      "Speaker era: Rabbi Yehuda's objection is marked as tannaitic because the Gemara quotes it from a baraita. The 'seems correct' remark and the answers about the two tanna'im are the anonymous Gemara voice."
+    ]
+  },
+  "verification": {
+    "moves": 9,
+    "verified": 9,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 4453,
+        "output": 2903,
+        "calls": 1,
+        "seconds": 21.8
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 6550,
+        "output": 3192,
+        "calls": 1,
+        "seconds": 28.4
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 6020,
+        "output": 1620,
+        "calls": 1,
+        "seconds": 14.8
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 6385,
+        "output": 2040,
+        "calls": 1,
+        "seconds": 19.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 9,
+    "verified_moves": 9,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 4,
+    "inferences": 9,
+    "tokens_in": 23408,
+    "tokens_out": 9755,
+    "calls": 4,
+    "seconds": 69.7
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

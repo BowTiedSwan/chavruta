@@ -1,0 +1,649 @@
+{
+  "ref": "Berakhot 11a:15-23",
+  "segments": [
+    "Berakhot 11a:15",
+    "Berakhot 11a:16",
+    "Berakhot 11a:17",
+    "Berakhot 11a:18",
+    "Berakhot 11a:19",
+    "Berakhot 11a:20",
+    "Berakhot 11a:21",
+    "Berakhot 11a:22",
+    "Berakhot 11a:23"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:25:20+00:00",
+  "topic": "Beit Hillel's view that Shema may be recited in any position, the incident of Rabbi Yishmael and Rabbi Elazar ben Azarya, and the status of one who follows Beit Shammai's ruling",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 11a:15",
+      "kind": "baraita",
+      "speaker": "Beit Hillel",
+      "speaker_era": "tanna",
+      "quote_aramaic": "בית הלל אומרים עומדין וקורין יושבין וקורין ומטין וקורין",
+      "quote_en": "Beit Hillel say: Standing and reciting, sitting and reciting, reclining and reciting",
+      "summary": "A baraita gives Beit Hillel's view that Shema may be recited standing, sitting, reclining, walking or working.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 11a:15",
+      "kind": "story",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "ומעשה ברבי ישמעאל ורבי אלעזר בן עזריה שהיו מסובין במקום אחד",
+      "quote_en": "And an incident Rabbi Yishmael and Rabbi Elazar ben Azarya, were reclining in one place",
+      "summary": "A story: when the time for Shema came, Rabbi Elazar ben Azarya, who had been upright, reclined, and Rabbi Yishmael, who had been reclining, sat upright.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 11a:15",
+      "kind": "challenge",
+      "speaker": "Rabbi Elazar ben Azarya",
+      "speaker_era": "tanna",
+      "quote_aramaic": "ישמעאל אחי אמשול לך משל למה הדבר דומה",
+      "quote_en": "Yishmael, my brother, I will tell you a parable to which this is similar.",
+      "summary": "Rabbi Elazar ben Azarya objects with a parable about a man whose beard is praised, complaining that Rabbi Yishmael always does the opposite of what he does.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 11a:16",
+      "kind": "answer",
+      "speaker": "Rabbi Yishmael",
+      "speaker_era": "tanna",
+      "quote_aramaic": "אני עשיתי כדברי בית הלל ואתה עשית כדברי בית שמאי ולא עוד אלא שמא יראו התלמידים",
+      "quote_en": "I acted in accordance with Beit Hillel, while you acted in accordance with Beit Shammai.",
+      "summary": "Rabbi Yishmael answers that he followed Beit Hillel while Rabbi Elazar followed Beit Shammai, and adds that he feared the students would see and fix the halakha for generations.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 11a:17",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מאי ולא עוד",
+      "quote_en": "What is And furthermore?",
+      "summary": "The Gemara asks why Rabbi Yishmael needed the extra reason introduced by 'and furthermore'.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 11a:18",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "הני מילי דמטה ואתא מעיקרא אבל הכא כיון דעד השתא הוית זקוף והשתא מוטה",
+      "quote_en": "this only applies when one had already been reclining originally, However, here, since until now he had been upright, and now he is reclined,",
+      "summary": "The Gemara answers by distinguishing cases: Beit Hillel allow reclining only for someone already reclining. Shifting from upright to reclining would make students think the halakha follows Beit Shammai, so the extra reason was needed.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 11a:19",
+      "kind": "statement",
+      "speaker": "Rav Yeḥezkel",
+      "speaker_era": "amora",
+      "quote_aramaic": "תני רב יחזקאל עשה כדברי בית שמאי עשה כדברי בית הלל עשה",
+      "quote_en": "Rav Yeḥezkel taught: One who acted in accordance with Beit Shammai acted in accordance with Beit Hillel acted",
+      "summary": "Rav Yeḥezkel teaches that one who acted according to Beit Shammai has acted validly, just like one who followed Beit Hillel.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 11a:20",
+      "kind": "statement",
+      "speaker": "Rav Yosef",
+      "speaker_era": "amora",
+      "quote_aramaic": "רב יוסף אמר עשה כדברי בית שמאי לא עשה ולא כלום",
+      "quote_en": "Rav Yosef said: One who acts in accordance with Beit Shammai has done nothing",
+      "summary": "Rav Yosef disagrees: one who acts according to Beit Shammai has accomplished nothing.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 11a:20",
+      "kind": "mishnah",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "דתנן מי שהיה ראשו ורובו בסוכה ושלחנו בתוך הבית בית שמאי פוסלין ובית הלל מכשירין",
+      "quote_en": "as we learned One who had his head and most of his in the sukka, and his table inside the house, Beit Shammai invalidate And Beit Hillel validate",
+      "summary": "As a source for his view, Rav Yosef cites a mishna about sukka: if a man has his head and most of his body in the sukka and his table in the house, Beit Shammai invalidate it and Beit Hillel validate it.",
+      "responds_to": [
+        "M8"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 11a:21",
+      "kind": "story",
+      "speaker": "Beit Hillel",
+      "speaker_era": "tanna",
+      "quote_aramaic": "מעשה שהלכו זקני בית שמאי וזקני בית הלל לבקר את רבי יוחנן בן החורנית",
+      "quote_en": "There was an incident where the elders of Beit Shammai and the elders of Beit Hillel went to visit Rabbi Yoḥanan ben HaḤoranit.",
+      "summary": "Beit Hillel offer as proof an incident in which the elders of both schools found Rabbi Yoḥanan ben HaḤoranit sitting this way and said nothing to him.",
+      "responds_to": [
+        "M9"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 11a:22",
+      "kind": "refutation",
+      "speaker": "Beit Shammai",
+      "speaker_era": "tanna",
+      "quote_aramaic": "ומשם ראיה אף הם אמרו לו אם כן היית נוהג לא קיימת מצות סוכה מימיך",
+      "quote_en": "And proof from there? they said to him If you have been act in this manner, you have never in your life fulfilled the mitzva of sukka.",
+      "summary": "Beit Shammai reject the proof: they did speak to him, saying that if he always acted this way he had never fulfilled the mitzva of sukka. This supports Rav Yosef's view that acting against the accepted opinion achieves nothing.",
+      "responds_to": [
+        "M10"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M12",
+      "segment_ref": "Berakhot 11a:23",
+      "kind": "statement",
+      "speaker": "Rav Naḥman bar Yitzḥak",
+      "speaker_era": "amora",
+      "quote_aramaic": "רב נחמן בר יצחק אמר עשה כדברי בית שמאי חייב מיתה",
+      "quote_en": "Rav Naḥman bar Yitzḥak stated One who acted in accordance with Beit Shammai is liable to death",
+      "summary": "Rav Naḥman bar Yitzḥak takes the strongest position: one who acts according to Beit Shammai is liable to death.",
+      "responds_to": [
+        "M7",
+        "M8"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M13",
+      "segment_ref": "Berakhot 11a:23",
+      "kind": "mishnah",
+      "speaker": "Rabbi Tarfon",
+      "speaker_era": "tanna",
+      "quote_aramaic": "אמר רבי טרפון אני הייתי בא בדרך והטתי לקרות כדברי בית שמאי וסכנתי בעצמי מפני הלסטים",
+      "quote_en": "Rabbi Tarfon said I was coming on the road reclined to recite in accordance with the statement of Beit Shammai. I endangered myself due to the highwaymen",
+      "summary": "As a source, Rav Naḥman bar Yitzḥak cites the mishna in which Rabbi Tarfon says he reclined on the road to recite Shema as Beit Shammai require and put himself in danger from highwaymen.",
+      "responds_to": [
+        "M12"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M14",
+      "segment_ref": "Berakhot 11a:23",
+      "kind": "support",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "אמרו לו כדאי היית לחוב בעצמך שעברת על דברי בית הלל",
+      "quote_en": "said to him: You deserved liable with your life, as you transgressed the statement of Beit Hillel.",
+      "summary": "The response to Rabbi Tarfon, that he deserved to forfeit his life for transgressing Beit Hillel's words, supports Rav Naḥman bar Yitzḥak's view.",
+      "responds_to": [
+        "M13",
+        "M12"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "May Shema be recited in any position according to Beit Hillel, and why did Rabbi Yishmael sit upright when Rabbi Elazar ben Azarya reclined?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "What is the status of someone who acts according to Beit Shammai: valid, void, or liable to death?",
+      "move_ids": [
+        "M7",
+        "M8",
+        "M9",
+        "M10",
+        "M11",
+        "M12",
+        "M13",
+        "M14"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "What is the status of someone who acts according to Beit Shammai against Beit Hillel?",
+      "positions": [
+        {
+          "holder": "Rav Yeḥezkel",
+          "holder_era": "amora",
+          "view": "His action is valid. Acting according to Beit Shammai counts, just as acting according to Beit Hillel does.",
+          "move_ids": [
+            "M7"
+          ]
+        },
+        {
+          "holder": "Rav Yosef",
+          "holder_era": "amora",
+          "view": "He has done nothing. He supports this with the sukka mishna and Beit Shammai's reply, 'you have never fulfilled the mitzva of sukka'.",
+          "move_ids": [
+            "M8",
+            "M9",
+            "M10",
+            "M11"
+          ]
+        },
+        {
+          "holder": "Rav Naḥman bar Yitzḥak",
+          "holder_era": "amora",
+          "view": "He is liable to death. He supports this with the mishna in which Rabbi Tarfon was told he deserved to forfeit his life for transgressing Beit Hillel's words.",
+          "move_ids": [
+            "M12",
+            "M13",
+            "M14"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The passage gives all three views with their sources and does not decide between them.",
+      "resolution_move_ids": [],
+      "distinction": ""
+    },
+    {
+      "id": "D2",
+      "question": "If a man has his head and most of his body in the sukka and his table inside the house, is his sukka valid?",
+      "positions": [
+        {
+          "holder": "Beit Shammai",
+          "holder_era": "tanna",
+          "view": "Invalid. They reject the proof from the incident, saying the elders told Rabbi Yoḥanan ben HaḤoranit he had never fulfilled the mitzva of sukka.",
+          "move_ids": [
+            "M9",
+            "M11"
+          ]
+        },
+        {
+          "holder": "Beit Hillel",
+          "holder_era": "tanna",
+          "view": "Valid. They cite the incident in which the elders of both schools said nothing to Rabbi Yoḥanan ben HaḤoranit.",
+          "move_ids": [
+            "M9",
+            "M10"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "Beit Shammai have the last word against Beit Hillel's proof. Here the passage uses the exchange to support Rav Yosef, not to rule on sukka.",
+      "resolution_move_ids": [
+        "M11"
+      ],
+      "distinction": ""
+    },
+    {
+      "id": "D3",
+      "question": "Was Rabbi Yishmael right to sit upright for Shema when Rabbi Elazar ben Azarya reclined?",
+      "positions": [
+        {
+          "holder": "Rabbi Elazar ben Azarya",
+          "holder_era": "tanna",
+          "view": "Rabbi Yishmael was simply doing the opposite of whatever he did, like the man in the beard parable.",
+          "move_ids": [
+            "M3"
+          ]
+        },
+        {
+          "holder": "Rabbi Yishmael",
+          "holder_era": "tanna",
+          "view": "He followed Beit Hillel, while Rabbi Elazar followed Beit Shammai. He also feared that the students would see and fix the halakha for generations.",
+          "move_ids": [
+            "M4"
+          ]
+        }
+      ],
+      "status": "resolved",
+      "resolution": "Rabbi Yishmael's justification stands. The Gemara explains his 'and furthermore': Beit Hillel allow reclining only for someone already reclining. Shifting from upright to reclining would lead the students to conclude the halakha follows Beit Shammai, so he had to sit upright.",
+      "resolution_move_ids": [
+        "M4",
+        "M5",
+        "M6"
+      ],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "keriat shema",
+      "kind": "concept",
+      "aramaic": "זמן קריאת שמע",
+      "meaning_here": "The time to recite Shema. The question is what body posture is required during the recitation.",
+      "move_ids": [
+        "M2"
+      ]
+    },
+    {
+      "term": "mutin / zakuf",
+      "kind": "concept",
+      "aramaic": "ומטין וקורין",
+      "meaning_here": "Reciting while reclining. Beit Hillel include it among the acceptable postures, in contrast to sitting upright (zakuf).",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M6"
+      ]
+    },
+    {
+      "term": "yikbe'u halakha ledorot",
+      "kind": "concept",
+      "aramaic": "ויקבעו הלכה לדורות",
+      "meaning_here": "The worry that students will treat a sage's conduct as precedent and fix the halakha for future generations.",
+      "move_ids": [
+        "M4",
+        "M6"
+      ]
+    },
+    {
+      "term": "mata ve-ata me-ikara",
+      "kind": "concept",
+      "aramaic": "דמטה ואתא מעיקרא",
+      "meaning_here": "Someone already reclining from before. On the Gemara's reading, Beit Hillel's permission to recline is limited to this case.",
+      "move_ids": [
+        "M6"
+      ]
+    },
+    {
+      "term": "lo asah velo kelum",
+      "kind": "concept",
+      "aramaic": "לא עשה ולא כלום",
+      "meaning_here": "'Has done nothing': acting according to Beit Shammai does not count as fulfilling the obligation.",
+      "move_ids": [
+        "M8"
+      ]
+    },
+    {
+      "term": "rosho verubo basukka",
+      "kind": "concept",
+      "aramaic": "ראשו ורובו בסוכה",
+      "meaning_here": "Having one's head and most of one's body in the sukka while the table is in the house. Beit Shammai and Beit Hillel dispute whether this is valid.",
+      "move_ids": [
+        "M9",
+        "M10"
+      ]
+    },
+    {
+      "term": "chayav mita",
+      "kind": "concept",
+      "aramaic": "חייב מיתה",
+      "meaning_here": "Liable to death. This is Rav Naḥman bar Yitzḥak's view of someone who acts according to Beit Shammai.",
+      "move_ids": [
+        "M12",
+        "M14"
+      ]
+    },
+    {
+      "term": "hani milei ... aval hakha",
+      "kind": "formula",
+      "aramaic": "הני מילי דמטה ואתא מעיקרא אבל הכא",
+      "meaning_here": "Limiting formula: 'this applies only to X, but here...'. It separates Beit Hillel's permission from Rabbi Elazar ben Azarya's change of posture.",
+      "move_ids": [
+        "M6"
+      ]
+    },
+    {
+      "term": "umisham ra'aya",
+      "kind": "formula",
+      "aramaic": "ומשם ראיה",
+      "meaning_here": "'Is there proof from there?': Beit Shammai rejecting Beit Hillel's proof from the incident.",
+      "move_ids": [
+        "M11"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M3",
+      "kind": "other",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "Rabbi Elazar ben Azarya argues by parable (mashal), not by deriving a halakha. He compares Rabbi Yishmael to a man who grows his beard only to spite those who cut theirs. He reads the reversed postures in the story (M2) as deliberate contrariness. The objection is about motive and conduct, not about the law of reciting Shema, and Rabbi Yishmael answers it in M4.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M1",
+        "M3"
+      ],
+      "explanation": "Rabbi Yishmael justifies sitting upright by pointing to the accepted position of Beit Hillel, given in the baraita M1: Shema may be recited in any position. He says he acted as Beit Hillel hold and that Rabbi Elazar acted as Beit Shammai hold. He then adds a practical reason ('and furthermore'): the students might see and fix the halakha for generations. The first reason rests on an authoritative source. The second is a reason of his own.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "ukimta",
+      "premise_move_ids": [
+        "M1",
+        "M4",
+        "M5"
+      ],
+      "explanation": "The question in M5 asks why the extra reason was needed. The Gemara answers by limiting the scope of Beit Hillel's permission to recline (M1): it covers someone who was already reclining. Here the change from upright to reclining would look like adopting Beit Shammai's view, so the concern about the students became necessary. This is a distinction of cases, not a contradiction. It resolves the question about why 'and furthermore' was needed.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [],
+      "explanation": "Rav Yeḥezkel passes on a taught tradition (introduced by 'tanei'): one who acts like Beit Shammai has acted, just as one who acts like Beit Hillel has. The passage gives no derivation beyond the tradition itself. Rav Yosef (M8) explicitly disputes it, and Rav Naḥman bar Yitzḥak (M12) goes further against it. Neither objection is answered on Rav Yeḥezkel's behalf in this passage.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M8",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M9",
+        "M10",
+        "M11"
+      ],
+      "explanation": "Rav Yosef rests his view that acting like Beit Shammai 'has done nothing' on the sukka mishna (M9) and on the exchange it contains. Beit Hillel cite the incident with Rabbi Yoḥanan ben HaḤoranit (M10). Beit Shammai reply (M11) that the elders did speak to him: he had never fulfilled the mitzva of sukka. The text quotes only the source. The step from Beit Shammai saying that a non-conforming act is void to the same rule applying to anyone who departs from Beit Hillel's accepted view is left implicit. The mapping is the reader's (and the gloss's) reconstruction. Within the passage nobody challenges the proof itself.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M11",
+      "kind": "other",
+      "premise_move_ids": [
+        "M10"
+      ],
+      "explanation": "Beit Shammai answer Beit Hillel's argument from silence (M10) by correcting the account of what happened: the elders did not stay silent but told him he had never fulfilled the mitzva. This takes away the factual basis of the proof rather than offering a counter-argument. Within the mishna, Beit Shammai have the last word.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M12",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M13",
+        "M14"
+      ],
+      "explanation": "Rav Naḥman bar Yitzḥak grounds his strongest claim, that one who acts like Beit Shammai is liable to death, in the mishna about Rabbi Tarfon (M13, M14). Rabbi Tarfon reclined to recite Shema as Beit Shammai require and put himself in danger from highwaymen. He was told he deserved to forfeit his life for transgressing Beit Hillel's words. The language 'liable with your life' is applied directly to his statement.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M14",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M13"
+      ],
+      "explanation": "The Sages' response to Rabbi Tarfon is part of the same mishna as M13. It gives the reason he deserved punishment: he transgressed Beit Hillel's words. This is the part of the source that directly supports Rav Naḥman bar Yitzḥak (M12).",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 11a:20",
+      "target_ref": "Mishneh Torah, Reading the Shema 2:2",
+      "target_work": "Mishneh Torah, Reading the Shema",
+      "move_ids": [
+        "M8",
+        "M9"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 11a:20",
+      "target_ref": "Shulchan Arukh, Orach Chayim 63:2",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M8",
+        "M9"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 11a:20",
+      "target_ref": "Tur, Orach Chayim 63",
+      "target_work": "Tur",
+      "move_ids": [
+        "M8",
+        "M9"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "The passage has two threads. In the first, a baraita gives Beit Hillel's view that Shema may be recited in any position, including reclining. It then tells how Rabbi Elazar ben Azarya, who had been upright, reclined for Shema while Rabbi Yishmael, who had been reclining, sat up. Rabbi Elazar complains with a parable that Rabbi Yishmael always does the opposite of him. Rabbi Yishmael answers that he followed Beit Hillel while Rabbi Elazar followed Beit Shammai, and adds a further concern that students might see and fix the halakha for generations. The Gemara explains this extra reason by distinguishing cases: Beit Hillel's leniency fits someone who was already reclining, but a deliberate shift from upright to reclining would look like following Beit Shammai. The second thread is a three-way amoraic dispute, which the passage leaves open, over someone who acts like Beit Shammai. Rav Yeḥezkel says the act is valid; Rav Yosef says he has done nothing, citing the sukka mishna and Beit Shammai's reply about Rabbi Yoḥanan ben HaḤoranit; and Rav Naḥman bar Yitzḥak says he is liable to death, citing the mishna in which Rabbi Tarfon was told he deserved to forfeit his life for transgressing Beit Hillel's words.",
+    "open_questions": [
+      "Is Rav Yeḥezkel's view (M7) compatible with the Rabbi Tarfon mishna (M13-M14), which deals with the same Shema case and condemns following Beit Shammai? The passage sets the two side by side and never reconciles them.",
+      "How exactly does Rav Yosef's source prove his claim? In the sukka mishna, Beit Shammai declare void an act that departs from their own view. The step to 'one who departs from Beit Hillel's accepted view has done nothing' seems to work by analogy, and the passage does not spell it out.",
+      "Was Rabbi Elazar ben Azarya's own recitation valid? Rabbi Yishmael says he acted 'like Beit Shammai', but the passage does not connect this incident to the later three-way dispute.",
+      "Does the distinction in M6 limit Beit Hillel's permission itself, or only the impression that a change of posture gives to observers? The upstream labels it an ukimta that limits the scope of M1. It can also be read as being only about how the act looks.",
+      "Do the three amoraic positions differ in kind (valid / void / culpable)? Or does Rav Naḥman bar Yitzḥak's 'liable to death' simply strengthen Rav Yosef's 'void'? Nothing in the passage decides this."
+    ],
+    "reading_notes": [
+      "D3's resolution says the students concern means Rabbi Yishmael 'had to sit upright'. Read as M6 frames it, though, the 'and furthermore' explains what was wrong with Rabbi Elazar's shift into reclining, which would look like adopting Beit Shammai's view. Why Rabbi Yishmael sat up (perhaps to show visibly that the halakha follows Beit Hillel) is an inference. The passage does not state it.",
+      "Classing M6 as an ukimta is interpretive. The Gemara distinguishes someone already reclining from someone who changes to reclining. Whether this narrows Beit Hillel's ruling or only addresses how the act will be perceived is a matter of reading.",
+      "'Liable to death' (M12) and 'You deserved liable with your life' (M14) depend on translation. The literal English is fragmentary, and the phrase may express deserved mortal danger (Rabbi Tarfon had in fact been endangered by highwaymen) rather than a formal capital liability. The amoraic label 'liable to death' frames it more strongly.",
+      "The quote_en of Rav Yeḥezkel's statement (M7) is a broken string of fragments. The reading 'acted validly, just like one who followed Beit Hillel' is a reconstruction of the parallel structure, not a smooth literal rendering.",
+      "D2 (the sukka dispute) is nested inside Rav Yosef's proof. Beit Shammai having the last word inside that mishna is not the passage ruling on sukka. The passage uses the exchange only as support for Rav Yosef.",
+      "In M8 the inference itself admits that the link between Beit Shammai's 'you never fulfilled the mitzva' and Rav Yosef's general claim is the reader's (and the gloss's) reconstruction. It should not be attributed to Rav Yosef or to the Gemara's own words.",
+      "Speaker attributions for M10 (Beit Hillel) and M11 (Beit Shammai) follow the internal structure of the cited mishna. Formally, the speaker at the Gemara level is Rav Yosef, who quotes it.",
+      "The upstream codification entries link the later codes to M8-M9 (segment 11a:20). That mapping has not been checked against the passage. Their topic (posture for Shema) seems closer to M1, M6 and M13-M14. No halakhic conclusion is drawn here."
+    ]
+  },
+  "verification": {
+    "moves": 14,
+    "verified": 14,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 6575,
+        "output": 4557,
+        "calls": 1,
+        "seconds": 33.7
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 10210,
+        "output": 2825,
+        "calls": 1,
+        "seconds": 29.6
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 9680,
+        "output": 2623,
+        "calls": 1,
+        "seconds": 26.1
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 8353,
+        "output": 3423,
+        "calls": 1,
+        "seconds": 35.2
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 14,
+    "verified_moves": 14,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 3,
+    "inferences": 8,
+    "tokens_in": 34818,
+    "tokens_out": 13428,
+    "calls": 4,
+    "seconds": 98.5
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

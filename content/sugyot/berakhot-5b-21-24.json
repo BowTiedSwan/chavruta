@@ -1,0 +1,554 @@
+{
+  "ref": "Berakhot 5b:21-24",
+  "segments": [
+    "Berakhot 5b:21",
+    "Berakhot 5b:22",
+    "Berakhot 5b:23",
+    "Berakhot 5b:24"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:07:34+00:00",
+  "topic": "Abba Binyamin's two lifelong concerns, praying \"before my bed\" and placing his bed north to south, and how the Gemara explains and supports each",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 5b:21",
+      "kind": "baraita",
+      "speaker": "Abba Binyamin",
+      "speaker_era": "tanna",
+      "quote_aramaic": "תניא אבא בנימין אומר על שני דברים הייתי מצטער כל ימי",
+      "quote_en": "It was taught Abba Binyamin say: All of my life I have taken great pains with regard to two things",
+      "summary": "A baraita reports that Abba Binyamin took care all his life over two things: that his prayer be 'before his bed' and that his bed be placed north to south.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 5b:21",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מאי לפני מטתי",
+      "quote_en": "what does before my bed",
+      "summary": "The Gemara asks what Abba Binyamin meant by praying 'before my bed'.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 5b:21",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אילימא לפני מטתי ממש והאמר רב יהודה אמר רב",
+      "quote_en": "If you say literally before his bed",
+      "summary": "The Gemara rejects the literal reading, physically in front of the bed, because it conflicts with a known amoraic teaching.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 5b:21",
+      "kind": "statement",
+      "speaker": "Rav Yehuda",
+      "speaker_era": "amora",
+      "quote_aramaic": "מנין למתפלל שלא יהא דבר חוצץ בינו לבין הקיר שנאמר ויסב חזקיהו פניו אל הקיר ויתפלל",
+      "quote_en": "From where that one who prays should have nothing separating between him and the wall? As it is stated: “And Hezekiah turned to face the wall and prayed”",
+      "summary": "Rav Yehuda, in the name of Rav (some say Rabbi Yehoshua ben Levi), derives from Hezekiah's turning to the wall that nothing should separate someone who is praying from the wall. A bed in front of him would be such a separation, which is the basis of the challenge.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [
+        "And Hezekiah turned to face the wall and prayed"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 5b:21",
+      "kind": "resolution",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "לא תימא לפני מטתי אלא אימא סמוך למטתי",
+      "quote_en": "do not say before my bed rather, say adjacent to bed;",
+      "summary": "The Gemara rereads the phrase: 'before my bed' should be read as 'adjacent to my bed'. This removes the conflict with the rule about the wall.",
+      "responds_to": [
+        "M2",
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 5b:22",
+      "kind": "other",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ועל מטתי שתהא נתונה בין צפון לדרום",
+      "quote_en": "And my bed should be placed north to south",
+      "summary": "The Gemara turns to Abba Binyamin's second concern, that his bed be placed north to south.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 5b:23",
+      "kind": "support",
+      "speaker": "Rabbi Yitzḥak",
+      "speaker_era": "amora",
+      "quote_aramaic": "כל הנותן מטתו בין צפון לדרום הויין ליה בנים זכרים שנאמר וצפונך תמלא בטנם ישבעו בנים",
+      "quote_en": "One who places his bed facing north to south will male children, as it is stated: “And whose belly You fill with Your treasure [utzfunekha], who have sons in plenty",
+      "summary": "Rabbi Ḥama, citing Rabbi Ḥanina and Rabbi Yitzḥak, supports the practice: whoever places his bed north to south will have male children. He reads this from the wordplay of tzafon (north) and tzfunekha (Your treasure) in the verse.",
+      "responds_to": [
+        "M6"
+      ],
+      "cites": [
+        "And whose belly You fill with Your treasure, who have sons in plenty"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 5b:24",
+      "kind": "statement",
+      "speaker": "Rav Naḥman bar Yitzḥak",
+      "speaker_era": "amora",
+      "quote_aramaic": "רב נחמן בר יצחק אמר אף אין אשתו מפלת נפלים",
+      "quote_en": "Rav Naḥman bar Yitzḥak said: Moreover, his wife will not miscarry.",
+      "summary": "Rav Naḥman bar Yitzḥak adds that the man's wife will also not miscarry. He derives this by linking the word 'fill' in the Psalms verse to 'fulfilled' in the verse about Rebecca's pregnancy, which went to full term.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [
+        "And whose belly You fill with Your treasure",
+        "And her time to give birth was fulfilled and there were twins in her belly"
+      ],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "What does Abba Binyamin mean by praying 'before my bed', given the rule that nothing should separate someone praying from the wall?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "What is the reason for, and the reward of, placing one's bed north to south?",
+      "move_ids": [
+        "M1",
+        "M6",
+        "M7",
+        "M8"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "Can Abba Binyamin's practice of praying 'before my bed' be read literally, as standing physically in front of the bed, given the rule that nothing should separate someone praying from the wall?",
+      "positions": [
+        {
+          "holder": "Abba Binyamin",
+          "holder_era": "tanna",
+          "view": "Read literally, his statement says he took care that his prayer be 'before my bed'. That would put the bed between him and the wall.",
+          "move_ids": [
+            "M1"
+          ]
+        },
+        {
+          "holder": "Rav Yehuda",
+          "holder_era": "amora",
+          "view": "Citing Rav (some say Rabbi Yehoshua ben Levi), he derives from Hezekiah turning to the wall that nothing should separate someone praying from the wall. On this rule a bed in front of him would be a forbidden separation.",
+          "move_ids": [
+            "M4"
+          ]
+        }
+      ],
+      "status": "reconciled_by_distinction",
+      "resolution": "The Gemara says: do not read 'before my bed' but 'adjacent to my bed'. This removes the conflict with the rule that nothing should separate someone praying from the wall.",
+      "resolution_move_ids": [
+        "M3",
+        "M5"
+      ],
+      "distinction": "The Gemara rejects the literal reading. 'Before my bed' is to be read as 'adjacent to my bed' (samukh le-mitati), not as standing physically in front of the bed. So Abba Binyamin's practice does not involve anything separating him from the wall, and it does not conflict with Rav Yehuda's rule."
+    }
+  ],
+  "terms": [
+    {
+      "term": "davar chotzetz",
+      "kind": "concept",
+      "aramaic": "דבר חוצץ",
+      "meaning_here": "Something that separates. Here it means an object, such as a bed, between someone praying and the wall, which the rule derived from Hezekiah forbids.",
+      "move_ids": [
+        "M3",
+        "M4"
+      ]
+    },
+    {
+      "term": "samukh le-mitati",
+      "kind": "concept",
+      "aramaic": "סמוך למטתי",
+      "meaning_here": "'Adjacent to my bed'. The Gemara's rereading of Abba Binyamin's 'before my bed'.",
+      "move_ids": [
+        "M5"
+      ]
+    },
+    {
+      "term": "bein tzafon le-darom",
+      "kind": "concept",
+      "aramaic": "בין צפון לדרום",
+      "meaning_here": "Placing one's bed north to south. This is Abba Binyamin's second concern; Rabbi Yitzḥak ties it to the reward of male children.",
+      "move_ids": [
+        "M1",
+        "M6",
+        "M7"
+      ]
+    },
+    {
+      "term": "mapelet nefalim",
+      "kind": "concept",
+      "aramaic": "מפלת נפלים",
+      "meaning_here": "Miscarrying. Rav Naḥman bar Yitzḥak adds that the wife of a man who places his bed north to south will not miscarry.",
+      "move_ids": [
+        "M8"
+      ]
+    },
+    {
+      "term": "ilima",
+      "kind": "formula",
+      "aramaic": "אילימא",
+      "meaning_here": "'If you say'. Introduces the literal reading, which the Gemara then rejects.",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "term": "la teima ... ela eima",
+      "kind": "formula",
+      "aramaic": "לא תימא לפני מטתי אלא אימא סמוך למטתי",
+      "meaning_here": "'Do not say X, rather say Y'. A rereading of the baraita's wording that removes the difficulty.",
+      "move_ids": [
+        "M5"
+      ]
+    },
+    {
+      "term": "ketiv hakha ... u-ketiv hatam",
+      "kind": "formula",
+      "aramaic": "כתיב הכא",
+      "meaning_here": "'It is written here ... and it is written there'. Links two verses through a shared word ('fill' and 'fulfilled') so that one verse is read in light of the other.",
+      "move_ids": [
+        "M8"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M3",
+      "kind": "contradiction_between_sources",
+      "premise_move_ids": [
+        "M1",
+        "M2",
+        "M4"
+      ],
+      "explanation": "The Gemara sets the literal sense of Abba Binyamin's baraita, praying physically in front of his bed, against the amoraic teaching (M4) that nothing may separate a person praying from the wall. A bed in front of him would be such a separation, so the literal reading cannot stand. This is a standard way of raising a difficulty. M5 answers it, so the challenge is resolved, not left standing.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "derasha_other",
+      "premise_move_ids": [],
+      "explanation": "Rav Yehuda, citing Rav (some say Rabbi Yehoshua ben Levi), draws the rule from the verse 'And Hezekiah turned to face the wall and prayed': the person praying faces the wall directly, with nothing in between. This is a straightforward reading of a narrative verse to set a practice for prayer. Nothing in the passage questions it, and it serves as the premise of the challenge in M3.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "other",
+      "premise_move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4"
+      ],
+      "explanation": "The Gemara settles the contradiction by rewording the baraita: 'do not say before my bed, rather say adjacent to my bed.' This is a reinterpretation of the source's wording, not a restriction of it to a particular case. Once 'before' is read as 'adjacent', the baraita no longer means praying with the bed between oneself and the wall, so the wall rule in M4 stays intact. (The note that this means close in time to going to bed comes from the gloss, not from the Gemara.) The passage accepts the rereading without further objection.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M6"
+      ],
+      "explanation": "Rabbi Ḥama, citing Rabbi Ḥanina and Rabbi Yitzḥak, supports Abba Binyamin's north-south bed with a verse. He reads Psalms 17:14 ('whose belly You fill with Your treasure [utzfunekha], who have sons in plenty') through the similar sound of tzafon (north) and tzfunekha (Your treasure), concluding that whoever sets his bed north to south will have male children. This is an aggadic wordplay derashah, and no move in the passage challenges it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M8",
+      "kind": "gezeirah_shavah",
+      "premise_move_ids": [
+        "M7"
+      ],
+      "explanation": "Rav Naḥman bar Yitzḥak adds that the man's wife will also not miscarry. He links the word 'fill' (temaleh) in Psalms 17:14 with 'fulfilled' (vayimle'u) in Genesis 25:24 about Rebecca, whose pregnancy went to full term with twins. He signals the link with the formula 'it is written here... and it is written there', which is how a gezeirah shavah is presented. The passage leaves this addition unchallenged.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 5b:21",
+      "target_ref": "Mishneh Torah, Prayer and the Priestly Blessing 5:6",
+      "target_work": "Mishneh Torah, Prayer and the Priestly Blessing",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 5b:21",
+      "target_ref": "Mishneh Torah, Prayer and the Priestly Blessing 6:4",
+      "target_work": "Mishneh Torah, Prayer and the Priestly Blessing",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 5b:21",
+      "target_ref": "Mishneh Torah, The Chosen Temple 7:9",
+      "target_work": "Mishneh Torah, The Chosen Temple",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 5b:21",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 19",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 5b:21",
+      "target_ref": "Shulchan Arukh, Orach Chayim 240:17",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 5b:21",
+      "target_ref": "Shulchan Arukh, Orach Chayim 3:6",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 5b:21",
+      "target_ref": "Shulchan Arukh, Orach Chayim 89:6",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 5b:21",
+      "target_ref": "Shulchan Arukh, Orach Chayim 90:21",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 5b:21",
+      "target_ref": "Tur, Orach Chayim 240",
+      "target_work": "Tur",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 5b:21",
+      "target_ref": "Tur, Orach Chayim 3",
+      "target_work": "Tur",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 5b:21",
+      "target_ref": "Tur, Orach Chayim 89",
+      "target_work": "Tur",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 5b:21",
+      "target_ref": "Tur, Orach Chayim 90",
+      "target_work": "Tur",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "A baraita reports that Abba Binyamin took care all his life over two things: that his prayer be \"before my bed\" and that his bed be placed north to south. On the first, the Gemara asks what \"before my bed\" means. It rejects the literal reading, praying physically in front of the bed, because Rav Yehuda, citing Rav (some say Rabbi Yehoshua ben Levi), derives from \"And Hezekiah turned to face the wall and prayed\" that nothing may separate someone praying from the wall. The Gemara removes the conflict by rereading the phrase: \"do not say 'before my bed', rather say 'adjacent to my bed'.\" The difficulty is settled by reinterpreting the wording, so no dispute is left standing. On the second concern, the Gemara offers support but no challenge. A teaching attributed to Rabbi Yitzḥak (with Rabbi Ḥama and Rabbi Ḥanina in the chain) reads the tzafon/tzfunekha wordplay in Psalms 17:14 to promise male children to whoever places his bed north to south. Rav Naḥman bar Yitzḥak adds that the man's wife will not miscarry, linking \"fill\" in that verse to \"fulfilled\" in the account of Rebecca's full-term pregnancy.",
+    "open_questions": [
+      "Does 'adjacent to my bed' mean close in place or close in time? The Gemara's wording does not decide this.",
+      "The passage never says why Abba Binyamin himself cared about the bed being north to south. The later amoraim supply the reward (sons, no miscarriage), but is that reward his own reason or only support added afterwards?",
+      "Is the wall rule from Hezekiah meant as a requirement or as a recommended practice? The passage uses it only as the premise of the challenge and does not say.",
+      "Does Rav Naḥman bar Yitzḥak's addition rely on Rabbi Yitzḥak's derashah (reading the same verse further), or is it an independent derivation that only shares the verse?",
+      "Why does the Gemara challenge only the first concern and not the second? Is it because only the first conflicts with a known rule?"
+    ],
+    "reading_notes": [
+      "D1 is set up as a dispute between Abba Binyamin and Rav Yehuda, but it is really a contradiction the Gemara raises between a baraita and a later amoraic teaching. Abba Binyamin never holds a position against the wall rule; only the literal reading of his words clashes with it. The Gemara's rereading in M5 dissolves the clash, so there are no two opposed views.",
+      "The rereading in M5, 'adjacent to my bed' (samukh le-mitati), does not say whether the closeness is in space or in time. Taking it as 'close in time to going to bed' comes from Steinsaltz's gloss, not from the Gemara, and must not be credited to the stam or to Abba Binyamin.",
+      "The attribution in M7 is uneven. The speaker field names Rabbi Yitzḥak, but the summary describes a chain (Rabbi Ḥama citing Rabbi Ḥanina, and Rabbi Yitzḥak). Who actually said the teaching, and in what order the names come, depends on how the chain is read.",
+      "Likewise, M4 names Rav Yehuda as speaker, but the quoted words of M3 introduce him as transmitting from Rav, and the alternative attribution to Rabbi Yehoshua ben Levi is given only in the summaries. The rule should be credited to the tradent chain, not to Rav Yehuda alone.",
+      "Classing M8 as a gezeirah shavah rests on the 'it is written here... and it is written there' formula. In this aggadic setting the link may be closer to a verbal association than a formal legal gezeirah shavah, so the classification is interpretive.",
+      "M6 is labelled as the stam voice and kind 'other'. It may simply quote the baraita's second clause again so the Gemara can comment on it, rather than add anything new.",
+      "Translation: 'הייתי מצטער' is given as 'taken great pains'. It could also mean 'was anxious/concerned', which shifts slightly whether Abba Binyamin is describing effort or worry. The literal English in M7 is ungrammatical ('will male children'), so the reading 'will have male children' is filled in from context.",
+      "The tzafon/tzfunekha link in M7 depends on Hebrew wordplay that does not come through in English. The argument cannot be followed from the translation alone.",
+      "In the codification mapping, every target is attached to segment 5b:21 and moves M1-M5 (the prayer and wall theme). None is linked to M6-M8 (the bed's direction). From the passage alone it cannot be checked which target deals with which theme."
+    ]
+  },
+  "verification": {
+    "moves": 8,
+    "verified": 8,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 4431,
+        "output": 3007,
+        "calls": 1,
+        "seconds": 24.0
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 6500,
+        "output": 1667,
+        "calls": 1,
+        "seconds": 15.0
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 5970,
+        "output": 1543,
+        "calls": 1,
+        "seconds": 15.0
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 6424,
+        "output": 2336,
+        "calls": 1,
+        "seconds": 23.8
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 8,
+    "verified_moves": 8,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 1,
+    "inferences": 5,
+    "tokens_in": 23325,
+    "tokens_out": 8553,
+    "calls": 4,
+    "seconds": 62.8
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

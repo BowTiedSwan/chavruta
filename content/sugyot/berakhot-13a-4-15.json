@@ -1,0 +1,543 @@
+{
+  "ref": "Berakhot 13a:4-15",
+  "segments": [
+    "Berakhot 13a:4",
+    "Berakhot 13a:5",
+    "Berakhot 13a:6",
+    "Berakhot 13a:7",
+    "Berakhot 13a:8",
+    "Berakhot 13a:9",
+    "Berakhot 13a:10",
+    "Berakhot 13a:11",
+    "Berakhot 13a:12",
+    "Berakhot 13a:13",
+    "Berakhot 13a:14",
+    "Berakhot 13a:15"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:29:31+00:00",
+  "topic": "The meaning of Abraham's and Sarah's name changes, and whether it is forbidden to call Abraham 'Abram' (with challenges from Sarah, Jacob and Nehemiah 9:7)",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 13a:4",
+      "kind": "verse",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אברם הוא אברהם",
+      "quote_en": "“Abram is Abraham”",
+      "summary": "Brings the verse saying Abram is Abraham as the starting point for explaining the name change.",
+      "responds_to": [],
+      "cites": [
+        "I Chronicles 1:27"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 13a:5",
+      "kind": "statement",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "בתחלה נעשה אב לארם ולבסוף נעשה אב לכל העולם כולו",
+      "quote_en": "Initially he became a father, to Aram, and ultimately he became the father of the entire world,",
+      "summary": "Explains that the name change reflects Abraham going from father of Aram alone to father of the whole world.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 13a:6",
+      "kind": "statement",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "שרי היא שרה",
+      "quote_en": "Sarai is Sarah.”",
+      "summary": "Applies the same formula to Sarai becoming Sarah.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 13a:7",
+      "kind": "statement",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "בתחלה נעשית שרי לאומתה ולבסוף נעשית שרה לכל העולם כולו:",
+      "quote_en": "Initially she was a princess to her nation: but ultimately she became Sarah, for the entire world.",
+      "summary": "Explains that Sarah went from princess of her own nation to princess of the whole world.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 13a:8",
+      "kind": "baraita",
+      "speaker": "bar Kappara",
+      "speaker_era": "tanna",
+      "quote_aramaic": "תני בר קפרא כל הקורא לאברהם אברם עובר בעשה שנאמר והיה שמך אברהם",
+      "quote_en": "bar Kappara taught: Anyone who calls Abraham Abram transgresses a positive mitzva, as it is stated: “And your name will be Abraham”",
+      "summary": "Bar Kappara teaches that calling Abraham 'Abram' breaks a positive commandment, based on 'your name will be Abraham.'",
+      "responds_to": [],
+      "cites": [
+        "Genesis 17:5"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 13a:8",
+      "kind": "statement",
+      "speaker": "Rabbi Eliezer",
+      "speaker_era": "tanna",
+      "quote_aramaic": "רבי אליעזר אומר עובר בלאו שנאמר ולא יקרא עוד [את] שמך אברם",
+      "quote_en": "Rabbi Eliezer says: transgresses a negative mitzva, as it is stated: “And your name shall no longer be called Abram,",
+      "summary": "Rabbi Eliezer holds that it breaks a negative commandment, based on 'your name shall no longer be called Abram.'",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [
+        "Genesis 17:5"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 13a:9",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אלא מעתה הקורא לשרה שרי הכי נמי",
+      "quote_en": "But from here one who calls Sarah Sarai also",
+      "summary": "Challenges: by this logic, calling Sarah 'Sarai' should also be a transgression.",
+      "responds_to": [
+        "M5",
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 13a:10",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "התם קודשא בריך הוא אמר לאברהם שרי אשתך לא תקרא את שמה שרי כי שרה שמה",
+      "quote_en": "There the Holy One, Blessed be He, said to Abraham your wife Sarai, you shall not call her name Sarai; rather, Sarah is her name”",
+      "summary": "Draws a distinction: the instruction about Sarah was addressed to Abraham alone, not to everyone.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [
+        "Genesis 17:15"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 13a:11",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אלא מעתה הקורא ליעקב יעקב הכי נמי",
+      "quote_en": "But if that is so, one who calls Jacob Jacob, also",
+      "summary": "Challenges: then calling Jacob 'Jacob' should also be a transgression, since his name was changed to Israel.",
+      "responds_to": [
+        "M5",
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 13a:12",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "שאני התם דהדר אהדריה קרא דכתיב ויאמר אלהים לישראל במראות הלילה ויאמר יעקב יעקב",
+      "quote_en": "It is different there, as the verse reverts back as it is written “And God said to Israel in the visions of the night, and said, Jacob, Jacob,",
+      "summary": "Draws a distinction: Scripture itself later goes back to calling him Jacob, so the old name stays allowed.",
+      "responds_to": [
+        "M9"
+      ],
+      "cites": [
+        "Genesis 46:2"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 13a:13",
+      "kind": "challenge",
+      "speaker": "Rabbi Yosei bar Avin",
+      "speaker_era": "amora",
+      "quote_aramaic": "מתיב רבי יוסי בר אבין ואיתימא רבי יוסי בר זבידא אתה הוא ה׳ האלהים אשר בחרת באברם",
+      "quote_en": "Rabbi Yosei bar Avin, and some say Rabbi Yosei bar Zevida, raised an objection “You are the Lord, God, Who chose Abram",
+      "summary": "Rabbi Yosei bar Avin (or Rabbi Yosei bar Zevida) objects from Nehemiah 9:7, which calls him 'Abram' after the change.",
+      "responds_to": [
+        "M5",
+        "M6"
+      ],
+      "cites": [
+        "Nehemiah 9:7"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M12",
+      "segment_ref": "Berakhot 13a:14",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אמר ליה התם נביא הוא דקא מסדר לשבחיה דרחמנא מאי דהוה מעיקרא:",
+      "quote_en": "There, the prophet is recounting God’s praises, that which was originally,",
+      "summary": "Answers that the prophet is retelling God's praises and describes how things were at first, before the change.",
+      "responds_to": [
+        "M11"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M13",
+      "segment_ref": "Berakhot 13a:15",
+      "kind": "other",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "הדרן עלך מאימתי",
+      "quote_en": "",
+      "summary": "The formula marking the end of the chapter Me'eimatai.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "What do the name changes Abram→Abraham and Sarai→Sarah mean?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "Is it a transgression to call Abraham 'Abram', and why doesn't the same rule apply to Sarah, to Jacob, or to the verse in Nehemiah?",
+      "move_ids": [
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9",
+        "M10",
+        "M11",
+        "M12"
+      ]
+    },
+    {
+      "id": "T3",
+      "question": "End of chapter",
+      "move_ids": [
+        "M13"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "What kind of commandment does someone break by calling Abraham 'Abram'?",
+      "positions": [
+        {
+          "holder": "bar Kappara",
+          "holder_era": "tanna",
+          "view": "It breaks a positive commandment (aseh), based on 'And your name will be Abraham' (Genesis 17:5).",
+          "move_ids": [
+            "M5"
+          ]
+        },
+        {
+          "holder": "Rabbi Eliezer",
+          "holder_era": "tanna",
+          "view": "It breaks a negative commandment (lav), based on 'And your name shall no longer be called Abram' (Genesis 17:5).",
+          "move_ids": [
+            "M6"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The passage does not decide between a positive and a negative commandment. Both views assume that calling Abraham 'Abram' is a transgression. The Gemara then defends that shared assumption against three challenges. First, the instruction about Sarah was addressed only to Abraham (M8). Second, Scripture itself goes back to calling Jacob 'Jacob' (M10). Third, Nehemiah uses 'Abram' only while recounting what was true at first (M12). The question of which kind of commandment is involved stays open.",
+      "resolution_move_ids": [
+        "M8",
+        "M10",
+        "M12"
+      ],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "over ba'aseh",
+      "kind": "concept",
+      "aramaic": "עובר בעשה",
+      "meaning_here": "Breaking a positive commandment. In bar Kappara's view, 'your name will be Abraham' is a positive command to call him Abraham.",
+      "move_ids": [
+        "M5"
+      ]
+    },
+    {
+      "term": "over b'lav",
+      "kind": "concept",
+      "aramaic": "עובר בלאו",
+      "meaning_here": "Breaking a negative commandment. In Rabbi Eliezer's view, 'shall no longer be called Abram' is a prohibition against using the old name.",
+      "move_ids": [
+        "M6"
+      ]
+    },
+    {
+      "term": "ela me'ata",
+      "kind": "formula",
+      "aramaic": "אלא מעתה",
+      "meaning_here": "'But if so': a reductio challenge that applies the stated rule to Sarah and to Jacob to test it.",
+      "move_ids": [
+        "M7",
+        "M9"
+      ]
+    },
+    {
+      "term": "shani hatam",
+      "kind": "formula",
+      "aramaic": "שאני התם",
+      "meaning_here": "'It is different there': the answer that separates Jacob's case, where Scripture itself goes back to the old name.",
+      "move_ids": [
+        "M10"
+      ]
+    },
+    {
+      "term": "mativ",
+      "kind": "formula",
+      "aramaic": "מתיב",
+      "meaning_here": "Introduces a formal objection from a verse, here Nehemiah 9:7, against bar Kappara and Rabbi Eliezer.",
+      "move_ids": [
+        "M11"
+      ]
+    },
+    {
+      "term": "hadran alakh",
+      "kind": "formula",
+      "aramaic": "הדרן עלך מאימתי",
+      "meaning_here": "The formula that marks the end of the chapter Me'eimatai.",
+      "move_ids": [
+        "M13"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M2",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "The Gemara reads the name change in the verse 'Abram is Abraham' (M1) as wordplay on the names. 'Abram' is read as father (av) of Aram, and the expanded name as father of the entire world. The meaning is drawn from how the two names are built, not from a separate source.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M1",
+        "M2"
+      ],
+      "explanation": "The Gemara takes the same 'X is Y' formula used for Abram and Abraham and applies it to Sarai and Sarah. This sets up a parallel reading of her name change.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M3"
+      ],
+      "explanation": "The Gemara reads the names the same way it read Abraham's. 'Sarai' (my princess) means princess to her own nation. 'Sarah' is the general form, meaning princess to the entire world.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "derasha_other",
+      "premise_move_ids": [],
+      "explanation": "Bar Kappara reads the wording 'And your name will be Abraham' as a positive command. From this he derives that anyone who calls Abraham 'Abram' transgresses a positive mitzva. The challenges in M7, M9 and M11 are all answered (M8, M10, M12), so his reading stands.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M5"
+      ],
+      "explanation": "Rabbi Eliezer reads the negative wording of the same verse, 'your name shall no longer be called Abram.' From it he derives that calling Abraham 'Abram' violates a negative mitzva. He disagrees with bar Kappara (M5) only on which kind of commandment is broken. The passage does not settle that disagreement, but it does not reject either reading.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M5",
+        "M6",
+        "M4"
+      ],
+      "explanation": "The Gemara reasons by parallel. If a verse that changes a name creates an obligation in Abraham's case, the parallel verse about Sarai and Sarah should create the same obligation. The challenge is legitimate, and M8 answers it by distinguishing the two cases.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M8",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M7"
+      ],
+      "explanation": "The Gemara points to the wording of the verse about Sarah. There God speaks to Abraham directly: 'your wife Sarai, you shall not call her name Sarai.' So that instruction was addressed to Abraham alone and does not bind everyone. This is a distinction of scope based on the verse's wording, so the two cases do not contradict each other.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M5",
+        "M6"
+      ],
+      "explanation": "The Gemara applies the same reasoning to Jacob. His name was also changed (to Israel), so calling him 'Jacob' should also be a transgression. M10 answers this by distinguishing the case.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M10",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M9"
+      ],
+      "explanation": "The Gemara cites Genesis 46:2, where God Himself calls him 'Jacob, Jacob' after his name was changed. Since Scripture itself goes back to the old name, the old name stays permitted. This is a distinction based on the verse that answers M9.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M11",
+      "kind": "contradiction_between_sources",
+      "premise_move_ids": [
+        "M5",
+        "M6"
+      ],
+      "explanation": "Rabbi Yosei bar Avin (or Rabbi Yosei bar Zevida) sets Nehemiah 9:7 against the rulings of bar Kappara (M5) and Rabbi Eliezer (M6). That verse calls him 'Abram,' which seems to show the name may still be used. M12 resolves the objection.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M12",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M11"
+      ],
+      "explanation": "The answer explains the context of the Nehemiah verse. The prophet is recounting God's praises and describes how things were at the start, before the name change. Using 'Abram' as a historical account therefore does not break the rule. This resolves the contradiction raised in M11 by distinguishing the context, so M5 and M6 stand.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "The passage first explains the two name changes through wordplay. Abram was \"father of Aram\" and became father of the whole world. Sarai was princess to her own nation and became Sarah, princess to the whole world. It then asks whether calling Abraham \"Abram\" is a transgression. Bar Kappara says it breaks a positive commandment (\"And your name will be Abraham\"). Rabbi Eliezer says it breaks a negative one (\"your name shall no longer be called Abram\"). Both draw on Genesis 17:5. The Gemara defends the view they share against three challenges, and answers each by distinguishing the case rather than overturning the rule. The instruction about Sarah was addressed to Abraham alone. Scripture itself goes back to \"Jacob, Jacob.\" Nehemiah 9:7, raised by Rabbi Yosei bar Avin (or Rabbi Yosei bar Zevida), uses \"Abram\" only while recounting God's praises as things were at first. The passage never decides between a positive and a negative commandment, and it ends with the formula closing the chapter Me'eimatai.",
+    "open_questions": [
+      "The passage leaves open whether calling Abraham 'Abram' breaks a positive commandment (bar Kappara) or a negative one (Rabbi Eliezer). Does anything in the passage favour either view, or are they simply two ways of reading the two halves of Genesis 17:5?",
+      "M8 says the instruction about Sarah was addressed to Abraham. Does that mean only Abraham was forbidden to call her 'Sarai' and everyone else may? Or does it only mean that no general prohibition comes from that verse?",
+      "M10 relies on Scripture going back to 'Jacob.' Does that make the name 'Jacob' fully permitted, or only show that the change of Jacob's name was not exclusive in the way Abraham's was? The passage does not spell out the scope.",
+      "M12 says the prophet recounts 'that which was originally.' Does this exception cover only prophetic or liturgical retellings of history, or any historical reference to Abraham before the change? The passage gives no general rule.",
+      "The passage does not say who answers Rabbi Yosei bar Avin in M12 ('he said to him'). Is the answer a named sage's reply or the Gemara's own response?"
+    ],
+    "reading_notes": []
+  },
+  "verification": {
+    "moves": 13,
+    "verified": 13,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 5089,
+        "output": 3547,
+        "calls": 1,
+        "seconds": 27.2
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 8034,
+        "output": 1352,
+        "calls": 1,
+        "seconds": 12.3
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 7504,
+        "output": 2007,
+        "calls": 1,
+        "seconds": 17.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 6713,
+        "output": 2015,
+        "calls": 1,
+        "seconds": 21.2
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 13,
+    "verified_moves": 13,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 1,
+    "inferences": 11,
+    "tokens_in": 27340,
+    "tokens_out": 8921,
+    "calls": 4,
+    "seconds": 66.4
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

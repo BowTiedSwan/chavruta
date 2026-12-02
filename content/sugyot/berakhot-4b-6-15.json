@@ -1,0 +1,796 @@
+{
+  "ref": "Berakhot 4b:6-15",
+  "segments": [
+    "Berakhot 4b:6",
+    "Berakhot 4b:7",
+    "Berakhot 4b:8",
+    "Berakhot 4b:9",
+    "Berakhot 4b:10",
+    "Berakhot 4b:11",
+    "Berakhot 4b:12",
+    "Berakhot 4b:13",
+    "Berakhot 4b:14",
+    "Berakhot 4b:15"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:04:31+00:00",
+  "topic": "Whether the evening Shema's blessing of redemption must be directly followed by the evening prayer (Rabbi Yoḥanan vs. Rabbi Yehoshua ben Levi), the basis of their dispute, and whether Hashkivenu counts as an interruption",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 4b:6",
+      "kind": "baraita",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "אמר מר קורא קריאת שמע ומתפלל",
+      "quote_en": "the Master said recites Shema, and prays.",
+      "summary": "The Gemara quotes the baraita cited earlier: in the evening one recites Shema and then prays.",
+      "responds_to": [],
+      "cites": [
+        "the baraita"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 4b:6",
+      "kind": "statement",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "דאמר רבי יוחנן איזהו בן העולם הבא זה הסומך גאולה לתפלה של ערבית",
+      "quote_en": "as Rabbi Yoḥanan said: Who of the World-to-Come? It is who juxtaposes redemption, to the evening prayer.",
+      "summary": "Rabbi Yoḥanan teaches that whoever places the redemption blessing directly before the evening prayer has a share in the World-to-Come.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 4b:6",
+      "kind": "support",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מסייע ליה לרבי יוחנן",
+      "quote_en": "supports Rabbi Yoḥanan,",
+      "summary": "The Gemara says the baraita's order, Shema and then prayer, supports Rabbi Yoḥanan.",
+      "responds_to": [
+        "M1",
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 4b:6",
+      "kind": "statement",
+      "speaker": "Rabbi Yehoshua ben Levi",
+      "speaker_era": "amora",
+      "quote_aramaic": "רבי יהושע בן לוי אומר תפלות באמצע תקנום",
+      "quote_en": "Rabbi Yehoshua ben Levi says: The prayers were instituted between",
+      "summary": "Rabbi Yehoshua ben Levi holds that the prayers were instituted between the two recitations of Shema, so the evening prayer comes before the evening Shema.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 4b:7",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "במאי קא מפלגי",
+      "quote_en": "With regard to what do they disagree?",
+      "summary": "The Gemara asks what the dispute between the two amoraim rests on.",
+      "responds_to": [
+        "M2",
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 4b:8",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אי בעית אימא קרא אי בעית אימא סברא",
+      "quote_en": "If you wish, say a verse; if you wish, say logic.",
+      "summary": "The Gemara offers two possible bases for the dispute: a verse or a point of logic.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 4b:9",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אי בעית אימא סברא",
+      "quote_en": "If you say logic,",
+      "summary": "The Gemara begins laying out the logical basis of the dispute.",
+      "responds_to": [
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 4b:10",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "דרבי יוחנן סבר גאולה מאורתא נמי הוי אלא גאולה מעלייתא לא הויא אלא עד צפרא",
+      "quote_en": "Rabbi Yoḥanan holds: Redemption occurred in the evening as well; the full-fledged redemption was only in the morning.",
+      "summary": "The Gemara explains that Rabbi Yoḥanan holds the redemption already began at night, though it was complete only in the morning, so redemption belongs next to the evening prayer too.",
+      "responds_to": [
+        "M7",
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 4b:10",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ורבי יהושע בן לוי סבר כיון דלא הויא אלא מצפרא לא הויא גאולה מעלייתא",
+      "quote_en": "Rabbi Yehoshua ben Levi, holds: Since only occurred in the morning, was not a full-fledged redemption,",
+      "summary": "The Gemara explains that Rabbi Yehoshua ben Levi holds the night-time redemption was not full-fledged, so no juxtaposition is needed at night.",
+      "responds_to": [
+        "M7",
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 4b:11",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ואיבעית אימא קרא ושניהם מקרא אחד דרשו דכתיב בשכבך ובקומך",
+      "quote_en": "And if you wish, say a verse. Both derived their opinions from the same verse: “When you lie down, and when you rise.”",
+      "summary": "As an alternative, the Gemara says both amoraim interpret the same verse, 'when you lie down and when you rise.'",
+      "responds_to": [
+        "M6"
+      ],
+      "cites": [
+        "Deuteronomy 6:7"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 4b:12",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "רבי יוחנן סבר מקיש שכיבה לקימה מה קימה קריאת שמע ואחר כך תפלה אף שכיבה נמי קריאת שמע ואחר כך תפלה",
+      "quote_en": "Rabbi Yoḥanan holds: juxtaposes lying down and rising. Just as when one rises, the recitation of is followed by prayer, so too, when one lies down, the recitation of is followed by prayer.",
+      "summary": "On Rabbi Yoḥanan's reading, the verse compares night to morning: just as in the morning Shema comes before prayer, so it does at night.",
+      "responds_to": [
+        "M10",
+        "M2"
+      ],
+      "cites": [
+        "Deuteronomy 6:7"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M12",
+      "segment_ref": "Berakhot 4b:12",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "רבי יהושע בן לוי סבר מקיש שכיבה לקימה מה קימה קריאת שמע סמוך למטתו אף שכיבה נמי קריאת שמע סמוך למטתו",
+      "quote_en": "And Rabbi Yehoshua ben Levi maintains: juxtaposes lying down and rising Just as when one rises, adjacent to his bed, so too when one lies down, he recites adjacent to his bed.",
+      "summary": "On Rabbi Yehoshua ben Levi's reading, the comparison is about timing: Shema is said close to the bed both on rising and on lying down, so at night it comes after the prayer.",
+      "responds_to": [
+        "M10",
+        "M4"
+      ],
+      "cites": [
+        "Deuteronomy 6:7"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M13",
+      "segment_ref": "Berakhot 4b:13",
+      "kind": "challenge",
+      "speaker": "Mar, son of Ravina",
+      "speaker_era": "amora",
+      "quote_aramaic": "מתיב מר בריה דרבינא בערב מברך שתים לפניה ושתים לאחריה ואי אמרת בעי לסמוך הא לא קא סמך גאולה לתפלה",
+      "quote_en": "Mar, son of Ravina, raises an objection In the evening, one recites two prior to and two afterward.",
+      "summary": "Mar, son of Ravina, objects from the Mishnah: at night two blessings follow Shema, so Hashkivenu falls between redemption and prayer, which seems to break Rabbi Yoḥanan's required juxtaposition.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [
+        "the Mishnah"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M14",
+      "segment_ref": "Berakhot 4b:14",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אמרי כיון דתקינו רבנן השכיבנו כגאולה אריכתא דמיא",
+      "quote_en": "They say Since the Sages instituted Help us lie down, it is considered one extended blessing of redemption,",
+      "summary": "The answer is that Hashkivenu, being instituted by the Sages, counts as part of one extended redemption blessing rather than an interruption.",
+      "responds_to": [
+        "M13"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M15",
+      "segment_ref": "Berakhot 4b:14",
+      "kind": "support",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "דאי לא תימא הכי שחרית היכי מצי סמיך והא אמר רבי יוחנן בתחלה אומר ה׳ שפתי תפתח",
+      "quote_en": "As if you fail to say then can one juxtapose redemption to prayer in the morning? Didn’t Rabbi Yoḥanan say: Before one recites “Lord, open my lips, that my mouth may declare Your glory”",
+      "summary": "The Gemara backs the answer with a parallel: otherwise even the morning juxtaposition would fail, since Rabbi Yoḥanan requires 'Lord, open my lips' before the prayer.",
+      "responds_to": [
+        "M14"
+      ],
+      "cites": [
+        "Rabbi Yoḥanan",
+        "Psalms 51:17",
+        "Psalms 19:15"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M16",
+      "segment_ref": "Berakhot 4b:15",
+      "kind": "resolution",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אלא התם כיון דתקינו רבנן למימר ה׳ שפתי תפתח כתפלה אריכתא דמיא הכא נמי כיון דתקינו רבנן למימר השכיבנו כגאולה אריכתא דמיא",
+      "quote_en": "Rather, there, since the Sages instituted recite: Lord, open my lips, it is considered as an extended prayer",
+      "summary": "The Gemara concludes that 'Lord, open my lips' counts as part of an extended prayer, and in the same way Hashkivenu counts as part of an extended redemption, so there is no interruption.",
+      "responds_to": [
+        "M13",
+        "M15"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Must the evening redemption blessing be directly followed by the evening prayer?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "On what basis, logic or verse, do Rabbi Yoḥanan and Rabbi Yehoshua ben Levi disagree?",
+      "move_ids": [
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9",
+        "M10",
+        "M11",
+        "M12"
+      ]
+    },
+    {
+      "id": "T3",
+      "question": "Does Hashkivenu interrupt between redemption and the evening prayer, against Rabbi Yoḥanan?",
+      "move_ids": [
+        "M13",
+        "M14",
+        "M15",
+        "M16"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "In the evening, must the redemption blessing after Shema come directly before the evening prayer (Shema first, then prayer), or were the prayers instituted between the morning and evening Shema (evening prayer first, then Shema)?",
+      "positions": [
+        {
+          "holder": "Rabbi Yoḥanan",
+          "holder_era": "amora",
+          "view": "Whoever juxtaposes redemption to the evening prayer has a share in the World-to-Come. So at night Shema and its redemption blessing come first, then prayer. The Gemara gives two possible bases. By logic, the redemption already began at night, even though the full-fledged redemption came only in the morning. By verse, 'when you lie down and when you rise' compares night to morning: just as in the morning Shema is followed by prayer, so too at night.",
+          "move_ids": [
+            "M2",
+            "M8",
+            "M11"
+          ]
+        },
+        {
+          "holder": "Rabbi Yehoshua ben Levi",
+          "holder_era": "amora",
+          "view": "The prayers were instituted between the two recitations of Shema, so at night prayer comes before Shema. By logic, the night-time redemption was not full-fledged, so it need not be juxtaposed to prayer. By verse, the comparison of lying down to rising is about timing: Shema is recited close to one's bed both on rising and on lying down.",
+          "move_ids": [
+            "M4",
+            "M9",
+            "M12"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The Gemara notes that the baraita (recite Shema, then pray) supports Rabbi Yoḥanan. It explains the dispute in two alternative ways, logic or verse, without choosing between them. It then defends Rabbi Yoḥanan's view against Mar, son of Ravina's objection. The passage never explicitly rejects Rabbi Yehoshua ben Levi's view, so the dispute stands.",
+      "resolution_move_ids": [
+        "M3",
+        "M6",
+        "M16"
+      ],
+      "distinction": ""
+    },
+    {
+      "id": "D2",
+      "question": "Does the evening blessing Hashkivenu, recited after the redemption blessing, interrupt between redemption and prayer and so undermine Rabbi Yoḥanan's requirement?",
+      "positions": [
+        {
+          "holder": "Mar, son of Ravina",
+          "holder_era": "amora",
+          "view": "Based on the Mishnah (two blessings before Shema and two after in the evening), Hashkivenu falls between redemption and prayer, so one does not actually juxtapose them.",
+          "move_ids": [
+            "M13"
+          ]
+        },
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "Since the Sages instituted Hashkivenu, it counts as one extended redemption blessing. In the same way, 'Lord, open my lips', instituted before the morning prayer, counts as part of an extended prayer.",
+          "move_ids": [
+            "M14",
+            "M15",
+            "M16"
+          ]
+        }
+      ],
+      "status": "resolved",
+      "resolution": "The objection is answered. Blessings the Sages instituted count as part of the unit they attach to: Hashkivenu is an 'extended redemption' and 'Lord, open my lips' is an 'extended prayer'. So there is no interruption, and Rabbi Yoḥanan's juxtaposition holds.",
+      "resolution_move_ids": [
+        "M14",
+        "M15",
+        "M16"
+      ],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "semikhat geulah litefillah",
+      "kind": "concept",
+      "aramaic": "הסומך גאולה לתפלה",
+      "meaning_here": "Juxtaposing the redemption blessing after Shema directly to the Amida prayer, here the evening one.",
+      "move_ids": [
+        "M2",
+        "M13"
+      ]
+    },
+    {
+      "term": "ben olam haba",
+      "kind": "concept",
+      "aramaic": "בן העולם הבא",
+      "meaning_here": "One assured of a share in the World-to-Come; Rabbi Yoḥanan's description of whoever juxtaposes redemption to the evening prayer.",
+      "move_ids": [
+        "M2"
+      ]
+    },
+    {
+      "term": "tefillot ba'emtza",
+      "kind": "concept",
+      "aramaic": "תפלות באמצע תקנום",
+      "meaning_here": "Rabbi Yehoshua ben Levi's view that the daily prayers were instituted between the morning and evening Shema.",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "term": "geulah me'alyata",
+      "kind": "concept",
+      "aramaic": "גאולה מעלייתא",
+      "meaning_here": "The full-fledged redemption from Egypt, which came only in the morning, as against its beginning at night.",
+      "move_ids": [
+        "M8",
+        "M9"
+      ]
+    },
+    {
+      "term": "hekesh shekhivah lekimah",
+      "kind": "concept",
+      "aramaic": "מקיש שכיבה לקימה",
+      "meaning_here": "The verse's comparison of the evening Shema ('when you lie down') to the morning Shema ('when you rise'). Each amora reads the comparison differently.",
+      "move_ids": [
+        "M11",
+        "M12"
+      ]
+    },
+    {
+      "term": "Hashkivenu",
+      "kind": "concept",
+      "aramaic": "השכיבנו",
+      "meaning_here": "The evening blessing 'Help us lie down', recited after the redemption blessing; the basis of the objection that it interrupts.",
+      "move_ids": [
+        "M13",
+        "M14",
+        "M16"
+      ]
+    },
+    {
+      "term": "geulah arikhta",
+      "kind": "concept",
+      "aramaic": "כגאולה אריכתא",
+      "meaning_here": "An 'extended redemption': Hashkivenu, instituted by the Sages, counts as part of the redemption blessing and not as an interruption.",
+      "move_ids": [
+        "M14",
+        "M16"
+      ]
+    },
+    {
+      "term": "tefillah arikhta",
+      "kind": "concept",
+      "aramaic": "כתפלה אריכתא",
+      "meaning_here": "An 'extended prayer': the verse 'Lord, open my lips', instituted by the Sages, counts as part of the Amida and not as an interruption.",
+      "move_ids": [
+        "M16"
+      ]
+    },
+    {
+      "term": "mesayya leh",
+      "kind": "formula",
+      "aramaic": "מסייע ליה",
+      "meaning_here": "The baraita supports Rabbi Yoḥanan's view.",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "term": "bemai ka mifalgi",
+      "kind": "formula",
+      "aramaic": "במאי קא מפלגי",
+      "meaning_here": "The Gemara asks what underlying principle the two amoraim disagree about.",
+      "move_ids": [
+        "M5"
+      ]
+    },
+    {
+      "term": "i ba'it eima kera i ba'it eima sevara",
+      "kind": "formula",
+      "aramaic": "אי בעית אימא קרא אי בעית אימא סברא",
+      "meaning_here": "Offers two alternative bases for the dispute: the reading of a verse, or a point of logic.",
+      "move_ids": [
+        "M6"
+      ]
+    },
+    {
+      "term": "mativ",
+      "kind": "formula",
+      "aramaic": "מתיב",
+      "meaning_here": "Introduces Mar, son of Ravina's objection from the Mishnah.",
+      "move_ids": [
+        "M13"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M3",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M1",
+        "M2"
+      ],
+      "explanation": "The Gemara takes the baraita's evening order, reciting Shema and then praying (M1), as support for Rabbi Yoḥanan's view (M2) that the evening redemption blessing should be placed right before the evening prayer. A tannaitic source backing an amoraic position is a standard support (mesayei'a). Nothing in the passage challenges this support.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M8",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M7",
+        "M2"
+      ],
+      "explanation": "On the 'logic' option, the Gemara roots Rabbi Yoḥanan's view in a claim about history: the redemption already began at night, even though the full redemption came only in the morning. The text gives only the historical claim. The step from there to juxtaposing redemption with the evening prayer is implied by the structure and spelled out in the gloss. It is reasoning, not exegesis, and no move in the passage disputes it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M7",
+        "M4"
+      ],
+      "explanation": "The same historical question read the other way: the redemption counts as full only from the morning, so the night-time redemption was not full-fledged. That fits Rabbi Yehoshua ben Levi's view that redemption need not be joined to the evening prayer. It is pure reasoning and goes unchallenged in the passage.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M11",
+      "kind": "hekesh",
+      "premise_move_ids": [
+        "M10",
+        "M2"
+      ],
+      "explanation": "The verse 'when you lie down and when you rise' sets lying down beside rising (maqish shekhiva lekima). Rabbi Yoḥanan carries over the morning order, Shema and then prayer, to the night. This is a hekesh drawn from words placed side by side in one verse, a standard method. The other reading (M12) uses the same comparison for a different feature, so this is an alternative reading, not a rejection.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M12",
+      "kind": "hekesh",
+      "premise_move_ids": [
+        "M10",
+        "M4"
+      ],
+      "explanation": "Rabbi Yehoshua ben Levi uses the same comparison but carries over a different feature. Just as the morning Shema is said close to rising from bed, the evening Shema is said close to lying down. The text states only the 'adjacent to his bed' parallel. The gloss draws out that the evening prayer then comes before Shema. The two readings stand side by side as alternatives, and the passage does not decide between them.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M13",
+      "kind": "contradiction_between_sources",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "Mar, son of Ravina, sets the Mishnah's rule against Rabbi Yoḥanan's requirement (M2). The Mishnah says two blessings follow the evening Shema, so Hashkivenu seems to come between redemption and prayer. As a challenge from an authoritative source it is properly formed. M14–M16 answer it, so it does not stand as a refutation.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M14",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M13"
+      ],
+      "explanation": "The answer reasons that because the Sages instituted Hashkivenu, it counts as part of one extended redemption blessing and so does not interrupt. This is a conceptual reclassification that removes the problem, not a new source.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M15",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M14",
+        "M2"
+      ],
+      "explanation": "The Gemara backs the answer with a reductio from a parallel. If texts instituted by the Sages counted as interruptions, the morning juxtaposition would also fail, because Rabbi Yoḥanan himself requires 'Lord, open my lips' before the prayer. Since the morning juxtaposition is clearly possible, the principle in M14 must hold. The argument uses Rabbi Yoḥanan's own ruling to show his position is consistent.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M16",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M13",
+        "M14",
+        "M15"
+      ],
+      "explanation": "The resolution makes the parallel explicit. 'Lord, open my lips' counts as part of an extended prayer, and in the same way Hashkivenu counts as part of an extended redemption. So the challenge in M13 is answered by distinguishing what counts as an interruption, and Rabbi Yoḥanan's requirement stands.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 4b:14",
+      "target_ref": "Mishneh Torah, Prayer and the Priestly Blessing 2:9",
+      "target_work": "Mishneh Torah, Prayer and the Priestly Blessing",
+      "move_ids": [
+        "M14",
+        "M15"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 4b:14",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 19",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M14",
+        "M15"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 4b:14",
+      "target_ref": "Shulchan Arukh, Orach Chayim 111:1",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M14",
+        "M15"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 4b:14",
+      "target_ref": "Shulchan Arukh, Orach Chayim 122:2",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M14",
+        "M15"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 4b:14",
+      "target_ref": "Tur, Orach Chayim 111",
+      "target_work": "Tur",
+      "move_ids": [
+        "M14",
+        "M15"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 4b:14",
+      "target_ref": "Tur, Orach Chayim 122",
+      "target_work": "Tur",
+      "move_ids": [
+        "M14",
+        "M15"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 4b:6",
+      "target_ref": "Mishneh Torah, Prayer and the Priestly Blessing 7:18",
+      "target_work": "Mishneh Torah, Prayer and the Priestly Blessing",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 4b:6",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 19",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 4b:6",
+      "target_ref": "Shulchan Arukh, Orach Chayim 236:2",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 4b:6",
+      "target_ref": "Tur, Orach Chayim 235",
+      "target_work": "Tur",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 4b:6",
+      "target_ref": "Tur, Orach Chayim 236",
+      "target_work": "Tur",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "The passage asks whether the evening redemption blessing after Shema must lead directly into the evening prayer. Rabbi Yoḥanan says that whoever joins redemption to the evening prayer has a share in the World-to-Come, so at night Shema comes first and then prayer. Rabbi Yehoshua ben Levi says the prayers were instituted \"between,\" which is read to mean the evening prayer comes before the evening Shema. The Gemara notes that the baraita (\"recites Shema, and prays\") supports Rabbi Yoḥanan. It then offers two alternative bases for the dispute without choosing between them. One is logic: was the night-time redemption a real redemption, or only the start of the full one in the morning? The other is a verse: both sages read \"when you lie down and when you rise\" as comparing night to morning, but each carries over a different feature. Mar, son of Ravina, objects that Hashkivenu comes between redemption and prayer. The Gemara answers that a blessing instituted by the Sages counts as part of an \"extended redemption,\" just as \"Lord, open my lips\" counts as part of an \"extended prayer\" in the morning. So that objection is resolved, while the main dispute between the two sages is left standing with support for Rabbi Yoḥanan.",
+    "open_questions": [
+      "The passage calls the baraita a support for Rabbi Yoḥanan but never rejects Rabbi Yehoshua ben Levi. Is the dispute left fully open, or does the passage lean toward Rabbi Yoḥanan? The text does not say.",
+      "The Gemara offers logic or a verse as alternative bases and does not pick one. Do the two bases lead to any different practical results? The passage does not explore this.",
+      "The answer about Hashkivenu is given only to defend Rabbi Yoḥanan. Would Rabbi Yehoshua ben Levi need it at all, given that for him Shema follows the prayer at night? The passage leaves this unaddressed.",
+      "What makes a blessing the Sages instituted part of an 'extended' unit rather than an interruption? The passage states the principle only through the two examples, Hashkivenu and 'Lord, open my lips', and gives no general test."
+    ],
+    "reading_notes": [
+      "Rabbi Yehoshua ben Levi's position is stated in the literal text only as 'the prayers were instituted between.' The specifics come from the explanatory gloss, not from him: 'between the two recitations of Shema,' and that the evening prayer therefore comes before the evening Shema.",
+      "In the logic option (4b:10), the literal text gives only a claim about when the redemption happened. The link to whether redemption must be joined to the evening prayer is implied by the structure of the passage and spelled out in the gloss.",
+      "In the verse option (4b:12), the literal text says only that for Rabbi Yehoshua ben Levi, Shema is recited 'adjacent to his bed' both on rising and on lying down. The conclusion that the evening prayer therefore comes before Shema is the gloss's inference.",
+      "Mar, son of Ravina's objection (4b:13) is quoted from the Mishnah: two blessings before Shema and two after in the evening. Naming Hashkivenu as the blessing that interrupts comes from the Gemara's answer (4b:14), not from the objection itself.",
+      "Reading 4b:14-15 as an argument from consistency follows the Gemara's own wording ('if you fail to say so...'). Here the Gemara cites Rabbi Yoḥanan's requirement to say 'Lord, open my lips' to show that his own rules hang together.",
+      "The opening 'the Master said' (4b:6) is the Gemara quoting the earlier baraita. The words being quoted are tannaitic, but the act of quoting belongs to the Gemara's anonymous voice.",
+      "The codification references come from the input metadata and are not cited by the passage. They are not used here to judge how the passage concludes, and they do not imply any ruling."
+    ]
+  },
+  "verification": {
+    "moves": 16,
+    "verified": 16,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 6067,
+        "output": 5248,
+        "calls": 1,
+        "seconds": 40.0
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 10167,
+        "output": 2755,
+        "calls": 1,
+        "seconds": 24.3
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 9637,
+        "output": 2188,
+        "calls": 1,
+        "seconds": 20.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 9470,
+        "output": 1663,
+        "calls": 1,
+        "seconds": 16.0
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 16,
+    "verified_moves": 16,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 2,
+    "inferences": 9,
+    "tokens_in": 35341,
+    "tokens_out": 11854,
+    "calls": 4,
+    "seconds": 80.2
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

@@ -1,0 +1,408 @@
+{
+  "ref": "Berakhot 4b:27-5a:3",
+  "segments": [
+    "Berakhot 4b:27",
+    "Berakhot 4b:28",
+    "Berakhot 5a:1",
+    "Berakhot 5a:2",
+    "Berakhot 5a:3"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:05:24+00:00",
+  "topic": "Reciting Shema upon one's bed, whether a Torah scholar is exempt, and two related teachings of Reish Lakish via Rabbi Levi bar Ḥama (on the evil inclination, and all of Torah being given at Sinai)",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 4b:27",
+      "kind": "statement",
+      "speaker": "Rabbi Yehoshua ben Levi",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רבי יהושע בן לוי אף על פי שקרא אדם קריאת שמע בבית הכנסת מצוה לקרותו על מטתו",
+      "quote_en": "Rabbi Yehoshua ben Levi said: Even though one recited Shema in the synagogue, it is a mitzva to recite it upon his bed",
+      "summary": "Rules that even someone who already recited Shema in the synagogue has a mitzva to recite it again upon his bed.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 4b:27",
+      "kind": "support",
+      "speaker": "Rabbi Yosei",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רבי יוסי מאי קרא רגזו ואל תחטאו אמרו בלבבכם על משכבכם ודמו סלה",
+      "quote_en": "Rabbi Yosei said: What verse “Tremble, and do not sin; say to your heart upon your bed and be still, Selah”",
+      "summary": "Gives a verse as scriptural support for reciting Shema upon one's bed, reading 'upon your bed' as the bedtime recitation.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [
+        "Tremble, and do not sin; say to your heart upon your bed and be still, Selah"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 5a:1",
+      "kind": "statement",
+      "speaker": "Rabbi Naḥman",
+      "speaker_era": "amora",
+      "quote_aramaic": "אם תלמיד חכם הוא אין צריך",
+      "quote_en": "If one is a Torah scholar, he need not",
+      "summary": "Limits Rabbi Yehoshua ben Levi's rule (the attribution 'Rabbi Naḥman said' opens in 4b:28): a Torah scholar does not need to recite Shema on his bed.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 5a:1",
+      "kind": "statement",
+      "speaker": "Abaye",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר אביי אף תלמיד חכם מיבעי ליה למימר חד פסוקא דרחמי כגון בידך אפקיד רוחי",
+      "quote_en": "Abaye said: Even a Torah scholar must recite at least one verse of prayer",
+      "summary": "Qualifies Rabbi Naḥman's exemption: even a Torah scholar has to say at least one verse asking for mercy, such as 'Into Your hand I trust my spirit.'",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [
+        "Into Your hand I trust my spirit; You have redeemed me, Lord, God of truth"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 5a:2",
+      "kind": "statement",
+      "speaker": "Rabbi Shimon ben Lakish",
+      "speaker_era": "amora",
+      "quote_aramaic": "לעולם ירגיז אדם יצר טוב על יצר הרע שנאמר רגזו ואל תחטאו",
+      "quote_en": "One should always incite his good inclination against his evil inclination, as it is stated: \"Tremble, and do not sin.\"",
+      "summary": "Transmitted by Rabbi Levi bar Ḥama. Reads the same verse as a series of steps against the evil inclination: set the good inclination against it, then study Torah, then recite Shema, and finally remember the day of death.",
+      "responds_to": [],
+      "cites": [
+        "Tremble, and do not sin",
+        "Say to your heart",
+        "Upon your bed",
+        "And be still, Selah"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 5a:3",
+      "kind": "statement",
+      "speaker": "Rabbi Shimon ben Lakish",
+      "speaker_era": "amora",
+      "quote_aramaic": "מלמד שכולם נתנו למשה מסיני",
+      "quote_en": "teaches all were given to from Sinai.",
+      "summary": "Also transmitted by Rabbi Levi bar Ḥama. Reads each phrase of the verse as one part of Torah: tablets = Ten Commandments, Torah = Pentateuch, mitzva = Mishna, 'that I have written' = Prophets and Writings, 'that you may teach them' = Talmud. Concludes that all of these were given to Moses from Sinai.",
+      "responds_to": [],
+      "cites": [
+        "and I will give you the stone tablets and the Torah and the mitzva that I have written that you may teach them"
+      ],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Must one recite Shema upon his bed even after reciting it in the synagogue, and is a Torah scholar exempt?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "How should a person fight his evil inclination (taught from the same verse, Psalms 4:5)?",
+      "move_ids": [
+        "M5"
+      ]
+    },
+    {
+      "id": "T3",
+      "question": "What does the verse about the tablets, Torah and mitzva teach about what was given at Sinai?",
+      "move_ids": [
+        "M6"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "Is a Torah scholar entirely exempt from saying anything at bedtime, given Rabbi Yehoshua ben Levi's rule that one recites Shema upon his bed?",
+      "positions": [
+        {
+          "holder": "Rabbi Naḥman",
+          "holder_era": "amora",
+          "view": "A Torah scholar does not need to recite Shema upon his bed.",
+          "move_ids": [
+            "M3"
+          ]
+        },
+        {
+          "holder": "Abaye",
+          "holder_era": "amora",
+          "view": "Even a Torah scholar has to say at least one verse asking for mercy, such as 'Into Your hand I trust my spirit.'",
+          "move_ids": [
+            "M4"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The passage does not decide. It gives Rabbi Naḥman's exemption and then Abaye's qualification (at least one verse asking for mercy), and moves on without a ruling.",
+      "resolution_move_ids": [],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "keriat shema al hamita",
+      "kind": "concept",
+      "aramaic": "מצוה לקרותו על מטתו",
+      "meaning_here": "The mitzva to recite Shema again at bedtime, even if it was already recited in the synagogue.",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "term": "talmid chakham",
+      "kind": "concept",
+      "aramaic": "תלמיד חכם",
+      "meaning_here": "A Torah scholar. Rabbi Naḥman exempts him from the bedtime Shema; Abaye still requires one verse from him.",
+      "move_ids": [
+        "M3",
+        "M4"
+      ]
+    },
+    {
+      "term": "pesuka derachamei",
+      "kind": "concept",
+      "aramaic": "חד פסוקא דרחמי",
+      "meaning_here": "A single verse asking for divine mercy, the minimum Abaye requires even of a scholar at bedtime.",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "term": "yetzer tov / yetzer hara",
+      "kind": "concept",
+      "aramaic": "ירגיז אדם יצר טוב על יצר הרע",
+      "meaning_here": "The good and evil inclinations. One should set the good inclination against the evil one, stepping up through Torah study, Shema and remembering death.",
+      "move_ids": [
+        "M5"
+      ]
+    },
+    {
+      "term": "yom hamita",
+      "kind": "concept",
+      "aramaic": "יזכור לו יום המיתה",
+      "meaning_here": "Remembering the day of death, the last step against the evil inclination, read from 'and be still, Selah.'",
+      "move_ids": [
+        "M5"
+      ]
+    },
+    {
+      "term": "nitnu le-Moshe mi-Sinai",
+      "kind": "concept",
+      "aramaic": "מלמד שכולם נתנו למשה מסיני",
+      "meaning_here": "All parts of Torah (Ten Commandments, Pentateuch, Mishna, Prophets and Writings, Talmud) were given to Moses at Sinai.",
+      "move_ids": [
+        "M6"
+      ]
+    },
+    {
+      "term": "mai kra",
+      "kind": "formula",
+      "aramaic": "מאי קרא",
+      "meaning_here": "'What is the verse?' Asks for the scriptural source of a ruling already stated, here for the bedtime Shema.",
+      "move_ids": [
+        "M2"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M2",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "Rabbi Yosei answers 'What verse?' with Psalms 4:5. He reads 'upon your bed' (על משכבכם) as pointing to a recitation at bedtime. That gives scriptural support to Rabbi Yehoshua ben Levi's rule in M1. In the text he only quotes the verse. The link between 'say to your heart' and Shema's 'on your hearts' comes from Steinsaltz's gloss, not from Rabbi Yosei. Nothing in the passage challenges this reading.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "Rabbi Naḥman limits M1 by exempting a Torah scholar from reciting Shema on his bed. The text gives no reason. The reason in the gloss (he is always studying Torah and will fall asleep while learning) is Steinsaltz's explanation, not Rabbi Naḥman's words. So this is unstated reasoning that narrows who the rule covers. Abaye (M4) adds to the exemption but does not reject it, so it is not contested.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M3"
+      ],
+      "explanation": "Abaye qualifies Rabbi Naḥman's exemption. Even a Torah scholar has to say at least one verse asking for mercy, such as Psalms 31:6. He accepts that the scholar need not recite Shema and adds a smaller requirement. He gives no source, so this is his own reasoning. The two positions fit together; there is no standing dispute.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "derasha_other",
+      "premise_move_ids": [],
+      "explanation": "Rabbi Levi bar Ḥama, quoting Rabbi Shimon ben Lakish, reads each phrase of Psalms 4:5 as one step against the evil inclination. 'Tremble' means setting the good inclination against the evil one. 'Say to your heart' means studying Torah. 'Upon your bed' means reciting Shema. 'Be still, Selah' means remembering the day of death. This is a phrase-by-phrase exegesis. It comes in only because it uses the same verse as M2, and it is not part of the bedtime Shema discussion. Nothing in the passage challenges it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "derasha_other",
+      "premise_move_ids": [],
+      "explanation": "The same transmitters read Exodus 24:12 phrase by phrase. The tablets are the Ten Commandments, Torah is the Pentateuch, mitzva is the Mishna, 'that I have written' is the Prophets and Writings, and 'that you may teach them' is the Talmud. From this he concludes ('teaches', מלמד) that all of these were given to Moses from Sinai. It is a self-contained exegesis, and nothing in the passage challenges it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 4b:27",
+      "target_ref": "Mishneh Torah, Prayer and the Priestly Blessing 7:2",
+      "target_work": "Mishneh Torah, Prayer and the Priestly Blessing",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 4b:27",
+      "target_ref": "Shulchan Arukh, Orach Chayim 239:1",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 4b:27",
+      "target_ref": "Tur, Orach Chayim 239",
+      "target_work": "Tur",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 5a:3",
+      "target_ref": "Mishneh Torah, Transmission of the Oral Law 1",
+      "target_work": "Mishneh Torah, Transmission of the Oral Law",
+      "move_ids": [
+        "M6"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "The passage asks whether a person who already recited Shema in the synagogue must recite it again upon his bed. Rabbi Yehoshua ben Levi says it is a mitzva to do so, and Rabbi Yosei supports this with Psalms 4:5 (\"say to your heart upon your bed\"). Rabbi Naḥman limits the rule: a Torah scholar does not need to recite it. Abaye accepts that exemption but adds that even a Torah scholar must say at least one verse asking for mercy, such as \"Into Your hand I trust my spirit.\" The passage gives no ruling between the two and moves on. It then brings two teachings of Rabbi Shimon ben Lakish, both passed on by Rabbi Levi bar Ḥama. The first reads Psalms 4:5 as a series of steps against the evil inclination. The second reads Exodus 24:12 phrase by phrase to teach that the Ten Commandments, Pentateuch, Mishna, Prophets and Writings, and Talmud were all given to Moses from Sinai.",
+    "open_questions": [
+      "Does Rabbi Naḥman exempt the Torah scholar from reciting Shema on his bed entirely, or only from the full recitation? Abaye's reply sounds like a qualification, but the text does not say whether Rabbi Naḥman would accept the one-verse minimum.",
+      "Is Abaye adding a separate, smaller obligation (a verse asking for mercy) or naming a minimum form of the same bedtime obligation? The passage does not say.",
+      "Rabbi Naḥman gives no reason for the exemption. So it is unclear what kind of person counts as a 'Torah scholar' for this purpose.",
+      "In Rabbi Shimon ben Lakish's first teaching, do the steps (good inclination, Torah study, Shema, the day of death) apply only if the earlier step fails, or are they meant to be done together? The move summary describes a sequence, but the conditional link between steps is not shown in the quoted words.",
+      "The second teaching about Sinai has no link to the bedtime Shema topic. Is it here only because it has the same transmitters (Rabbi Levi bar Ḥama in the name of Rabbi Shimon ben Lakish)?"
+    ],
+    "reading_notes": [
+      "The upstream artifacts disagree about the dispute between Rabbi Naḥman and Abaye. It is marked 'stands', but the inference notes for both moves call Abaye's view a qualification that fits with Rabbi Naḥman's, with no standing dispute. Read as Abaye narrowing the exemption, it is better seen as one position being refined than as two opposed views. Either way, the passage gives no ruling.",
+      "The reason for Rabbi Naḥman's exemption (that a scholar is always studying and falls asleep while learning) comes from Steinsaltz's gloss, not from Rabbi Naḥman. The same goes for linking 'say to your heart' with Shema's 'on your hearts' in Rabbi Yosei's support. Neither should be credited to the sages.",
+      "The words 'Rabbi Naḥman said' appear in segment 4b:28, but his quoted ruling is in 5a:1. The move is filed under 5a:1, so the segment boundary splits the attribution from the ruling.",
+      "The English quote for the Sinai teaching ('teaches all were given to from Sinai') is a broken piece of the literal translation with words missing (Moses). The meaning rests on the Aramaic 'מלמד שכולם נתנו למשה מסיני' and on the move summary.",
+      "Reading each phrase of Psalms 4:5 and Exodus 24:12 as a specific practice or body of text (for example, mitzva = Mishna, 'that you may teach them' = Talmud) is Rabbi Shimon ben Lakish's own exegesis as reported. The analysis presents it as it is reported and does not judge whether it is persuasive.",
+      "'Rabbi Shimon ben Lakish' and 'Reish Lakish' are the same sage. Both teachings come through Rabbi Levi bar Ḥama, so what is attributed to Rabbi Shimon ben Lakish depends on that chain of transmission.",
+      "The codification links in the artifacts (Mishneh Torah, Tur, Shulchan Arukh) only show where later works took up this material. They are not used here to settle the Rabbi Naḥman–Abaye question."
+    ]
+  },
+  "verification": {
+    "moves": 6,
+    "verified": 6,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": [
+      "Berakhot 4b:28"
+    ]
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 4873,
+        "output": 2688,
+        "calls": 1,
+        "seconds": 21.1
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 6717,
+        "output": 1450,
+        "calls": 1,
+        "seconds": 13.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 6187,
+        "output": 1609,
+        "calls": 1,
+        "seconds": 14.7
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 5221,
+        "output": 1780,
+        "calls": 1,
+        "seconds": 16.8
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 6,
+    "verified_moves": 6,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 0.8,
+    "disputes": 1,
+    "inferences": 5,
+    "tokens_in": 22998,
+    "tokens_out": 7527,
+    "calls": 4,
+    "seconds": 52.5
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

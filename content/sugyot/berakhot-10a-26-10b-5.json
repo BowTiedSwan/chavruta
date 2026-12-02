@@ -1,0 +1,842 @@
+{
+  "ref": "Berakhot 10a:26-10b:5",
+  "segments": [
+    "Berakhot 10a:26",
+    "Berakhot 10a:27",
+    "Berakhot 10a:28",
+    "Berakhot 10a:29",
+    "Berakhot 10a:30",
+    "Berakhot 10a:31",
+    "Berakhot 10a:32",
+    "Berakhot 10b:1",
+    "Berakhot 10b:2",
+    "Berakhot 10b:3",
+    "Berakhot 10b:4",
+    "Berakhot 10b:5"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:22:33+00:00",
+  "topic": "Rav Hamnuna's story of how God brought Hezekiah and Isaiah together through Hezekiah's illness, the teaching that one should never stop praying for mercy, and what Hezekiah's prayer meant",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 10a:26",
+      "kind": "statement",
+      "speaker": "Rav Hamnuna",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רב המנונא מאי דכתיב מי כהחכם ומי יודע פשר דבר",
+      "quote_en": "Rav Hamnuna said: What is that which is written “Who is like the wise man, and who knows the interpretation [pesher] of the matter”",
+      "summary": "Rav Hamnuna reads the verse as praise of God, who knows how to make a compromise (peshara) between two righteous men, Hezekiah and Isaiah.",
+      "responds_to": [],
+      "cites": [
+        "Ecclesiastes 8:1"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 10a:26",
+      "kind": "story",
+      "speaker": "Rav Hamnuna",
+      "speaker_era": "amora",
+      "quote_aramaic": "חזקיהו אמר ליתי ישעיהו גבאי דהכי אשכחן באליהו דאזל לגבי אחאב",
+      "quote_en": "Hezekiah said: Let Isaiah come to me, as that is what we find with regard to Elijah who went to Ahab",
+      "summary": "In the story, Hezekiah argues that the prophet should come to the king, since Elijah went to Ahab.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [
+        "I Kings 18:2"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 10a:26",
+      "kind": "story",
+      "speaker": "Rav Hamnuna",
+      "speaker_era": "amora",
+      "quote_aramaic": "ישעיהו אמר ליתי חזקיהו גבאי דהכי אשכחן ביהורם בן אחאב דאזל לגבי אלישע",
+      "quote_en": "And Isaiah said: Let Hezekiah come to me, as that is what we find with regard to Yehoram ben Ahab, who went to Elisha",
+      "summary": "Isaiah argues the opposite: the king should come to the prophet, since Yehoram went to Elisha.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 10a:27",
+      "kind": "story",
+      "speaker": "Rav Hamnuna",
+      "speaker_era": "amora",
+      "quote_aramaic": "מה עשה הקדוש ברוך הוא הביא יסורים על חזקיהו ואמר לו לישעיהו לך ובקר את החולה",
+      "quote_en": "What did the Holy One, Blessed be He, do He brought the suffering upon Hezekiah and told Isaiah: Go and visit the sick.",
+      "summary": "God settles the standoff by making Hezekiah ill, so that Isaiah has to visit him as a sick man.",
+      "responds_to": [
+        "M2",
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 10a:27",
+      "kind": "verse",
+      "speaker": "Rav Hamnuna",
+      "speaker_era": "amora",
+      "quote_aramaic": "שנאמר בימים ההם חלה חזקיהו למות ויבא אליו ישעיהו בן אמוץ הנביא",
+      "quote_en": "as it is stated: “In those days Hezekiah became deathly ill, and Isaiah ben Amoz the prophet came and said to him",
+      "summary": "Isaiah 38:1 is cited as proof: Hezekiah fell ill and Isaiah came to him with a harsh prophecy.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [
+        "Isaiah 38:1"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 10a:27",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מאי כי מת אתה ולא תחיה",
+      "quote_en": "what is you will die and you will not live?",
+      "summary": "The Gemara asks why the verse says both 'you will die' and 'you will not live', which seems to repeat itself.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [
+        "Isaiah 38:1"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 10a:27",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מת אתה בעולם הזה ולא תחיה לעולם הבא",
+      "quote_en": "You will die in this world, and you will not live, in the World-to-Come.",
+      "summary": "The two phrases refer to two different things: death in this world and no life in the World-to-Come.",
+      "responds_to": [
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 10a:28",
+      "kind": "story",
+      "speaker": "Rav Hamnuna",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר ליה מאי כולי האי אמר ליה משום דלא עסקת בפריה ורביה",
+      "quote_en": "said to him: What is all of this? said to him: Because you did not engage in procreation.",
+      "summary": "Hezekiah asks why the punishment is so severe, and Isaiah says it is because he did not fulfill the commandment to have children.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 10a:28",
+      "kind": "story",
+      "speaker": "Rav Hamnuna",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר ליה משום דחזאי לי ברוח הקדש דנפקי מינאי בנין דלא מעלו",
+      "quote_en": "said: because I envisaged through divine inspiration that the children that emerge from me will not be virtuous.",
+      "summary": "Hezekiah defends himself: through divine inspiration he foresaw that his children would not be virtuous.",
+      "responds_to": [
+        "M8"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 10a:29",
+      "kind": "story",
+      "speaker": "Rav Hamnuna",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר ליה בהדי כבשי דרחמנא למה לך מאי דמפקדת איבעי לך למעבד",
+      "quote_en": "said to him: Why do you yourself with the secrets of the Holy One, Blessed be He? That which you have been commanded, you are required to perform,",
+      "summary": "Isaiah rejects the defense: Hezekiah must do what he is commanded and leave God's hidden plans to God.",
+      "responds_to": [
+        "M9"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 10a:30",
+      "kind": "story",
+      "speaker": "Rav Hamnuna",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר ליה השתא הב לי ברתך אפשר דגרמא זכותא דידי ודידך ונפקי מנאי בנין דמעלו אמר ליה כבר נגזרה עליך גזירה",
+      "quote_en": "said to Now give me your daughter perhaps my merit and your merit will cause virtuous children to emerge from me. said to him: The decree has already been decreed against you",
+      "summary": "Hezekiah asks to marry Isaiah's daughter so their combined merit might produce good children, but Isaiah answers that the decree is already final.",
+      "responds_to": [
+        "M10"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M12",
+      "segment_ref": "Berakhot 10a:30",
+      "kind": "story",
+      "speaker": "Rav Hamnuna",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר ליה בן אמוץ כלה נבואתך וצא",
+      "quote_en": "said to him: Son of Amoz, cease your prophecy and leave.",
+      "summary": "Hezekiah dismisses Isaiah and refuses to accept that the decree can't be changed.",
+      "responds_to": [
+        "M11"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M13",
+      "segment_ref": "Berakhot 10a:31",
+      "kind": "statement",
+      "speaker": "Rav Hamnuna",
+      "speaker_era": "amora",
+      "quote_aramaic": "כך מקובלני מבית אבי אבא אפילו חרב חדה מונחת על צוארו של אדם אל ימנע עצמו מן הרחמים",
+      "quote_en": "I have received a tradition from the house of my father’s father, Even a sharp sword rests upon a person’s neck, he should not prevent himself from mercy.",
+      "summary": "Hezekiah cites a family tradition: even with a sharp sword on his neck, a person should not stop praying for mercy.",
+      "responds_to": [
+        "M11"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M14",
+      "segment_ref": "Berakhot 10a:32",
+      "kind": "support",
+      "speaker": "Rabbi Yoḥanan and Rabbi Eliezer",
+      "speaker_era": "amora",
+      "quote_aramaic": "אתמר נמי רבי יוחנן ורבי אליעזר דאמרי תרוייהו אפילו חרב חדה מונחת על צוארו של אדם אל ימנע עצמו מן הרחמים",
+      "quote_en": "it was also said Rabbi Yoḥanan and Rabbi Eliezer both said: Even if a sharp sword is resting upon a person’s neck, he should not prevent himself from mercy,",
+      "summary": "Rabbi Yoḥanan and Rabbi Eliezer teach the same principle independently and base it on 'Though He slay me, I will trust in Him.'",
+      "responds_to": [
+        "M13"
+      ],
+      "cites": [
+        "Job 13:15"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M15",
+      "segment_ref": "Berakhot 10b:1",
+      "kind": "support",
+      "speaker": "Rabbi Ḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רבי חנן אפילו בעל החלומות אומר לו לאדם למחר הוא מת אל ימנע עצמו מן הרחמים",
+      "quote_en": "Rabbi Ḥanan said: Even if the master of dreams, tells a person that tomorrow he will die, he should not prevent himself from mercy,",
+      "summary": "Rabbi Ḥanan extends the principle: even if the master of dreams tells a person he will die tomorrow, he should keep praying for mercy.",
+      "responds_to": [
+        "M13",
+        "M14"
+      ],
+      "cites": [
+        "Ecclesiastes 5:6"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M16",
+      "segment_ref": "Berakhot 10b:2",
+      "kind": "verse",
+      "speaker": "Rav Hamnuna",
+      "speaker_era": "amora",
+      "quote_aramaic": "מיד ויסב חזקיהו פניו אל הקיר ויתפלל אל ה׳",
+      "quote_en": "immediately “Hezekiah turned his face toward the wall and prayed to the Lord”",
+      "summary": "The story resumes: Hezekiah immediately turns to the wall and prays.",
+      "responds_to": [
+        "M12",
+        "M13"
+      ],
+      "cites": [
+        "Isaiah 38:2"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M17",
+      "segment_ref": "Berakhot 10b:3",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מאי קיר",
+      "quote_en": "What is “wall [kir]”",
+      "summary": "The Gemara asks what the 'wall' in the verse means.",
+      "responds_to": [
+        "M16"
+      ],
+      "cites": [
+        "Isaiah 38:2"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M18",
+      "segment_ref": "Berakhot 10b:3",
+      "kind": "answer",
+      "speaker": "Rabbi Shimon ben Lakish",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רבי שמעון בן לקיש מקירות לבו שנאמר מעי מעי אוחילה קירות לבי",
+      "quote_en": "Rabbi Shimon ben Lakish said: from the chambers [kirot] of his heart, as it is stated “My anguish, my anguish, I am in pain. The chambers of my heart.",
+      "summary": "Reish Lakish says Hezekiah prayed from the 'walls' (chambers) of his heart, drawing on the wording of Jeremiah 4:19.",
+      "responds_to": [
+        "M17"
+      ],
+      "cites": [
+        "Jeremiah 4:19"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M19",
+      "segment_ref": "Berakhot 10b:4",
+      "kind": "answer",
+      "speaker": "Rabbi Levi",
+      "speaker_era": "amora",
+      "quote_aramaic": "רבי לוי אמר על עסקי הקיר אמר לפניו רבונו של עולם ומה שונמית שלא עשתה אלא קיר אחת קטנה החיית את בנה",
+      "quote_en": "Rabbi Levi said: matters to a wall, he said before Master of the Universe, and if the woman from Shunem, who made only a single small wall you revived her son,",
+      "summary": "Rabbi Levi says Hezekiah's prayer appealed to a wall: if the Shunammite woman's son was revived because she built one small wall, then all the more should the descendant of the king who plated the whole Sanctuary in silver and gold be saved.",
+      "responds_to": [
+        "M17"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M20",
+      "segment_ref": "Berakhot 10b:4",
+      "kind": "verse",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "זכר נא את אשר התהלכתי לפניך באמת ובלב שלם והטוב בעיניך עשיתי",
+      "quote_en": "please remember that I walked before You in truth, and with a complete heart, and what was good in Your eyes I did.",
+      "summary": "The Gemara quotes the words of Hezekiah's prayer, in which he recalls his righteous conduct.",
+      "responds_to": [
+        "M16"
+      ],
+      "cites": [
+        "Isaiah 38:3"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M21",
+      "segment_ref": "Berakhot 10b:5",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מאי והטוב בעיניך עשיתי",
+      "quote_en": "what “And what was good in your sight I did”?",
+      "summary": "The Gemara asks which specific good deed Hezekiah meant.",
+      "responds_to": [
+        "M20"
+      ],
+      "cites": [
+        "Isaiah 38:3"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M22",
+      "segment_ref": "Berakhot 10b:5",
+      "kind": "answer",
+      "speaker": "Rav Yehuda",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רב יהודה אמר רב שסמך גאולה לתפלה",
+      "quote_en": "Rav Yehuda said in the name of Rav that he juxtaposed redemption and prayer",
+      "summary": "Rav Yehuda, in Rav's name, says the deed was placing the redemption blessing right before the prayer.",
+      "responds_to": [
+        "M21"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M23",
+      "segment_ref": "Berakhot 10b:5",
+      "kind": "answer",
+      "speaker": "Rabbi Levi",
+      "speaker_era": "amora",
+      "quote_aramaic": "רבי לוי אמר שגנז ספר רפואות",
+      "quote_en": "Rabbi Levi said: He suppressed the Book of Remedies",
+      "summary": "Rabbi Levi says the deed was hiding away the Book of Remedies.",
+      "responds_to": [
+        "M21"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "How did God settle the dispute between Hezekiah and Isaiah, and how did their exchange during Hezekiah's illness unfold?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M8",
+        "M9",
+        "M10",
+        "M11",
+        "M12",
+        "M16"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "Why does the verse say both 'you will die' and 'you will not live'?",
+      "move_ids": [
+        "M6",
+        "M7"
+      ]
+    },
+    {
+      "id": "T3",
+      "question": "Should a person keep praying for mercy even when disaster seems certain?",
+      "move_ids": [
+        "M13",
+        "M14",
+        "M15"
+      ]
+    },
+    {
+      "id": "T4",
+      "question": "What is the 'wall' Hezekiah turned toward when he prayed?",
+      "move_ids": [
+        "M17",
+        "M18",
+        "M19"
+      ]
+    },
+    {
+      "id": "T5",
+      "question": "Which good deed did Hezekiah mean by 'what was good in Your eyes I did'?",
+      "move_ids": [
+        "M20",
+        "M21",
+        "M22",
+        "M23"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "Who should visit whom: the prophet the king, or the king the prophet? (a disagreement between the characters in Rav Hamnuna's story)",
+      "positions": [
+        {
+          "holder": "Hezekiah",
+          "holder_era": "unknown",
+          "view": "The prophet should come to the king, since Elijah went to Ahab.",
+          "move_ids": [
+            "M2"
+          ]
+        },
+        {
+          "holder": "Isaiah",
+          "holder_era": "unknown",
+          "view": "The king should come to the prophet, since Yehoram ben Ahab went to Elisha.",
+          "move_ids": [
+            "M3"
+          ]
+        }
+      ],
+      "status": "resolved",
+      "resolution": "In Rav Hamnuna's telling, God makes a compromise (peshara). He brings illness on Hezekiah, so Isaiah goes to him in order to visit a sick man, without either side giving way on the principle.",
+      "resolution_move_ids": [
+        "M1",
+        "M4",
+        "M5"
+      ],
+      "distinction": ""
+    },
+    {
+      "id": "D2",
+      "question": "What is the 'wall' (kir) that Hezekiah turned his face toward when he prayed?",
+      "positions": [
+        {
+          "holder": "Rabbi Shimon ben Lakish",
+          "holder_era": "amora",
+          "view": "It means the 'walls' (chambers) of his heart: he prayed from deep within. The proof is Jeremiah 4:19.",
+          "move_ids": [
+            "M18"
+          ]
+        },
+        {
+          "holder": "Rabbi Levi",
+          "holder_era": "amora",
+          "view": "He prayed about matters of a wall. He argued a fortiori: the Shunammite woman built one small wall and her son was revived, so the descendant of the king who plated the whole Sanctuary in silver and gold should all the more be saved.",
+          "move_ids": [
+            "M19"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "Both readings are given side by side. The passage does not decide between them.",
+      "resolution_move_ids": [],
+      "distinction": ""
+    },
+    {
+      "id": "D3",
+      "question": "Which good deed did Hezekiah mean by 'what was good in Your eyes I did'?",
+      "positions": [
+        {
+          "holder": "Rav Yehuda in the name of Rav",
+          "holder_era": "amora",
+          "view": "He placed the redemption blessing directly before the prayer.",
+          "move_ids": [
+            "M22"
+          ]
+        },
+        {
+          "holder": "Rabbi Levi",
+          "holder_era": "amora",
+          "view": "He hid away the Book of Remedies.",
+          "move_ids": [
+            "M23"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "Both answers are recorded. The passage does not decide between them.",
+      "resolution_move_ids": [],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "peshara",
+      "kind": "concept",
+      "aramaic": "פשרה",
+      "meaning_here": "A compromise. Rav Hamnuna reads 'pesher' in Ecclesiastes 8:1 as God's ability to make a compromise between two righteous men.",
+      "move_ids": [
+        "M1",
+        "M4"
+      ]
+    },
+    {
+      "term": "bikur cholim",
+      "kind": "concept",
+      "aramaic": "ובקר את החולה",
+      "meaning_here": "Visiting the sick. In the story, this duty is what brings Isaiah to Hezekiah.",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "term": "olam haba",
+      "kind": "concept",
+      "aramaic": "לעולם הבא",
+      "meaning_here": "The World-to-Come. The Gemara uses it to explain why the verse says both 'you will die' and 'you will not live'.",
+      "move_ids": [
+        "M7"
+      ]
+    },
+    {
+      "term": "periya u-reviya",
+      "kind": "concept",
+      "aramaic": "פריה ורביה",
+      "meaning_here": "The commandment to have children. Isaiah says Hezekiah's failure to keep it is the reason for the decree.",
+      "move_ids": [
+        "M8"
+      ]
+    },
+    {
+      "term": "ruach hakodesh",
+      "kind": "concept",
+      "aramaic": "ברוח הקדש",
+      "meaning_here": "Divine inspiration. Hezekiah says it showed him that his children would not be virtuous.",
+      "move_ids": [
+        "M9"
+      ]
+    },
+    {
+      "term": "kavshei d'rachmana",
+      "kind": "concept",
+      "aramaic": "כבשי דרחמנא",
+      "meaning_here": "God's hidden plans. Isaiah says these are not a person's concern, as opposed to what a person is commanded to do.",
+      "move_ids": [
+        "M10"
+      ]
+    },
+    {
+      "term": "gezeira",
+      "kind": "concept",
+      "aramaic": "נגזרה עליך גזירה",
+      "meaning_here": "A heavenly decree that has already been issued. Isaiah claims it can no longer be changed.",
+      "move_ids": [
+        "M11"
+      ]
+    },
+    {
+      "term": "al yimna atzmo min harachamim",
+      "kind": "concept",
+      "aramaic": "אל ימנע עצמו מן הרחמים",
+      "meaning_here": "A person should never stop praying for mercy, even when death seems certain.",
+      "move_ids": [
+        "M13",
+        "M14",
+        "M15"
+      ]
+    },
+    {
+      "term": "ba'al hachalomot",
+      "kind": "concept",
+      "aramaic": "בעל החלומות",
+      "meaning_here": "The master of dreams. Rabbi Ḥanan says that even if it tells a person he will die tomorrow, he should keep praying.",
+      "move_ids": [
+        "M15"
+      ]
+    },
+    {
+      "term": "semikhat geula litefilla",
+      "kind": "concept",
+      "aramaic": "שסמך גאולה לתפלה",
+      "meaning_here": "Placing the redemption blessing directly before the prayer. Rav Yehuda, in Rav's name, says this was Hezekiah's good deed.",
+      "move_ids": [
+        "M22"
+      ]
+    },
+    {
+      "term": "genizat sefer refuot",
+      "kind": "concept",
+      "aramaic": "שגנז ספר רפואות",
+      "meaning_here": "Hiding away the Book of Remedies. Rabbi Levi says this was Hezekiah's good deed.",
+      "move_ids": [
+        "M23"
+      ]
+    },
+    {
+      "term": "itmar nami",
+      "kind": "formula",
+      "aramaic": "אתמר נמי",
+      "meaning_here": "'It was also said': brings an amoraic statement that supports the principle Hezekiah cited from tradition.",
+      "move_ids": [
+        "M14"
+      ]
+    },
+    {
+      "term": "al achat kama vekhama",
+      "kind": "formula",
+      "aramaic": "על אחת כמה וכמה",
+      "meaning_here": "'All the more so': the a fortiori argument in Hezekiah's prayer as Rabbi Levi reconstructs it, from the Shunammite's small wall to the plated Sanctuary.",
+      "move_ids": [
+        "M19"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2",
+        "M3",
+        "M4"
+      ],
+      "explanation": "Rav Hamnuna reads Ecclesiastes 8:1 as a play on words. He takes 'pesher' (interpretation) as 'peshara' (compromise) and takes 'the wise man' to mean God. This makes the verse into praise of God for settling the dispute between Hezekiah and Isaiah, which the story then tells (M2-M4). The point rests on wordplay, not a formal hermeneutic rule. Nothing in the passage challenges it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M5",
+        "M6"
+      ],
+      "explanation": "This answers the question in M6 about why the verse says both 'you will die' and 'you will not live'. The answer applies the principle that a verse does not repeat itself for nothing, so each phrase must carry its own meaning. 'You will die' refers to this world, and 'you will not live' refers to the World-to-Come. No move in the passage disputes this reading.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M13",
+      "kind": "other",
+      "premise_move_ids": [
+        "M11"
+      ],
+      "explanation": "Inside the story, Hezekiah rejects Isaiah's claim that the decree is final (M11). He does this by citing a tradition received 'from the house of my father's father': even with a sharp sword on his neck, a person should not stop praying for mercy. The point rests on an inherited tradition, not on a Mishnah, a baraita or a verse. The passage then backs it up independently (M14, M15).",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M14",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M13"
+      ],
+      "explanation": "Rabbi Yoḥanan and Rabbi Eliezer state the same principle as M13 ('it was also said'). They base it on Job 13:15, 'Though He slay me, I will trust in Him': trust in God continues even at the moment of being killed. This is a straightforward verse proof, and it supports Hezekiah's tradition from a second source.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M15",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M13",
+        "M14"
+      ],
+      "explanation": "Rabbi Ḥanan applies the principle to a prophecy of death in a dream. He bases it on Ecclesiastes 5:6, 'For in the multitude of dreams and vanities there are many words; but fear God': dreams are unreliable, so one should keep turning to God. This is an exegesis of the verse that widens the principle in M13 and M14. Nothing in the passage challenges it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M18",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M16",
+        "M17"
+      ],
+      "explanation": "Reish Lakish answers M17 by linking 'kir' (wall) to 'kirot libi' (the chambers of my heart) in Jeremiah 4:19. On his reading, Hezekiah prayed from the depths of his heart. The argument rests on the shared word. Rabbi Levi offers a different reading next to it (M19) but does not refute it. The two are parallel explanations, not a dispute in which one is rejected.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M19",
+      "kind": "kal_vachomer",
+      "premise_move_ids": [
+        "M16",
+        "M17"
+      ],
+      "explanation": "Rabbi Levi answers M17 by saying the 'wall' points to the content of Hezekiah's prayer, and that content is a kal vachomer (an argument from the lesser to the greater). The lesser case: the Shunammite built only one small wall, and her son was brought back to life. The greater case: Hezekiah's ancestor covered the whole Sanctuary with silver and gold, so Hezekiah should all the more be granted life. Following the literal Aramaic, the argument comes out as a plea for the same benefit, being kept alive. Because it asks for no more than the source case received, the dayo limit does not narrow the conclusion. The passage gives Rabbi Levi's reading next to Reish Lakish's (M18) without any refutation.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": false
+    },
+    {
+      "move_id": "M22",
+      "kind": "other",
+      "premise_move_ids": [
+        "M20",
+        "M21"
+      ],
+      "explanation": "This answers M21, which asks what good deed Hezekiah meant. Rav Yehuda, in Rav's name, names a specific deed: Hezekiah placed the redemption blessing right before the prayer. No verse or argument is given for this. It is presented as a received identification. Rabbi Levi offers another answer (M23), but neither answer refutes the other.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M23",
+      "kind": "other",
+      "premise_move_ids": [
+        "M20",
+        "M21"
+      ],
+      "explanation": "This is a second answer to M21. Rabbi Levi says the good deed was hiding away the Book of Remedies. Like M22, it is an identification with no derivation given. The passage presents it as a parallel answer and does not reject it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "Rav Hamnuna reads 'who knows the pesher of the matter' (Ecclesiastes 8:1) as praise of God, who knows how to make a compromise (peshara) between two righteous men. Hezekiah held that the prophet should come to the king, as Elijah went to Ahab. Isaiah held that the king should come to the prophet, as Yehoram ben Ahab went to Elisha. God settles it by making Hezekiah ill, so Isaiah comes to visit a sick man. Isaiah's double phrase 'you will die and you will not live' is read as death in this world and no life in the World-to-Come, as punishment for not having children. Isaiah rejects Hezekiah's defence that he foresaw unworthy children and calls the decree final, but Hezekiah cites a family tradition that a person should not stop praying for mercy even with a sword on his neck. Rabbi Yoḥanan and Rabbi Eliezer, and then Rabbi Ḥanan (on dreams), back up this principle independently. Two more questions are left with parallel answers that the passage does not choose between: what the 'wall' of Isaiah 38:2 is (Rabbi Shimon ben Lakish: the chambers of his heart; Rabbi Levi: a plea based on the Shunammite's wall), and what 'what was good in Your eyes I did' refers to (Rav Yehuda in the name of Rav: joining redemption to prayer; Rabbi Levi: hiding away the Book of Remedies).",
+    "open_questions": [
+      "Within the quoted range the story stops at Hezekiah's prayer and its content. The outcome of the prayer is not included, so it cannot be said from these moves whether the passage shows the 'final' decree actually being reversed.",
+      "Isaiah tells Hezekiah not to concern himself with God's hidden plans (M10), and then says the decree is final (M11). How do these fit with the principle of never stopping prayer, which the passage strongly supports (M13-M15)? The passage does not bring the prophet's position and the endorsed principle together explicitly.",
+      "Is the compromise in M4 really a peshara that leaves both principles standing, or does it in practice favour Isaiah's position, since the prophet still goes to the king but only as a visitor to the sick? The passage does not say.",
+      "Rav Yehuda in the name of Rav and Rabbi Levi give no reason why joining redemption to prayer, or hiding away the Book of Remedies, counts as 'good in Your eyes'. Any rationale would have to come from outside the passage.",
+      "Rabbi Levi answers both the 'wall' question and the 'good deed' question. The passage does not say whether his two answers are meant to form one reading of Hezekiah's prayer."
+    ],
+    "reading_notes": [
+      "Hezekiah and Isaiah are characters in Rav Hamnuna's narration. M2-M13 are given Rav Hamnuna as speaker, but the views in D1 and the family tradition in M13 belong to the characters. D1 is a dispute inside the story, not a disagreement between sages, so 'holder_era: unknown' just marks biblical figures.",
+      "In M1 the identification of 'the wise man' with God, and of pesher with peshara, is the analysis's paraphrase of Rav Hamnuna's wordplay. The quoted span stops at the verse, so the wording of the derasha itself is not in the quote.",
+      "M7 is said to rely on the principle that a verse does not repeat itself for nothing. That principle is the analysis's explanation. The Gemara's text, as quoted, gives only the two-part reading.",
+      "Several summaries describe things that go past the quoted spans: Rabbi Levi's a fortiori about the king who plated the Sanctuary in silver and gold (M19), and the wording of the verses from Job 13:15 and Ecclesiastes 5:6 (M14, M15). This content may come from the full text or from the explanatory gloss. It should be checked against en_literal before being treated as the sages' own words.",
+      "Calling Rabbi Levi's 'wall' argument a kal vachomer, and the remark that the dayo limit does not narrow its conclusion, are the analysis's own classification. The text presents his answer as the content of a prayer, not as a formal legal derivation.",
+      "The meaning of 'kir' depends on the translation. Rabbi Shimon ben Lakish's reading depends on the sound link between kir and kirot ('chambers'/'walls' of the heart, Jeremiah 4:19), and 'chambers' is a rendering chosen by the translator.",
+      "M14-M15 interrupt the story and pick up the principle from M13. M16's 'immediately' links the prayer back to Hezekiah's dismissal of Isaiah and his family tradition, so the attestations in between are editorial support, not part of the narrative.",
+      "'Book of Remedies' (M23) and 'juxtaposed redemption and prayer' (M22) are given here only as the translation renders them. What they refer to is not explained in the passage."
+    ]
+  },
+  "verification": {
+    "moves": 23,
+    "verified": 23,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 7461,
+        "output": 6924,
+        "calls": 1,
+        "seconds": 49.4
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 13204,
+        "output": 2694,
+        "calls": 1,
+        "seconds": 23.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 12674,
+        "output": 2216,
+        "calls": 1,
+        "seconds": 21.1
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 10033,
+        "output": 2276,
+        "calls": 1,
+        "seconds": 23.1
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 23,
+    "verified_moves": 23,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 3,
+    "inferences": 9,
+    "tokens_in": 43372,
+    "tokens_out": 14110,
+    "calls": 4,
+    "seconds": 96.4
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

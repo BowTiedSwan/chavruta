@@ -1,0 +1,377 @@
+{
+  "ref": "Berakhot 9a:5-10",
+  "segments": [
+    "Berakhot 9a:5",
+    "Berakhot 9a:6",
+    "Berakhot 9a:7",
+    "Berakhot 9a:8",
+    "Berakhot 9a:9",
+    "Berakhot 9a:10"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:17:23+00:00",
+  "topic": "The Mishnah's story of Rabban Gamliel's sons and reciting the evening Shema after midnight: why they asked, and how his wording \"not only did they say\" fits his view.",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 9a:5",
+      "kind": "mishnah",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "מעשה שבאו בניו",
+      "quote_en": "incident sons returned from a wedding hall",
+      "summary": "The Gemara cites the Mishnah's story of Rabban Gamliel's sons, who came back late from a wedding feast and asked about reciting Shema.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 9a:6",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ועד השתא לא שמיע להו הא דרבן גמליאל",
+      "quote_en": "And until now, had they not heard this of Rabban Gamliel?",
+      "summary": "The Gemara finds it hard to believe that the sons did not already know their father's well-known view.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 9a:7",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "הכי קאמרי ליה רבנן פליגי עילווך ויחיד ורבים הלכה כרבים או דלמא רבנן כוותך סבירא להו",
+      "quote_en": "they said to him as follows: Do the Rabbis disagree with you an individual and many the halakha is in accordance with many,",
+      "summary": "The Gemara rereads the sons' question: they were not asking his view. They wanted to know whether the Rabbis truly disagree with him, which would mean following the majority, or whether the Rabbis agree and set midnight only as a protective fence.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 9a:7",
+      "kind": "answer",
+      "speaker": "Rabban Gamliel",
+      "speaker_era": "tanna",
+      "quote_aramaic": "אמר להו רבנן כוותי סבירא להו וחייבין אתם",
+      "quote_en": "replied to his sons: The Rabbis agree with me and you are obligated",
+      "summary": "In the Gemara's reconstruction, Rabban Gamliel answers that the Rabbis agree with him and his sons are still obligated, because the midnight limit only keeps people away from transgression.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 9a:8",
+      "kind": "mishnah",
+      "speaker": "Rabban Gamliel",
+      "speaker_era": "tanna",
+      "quote_aramaic": "ולא זו בלבד אמרו",
+      "quote_en": "And not only but, rather,",
+      "summary": "The Gemara cites Rabban Gamliel's words in the Mishnah: 'not only this did they say,' introducing the broader rule that wherever the Sages said 'until midnight,' the mitzva runs until dawn.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 9a:9",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ורבן גמליאל מי קאמר עד חצות דקתני ולא זו בלבד אמרו",
+      "quote_en": "Does Rabban Gamliel say until midnight, that he teaches: And not only did they say?",
+      "summary": "The Gemara objects that Rabban Gamliel himself never limits Shema to midnight, so his wording 'not only did they say' does not fit his view.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 9a:10",
+      "kind": "resolution",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "הכי קאמר להו רבן גמליאל לבניה אפילו לרבנן דקאמרי עד חצות מצותה עד שיעלה עמוד השחר",
+      "quote_en": "this is what Rabban Gamliel said to his sons: Even according to the Rabbis, who say until midnight, the mitzva until dawn,",
+      "summary": "The Gemara explains that Rabban Gamliel was stating the Rabbis' position: even for them the mitzva lasts until dawn, and midnight is only a fence against transgression.",
+      "responds_to": [
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Why did Rabban Gamliel's sons need to ask him, and what did he answer?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "How can Rabban Gamliel say 'not only did they say' when he does not hold the midnight limit himself?",
+      "move_ids": [
+        "M5",
+        "M6",
+        "M7"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "Does the time for reciting the evening Shema end at midnight or run until dawn?",
+      "positions": [
+        {
+          "holder": "the Rabbis",
+          "holder_era": "tanna",
+          "view": "Shema may be recited only until midnight (עד חצות).",
+          "move_ids": [
+            "M3",
+            "M6",
+            "M7"
+          ]
+        },
+        {
+          "holder": "Rabban Gamliel",
+          "holder_era": "tanna",
+          "view": "The mitzva can be done until dawn. Wherever the Sages said 'until midnight', the mitzva actually runs until dawn.",
+          "move_ids": [
+            "M4",
+            "M5",
+            "M7"
+          ]
+        }
+      ],
+      "status": "reconciled_by_distinction",
+      "resolution": "The passage makes the dispute only apparent. Through Rabban Gamliel's answer and the Gemara's explanation, it concludes that the Rabbis also hold the mitzva lasts until dawn, and their midnight limit exists only to distance a person from transgression. So the sons were still obligated after midnight.",
+      "resolution_move_ids": [
+        "M4",
+        "M7"
+      ],
+      "distinction": "The Rabbis' 'until midnight' is a protective fence meant to keep a person away from transgression. It is not the real limit of the mitzva, which even in their view runs until dawn. Rabban Gamliel says the Rabbis agree with him (רבנן כוותי סבירא להו), and the Gemara reads his wording 'not only did they say' as a statement of the Rabbis' own position."
+    }
+  ],
+  "terms": [
+    {
+      "term": "harchakah min ha-aveirah",
+      "kind": "concept",
+      "aramaic": "כדי להרחיק אדם מן העבירה",
+      "meaning_here": "The reason for the Rabbis' midnight limit: a protective fence that keeps people from putting off Shema until dawn passes. It is not the real end of the obligation.",
+      "move_ids": [
+        "M3",
+        "M4",
+        "M7"
+      ]
+    },
+    {
+      "term": "yachid ve-rabbim halakha ke-rabbim",
+      "kind": "concept",
+      "aramaic": "יחיד ורבים הלכה כרבים",
+      "meaning_here": "The rule that when an individual Sage disagrees with the majority, the halakha follows the majority. The sons cite it as the reason they would have to follow the Rabbis if there were a real disagreement.",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "term": "ad chatzot",
+      "kind": "concept",
+      "aramaic": "עד חצות",
+      "meaning_here": "'Until midnight': the Rabbis' stated deadline for the evening Shema and other night-time mitzvot.",
+      "move_ids": [
+        "M3",
+        "M6",
+        "M7"
+      ]
+    },
+    {
+      "term": "ad she-ya'aleh amud ha-shachar",
+      "kind": "concept",
+      "aramaic": "עד שיעלה עמוד השחר",
+      "meaning_here": "'Until dawn breaks': the actual end of the mitzva's time, which the Rabbis accept too.",
+      "move_ids": [
+        "M7"
+      ]
+    },
+    {
+      "term": "hakhi ka-amri leih",
+      "kind": "formula",
+      "aramaic": "הכי קאמרי ליה",
+      "meaning_here": "'This is what they said to him': the Gemara's reinterpretation formula, used here to recast the sons' question as one about the Rabbis' view and so answer the challenge in M2.",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "term": "hakhi ka-amar lehu",
+      "kind": "formula",
+      "aramaic": "הכי קאמר להו",
+      "meaning_here": "'This is what he said to them': the same formula, used to reread Rabban Gamliel's 'not only did they say' as a statement of the Rabbis' own position, answering the challenge in M6.",
+      "move_ids": [
+        "M7"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M2",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "The challenge reasons that the sons must already have known their own father's established position on reciting the evening Shema. So asking him whether they could still recite it looks unnecessary. This is a challenge from plausibility, not from a cited source. M3 answers it by rereading the sons' question, so the challenge does not stand.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M1",
+        "M2"
+      ],
+      "explanation": "The Gemara rereads the sons' question. They were not asking for their father's view. They were asking about the Rabbis' view. If the Rabbis really disagree with him, the rule that the halakha follows the many against an individual ('yachid ve-rabim halakha ke-rabim') would decide the practice. If instead the Rabbis agree and set midnight only as a fence, the question is open. The reconstruction applies an accepted decision rule to explain why the question made sense, and it removes the difficulty raised in M2.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M3"
+      ],
+      "explanation": "In the Gemara's reconstruction, Rabban Gamliel settles the either/or question in M3 by reporting the Rabbis' view: they agree with him and his sons are still obligated. The text's stated reason is that the midnight limit exists only to keep a person away from transgression. Since the limit is only a protective fence, it does not end the obligation itself. So the majority rule does not come into play. No move in the passage disputes this.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "contradiction_between_sources",
+      "premise_move_ids": [
+        "M5",
+        "M1"
+      ],
+      "explanation": "The Gemara points to a tension inside the Mishnah itself. Rabban Gamliel's known position does not limit Shema to midnight. Yet his phrase 'not only did they say' seems to adopt the midnight limit as his own starting point. M7 resolves this, so it is not a standing difficulty.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M5",
+        "M6",
+        "M4"
+      ],
+      "explanation": "The Gemara resolves M6 by changing whose view Rabban Gamliel's words express. He is speaking from the Rabbis' position, not his own: 'even according to the Rabbis, who say until midnight, the mitzva is until dawn,' and midnight is only a fence against transgression. This fits the account already given in M4. It reinterprets the voice of the statement rather than limiting it to a particular case.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "The passage looks at the Mishnah's story about Rabban Gamliel's sons. They came home after midnight from a wedding feast and asked whether they could still recite the evening Shema. The Gemara asks why they needed to ask, since they must have known their father's view. It answers that they were really asking about the Rabbis' view. If the Rabbis truly disagree with Rabban Gamliel, the rule that the majority prevails over an individual would apply. If not, the Rabbis' midnight limit might only be a protective fence. In the Gemara's reconstruction, Rabban Gamliel answers that the Rabbis agree with him and that his sons are still obligated. The Gemara then asks how Rabban Gamliel can say \"not only did they say\" when he himself never sets a midnight limit. It resolves this by reading his words as a statement of the Rabbis' position: even for them, the mitzva lasts until dawn, and midnight is only a fence against transgression. So the apparent dispute between the Rabbis (midnight) and Rabban Gamliel (dawn) ends up as a distinction: midnight is a protective boundary, not the true end of the mitzva.",
+    "open_questions": [
+      "The sons are told they are still obligated after midnight. The passage does not say whether this holds only because the deadline had already passed, or whether one may deliberately recite as late as dawn. It also does not explain how strictly the Rabbis' fence should be followed when it is still possible to keep it.",
+      "The Gemara assumes the sons knew their father's view, and that is why it rereads their question as being about the Rabbis. The passage does not consider another possibility: that they were asking because they themselves were unsure of his position.",
+      "The Gemara reads 'not only did they say' as describing the Rabbis' position. That reading assumes the clause continues Rabban Gamliel's answer to his sons and is not a separate general statement in the Mishnah. The passage resolves the problem without saying whose voice the clause is in the Mishnah's own wording.",
+      "The majority rule (an individual against many, the halakha follows the many) is mentioned only as one side of the sons' either/or question. The passage never applies it, because Rabban Gamliel's answer makes it unnecessary."
+    ],
+    "reading_notes": [
+      "The English quote for M1 ('incident sons returned from a wedding hall') looks like a paraphrase drawn from more than the Aramaic phrase 'מעשה שבאו בניו', which only means 'an incident in which his sons came.' The detail about the wedding hall may come from a longer segment or from the explanatory gloss.",
+      "The English quote for M5 ('And not only but, rather,') does not cleanly match the Aramaic 'ולא זו בלבד אמרו' ('and not only this did they say'). The translation seems to break the phrase up, so any argument that rests on the exact wording 'did they say' depends on the Aramaic, not this English.",
+      "M4 and M7 give the reason 'midnight exists only to keep a person away from transgression.' The quoted Aramaic for M4 only says the Rabbis agree with him and the sons are obligated. Whether the reason is spoken by Rabban Gamliel or the Gemara in the literal text, or comes from the explanatory gloss, cannot be confirmed from the artifacts. It should not be attributed to Rabban Gamliel without checking.",
+      "Calling D1 'reconciled_by_distinction' is the passage's own conclusion as reconstructed. The Mishnah, read on its surface, presents a real disagreement over midnight versus dawn. The reconciliation comes from the Gemara's reading and from Rabban Gamliel's report that the Rabbis agree with him.",
+      "M6 lists M1 as a premise. Strictly, the tension is between Rabban Gamliel's known position (dawn) and the wording of M5. Linking it to the story in M1 is an analytical choice.",
+      "The M3 inference says that if the Rabbis agree, 'the question is open.' A more exact reading of the sons' either/or is this: if the Rabbis agree and midnight is only a fence, then the sons remain obligated. Rabban Gamliel's answer in M4 says exactly that."
+    ]
+  },
+  "verification": {
+    "moves": 7,
+    "verified": 7,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 4165,
+        "output": 2329,
+        "calls": 1,
+        "seconds": 18.6
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 5862,
+        "output": 1748,
+        "calls": 1,
+        "seconds": 14.6
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 5332,
+        "output": 1386,
+        "calls": 1,
+        "seconds": 13.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 4723,
+        "output": 2028,
+        "calls": 1,
+        "seconds": 20.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 7,
+    "verified_moves": 7,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 1,
+    "inferences": 5,
+    "tokens_in": 20082,
+    "tokens_out": 7491,
+    "calls": 4,
+    "seconds": 54.1
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

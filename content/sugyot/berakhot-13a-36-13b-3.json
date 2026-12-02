@@ -1,0 +1,462 @@
+{
+  "ref": "Berakhot 13a:36-13b:3",
+  "segments": [
+    "Berakhot 13a:36",
+    "Berakhot 13a:37",
+    "Berakhot 13b:1",
+    "Berakhot 13b:2",
+    "Berakhot 13b:3"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:30:44+00:00",
+  "topic": "How much of the first paragraph of Shema must be recited with intent: Rabbi Eliezer and Rabbi Akiva disagree, and Rabbi Yoḥanan's ruling is reported in two versions.",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 13a:36",
+      "kind": "baraita",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "תנו רבנן והיו שלא יקרא למפרע",
+      "quote_en": "The Rabbis taught: And they will be, one may not recite out of order.",
+      "summary": "The baraita opens by reading 'and they will be' to mean that Shema may not be recited out of order.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 13a:36",
+      "kind": "statement",
+      "speaker": "Rabbi Eliezer",
+      "speaker_era": "tanna",
+      "quote_aramaic": "הדברים על לבבך יכול תהא כל הפרשה צריכה כוונה תלמוד לומר האלה עד כאן צריכה כוונה מכאן ואילך אין צריכה כוונה דברי רבי אליעזר",
+      "quote_en": "These words…upon your heart, might the entire paragraph requires intent? Therefore the verse teaches: These, to this point, one must have intent, from here on one need not have intent, statement of Rabbi Eliezer.",
+      "summary": "Rabbi Eliezer reads 'these' as a limit: intent is needed only up to that point in the paragraph, not after it.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 13a:37",
+      "kind": "challenge",
+      "speaker": "Rabbi Akiva",
+      "speaker_era": "tanna",
+      "quote_aramaic": "אמר ליה רבי עקיבא הרי הוא אומר",
+      "quote_en": "Rabbi Akiva said to him: But states:",
+      "summary": "Rabbi Akiva objects to Rabbi Eliezer and brings a counter-proof from the verse.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 13b:1",
+      "kind": "statement",
+      "speaker": "Rabbi Akiva",
+      "speaker_era": "tanna",
+      "quote_aramaic": "אשר אנכי מצוך היום על לבבך מכאן אתה למד שכל הפרשה כולה צריכה כוונה",
+      "quote_en": "“Which I command you this day, will be upon your heart.” from here you derive that the entire portion requires intent.",
+      "summary": "From 'which I command you this day, will be upon your heart,' Rabbi Akiva derives that the whole paragraph requires intent.",
+      "responds_to": [
+        "M3",
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 13b:2",
+      "kind": "statement",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רבה בר בר חנה אמר רבי יוחנן הלכה כרבי עקיבא",
+      "quote_en": "Rabba bar bar Ḥana said Rabbi Yoḥanan said: The halakha is in accordance with Rabbi Akiva;",
+      "summary": "Rabba bar bar Ḥana reports that Rabbi Yoḥanan decides the dispute in favour of Rabbi Akiva.",
+      "responds_to": [
+        "M2",
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 13b:3",
+      "kind": "other",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "איכא דמתני לה אהא דתניא",
+      "quote_en": "Some teach this with regard to that which was taught",
+      "summary": "The Gemara reports another version in which Rabbi Yoḥanan's ruling is attached to a different baraita.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 13b:3",
+      "kind": "baraita",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "הקורא את שמע צריך שיכוין את לבו",
+      "quote_en": "One who recites Shema must focus his heart",
+      "summary": "The anonymous opening of the baraita says that one who recites Shema must focus his heart.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 13b:3",
+      "kind": "statement",
+      "speaker": "Rabbi Aḥa",
+      "speaker_era": "tanna",
+      "quote_aramaic": "רבי אחא משום רבי יהודה אומר כיון שכוון לבו בפרק ראשון שוב אינו צריך",
+      "quote_en": "Rabbi Aḥa says in the name of Rabbi Yehuda: Once he focused his heart for the first paragraph he no longer requires",
+      "summary": "Rabbi Aḥa, citing Rabbi Yehuda, says that once a person has focused his heart for the first paragraph, he needs nothing more.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 13b:3",
+      "kind": "statement",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רבה בר בר חנה אמר רבי יוחנן הלכה כרבי אחא שאמר משום רבי יהודה",
+      "quote_en": "Rabba bar bar Ḥana said Rabbi Yoḥanan said: The halakha is in accordance with Rabbi Aḥa who said in the name of Rabbi Yehuda.",
+      "summary": "In this version, Rabba bar bar Ḥana reports that Rabbi Yoḥanan decides in favour of Rabbi Aḥa's report in the name of Rabbi Yehuda.",
+      "responds_to": [
+        "M7",
+        "M8"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Does intent apply to the whole first paragraph of Shema, or only up to 'these'?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "In the other version, which baraita does Rabbi Yoḥanan's ruling refer to, and what does it decide?",
+      "move_ids": [
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "Does the requirement of intent cover the whole paragraph of Shema, or only the part up to 'these' (ha'eleh)?",
+      "positions": [
+        {
+          "holder": "Rabbi Eliezer",
+          "holder_era": "tanna",
+          "view": "The word 'these' is a limit. Intent is required up to that point, and from there on it is not required.",
+          "move_ids": [
+            "M2"
+          ]
+        },
+        {
+          "holder": "Rabbi Akiva",
+          "holder_era": "tanna",
+          "view": "From 'which I command you this day, will be upon your heart' we learn that the entire paragraph requires intent.",
+          "move_ids": [
+            "M3",
+            "M4"
+          ]
+        }
+      ],
+      "status": "resolved",
+      "resolution": "Rabba bar bar Ḥana reports in the name of Rabbi Yoḥanan that the halakha follows Rabbi Akiva. The Gemara then gives another version (ika d'matnei lah) that attaches Rabbi Yoḥanan's ruling to a different baraita (see D2).",
+      "resolution_move_ids": [
+        "M5",
+        "M6"
+      ],
+      "distinction": ""
+    },
+    {
+      "id": "D2",
+      "question": "In the baraita that the second version cites: once someone has focused his heart for the first paragraph of Shema, does he still need intent for the rest?",
+      "positions": [
+        {
+          "holder": "stam",
+          "holder_era": "tanna",
+          "view": "One who recites Shema must focus his heart. The baraita states this without any limit, and it is set against Rabbi Aḥa's limit.",
+          "move_ids": [
+            "M7"
+          ]
+        },
+        {
+          "holder": "Rabbi Aḥa",
+          "holder_era": "tanna",
+          "view": "Speaking in the name of Rabbi Yehuda: once he has focused his heart for the first paragraph, he does not need to do so again.",
+          "move_ids": [
+            "M8"
+          ]
+        }
+      ],
+      "status": "resolved",
+      "resolution": "In this alternative version, Rabba bar bar Ḥana reports in the name of Rabbi Yoḥanan that the halakha follows Rabbi Aḥa, who spoke in the name of Rabbi Yehuda.",
+      "resolution_move_ids": [
+        "M6",
+        "M9"
+      ],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "kavanah",
+      "kind": "concept",
+      "aramaic": "כוונה",
+      "meaning_here": "Focusing the heart (intent) while reciting Shema. The dispute is over how much of the text it must cover.",
+      "move_ids": [
+        "M2",
+        "M4",
+        "M7",
+        "M8"
+      ]
+    },
+    {
+      "term": "lemafre'a",
+      "kind": "concept",
+      "aramaic": "למפרע",
+      "meaning_here": "Reciting out of order. 'And they will be' is read to forbid reciting Shema this way.",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "term": "perek rishon",
+      "kind": "concept",
+      "aramaic": "פרק ראשון",
+      "meaning_here": "The first paragraph of Shema. In Rabbi Aḥa's view, intent is required only up to its end.",
+      "move_ids": [
+        "M8"
+      ]
+    },
+    {
+      "term": "talmud lomar",
+      "kind": "formula",
+      "aramaic": "תלמוד לומר",
+      "meaning_here": "Introduces the word in the verse ('these') that rules out the assumption that the whole paragraph needs intent.",
+      "move_ids": [
+        "M2"
+      ]
+    },
+    {
+      "term": "ika d'matnei lah",
+      "kind": "formula",
+      "aramaic": "איכא דמתני לה",
+      "meaning_here": "Introduces another version that attaches Rabbi Yoḥanan's ruling to a different baraita.",
+      "move_ids": [
+        "M6"
+      ]
+    },
+    {
+      "term": "halakha ke-",
+      "kind": "formula",
+      "aramaic": "הלכה כרבי עקיבא",
+      "meaning_here": "The amoraic statement that names which tannaitic view the halakha follows.",
+      "move_ids": [
+        "M5",
+        "M9"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "derasha_other",
+      "premise_move_ids": [],
+      "explanation": "The baraita reads the word 'and they will be' (vehayu) in the Shema verse as requiring that the words stay as they are, in order. From this it derives that Shema may not be recited out of order. This is ordinary verse exegesis, and nothing in the passage challenges it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M2",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "Rabbi Eliezer starts from 'these words … upon your heart' and asks whether the whole paragraph might need intent. He reads the word 'these' (ha'eleh) as a limiting word: intent is needed up to that point and not after it. This is exegesis from a restrictive word. Rabbi Akiva objects in M3-M4 with a counter-reading. Rabbi Eliezer does not answer, and Rabbi Yoḥanan's ruling in M5 follows Rabbi Akiva, so the objection stands.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "Rabbi Akiva opens his objection to Rabbi Eliezer by appealing to another phrase in the verse ('But [the verse] states'). The actual exegesis is completed in M4.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M3",
+        "M2"
+      ],
+      "explanation": "Rabbi Akiva derives from 'which I command you this day, will be upon your heart' that the whole portion needs intent. He reads 'upon your heart' as applying to everything being commanded. The Aramaic does not say outright that 'these' fails to limit; that point comes only in the explanatory gloss. No one in the passage rebuts this reading.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "other",
+      "premise_move_ids": [
+        "M2",
+        "M4"
+      ],
+      "explanation": "This is an amoraic decision between two tannaitic positions, not a derivation. Rabba bar bar Ḥana reports in the name of Rabbi Yoḥanan that the halakha follows Rabbi Akiva. M6 moves the ruling onto a different baraita in an alternative version, but that is a disagreement about how the ruling was transmitted, not a refutation.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "other",
+      "premise_move_ids": [],
+      "explanation": "The anonymous first view in the baraita says that one who recites Shema must focus his heart. It states this without giving a source or reason, so the method behind it cannot be assessed from this passage.",
+      "valid_by_its_own_rules": "unclear",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M8",
+      "kind": "other",
+      "premise_move_ids": [
+        "M7"
+      ],
+      "explanation": "Rabbi Aḥa, in the name of Rabbi Yehuda, says that once a person has focused his heart for the first paragraph, nothing more is needed. This narrows the first view in M7. No verse or reason is given, so the method cannot be identified.",
+      "valid_by_its_own_rules": "unclear",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "other",
+      "premise_move_ids": [
+        "M6",
+        "M7",
+        "M8"
+      ],
+      "explanation": "In the alternative version introduced by M6, Rabbi Yoḥanan's ruling is a decision on the baraita in M7-M8: the halakha follows Rabbi Aḥa in the name of Rabbi Yehuda. This is a ruling, not a derivation. The Aramaic does not reconcile this version with M5; the claim that both versions reach the same result comes only from the gloss.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "The passage asks how much of the first paragraph of Shema must be recited with intent. A baraita first reads 'and they will be' (vehayu) to mean that Shema may not be recited out of order. Rabbi Eliezer then reads 'these' (ha'eleh) as a limit: intent is needed up to that point and not after it. Rabbi Akiva objects. From 'which I command you this day, will be upon your heart' he derives that the whole portion needs intent, and Rabbi Eliezer gives no reply. Rabba bar bar Ḥana reports in Rabbi Yoḥanan's name that the halakha follows Rabbi Akiva. The Gemara then gives another version (ika d'matnei lah) that attaches Rabbi Yoḥanan's ruling to a different baraita. In that baraita the anonymous first view says one who recites Shema must focus his heart, and Rabbi Aḥa, in Rabbi Yehuda's name, says that once he has focused his heart for the first paragraph he needs nothing more. In that version Rabbi Yoḥanan rules like Rabbi Aḥa. The passage does not say how the two versions fit together.",
+    "open_questions": [
+      "In the second version, Rabbi Yoḥanan is not reported as ruling on the Rabbi Eliezer / Rabbi Akiva dispute. Is D1 still decided under that version, or does the decision depend only on the first version?",
+      "Do the two versions actually conflict? Rabbi Akiva's dispute is about how much of the first paragraph needs intent. Rabbi Aḥa's is about the first paragraph compared with what comes after it. The passage does not say whether a ruling for Rabbi Aḥa agrees with Rabbi Akiva, disagrees, or simply addresses a different question.",
+      "Where exactly is the cut-off point in Rabbi Eliezer's 'to this point'? Is it the word 'these', or the end of 'these words … upon your heart'? The literal wording does not say.",
+      "Rabbi Akiva cites 'which I command you this day, will be upon your heart', but how does that phrase rule out Rabbi Eliezer's limiting reading of 'these'? The Aramaic does not spell this out.",
+      "Does the vehayu exegesis (no reciting out of order) belong to the same tradition as Rabbi Eliezer's derivation, and is it connected to the question of intent?"
+    ],
+    "reading_notes": [
+      "Who said M1 is an interpretive call. The phrase 'statement of Rabbi Eliezer' (דברי רבי אליעזר) comes at the end of the intent exegesis. It could cover the opening vehayu clause too, so the analysis's choice to treat M1 as anonymous (stam) is one possible reading, not the only one.",
+      "Calling D1 'resolved' depends on the first version. The Gemara's own alternative version moves Rabbi Yoḥanan's ruling elsewhere, so the resolution depends on which version you follow.",
+      "The analysis says M7's anonymous view requires intent without limit and is set against Rabbi Aḥa's limit. That is an inference from how the baraita is laid out. The anonymous view itself does not state its scope or give a source.",
+      "Rabbi Akiva's challenge (M3) comes in the literal translation as 'But states:', with no subject. Supplying 'the verse' is a reconstruction.",
+      "The literal translation renders the key term as 'intent' in places and 'focus his heart' in others. The passage never defines what kind of intent is meant, for example attention to the meaning of the words versus intent to fulfil the commandment. Any narrower meaning would come from outside the text.",
+      "As the inferences note, two points come only from the explanatory gloss and not from the Aramaic: that 'these' fails to limit on Rabbi Akiva's reading, and that the two versions of Rabbi Yoḥanan's ruling reach the same result. They should not be attributed to the sages or to the Gemara."
+    ]
+  },
+  "verification": {
+    "moves": 9,
+    "verified": 9,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 4016,
+        "output": 3350,
+        "calls": 1,
+        "seconds": 26.1
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 6215,
+        "output": 1839,
+        "calls": 1,
+        "seconds": 17.6
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 5685,
+        "output": 2037,
+        "calls": 1,
+        "seconds": 18.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 5863,
+        "output": 2018,
+        "calls": 1,
+        "seconds": 22.3
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 9,
+    "verified_moves": 9,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 2,
+    "inferences": 8,
+    "tokens_in": 21779,
+    "tokens_out": 9244,
+    "calls": 4,
+    "seconds": 67.3
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

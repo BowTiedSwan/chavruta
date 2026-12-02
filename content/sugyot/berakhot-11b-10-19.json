@@ -1,0 +1,669 @@
+{
+  "ref": "Berakhot 11b:10-19",
+  "segments": [
+    "Berakhot 11b:10",
+    "Berakhot 11b:11",
+    "Berakhot 11b:12",
+    "Berakhot 11b:13",
+    "Berakhot 11b:14",
+    "Berakhot 11b:15",
+    "Berakhot 11b:16",
+    "Berakhot 11b:17",
+    "Berakhot 11b:18",
+    "Berakhot 11b:19"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:26:11+00:00",
+  "topic": "The blessing over Torah study: when Ahava Rabba exempts it, which kinds of study need it, and how it is worded",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 11b:10",
+      "kind": "statement",
+      "speaker": "Rav Yehuda",
+      "speaker_era": "amora",
+      "quote_aramaic": "השכים לשנות עד שלא קרא קריאת שמע צריך לברך משקרא קריאת שמע אינו צריך לברך שכבר נפטר באהבה רבה",
+      "quote_en": "One who arose to study, until he recites Shema he must recite a blessing",
+      "summary": "Citing Shmuel, Rav Yehuda says someone who studies before reciting Shema must say a blessing, but after Shema he need not, because the blessing 'An abounding love' has already exempted him.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 11b:11",
+      "kind": "statement",
+      "speaker": "Rav Huna",
+      "speaker_era": "amora",
+      "quote_aramaic": "למקרא צריך לברך ולמדרש אינו צריך לברך",
+      "quote_en": "For Bible, one must recite a blessing, and for midrash, one need not recite a blessing.",
+      "summary": "Rav Huna says studying Bible needs a blessing, but studying midrash does not.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 11b:12",
+      "kind": "statement",
+      "speaker": "Rabbi Elazar",
+      "speaker_era": "amora",
+      "quote_aramaic": "ורבי אלעזר אמר למקרא ולמדרש צריך לברך למשנה אינו צריך לברך",
+      "quote_en": "For Bible and midrash, one must recite a blessing; for Mishna, one need not recite a blessing.",
+      "summary": "Rabbi Elazar extends the requirement to midrash as well as Bible, but says Mishnah needs no blessing.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 11b:13",
+      "kind": "statement",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "ורבי יוחנן אמר אף למשנה נמי צריך לברך",
+      "quote_en": "Even for Mishna, one must recite a blessing as well, but for Talmud, one need not recite a blessing.",
+      "summary": "Rabbi Yoḥanan says Mishnah also needs a blessing, but Talmud does not.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 11b:14",
+      "kind": "statement",
+      "speaker": "Rava",
+      "speaker_era": "amora",
+      "quote_aramaic": "ורבא אמר אף לתלמוד צריך",
+      "quote_en": "Even for Talmud, one must recite a blessing.",
+      "summary": "Rava says even Talmud study needs a blessing.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 11b:15",
+      "kind": "support",
+      "speaker": "Rav Ḥiyya bar Ashi",
+      "speaker_era": "amora",
+      "quote_aramaic": "זימנין סגיאין הוה קאימנא קמיה דרב לתנויי פרקין בספרא דבי רב הוה מקדים וקא משי ידיה ובריך ומתני לן פרקין",
+      "quote_en": "Many times I stood before Rav to study our chapter in the Sifra,",
+      "summary": "Rav Ḥiyya bar Ashi reports that before teaching the Sifra, Rav would wash his hands and say a blessing. The Gemara cites this, with the word 'for', as support for Rava's view.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 11b:16",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מאי מברך",
+      "quote_en": "What blessings does he recite?",
+      "summary": "The Gemara asks what words the blessing over Torah uses.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 11b:16",
+      "kind": "answer",
+      "speaker": "Rav Yehuda",
+      "speaker_era": "amora",
+      "quote_aramaic": "אשר קדשנו במצותיו וצונו לעסוק בדברי תורה",
+      "quote_en": "Who sanctified us with his mitzvot and commanded us to engage in matters of Torah.",
+      "summary": "Citing Shmuel, Rav Yehuda gives the wording 'Who sanctified us with His mitzvot and commanded us to engage in matters of Torah.'",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 11b:17",
+      "kind": "answer",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "ורבי יוחנן מסיים בה הכי הערב נא ה׳ אלהינו את דברי תורתך בפינו",
+      "quote_en": "And Rabbi Yoḥanan concludes the following:",
+      "summary": "Rabbi Yoḥanan ends the blessing with a plea that God make the Torah sweet for us and our descendants, closing with 'Who teaches Torah to His people Israel.'",
+      "responds_to": [
+        "M7",
+        "M8"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 11b:18",
+      "kind": "answer",
+      "speaker": "Rav Hamnuna",
+      "speaker_era": "amora",
+      "quote_aramaic": "ורב המנונא אמר אשר בחר בנו מכל העמים ונתן לנו את תורתו ברוך אתה ה׳ נותן התורה",
+      "quote_en": "Who has chosen us from all the peoples and given us His Torah. Blessed are You, Lord, Giver of the Torah.",
+      "summary": "Rav Hamnuna gives a different wording: 'Who has chosen us from all the peoples and given us His Torah… Giver of the Torah.'",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 11b:18",
+      "kind": "statement",
+      "speaker": "Rav Hamnuna",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רב המנונא זו היא מעולה שבברכות",
+      "quote_en": "Rav Hamnuna said: This is the most outstanding of all the blessings",
+      "summary": "Rav Hamnuna calls this wording the finest of the blessings.",
+      "responds_to": [
+        "M10"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M12",
+      "segment_ref": "Berakhot 11b:19",
+      "kind": "resolution",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "הלכך לימרינהו לכולהו",
+      "quote_en": "Therefore, let us recite them all",
+      "summary": "The Gemara concludes that all the suggested wordings should be said.",
+      "responds_to": [
+        "M8",
+        "M9",
+        "M10",
+        "M11"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Does reciting Shema with its blessing 'An abounding love' remove the need for a separate blessing over Torah study?",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "Which kinds of Torah study (Bible, midrash, Mishnah, Talmud) need a blessing?",
+      "move_ids": [
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6"
+      ]
+    },
+    {
+      "id": "T3",
+      "question": "What are the words of the blessing over Torah?",
+      "move_ids": [
+        "M7",
+        "M8",
+        "M9",
+        "M10",
+        "M11",
+        "M12"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "Which kinds of Torah study need a blessing before study: Bible, midrash, Mishnah, Talmud?",
+      "positions": [
+        {
+          "holder": "Rav Huna",
+          "holder_era": "amora",
+          "view": "Bible needs a blessing. Midrash does not.",
+          "move_ids": [
+            "M2"
+          ]
+        },
+        {
+          "holder": "Rabbi Elazar",
+          "holder_era": "amora",
+          "view": "Bible and midrash need a blessing. Mishnah does not.",
+          "move_ids": [
+            "M3"
+          ]
+        },
+        {
+          "holder": "Rabbi Yoḥanan",
+          "holder_era": "amora",
+          "view": "Mishnah also needs a blessing. Talmud does not.",
+          "move_ids": [
+            "M4"
+          ]
+        },
+        {
+          "holder": "Rava",
+          "holder_era": "amora",
+          "view": "Even Talmud needs a blessing. This is supported by Rav's practice of saying a blessing before teaching the Sifra.",
+          "move_ids": [
+            "M5",
+            "M6"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The passage does not formally decide. It does attach a supporting report to Rava's view, introduced with 'for' (דאמר): Rav Ḥiyya bar Ashi saw Rav wash his hands and say a blessing before teaching the Sifra.",
+      "resolution_move_ids": [
+        "M6"
+      ],
+      "distinction": ""
+    },
+    {
+      "id": "D2",
+      "question": "What are the words of the blessing over Torah?",
+      "positions": [
+        {
+          "holder": "Rav Yehuda",
+          "holder_era": "amora",
+          "view": "Citing Shmuel: 'Who sanctified us with His mitzvot and commanded us to engage in matters of Torah.'",
+          "move_ids": [
+            "M8"
+          ]
+        },
+        {
+          "holder": "Rabbi Yoḥanan",
+          "holder_era": "amora",
+          "view": "He ends the blessing with 'make the words of Your Torah sweet…', closing with 'Who teaches Torah to His people Israel.'",
+          "move_ids": [
+            "M9"
+          ]
+        },
+        {
+          "holder": "Rav Hamnuna",
+          "holder_era": "amora",
+          "view": "'Who has chosen us from all the peoples and given us His Torah… Giver of the Torah.' He calls this the most outstanding of the blessings.",
+          "move_ids": [
+            "M10",
+            "M11"
+          ]
+        }
+      ],
+      "status": "resolved",
+      "resolution": "The Gemara does not pick one wording. It concludes that all of them should be said: 'Therefore, let us recite them all.'",
+      "resolution_move_ids": [
+        "M12"
+      ],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "ahava rabba",
+      "kind": "concept",
+      "aramaic": "אהבה רבה",
+      "meaning_here": "The blessing said before the morning Shema. According to Shmuel, it also counts as the blessing over Torah study.",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "term": "niftar",
+      "kind": "concept",
+      "aramaic": "נפטר",
+      "meaning_here": "Released from an obligation. Here, having already said 'An abounding love' releases a person from saying a separate blessing over Torah.",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "term": "mikra",
+      "kind": "concept",
+      "aramaic": "למקרא",
+      "meaning_here": "Studying the written Bible.",
+      "move_ids": [
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "term": "midrash",
+      "kind": "concept",
+      "aramaic": "ולמדרש",
+      "meaning_here": "Studying the derivation of laws from verses (halakhic midrash).",
+      "move_ids": [
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "term": "mishnah",
+      "kind": "concept",
+      "aramaic": "למשנה",
+      "meaning_here": "Studying the Mishnah's rulings.",
+      "move_ids": [
+        "M3",
+        "M4"
+      ]
+    },
+    {
+      "term": "talmud",
+      "kind": "concept",
+      "aramaic": "לתלמוד",
+      "meaning_here": "Analytical study of the Mishnah and the reasons behind its rulings.",
+      "move_ids": [
+        "M4",
+        "M5"
+      ]
+    },
+    {
+      "term": "la'asok be-divrei Torah",
+      "kind": "concept",
+      "aramaic": "לעסוק בדברי תורה",
+      "meaning_here": "'To engage in matters of Torah': the central wording of the blessing as Shmuel gives it.",
+      "move_ids": [
+        "M8"
+      ]
+    },
+    {
+      "term": "hilkakh nimrinhu le-khulhu",
+      "kind": "formula",
+      "aramaic": "הלכך לימרינהו לכולהו",
+      "meaning_here": "'Therefore, let us recite them all': the Gemara settles the dispute by combining all the proposed wordings instead of choosing one.",
+      "move_ids": [
+        "M12"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "sevara",
+      "premise_move_ids": [],
+      "explanation": "Shmuel, as Rav Yehuda reports him, reasons that the blessing 'An abounding love' (אהבה רבה), said with Shema, already covers Torah study. So no separate blessing is needed once Shema has been said: שכבר נפטר באהבה רבה. The text states this reason directly. Nothing in the passage challenges it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M2",
+      "kind": "other",
+      "premise_move_ids": [],
+      "explanation": "A bare ruling with no stated reasoning: Bible needs a blessing and midrash does not. In the Gemara's own words no basis is given. The idea that the line falls between God's word and rabbinic derivation comes from Steinsaltz's gloss, not from Rav Huna. M3 rejects the exemption for midrash (רבי אלעזר: למקרא ולמדרש צריך לברך), and the passage never settles the dispute.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "other",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "A bare ruling with no stated reasoning: Bible and midrash need a blessing, Mishnah does not. It widens M2's requirement. The explanation that Mishnah is only the Sages' rulings is Steinsaltz's gloss. M4 rejects the exemption for Mishnah (אף למשנה נמי צריך לברך), and the passage leaves the disagreement standing.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "other",
+      "premise_move_ids": [
+        "M3"
+      ],
+      "explanation": "A bare ruling: Mishnah also needs a blessing, but Talmud does not. No reasoning is stated in the text. M5 rejects the exemption for Talmud (אף לתלמוד צריך לברך), and M6 supports M5, so the objection to M4 stands.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "other",
+      "premise_move_ids": [
+        "M4",
+        "M6"
+      ],
+      "explanation": "A ruling that even Talmud study needs a blessing. Rava gives no reasoning of his own. The praise of Talmud as the way to Torah's true meaning is Steinsaltz's gloss. The position is backed by the precedent brought in M6, and no move in the passage challenges it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "other",
+      "premise_move_ids": [
+        "M5"
+      ],
+      "explanation": "Support from a teacher's practice. Rav Ḥiyya bar Ashi saw Rav wash his hands and say a blessing before teaching a chapter of the Sifra. The Gemara links this to Rava with the word 'for' (דאמר). On its face the Sifra is midrash, so the report alone would fit M3 just as well. The step from Sifra to Talmud depends on the unstated assumption that Rav's teaching amounted to Talmudic analysis. That assumption appears only in Steinsaltz's gloss. The passage nonetheless presents the support without objection.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M8",
+      "kind": "other",
+      "premise_move_ids": [
+        "M7"
+      ],
+      "explanation": "Rav Yehuda, citing Shmuel, answers M7 by giving the blessing's wording. It is a reported formula, not an argument. It follows the standard 'who sanctified us with His mitzvot' form used for other mitzvot.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "other",
+      "premise_move_ids": [
+        "M7",
+        "M8"
+      ],
+      "explanation": "Rabbi Yoḥanan's closing text, הערב נא, ending with המלמד תורה לעמו ישראל, is added to the blessing (מסיים בה). It is a reported formula with no argument given.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M10",
+      "kind": "other",
+      "premise_move_ids": [
+        "M7"
+      ],
+      "explanation": "Rav Hamnuna gives a different wording, אשר בחר בנו... נותן התורה. It is a reported formula with no argument given.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M11",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M10"
+      ],
+      "explanation": "Rav Hamnuna judges his own wording the finest of the blessings (מעולה שבברכות). The text gives no reason. The gloss's explanation that it combines thanks with praise is Steinsaltz's, not his. Nothing in the passage disputes the judgment.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M12",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M8",
+        "M9",
+        "M10",
+        "M11"
+      ],
+      "explanation": "The Gemara settles the matter by combining the formulas rather than choosing one: הלכך לימרינהו לכולהו. Since the proposed wordings can all be said together, it concludes that all of them should be said. The passage ends the discussion of wording here.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 11b:10",
+      "target_ref": "Mishneh Torah, Prayer and the Priestly Blessing 7:10",
+      "target_work": "Mishneh Torah, Prayer and the Priestly Blessing",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 11b:10",
+      "target_ref": "Shulchan Arukh, Orach Chayim 47:7",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 11b:10",
+      "target_ref": "Tur, Orach Chayim 47",
+      "target_work": "Tur",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 11b:14",
+      "target_ref": "Mishneh Torah, Prayer and the Priestly Blessing 7:10",
+      "target_work": "Mishneh Torah, Prayer and the Priestly Blessing",
+      "move_ids": [
+        "M5"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 11b:14",
+      "target_ref": "Shulchan Arukh, Orach Chayim 47:2",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M5"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 11b:14",
+      "target_ref": "Tur, Orach Chayim 47",
+      "target_work": "Tur",
+      "move_ids": [
+        "M5"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 11b:19",
+      "target_ref": "Mishneh Torah, Prayer and the Priestly Blessing 7:10",
+      "target_work": "Mishneh Torah, Prayer and the Priestly Blessing",
+      "move_ids": [
+        "M12"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 11b:19",
+      "target_ref": "Shulchan Arukh, Orach Chayim 47:5",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M12"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 11b:19",
+      "target_ref": "Tur, Orach Chayim 47",
+      "target_work": "Tur",
+      "move_ids": [
+        "M12"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "The passage covers three questions about the blessing over Torah study. First, Rav Yehuda, citing Shmuel, holds that a blessing is needed for study before Shema but not after it, because the blessing 'An abounding love' has already exempted the person. No one challenges this. Second, four amoraim disagree about which kinds of study need a blessing, and each widens the one before. Rav Huna requires it for Bible only. Rabbi Elazar adds midrash but not Mishnah. Rabbi Yoḥanan adds Mishnah but not Talmud. Rava extends it even to Talmud, and the Gemara supports him with Rav Ḥiyya bar Ashi's report that Rav washed his hands and blessed before teaching the Sifra; the passage never formally decides this dispute. Third, the Gemara asks how the blessing is worded. It hears three formulas, from Rav Yehuda citing Shmuel, from Rabbi Yoḥanan and from Rav Hamnuna (who calls his own 'the most outstanding of the blessings'), and it closes by combining them rather than choosing one: 'Therefore, let us recite them all.'",
+    "open_questions": [
+      "How does Rav's blessing before teaching the Sifra (a work of midrash on the surface) support Rava's view about Talmud specifically, and not just Rabbi Elazar's view about midrash? The passage does not say what link it assumes.",
+      "None of the four positions on Bible, midrash, Mishnah and Talmud gives a reason in the text. What principle separates the categories that need a blessing from those that do not?",
+      "Is Rabbi Yoḥanan's 'make the words of Your Torah sweet' (מסיים בה) an ending added to Shmuel's formula, or a separate blessing? 'Let us recite them all' does not say how the formulas are combined or how many blessings result.",
+      "Does the exemption through 'An abounding love' (M1) apply to every kind of study listed in the dispute, including the categories some sages exempt anyway? The passage does not connect the first thread to the second.",
+      "Rav Hamnuna calls his formula 'the most outstanding of the blessings.' Does that judgment carry any weight in the decision to recite them all, or does the Gemara just combine the formulas without ranking them?"
+    ],
+    "reading_notes": [
+      "The reasons sometimes given for the four-way dispute are Steinsaltz's gloss, not statements by the sages: the line between God's word and rabbinic derivation (Rav Huna), Mishnah being only the Sages' rulings (Rabbi Elazar), and Talmud as the way to Torah's true meaning (Rava). In the text each position is a bare ruling.",
+      "Treating M6 as support for Rava depends on the upstream analysis, which says the report is introduced with 'for' (דאמר). That word is not inside the quoted Aramaic span. The idea that Rav's teaching of the Sifra amounted to Talmudic analysis is an unstated assumption that appears only in the gloss.",
+      "The dispute about types of study is marked 'stands.' Rava's view gets supporting evidence and no objection, but that is not the same as a formal decision, and this reading does not treat it as one.",
+      "Calling the wording dispute 'resolved' reflects the Gemara combining the formulas, not picking a winner. It is an inclusive conclusion, not a case where one view defeats the others.",
+      "Several English quotes cover less than their Aramaic spans, or a different part of them. M1's English stops at the requirement before Shema, while the Aramaic also includes the exemption after Shema. M9's English is only the introductory line, while the Aramaic gives the text of 'make sweet.' M4's English includes 'but for Talmud, one need not' even though the Aramaic span stops at Mishnah. The summaries rely on the full segment, so the alignment between quote and summary should be checked.",
+      "Rav Hamnuna's praise of his formula (M11) has no stated reason. The explanation that it combines thanks with praise is Steinsaltz's gloss.",
+      "In M1 and M8 the speaker is Rav Yehuda, but the teaching is attributed to Shmuel through him. Positions are listed under Rav Yehuda with that transmission noted.",
+      "The codification links (Mishneh Torah, Tur, Shulchan Arukh) are pointers from upstream only. They were not used to interpret the passage and imply no ruling."
+    ]
+  },
+  "verification": {
+    "moves": 12,
+    "verified": 12,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 5318,
+        "output": 3209,
+        "calls": 1,
+        "seconds": 23.3
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 8055,
+        "output": 1847,
+        "calls": 1,
+        "seconds": 15.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 7525,
+        "output": 2492,
+        "calls": 1,
+        "seconds": 23.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 7728,
+        "output": 1887,
+        "calls": 1,
+        "seconds": 17.7
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 12,
+    "verified_moves": 12,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 2,
+    "inferences": 11,
+    "tokens_in": 28626,
+    "tokens_out": 9435,
+    "calls": 4,
+    "seconds": 64.9
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

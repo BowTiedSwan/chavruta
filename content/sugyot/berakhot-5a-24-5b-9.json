@@ -1,0 +1,556 @@
+{
+  "ref": "Berakhot 5a:24-5b:9",
+  "segments": [
+    "Berakhot 5a:24",
+    "Berakhot 5b:1",
+    "Berakhot 5b:2",
+    "Berakhot 5b:3",
+    "Berakhot 5b:4",
+    "Berakhot 5b:5",
+    "Berakhot 5b:6",
+    "Berakhot 5b:7",
+    "Berakhot 5b:8",
+    "Berakhot 5b:9"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:06:31+00:00",
+  "topic": "Forgiveness of sins through Torah, kindness and burying one's children; whether leprosy and suffering over children count as afflictions of love",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 5a:24",
+      "kind": "baraita",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "כל העוסק בתורה ובגמילות חסדים",
+      "quote_en": "If one engages in Torah and acts of charity",
+      "summary": "A tanna recites before Rabbi Yoḥanan a baraita. It begins: one who engages in Torah and acts of kindness...",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 5b:1",
+      "kind": "baraita",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "וקובר את בניו מוחלין לו על כל עונותיו",
+      "quote_en": "and buries his sons, all his transgressions are forgiven.",
+      "summary": "The baraita ends: ...and who buries his children has all his sins forgiven.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 5b:2",
+      "kind": "support",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "בשלמא תורה וגמילות חסדים דכתיב בחסד ואמת יכפר עון",
+      "quote_en": "Granted, Torah and acts of charity, as it is written: “With mercy and truth, iniquity is expiated”",
+      "summary": "Rabbi Yoḥanan accepts the Torah and kindness clauses. He bases them on 'with mercy and truth iniquity is expiated', reading mercy as kindness and truth as Torah, and backs each reading with a further verse.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 5b:2",
+      "kind": "question",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "אלא קובר את בניו מנין",
+      "quote_en": "However, from where is it derived one who buries his sons",
+      "summary": "Rabbi Yoḥanan asks for the scriptural source showing that burying one's children brings forgiveness.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 5b:3",
+      "kind": "answer",
+      "speaker": "a certain elder",
+      "speaker_era": "unknown",
+      "quote_aramaic": "אתיא עון עון כתיב הכא בחסד ואמת יכפר עון",
+      "quote_en": "is derived iniquity iniquity.",
+      "summary": "An elder, citing Rabbi Shimon bar Yoḥai, answers with a verbal analogy on the word 'iniquity'. It links the expiation verse to 'He repays the iniquity of the fathers onto the bosom of their children'.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 5b:4",
+      "kind": "statement",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "נגעים ובנים אינן יסורין של אהבה",
+      "quote_en": "Leprosy and children are not afflictions of love.",
+      "summary": "Rabbi Yoḥanan states that leprosy and suffering over children are not afflictions of love.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 5b:5",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ונגעים לא והתניא כל מי שיש בו אחד מארבעה מראות נגעים הללו אינן אלא מזבח כפרה",
+      "quote_en": "Didn’t we learn If one has any of the four signs of leprosy they are nothing other than an altar of atonement?",
+      "summary": "The Gemara challenges the leprosy clause with a baraita calling the four signs of leprosy an altar of atonement.",
+      "responds_to": [
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 5b:6",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מזבח כפרה הוו יסורין של אהבה לא הוו",
+      "quote_en": "are an altar of atonement they are not an affliction of love.",
+      "summary": "First answer: leprosy does atone, but atonement does not make it an affliction of love.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 5b:7",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ואי בעית אימא הא לן והא להו",
+      "quote_en": "And if you wish, say This is for us And that is for them",
+      "summary": "Second answer: the two sources apply to different places, one to 'us' and one to 'them'.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 5b:8",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ואי בעית אימא הא בצנעא הא בפרהסיא",
+      "quote_en": "And if you wish, say This concealed But that visible",
+      "summary": "Third answer: one source is about concealed leprosy and the other about visible leprosy.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 5b:9",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ובנים לא היכי דמי אילימא דהוו להו ומתו והא אמר רבי יוחנן דין גרמא דעשיראה ביר",
+      "quote_en": "What are the circumstances? If you say that he had and they died, didn’t Rabbi Yoḥanan say, This is the bone of my tenth son?",
+      "summary": "The Gemara challenges the children clause. If it means children who died, it clashes with Rabbi Yoḥanan's own saying, 'This is the bone of my tenth son'.",
+      "responds_to": [
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M12",
+      "segment_ref": "Berakhot 5b:9",
+      "kind": "resolution",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אלא הא דלא הוו ליה כלל והא דהוו ליה ומתו",
+      "quote_en": "Rather, one who has no and when one had who died,",
+      "summary": "Resolution by distinguishing cases: Rabbi Yoḥanan's statement is about someone who never had children, as opposed to someone whose children died.",
+      "responds_to": [
+        "M11",
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "What is the scriptural source for the baraita's claim that Torah, kindness and burying one's children bring forgiveness?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "Is leprosy really not an affliction of love, given the baraita calling it an altar of atonement?",
+      "move_ids": [
+        "M6",
+        "M7",
+        "M8",
+        "M9",
+        "M10"
+      ]
+    },
+    {
+      "id": "T3",
+      "question": "Is suffering over children really not an affliction of love, given Rabbi Yoḥanan's bone of his tenth son?",
+      "move_ids": [
+        "M6",
+        "M11",
+        "M12"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "Is leprosy (nega'im) an affliction of love?",
+      "positions": [
+        {
+          "holder": "Rabbi Yoḥanan",
+          "holder_era": "amora",
+          "view": "Leprosy is not an affliction of love.",
+          "move_ids": [
+            "M6"
+          ]
+        },
+        {
+          "holder": "stam",
+          "holder_era": "tanna",
+          "view": "A baraita, which the Gemara cites against Rabbi Yoḥanan, holds that the four signs of leprosy are nothing but an altar of atonement.",
+          "move_ids": [
+            "M7"
+          ]
+        }
+      ],
+      "status": "reconciled_by_distinction",
+      "resolution": "The Gemara offers three alternative answers introduced by 've-i ba'it eima' and does not choose among them. In each one, Rabbi Yoḥanan's statement and the baraita are shown to address different things.",
+      "resolution_move_ids": [
+        "M8",
+        "M9",
+        "M10"
+      ],
+      "distinction": "The Gemara gives three answers in turn. (1) It distinguishes the concepts: leprosy atones (an altar of atonement), but atonement does not make it an affliction of love. (2) It distinguishes by place: 'this is for us, that is for them'. (3) It distinguishes the case: concealed leprosy versus visible leprosy. The second and third answers do not say which source goes with which side. The explanatory gloss assigns the baraita to Babylonia and to concealed leprosy, and assigns Rabbi Yoḥanan's statement to the Land of Israel and to visible leprosy."
+    },
+    {
+      "id": "D2",
+      "question": "Is suffering over children an affliction of love?",
+      "positions": [
+        {
+          "holder": "Rabbi Yoḥanan",
+          "holder_era": "amora",
+          "view": "Suffering over children is not an affliction of love.",
+          "move_ids": [
+            "M6"
+          ]
+        },
+        {
+          "holder": "Rabbi Yoḥanan",
+          "holder_era": "amora",
+          "view": "The Gemara cites his own words, 'This is the bone of my tenth son'. It reads them as treating the death of one's children as an affliction of love, which contradicts his statement if that statement means children who died.",
+          "move_ids": [
+            "M11"
+          ]
+        }
+      ],
+      "status": "reconciled_by_distinction",
+      "resolution": "The Gemara rejects the reading that his statement concerns children who died. It limits the statement to having no children at all, so both of Rabbi Yoḥanan's sayings stand without contradiction.",
+      "resolution_move_ids": [
+        "M12"
+      ],
+      "distinction": "Rabbi Yoḥanan's statement refers to someone who never had children at all. Someone who had children and lost them is a different case, and that is the case of the 'tenth son' saying."
+    }
+  ],
+  "terms": [
+    {
+      "term": "yissurin shel ahavah",
+      "kind": "concept",
+      "aramaic": "יסורין של אהבה",
+      "meaning_here": "Afflictions of love: suffering that is not punishment. Rabbi Yoḥanan excludes leprosy and children from this category.",
+      "move_ids": [
+        "M6",
+        "M8"
+      ]
+    },
+    {
+      "term": "mizbe'ach kapparah",
+      "kind": "concept",
+      "aramaic": "מזבח כפרה",
+      "meaning_here": "Altar of atonement: the baraita's description of leprosy as something that atones for sin. The first answer separates this from being an affliction of love.",
+      "move_ids": [
+        "M7",
+        "M8"
+      ]
+    },
+    {
+      "term": "nega'im",
+      "kind": "concept",
+      "aramaic": "נגעים",
+      "meaning_here": "Leprous afflictions. The baraita speaks of four signs of leprosy.",
+      "move_ids": [
+        "M6",
+        "M7"
+      ]
+    },
+    {
+      "term": "gemilut chasadim",
+      "kind": "concept",
+      "aramaic": "גמילות חסדים",
+      "meaning_here": "Acts of kindness. Together with Torah, the baraita lists them as bringing forgiveness of sins. Rabbi Yoḥanan reads 'mercy' in Proverbs 16:6 as referring to them.",
+      "move_ids": [
+        "M1",
+        "M3"
+      ]
+    },
+    {
+      "term": "mechilat avonot",
+      "kind": "concept",
+      "aramaic": "מוחלין לו על כל עונותיו",
+      "meaning_here": "All of one's sins are forgiven: the baraita's result for Torah, kindness and burying one's children.",
+      "move_ids": [
+        "M2"
+      ]
+    },
+    {
+      "term": "gezera shava (atya avon avon)",
+      "kind": "formula",
+      "aramaic": "אתיא עון עון",
+      "meaning_here": "A verbal analogy on the word 'iniquity'. It applies the expiation verse to the father who suffers the loss of his children.",
+      "move_ids": [
+        "M5"
+      ]
+    },
+    {
+      "term": "tzin'a / parhesya",
+      "kind": "concept",
+      "aramaic": "הא בצנעא הא בפרהסיא",
+      "meaning_here": "Concealed versus visible: the case distinction in the third answer about leprosy.",
+      "move_ids": [
+        "M10"
+      ]
+    },
+    {
+      "term": "i ba'it eima",
+      "kind": "formula",
+      "aramaic": "ואי בעית אימא",
+      "meaning_here": "'And if you wish, say': introduces each further alternative answer to the leprosy challenge.",
+      "move_ids": [
+        "M9",
+        "M10"
+      ]
+    },
+    {
+      "term": "bishlama ... ela",
+      "kind": "formula",
+      "aramaic": "בשלמא תורה וגמילות חסדים",
+      "meaning_here": "'Granted ... but': Rabbi Yoḥanan accepts the sources for the first clauses and then asks for the source of the clause about burying children.",
+      "move_ids": [
+        "M3",
+        "M4"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M3",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "Rabbi Yoḥanan accepts the Torah and kindness clauses of the baraita and grounds them in exegesis of 'With mercy and truth, iniquity is expiated'. 'Mercy' is identified as acts of kindness because a second verse pairs charity with mercy. 'Truth' is identified as Torah through 'Buy truth and do not sell it'. Each word is defined by how it is used in another verse. No move in the passage objects to this.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "gezeirah_shavah",
+      "premise_move_ids": [
+        "M2",
+        "M4"
+      ],
+      "explanation": "The elder, citing Rabbi Shimon bar Yoḥai, answers Rabbi Yoḥanan's request for a source for the burying-children clause with a verbal analogy on the shared word 'iniquity' (עון). It appears both in the expiation verse ('iniquity is expiated') and in 'He repays the iniquity of the fathers onto the bosom of their children'. The link carries expiation over to the case of children bearing the iniquity of their fathers. The verbal analogy comes through a chain of tradition (taught 'in the name of' Rabbi Shimon bar Yoḥai), as this method requires, and nothing in the passage challenges it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "contradiction_between_sources",
+      "premise_move_ids": [
+        "M6"
+      ],
+      "explanation": "The Gemara sets Rabbi Yoḥanan's statement that leprosy is not an affliction of love against a baraita that calls the four signs of leprosy 'nothing other than an altar of atonement'. This is a standard challenge from a tannaitic source against an amora. It is resolved, not left standing, by the three alternative answers in M8, M9 and M10.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M8",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M6",
+        "M7"
+      ],
+      "explanation": "First answer, by reasoning: atonement and 'affliction of love' are separate categories. Leprosy can atone without being an affliction of love, so the baraita and Rabbi Yoḥanan do not conflict. The two sources are reconciled by defining their terms, so this is not a standing dispute.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "ukimta",
+      "premise_move_ids": [
+        "M6",
+        "M7"
+      ],
+      "explanation": "Second answer: each source is restricted to a different population or place ('this is for us and that is for them'). The text does not say which source applies where or why. The assignment of the baraita to Babylonia and Rabbi Yoḥanan to the Land of Israel, and the reasoning about purity laws, come from the explanatory gloss (citing Rav Hai Gaon), not from the Gemara. This is a reconciliation by distinguishing cases, not a dispute.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M10",
+      "kind": "ukimta",
+      "premise_move_ids": [
+        "M6",
+        "M7"
+      ],
+      "explanation": "Third answer: the two sources apply to different kinds of leprosy, concealed and visible ('this concealed, that visible'). The text only names the distinction. The gloss explains which source fits which case and why. This reconciles the sources by distinguishing cases.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M11",
+      "kind": "contradiction_between_sources",
+      "premise_move_ids": [
+        "M6"
+      ],
+      "explanation": "The Gemara tests the children clause on one reading: if it refers to children who died, it clashes with Rabbi Yoḥanan's own saying, 'This is the bone of my tenth son'. This is a contradiction between two traditions from the same amora. The text gives the saying without stating the inference that it implies love. That inference, and the account of the bone as a consolation, come from the gloss (Tosafot). The challenge is resolved by M12.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M12",
+      "kind": "ukimta",
+      "premise_move_ids": [
+        "M6",
+        "M11"
+      ],
+      "explanation": "Resolution: Rabbi Yoḥanan's statement that suffering over children is not an affliction of love is restricted to someone who never had children at all. The case of someone whose children died is excluded from it, which removes the clash with the tenth-son saying. The contradiction is resolved by distinguishing cases, and the passage ends there.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "A tanna recites a baraita before Rabbi Yoḥanan: whoever engages in Torah and acts of kindness, and buries his children, has all his sins forgiven. Rabbi Yoḥanan accepts the Torah and kindness clauses on the basis of 'with mercy and truth iniquity is expiated', and asks for a source for the clause about burying children. A certain elder, citing Rabbi Shimon bar Yoḥai, supplies one through a verbal analogy on the word 'iniquity' (עון), linking that verse to 'He repays the iniquity of the fathers onto the bosom of their children'. The passage then turns to Rabbi Yoḥanan's statement that leprosy and children are not afflictions of love. The leprosy clause is challenged by a baraita that calls leprosy 'an altar of atonement'. The Gemara answers in three alternative ways and does not choose among them: atonement is not the same as an affliction of love; 'this is for us, that is for them'; concealed versus visible. The children clause is challenged by Rabbi Yoḥanan's own saying, 'This is the bone of my tenth son'. It is resolved by limiting his statement to someone who never had children, as opposed to someone whose children died. Both apparent contradictions are reconciled by distinguishing cases. Neither is left as a standing dispute.",
+    "open_questions": [
+      "The second and third answers to the leprosy challenge only use demonstratives ('this… that…'). The Gemara does not say which source belongs to 'us' or 'them', or which to concealed or visible leprosy. How should they be assigned without relying on the gloss?",
+      "Does the first answer (it atones, but is not an affliction of love) suggest a general difference between suffering that atones and afflictions of love? The passage does not define the second category here.",
+      "Why is someone who never had children excluded from afflictions of love, while someone who lost children is not? The resolution states the distinction but gives no reason.",
+      "The three leprosy answers are offered as alternatives ('ve-i ba'it eima'). Does the passage prefer any of them? Nothing in the text says so.",
+      "Is the baraita's forgiveness for burying one's children related to the later question of whether losing children is an affliction of love? The passage puts them side by side but does not connect them explicitly."
+    ],
+    "reading_notes": [
+      "The tenth-son challenge (M11) depends on reading 'This is the bone of my tenth son' as treating the loss of children as an affliction of love. The Gemara does not spell out that inference. The idea that the bone served as a consolation comes from the gloss, so D2's second position is partly a reconstruction.",
+      "The upstream analysis places the baraita in Babylonia and with concealed leprosy, Rabbi Yoḥanan's statement in the Land of Israel and with visible leprosy, and adds a reason based on purity laws. All of this comes from the explanatory gloss, not from the Gemara or any sage in it.",
+      "In M3, the readings 'mercy = kindness' and 'truth = Torah', and the supporting verses, are taken as Rabbi Yoḥanan's words. Whether every one of the supporting verses is in the Gemara or partly in the gloss should be checked against the segment text.",
+      "The note on M5 that a verbal analogy must come through a chain of tradition is a general rule of method that the passage does not state. The text itself only says the elder taught it in the name of Rabbi Shimon bar Yoḥai.",
+      "Translation choices affect the reading. Gemilut ḥasadim appears as 'acts of charity' in the literal English but as 'kindness' in the summaries. Nega'im is rendered 'leprosy', though it means skin afflictions in general. Banim is rendered both 'sons' and 'children'.",
+      "The literal English of the resolution (M12) is fragmentary ('one who has no and when one had who died'). Pairing 'never had children' with Rabbi Yoḥanan's statement, and 'had and they died' with the tenth-son saying, is a reconstruction from the demonstratives and the flow of the argument. The flow supports that pairing.",
+      "Rabbi Yoḥanan's statement (M6) is analysed here without a preceding move. Anything it might respond to in the wider discussion of afflictions of love falls outside this passage."
+    ]
+  },
+  "verification": {
+    "moves": 12,
+    "verified": 12,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 5225,
+        "output": 3241,
+        "calls": 1,
+        "seconds": 25.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 7879,
+        "output": 2488,
+        "calls": 1,
+        "seconds": 22.1
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 7349,
+        "output": 2032,
+        "calls": 1,
+        "seconds": 19.4
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 6713,
+        "output": 1995,
+        "calls": 1,
+        "seconds": 20.0
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 12,
+    "verified_moves": 12,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 2,
+    "inferences": 8,
+    "tokens_in": 27166,
+    "tokens_out": 9756,
+    "calls": 4,
+    "seconds": 67.6
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

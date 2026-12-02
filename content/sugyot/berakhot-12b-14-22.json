@@ -1,0 +1,514 @@
+{
+  "ref": "Berakhot 12b:14-22",
+  "segments": [
+    "Berakhot 12b:14",
+    "Berakhot 12b:15",
+    "Berakhot 12b:16",
+    "Berakhot 12b:17",
+    "Berakhot 12b:18",
+    "Berakhot 12b:19",
+    "Berakhot 12b:20",
+    "Berakhot 12b:21",
+    "Berakhot 12b:22"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:29:07+00:00",
+  "topic": "Why the Sages considered adding the portion of Balak to Shema, and why the portion of ritual fringes was added",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 12b:14",
+      "kind": "statement",
+      "speaker": "Rabbi Yehuda bar Zevida",
+      "speaker_era": "amora",
+      "quote_aramaic": "בקשו לקבוע פרשת בלק בקריאת שמע ומפני מה לא קבעוה משום טורח צבור",
+      "quote_en": "sought to establish the portion of Balak, the recitation of",
+      "summary": "Rabbi Abbahu ben Zutarti reports in Rabbi Yehuda bar Zevida's name that the Sages wanted to add the portion of Balak to Shema but did not, because it would burden the congregation.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 12b:15",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מאי טעמא",
+      "quote_en": "Why",
+      "summary": "The Gemara asks why the Sages wanted to add the portion of Balak at all.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 12b:15",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אילימא משום דכתיב בה אל מציאם ממצרים",
+      "quote_en": "If you say because as it is written therein: “God, who brought them forth out of Egypt,",
+      "summary": "A suggested reason: the portion mentions the exodus from Egypt.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 12b:15",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "לימא פרשת רבית ופרשת משקלות דכתיב בהן יציאת מצרים",
+      "quote_en": "Let us say the portion of usury portion of weights as the exodus from Egypt is written therein",
+      "summary": "The suggestion is rejected: other portions, such as usury and weights, also mention the exodus, so they could have been chosen instead.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 12b:16",
+      "kind": "answer",
+      "speaker": "Rabbi Yosei bar Avin",
+      "speaker_era": "amora",
+      "quote_aramaic": "אלא אמר רבי יוסי בר אבין משום דכתיב בה האי קרא כרע שכב כארי וכלביא מי יקימנו",
+      "quote_en": "Rather, Rabbi Yosei bar Avin said: because it is written therein: “He couched, He lay down like a lion and a lioness; who shall rouse Him?",
+      "summary": "Rabbi Yosei bar Avin explains that the reason was the verse about lying down and rising in the portion of Balak.",
+      "responds_to": [
+        "M2",
+        "M4"
+      ],
+      "cites": [
+        "Numbers 24:9"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 12b:17",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ולימא האי פסוקא ותו לא",
+      "quote_en": "And let us say this verse and nothing more.",
+      "summary": "The Gemara challenges: if that verse is the reason, they should recite only that verse, which would not burden anyone.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 12b:18",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "גמירי כל פרשה דפסקה משה רבינו פסקינן דלא פסקה משה רבינו לא פסקינן",
+      "quote_en": "they learned any portion that Moses, our teacher, divided, we divide that Moses, our teacher, did not divide, we do not divide",
+      "summary": "The Gemara answers from tradition that a portion may be divided only where Moses divided it, so the verse cannot be recited alone.",
+      "responds_to": [
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 12b:19",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "פרשת ציצית מפני מה קבעוה",
+      "quote_en": "Why was the portion of ritual fringes established",
+      "summary": "The Gemara asks why the portion of ritual fringes was made part of Shema.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 12b:20",
+      "kind": "answer",
+      "speaker": "Rabbi Yehuda bar Ḥaviva",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רבי יהודה בר חביבא מפני שיש בה חמשה דברים",
+      "quote_en": "Rabbi Yehuda bar Ḥaviva said: because it includes five elements",
+      "summary": "Rabbi Yehuda bar Ḥaviva answers that it includes five elements, and the list he gives has six items: fringes, the exodus, the yoke of mitzvot, heretical opinions, sinful thoughts and thoughts of idolatry.",
+      "responds_to": [
+        "M8"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 12b:21",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אלא דעת מינים הרהור עבירה הרהור עבודה זרה מנלן",
+      "quote_en": "But where do we the opinions of the heretics, thoughts of transgressions and thoughts of idolatry?",
+      "summary": "The Gemara notes that fringes, the yoke of mitzvot and the exodus are stated explicitly, then asks where heresy, sinful thoughts and idolatry are found in the portion.",
+      "responds_to": [
+        "M9"
+      ],
+      "cites": [
+        "Numbers 15:38",
+        "Numbers 15:39",
+        "Numbers 15:41"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 12b:22",
+      "kind": "baraita",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "דתניא אחרי לבבכם זו מינות וכן הוא אומר אמר נבל בלבו אין אלהים",
+      "quote_en": "As it was taught: “After your hearts” refers to of heresy as it is stated: “The fool said in his heart: ‘There is no God’;",
+      "summary": "A baraita answers by reading 'after your hearts' as heresy, 'after your eyes' as sinful thoughts and 'you shall stray after' as idolatry, each supported by a prooftext.",
+      "responds_to": [
+        "M10"
+      ],
+      "cites": [
+        "Numbers 15:39",
+        "Psalms 14:1",
+        "Judges 14:3",
+        "Judges 8:33"
+      ],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Why did the Sages want to add the portion of Balak to Shema, and why did they not do it?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "Why was the portion of ritual fringes added to Shema, and where are its implied elements found in the text?",
+      "move_ids": [
+        "M8",
+        "M9",
+        "M10",
+        "M11"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "Why did the Sages want to include the portion of Balak in the recitation of Shema?",
+      "positions": [
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "A first suggestion (ilima): because the portion mentions the exodus from Egypt (\"God, who brought them forth out of Egypt\"). The Gemara rejects this at once, since the portions of usury and weights also mention the exodus and could have been chosen instead.",
+          "move_ids": [
+            "M3",
+            "M4"
+          ]
+        },
+        {
+          "holder": "Rabbi Yosei bar Avin",
+          "holder_era": "amora",
+          "view": "Because the portion has the verse \"He couched, He lay down like a lion and a lioness; who shall rouse Him?\", which speaks of lying down and rising.",
+          "move_ids": [
+            "M5"
+          ]
+        }
+      ],
+      "status": "resolved",
+      "resolution": "The Gemara drops the exodus suggestion and, introducing it with \"rather\" (ela), adopts Rabbi Yosei bar Avin's reason. It then asks why that one verse alone was not recited. It answers from the tradition (gemiri) that a portion may be divided only where Moses divided it. So the whole portion would have been needed, and that would burden the congregation (torach tzibbur).",
+      "resolution_move_ids": [
+        "M5",
+        "M6",
+        "M7"
+      ],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "torach tzibbur",
+      "kind": "concept",
+      "aramaic": "טורח צבור",
+      "meaning_here": "Burden on the congregation. This is why the portion of Balak was not added to Shema.",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "term": "yetziat mitzrayim",
+      "kind": "concept",
+      "aramaic": "יציאת מצרים",
+      "meaning_here": "Mention of the exodus from Egypt. It was first proposed as the reason to add Balak but rejected because other portions mention it too. It is also one of the elements in the portion of ritual fringes.",
+      "move_ids": [
+        "M3",
+        "M4",
+        "M9",
+        "M10"
+      ]
+    },
+    {
+      "term": "parasha depasqah Moshe",
+      "kind": "concept",
+      "aramaic": "כל פרשה דפסקה משה רבינו פסקינן דלא פסקה משה רבינו לא פסקינן",
+      "meaning_here": "The tradition that a Torah portion may be divided for recitation only where Moses divided it. This rules out reciting a single verse of Balak.",
+      "move_ids": [
+        "M7"
+      ]
+    },
+    {
+      "term": "ol mitzvot",
+      "kind": "concept",
+      "aramaic": "עול מצות",
+      "meaning_here": "Accepting the yoke of the commandments. The portion of ritual fringes states it explicitly in \"and remember all the mitzvot of the Lord\".",
+      "move_ids": [
+        "M9",
+        "M10"
+      ]
+    },
+    {
+      "term": "daat minim / minut",
+      "kind": "concept",
+      "aramaic": "דעת מינים",
+      "meaning_here": "Opinions of the heretics. The baraita derives it from \"after your hearts\" in the portion of ritual fringes.",
+      "move_ids": [
+        "M9",
+        "M10",
+        "M11"
+      ]
+    },
+    {
+      "term": "hirhur aveirah",
+      "kind": "concept",
+      "aramaic": "הרהור עבירה",
+      "meaning_here": "Thoughts of transgression. The baraita derives it from \"after your eyes\", with Samson's words as the prooftext.",
+      "move_ids": [
+        "M9",
+        "M10",
+        "M11"
+      ]
+    },
+    {
+      "term": "hirhur avodah zarah",
+      "kind": "concept",
+      "aramaic": "הרהור עבודה זרה",
+      "meaning_here": "Thoughts of idolatry. The baraita derives it from \"you shall stray after\", read as idol worship, as in \"went astray after the Be'alim\".",
+      "move_ids": [
+        "M9",
+        "M10",
+        "M11"
+      ]
+    },
+    {
+      "term": "ilima",
+      "kind": "formula",
+      "aramaic": "אילימא",
+      "meaning_here": "\"If you say\": introduces a proposed reason (the exodus) that the Gemara rejects at once.",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "term": "gemiri",
+      "kind": "formula",
+      "aramaic": "גמירי",
+      "meaning_here": "\"They learned\": brings in a received tradition, here the rule about dividing portions, to answer the challenge.",
+      "move_ids": [
+        "M7"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "sevara",
+      "premise_move_ids": [],
+      "explanation": "Rabbi Yehuda bar Zevida, in a report passed on by Rabbi Abbahu ben Zutarti, explains a decision the Sages did not make. They did not add the portion of Balak to Shema because of 'torach tzibbur', the burden it would place on the congregation. That is a practical reason, not a derivation from a verse. Nothing later in the passage disputes this reason. In fact, the problem raised by M6 and settled by M7 assumes it still holds.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "This is a suggested reason introduced with 'ilima' (if you say). It argues that the portion of Balak was a candidate because it mentions the exodus (Numbers 23:22). M4 rejects the suggestion right away, and the Gemara then turns to a different reason with 'ela' (rather) in M5. The objection is never answered, so the suggestion stays rejected.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M3"
+      ],
+      "explanation": "The challenge argues that a reason based on the exodus does not pick out Balak. The portions of usury and of weights also mention the exodus, so they could have been chosen instead. The argument holds, and the Gemara accepts it by moving to a new reason in M5. The point that those portions are short comes from the explanatory gloss, not from the text.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M2",
+        "M4"
+      ],
+      "explanation": "Rabbi Yosei bar Avin gives a different reason. The portion of Balak contains a particular verse: 'He couched, He lay down like a lion... who shall rouse Him?' (Numbers 24:9). The text says only that this verse appears in the portion. Linking it to the words in Shema about lying down and rising comes from the explanatory gloss. M6 challenges this reason and M7 answers the challenge, so the reason stands.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M5",
+        "M1"
+      ],
+      "explanation": "The challenge argues that if one verse is the reason, then only that verse should be recited. Reciting one verse would avoid the burden on the congregation. M7 defeats this by showing that a verse may not be lifted out of a portion that Moses did not divide. The passage does not accept the challenge.",
+      "valid_by_its_own_rules": "no",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M6",
+        "M1"
+      ],
+      "explanation": "The Gemara answers from a received tradition introduced with 'gemirei' (they learned). A portion may be divided only where Moses divided it. This is not a Mishnah or baraita, but the passage treats it as authoritative. It shows that the verse cannot be recited alone, so the only choice was the whole portion, which was ruled out because of the burden (M1).",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M8"
+      ],
+      "explanation": "Rabbi Yehuda bar Ḥaviva explains why the portion of fringes was included by pointing to its content. He says it contains 'five elements', but the list that follows has six. M10 asks where three of the elements are found in the text, and M11 answers, so the explanation stands.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M11",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M10",
+        "M9"
+      ],
+      "explanation": "A baraita reads three phrases of Numbers 15:39 as references. 'After your hearts' refers to heresy, supported by Psalms 14:1. 'After your eyes' refers to sinful thoughts, supported by Judges 14:3. 'You shall stray after' refers to idolatry, supported by Judges 8:33. Each reading rests on a prooftext that uses the same language. The baraita is presented as a tannaitic source, and it settles M10's question about where these three elements come from.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "The passage asks two questions about how the recitation of Shema took its shape. The first is why the Sages wanted to add the portion of Balak, and why they did not. Rabbi Abbahu ben Zutarti, in the name of Rabbi Yehuda bar Zevida, reports that they held back because of the burden on the congregation (torach tzibbur). For the reason they wanted it, the Gemara first suggests the mention of the exodus. It rejects this at once, because the portions of usury and weights also mention the exodus. With \"rather\" (ela), it adopts Rabbi Yosei bar Avin's reason: the verse \"He couched, He lay down like a lion... who shall rouse Him?\" (Numbers 24:9). The Gemara then asks why that one verse alone was not recited. It answers from a received tradition (gemiri) that a portion may be divided only where Moses divided it, so only the whole portion could be added, and that was the burden. The second thread asks why the portion of ritual fringes was included. Rabbi Yehuda bar Ḥaviva says it contains \"five elements\", and a baraita finds heresy, sinful thoughts and idolatry in the phrases of Numbers 15:39, each backed by a prooftext.",
+    "open_questions": [
+      "Rabbi Yehuda bar Ḥaviva says \"five elements\", but six items follow: fringes, the exodus, the yoke of mitzvot, heretical opinions, sinful thoughts and thoughts of idolatry. The passage as presented does not say how six becomes five, or whether two items count as one.",
+      "The passage never says why the verse \"He couched, He lay down... who shall rouse Him?\" would suit Shema. It only says the verse is in the portion of Balak.",
+      "Does the rejection in M4 depend only on the fact that other portions mention the exodus? Or does it also assume they would have been easier to include? The passage itself does not say.",
+      "The tradition in M7 is introduced with gemiri (\"they learned\"). Its source and scope are not stated. For example, is it limited to liturgical recitation, or does it apply to reading Torah in general?",
+      "Thread T2 does not say whether the portion of fringes was chosen for all of its elements together or for some of them. It also does not say whether the explicit elements and the derived ones carry equal weight.",
+      "Does Rabbi Yehuda bar Zevida's burden reason (M1) concern the length of the portion of Balak or something else? The passage takes it as given and never spells it out."
+    ],
+    "reading_notes": [
+      "Linking Numbers 24:9 to the words in Shema about lying down and rising comes from Steinsaltz's explanatory gloss, not from Rabbi Yosei bar Avin. The analysis treats it as the likely meaning but does not attribute it to the sage.",
+      "The point that the portions of usury and weights are short also comes from the gloss. The text's objection says only that those portions also mention the exodus.",
+      "D1 is recorded as a resolved dispute, but the first \"position\" is an anonymous ilima suggestion that the Gemara rejects at once. It is not an opinion that any named sage holds. It may be better read as a rejected hypothesis than as a standing dispute.",
+      "The inference for M3 is marked \"contested\", but the passage plainly rejects the suggestion. \"Rejected\" may describe it more accurately.",
+      "The inference for M6 is marked as invalid by the passage's own rules. That is because M7 defeats it, not because the reasoning is flawed. Given the premise in M1, the challenge is a fair one.",
+      "Some English quotes are fragments of en_literal and read awkwardly. In M1 the quote stops mid-phrase (\"the recitation of\"). In M10 a word seems to be missing (\"where do we the opinions of the heretics\"). These quotes should be read alongside the Aramaic.",
+      "M1's speaker field names Rabbi Yehuda bar Zevida, but the move's summary says Rabbi Abbahu ben Zutarti passed on the statement in his name. The chain of transmission is two names deep.",
+      "M10 says that fringes, the yoke of mitzvot and the exodus are stated outright (Numbers 15:38, 39, 41). Matching each element to its verse comes from the move summaries and the cites, not from quoted text.",
+      "In M11 the baraita reads \"after your eyes\" as sinful thoughts by way of Judges 14:3 and \"you shall stray after\" as idolatry by way of Judges 8:33. Each link rests on shared wording, and how strong each link looks depends on the translation."
+    ]
+  },
+  "verification": {
+    "moves": 11,
+    "verified": 11,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 5685,
+        "output": 3316,
+        "calls": 1,
+        "seconds": 32.0
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 8270,
+        "output": 1904,
+        "calls": 1,
+        "seconds": 16.8
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 7740,
+        "output": 2292,
+        "calls": 1,
+        "seconds": 23.4
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 6108,
+        "output": 1898,
+        "calls": 1,
+        "seconds": 21.0
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 11,
+    "verified_moves": 11,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 1,
+    "inferences": 8,
+    "tokens_in": 27803,
+    "tokens_out": 9410,
+    "calls": 4,
+    "seconds": 76.4
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

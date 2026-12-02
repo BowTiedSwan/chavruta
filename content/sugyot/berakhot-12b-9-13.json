@@ -1,0 +1,515 @@
+{
+  "ref": "Berakhot 12b:9-13",
+  "segments": [
+    "Berakhot 12b:9",
+    "Berakhot 12b:10",
+    "Berakhot 12b:11",
+    "Berakhot 12b:12",
+    "Berakhot 12b:13"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:28:24+00:00",
+  "topic": "Rav's teaching that one who is ashamed of a transgression is forgiven, its scriptural proof, and the proof that Saul was pardoned",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 12b:9",
+      "kind": "statement",
+      "speaker": "Rabba bar Ḥinnana Sava",
+      "speaker_era": "amora",
+      "quote_aramaic": "כל העושה דבר עבירה ומתבייש בו מוחלין לו על כל עונותיו",
+      "quote_en": "One who commits an act of transgression and is ashamed of it, all of his transgressions are forgiven.",
+      "summary": "Rabba bar Ḥinnana Sava, in Rav's name, teaches that a person who sins and is ashamed of it is forgiven for all his transgressions.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 12b:9",
+      "kind": "verse",
+      "speaker": "Rabba bar Ḥinnana Sava",
+      "speaker_era": "amora",
+      "quote_aramaic": "למען תזכרי ובשת ולא יהיה לך עוד פתחון פה מפני כלמתך בכפרי לך",
+      "quote_en": "In order that you remember, and be embarrassed, and never open your mouth anymore, because of your shame, when I have forgiven you for all that you have done",
+      "summary": "He cites a verse from Ezekiel that links shame with God's forgiveness as the source for the teaching.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 12b:10",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "דילמא צבור שאני",
+      "quote_en": "Perhaps a community is different,",
+      "summary": "The Gemara rejects the proof: the verse addresses a community, and a community may be treated differently from an individual.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 12b:10",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אלא מהכא ויאמר שמואל אל שאול למה הרגזתני להעלות אתי",
+      "quote_en": "Rather, from here,",
+      "summary": "The Gemara offers another proof about an individual instead: Saul's words to Samuel in I Samuel 28:15.",
+      "responds_to": [
+        "M3",
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 12b:10",
+      "kind": "support",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ואילו אורים ותמים לא קאמר",
+      "quote_en": "he did not say the Urim VeTummim.",
+      "summary": "The Gemara notes that Saul names prophets and dreams but leaves out the Urim VeTummim, which shows he was ashamed.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 12b:11",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "משום דקטליה לנוב עיר הכהנים",
+      "quote_en": "because he killed Nov, the city of priests,",
+      "summary": "It explains that Saul left out the Urim VeTummim because he had killed the priests of Nov.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 12b:12",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ומנין דאחילו ליה מן שמיא",
+      "quote_en": "And from where that Saul was pardoned by the heavens",
+      "summary": "The Gemara asks for the source showing that Heaven actually forgave Saul, which would complete the proof.",
+      "responds_to": [
+        "M6",
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 12b:12",
+      "kind": "verse",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ויאמר שמואל אל שאול [ו]מחר אתה ובניך עמי",
+      "quote_en": "And Samuel said to Saul: Tomorrow you and your sons will be with me",
+      "summary": "It answers with Samuel's words to Saul: 'Tomorrow you and your sons will be with me.'",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 12b:12",
+      "kind": "support",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "ואמר רבי יוחנן עמי במחיצתי",
+      "quote_en": "And Rabbi Yoḥanan said: With me in my company",
+      "summary": "Rabbi Yoḥanan reads 'with me' as 'in my company,' meaning Saul would share Samuel's place, so he had been pardoned.",
+      "responds_to": [
+        "M8"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 12b:13",
+      "kind": "answer",
+      "speaker": "the Rabbis",
+      "speaker_era": "unknown",
+      "quote_aramaic": "ורבנן אמרי מהכא והוקענום לה׳ בגבעת שאול בחיר ה׳",
+      "quote_en": "And the Rabbis say from here, and we will hang them up unto the Lord in the Giva of Saul, the chosen of the Lord",
+      "summary": "The Rabbis offer a different source: Saul is called 'the chosen of the Lord' in II Samuel 21:6.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 12b:13",
+      "kind": "support",
+      "speaker": "the Rabbis",
+      "speaker_era": "unknown",
+      "quote_aramaic": "יצתה בת קול ואמרה בחיר ה׳",
+      "quote_en": "a Divine Voice that emerged and said the chosen of the Lord,",
+      "summary": "The words 'the chosen of the Lord' are said to come from a Divine Voice, which confirms that Saul was pardoned.",
+      "responds_to": [
+        "M10"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "What is the scriptural source that an individual who is ashamed of his transgression is forgiven?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "From where do we know that Saul was in fact pardoned by Heaven?",
+      "move_ids": [
+        "M7",
+        "M8",
+        "M9",
+        "M10",
+        "M11"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "From which verse do we know that Saul was in fact pardoned by Heaven?",
+      "positions": [
+        {
+          "holder": "Rabbi Yoḥanan",
+          "holder_era": "amora",
+          "view": "From Samuel's words 'Tomorrow you and your sons will be with me' (I Samuel 28:19). 'With me' means 'in my company', so Saul would share Samuel's place.",
+          "move_ids": [
+            "M8",
+            "M9"
+          ]
+        },
+        {
+          "holder": "the Rabbis",
+          "holder_era": "unknown",
+          "view": "From 'the Giva of Saul, the chosen of the Lord' (II Samuel 21:6). The words 'the chosen of the Lord' were said by a Divine Voice.",
+          "move_ids": [
+            "M10",
+            "M11"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "Both sources are given side by side. The passage does not choose between them. Both agree that Saul was pardoned and differ only on the verse that proves it.",
+      "resolution_move_ids": [],
+      "distinction": ""
+    },
+    {
+      "id": "D2",
+      "question": "Does the Ezekiel verse prove that an individual who is ashamed of his transgression is forgiven?",
+      "positions": [
+        {
+          "holder": "Rabba bar Ḥinnana Sava",
+          "holder_era": "amora",
+          "view": "Yes. Ezekiel 16:63 links shame with God's forgiveness, so it is the source for the teaching.",
+          "move_ids": [
+            "M1",
+            "M2"
+          ]
+        },
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "No. The verse addresses a community, and a community may be treated differently from an individual.",
+          "move_ids": [
+            "M3"
+          ]
+        }
+      ],
+      "status": "resolved",
+      "resolution": "The Gemara accepts the objection and replaces the proof with Saul's case. Saul left out the Urim VeTummim out of shame over Nov, and he was pardoned. The teaching itself stands, now based on a different source.",
+      "resolution_move_ids": [
+        "M4",
+        "M5",
+        "M6",
+        "M7"
+      ],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "mechilat avonot",
+      "kind": "concept",
+      "aramaic": "מוחלין לו על כל עונותיו",
+      "meaning_here": "Forgiveness of all of a person's transgressions, granted to someone who is ashamed of his sin.",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "term": "busha / mitbayesh",
+      "kind": "concept",
+      "aramaic": "מתבייש",
+      "meaning_here": "Feeling shame over a transgression one has committed. This is the condition for being forgiven.",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "term": "tzibbur",
+      "kind": "concept",
+      "aramaic": "צבור",
+      "meaning_here": "A community. The Gemara suggests a community may be forgiven differently from an individual, which weakens the proof from Ezekiel.",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "term": "Urim VeTummim",
+      "kind": "concept",
+      "aramaic": "אורים ותמים",
+      "meaning_here": "The priestly oracle. Saul does not mention it, and the Gemara takes this silence as a sign of his shame over killing the priests of Nov.",
+      "move_ids": [
+        "M5",
+        "M6"
+      ]
+    },
+    {
+      "term": "bat kol",
+      "kind": "concept",
+      "aramaic": "בת קול",
+      "meaning_here": "A Divine Voice. The Rabbis say it spoke the words 'the chosen of the Lord' about Saul, which shows he was pardoned.",
+      "move_ids": [
+        "M11"
+      ]
+    },
+    {
+      "term": "bimchitzati",
+      "kind": "concept",
+      "aramaic": "במחיצתי",
+      "meaning_here": "'In my company', meaning the same place as Samuel. Rabbi Yoḥanan reads 'with me' this way to show that Saul was pardoned.",
+      "move_ids": [
+        "M9"
+      ]
+    },
+    {
+      "term": "dilma ... shani",
+      "kind": "formula",
+      "aramaic": "דילמא צבור שאני",
+      "meaning_here": "'Perhaps X is different'. The formula rejects a proof by pointing out a difference between the case in the verse and the case in the teaching.",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "term": "ela mehakha",
+      "kind": "formula",
+      "aramaic": "אלא מהכא",
+      "meaning_here": "'Rather, from here'. The formula introduces a new source after the earlier one has been rejected.",
+      "move_ids": [
+        "M4"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "Rabba bar Ḥinnana Sava, citing Rav, derives his rule from Ezekiel 16:63 (M2). That verse links shame (\"be embarrassed... because of your shame\") with God's forgiveness (\"when I have forgiven you for all that you have done\"). M3 then objects that the verse speaks to a community, which may be treated differently. The Gemara does not answer this objection. It drops the Ezekiel proof (\"Rather, from here\") and turns to a different source, so the objection to this derivation stands.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M2",
+        "M1"
+      ],
+      "explanation": "This is a reasoned objection to the proof's scope. The Ezekiel verse addresses the people as a whole, and a community may be forgiven on different terms from an individual. So the verse may not support a rule about any individual who sins. The Gemara accepts the objection and replaces the proof.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M3",
+        "M1"
+      ],
+      "explanation": "Since M3 left the Ezekiel proof weak, the Gemara turns to a verse about an individual: Saul speaking to Samuel in I Samuel 28:15. The proof built from this verse is spelled out in M5–M11. It shows that Saul was ashamed of his sin and was later pardoned.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M4"
+      ],
+      "explanation": "This is an inference from what the verse leaves out. Saul lists prophets and dreams as channels that no longer answer him, but he does not mention the Urim VeTummim. The Gemara reads the omission as meaningful. It suggests Saul did not try that channel, or was too embarrassed to mention it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M5"
+      ],
+      "explanation": "This explains the omission noted in M5. Saul had killed Nov, the city of priests. So he would not bring up the Urim VeTummim, which belongs to the priests, and this shows he was ashamed of his sin. That gives the 'ashamed' half of the rule in M1 for a single person.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M8",
+        "M7"
+      ],
+      "explanation": "Rabbi Yoḥanan reads 'with me' in I Samuel 28:19 (M8) as 'in my company.' On this reading Saul would share Samuel's place, which shows that Heaven had forgiven him. This answers M7 and completes the proof that a person who is ashamed is forgiven.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M10",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M7"
+      ],
+      "explanation": "The Rabbis offer a different proof for M7, from II Samuel 21:6, where Saul is called 'the chosen of the Lord.' Here they give a different source for the same conclusion. They do not dispute Rabbi Yoḥanan's conclusion, and both proofs stand.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M11",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M10"
+      ],
+      "explanation": "The Rabbis say the words 'the chosen of the Lord' in the verse were spoken by a Divine Voice. That makes the title Heaven's own judgment of Saul, which confirms that he was pardoned.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "The passage asks where Scripture shows that a person who sins and is ashamed of it is forgiven. Rabba bar Ḥinnana Sava teaches this in Rav's name and first brings Ezekiel's verse, which ties shame to God's forgiveness. The Gemara answers that \"perhaps a community is different\": the verse speaks to the people as a whole. So it brings a proof about one person instead. Saul spoke to Samuel and named prophets and dreams but not the Urim VeTummim. The Gemara explains that he left them out because he had killed Nov, the city of priests, and reads this as a sign of his shame. It then asks how we know Heaven actually forgave Saul. One source is \"Tomorrow you and your sons will be with me,\" which Rabbi Yoḥanan reads as \"with me in my company.\" The Rabbis give another source: Saul is called \"the chosen of the Lord,\" words they say came from a Divine Voice. The Gemara sets the two sources side by side and does not choose between them; both agree that Saul was pardoned.",
+    "open_questions": [
+      "Rav's rule says 'all of his transgressions' are forgiven. Does Saul's case prove that much, or only that he was forgiven for the sin he was ashamed of (Nov)?",
+      "Is a community actually treated more leniently than an individual, or does the Gemara only mean that the verse cannot be stretched to cover individuals? The passage does not explain what makes a community different.",
+      "Is Saul's silence about the Urim VeTummim enough to show shame, rather than practical reasons? The passage treats the inference as settled.",
+      "Do Rabbi Yoḥanan and the Rabbis disagree in any way, for example about how much one can learn from 'with me', or are they just offering two separate proofs? The passage does not say."
+    ],
+    "reading_notes": [
+      "The teaching is Rav's. Rabba bar Ḥinnana Sava passes it on in Rav's name, so naming him as the speaker of M1 refers to the person reporting it, not the person who first said it.",
+      "The upstream artifacts disagree about the Ezekiel proof. The inference on M1 calls it 'contested' and says the objection is never answered. D2 calls the matter 'resolved'. Both fit the passage: the proof from Ezekiel is dropped, but the teaching stays, now resting on Saul's case.",
+      "Calling D1 'Rabbi Yoḥanan vs. the Rabbis' is partly our own framing. The anonymous Gemara cites the verse 'Tomorrow you and your sons will be with me' (M8). Rabbi Yoḥanan's 'in my company' is added as a separate statement ('And Rabbi Yoḥanan said'). He is not presented as answering the Rabbis.",
+      "There are two ways to read Saul's silence about the Urim VeTummim (M5). Either he never consulted them, or he was too embarrassed to mention them. The link to the priests ('the Urim VeTummim belongs to the priests') is our explanation of M6. The text itself says only that he killed Nov, the city of priests.",
+      "The Rabbis' claim that a Divine Voice said 'the chosen of the Lord' (M11) is an interpretation of who is speaking in the verse. Any reason why the speakers in the verse would not have said it themselves is not stated in the quoted text.",
+      "The verse references (Ezekiel 16:63, I Samuel 28:15 and 28:19, II Samuel 21:6) come from the upstream analysis. The quotes give only parts of each verse. M4's English quote ('Rather, from here,') covers only the opening words, not the verse itself."
+    ]
+  },
+  "verification": {
+    "moves": 11,
+    "verified": 11,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 4481,
+        "output": 2933,
+        "calls": 1,
+        "seconds": 23.0
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 6804,
+        "output": 1821,
+        "calls": 1,
+        "seconds": 15.8
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 6274,
+        "output": 1699,
+        "calls": 1,
+        "seconds": 16.1
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 5921,
+        "output": 1783,
+        "calls": 1,
+        "seconds": 19.6
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 11,
+    "verified_moves": 11,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 2,
+    "inferences": 8,
+    "tokens_in": 23480,
+    "tokens_out": 8236,
+    "calls": 4,
+    "seconds": 58.6
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

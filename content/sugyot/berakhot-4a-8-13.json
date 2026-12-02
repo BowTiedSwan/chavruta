@@ -1,0 +1,426 @@
+{
+  "ref": "Berakhot 4a:8-13",
+  "segments": [
+    "Berakhot 4a:8",
+    "Berakhot 4a:9",
+    "Berakhot 4a:10",
+    "Berakhot 4a:11",
+    "Berakhot 4a:12",
+    "Berakhot 4a:13"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:03:00+00:00",
+  "topic": "How David's piety in Psalms 86:2 is shown: rising at midnight, or ruling on purity and humbly consulting Mefivoshet; and the names Mefivoshet and Kilav",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 4a:8",
+      "kind": "verse",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "לדוד שמרה נפשי כי חסיד אני",
+      "quote_en": "Keep my soul, for I am pious",
+      "summary": "The Gemara quotes David's claim to be pious, setting up the question of what his piety consists of.",
+      "responds_to": [],
+      "cites": [
+        "Psalms 86:1-2"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 4a:8",
+      "kind": "statement",
+      "speaker": "Levi or Rabbi Yitzhak (one of the two)",
+      "speaker_era": "amora",
+      "quote_aramaic": "חד אמר כך אמר דוד לפני הקדוש ברוך הוא רבונו של עולם לא חסיד אני",
+      "quote_en": "As all of the kings of the East and the West sleep until the third hour",
+      "summary": "One of the two sages says that David's piety lay in rising at midnight to give thanks, while other kings sleep until the third hour.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [
+        "Psalms 119:62"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 4a:9",
+      "kind": "statement",
+      "speaker": "Levi or Rabbi Yitzhak (the other)",
+      "speaker_era": "amora",
+      "quote_aramaic": "ואידך כך אמר דוד לפני הקדוש ברוך הוא רבונו של עולם לא חסיד אני",
+      "quote_en": "And I was not embarrassed.",
+      "summary": "The other sage says that David's piety lay in soiling his hands with questions of blood, fetuses and placentas so that women could be declared pure for their husbands, and in consulting Mefivoshet on every ruling without embarrassment.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 4a:10",
+      "kind": "support",
+      "speaker": "Rav Yehoshua, son of Rav Idi",
+      "speaker_era": "amora",
+      "quote_aramaic": "מאי קרא ואדברה בעדתיך נגד מלכים ולא אבוש",
+      "quote_en": "And I speak Your testimonies before kings and I will not be ashamed",
+      "summary": "Rav Yehoshua, son of Rav Idi, offers a verse as the scriptural basis for David not being ashamed to ask for Mefivoshet's judgment.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [
+        "Psalms 119:46"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 4a:11",
+      "kind": "baraita",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "תנא לא מפיבשת שמו אלא איש בשת שמו ולמה נקרא שמו מפיבשת שהיה מבייש פני דוד בהלכה",
+      "quote_en": "His name was not Mefivoshet, but rather Ish Boshet was his name.",
+      "summary": "A tannaitic teaching says that Mefivoshet's real name was Ish Boshet, and that he was called Mefivoshet because he embarrassed David in matters of halakha.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 4a:11",
+      "kind": "statement",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "quote_aramaic": "לפיכך זכה דוד ויצא ממנו כלאב",
+      "quote_en": "Because he merited that Kilav, would descend from him.",
+      "summary": "Because David accepted correction, he merited a son, Kilav.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 4a:12",
+      "kind": "statement",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "ואמר רבי יוחנן לא כלאב שמו אלא דניאל שמו ולמה נקרא שמו כלאב שהיה מכלים פני מפיבשת בהלכה",
+      "quote_en": "His name was not Kilav; rather, his name was Daniel,",
+      "summary": "Rabbi Yoḥanan says that Kilav's real name was Daniel, and that he was called Kilav because he embarrassed Mefivoshet in matters of halakha.",
+      "responds_to": [
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 4a:13",
+      "kind": "verse",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ועליו אמר שלמה בחכמתו בני אם חכם לבך ישמח לבי גם אני",
+      "quote_en": "My son, if your heart is wise, my heart will be glad, even mine",
+      "summary": "Solomon's proverb about a wise son gladdening his father is applied to Kilav.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [
+        "Proverbs 23:15"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 4a:13",
+      "kind": "verse",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ואומר חכם בני ושמח לבי ואשיבה חרפי דבר",
+      "quote_en": "Be wise, my son, and make my heart glad, that I may respond to those who taunt me",
+      "summary": "A second proverb is applied to Kilav: through a wise son, the father can answer those who taunt him, here Mefivoshet, who embarrassed David.",
+      "responds_to": [
+        "M7",
+        "M8"
+      ],
+      "cites": [
+        "Proverbs 27:11"
+      ],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "How was David pious, as Psalms 86:2 claims?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "What do the names Mefivoshet and Kilav mean, and what reward came from David's humility?",
+      "move_ids": [
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "What was David's piety (\"for I am pious\", Psalms 86:2), in which he went beyond what other kings did?",
+      "positions": [
+        {
+          "holder": "Levi or Rabbi Yitzhak (one of the two)",
+          "holder_era": "amora",
+          "view": "David's piety was rising at midnight to give thanks, while the kings of the East and the West sleep until the third hour (Psalms 119:62).",
+          "move_ids": [
+            "M2"
+          ]
+        },
+        {
+          "holder": "Levi or Rabbi Yitzhak (the other)",
+          "holder_era": "amora",
+          "view": "David's piety was getting his hands soiled with blood, fetuses and placentas to declare women pure for their husbands, while other kings sit in honor. It also lay in consulting his teacher Mefivoshet on every ruling without embarrassment. Rav Yehoshua, son of Rav Idi, supports this with Psalms 119:46.",
+          "move_ids": [
+            "M3",
+            "M4"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The Gemara gives both explanations with the formula 'one said… and the other' and does not decide between them. It then develops the second view: it adds a verse in support and explains the names Mefivoshet and Kilav.",
+      "resolution_move_ids": [],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "chasid",
+      "kind": "concept",
+      "aramaic": "חסיד",
+      "meaning_here": "A pious person who does more than the basic obligation. The sugya asks what David did that earned him this title.",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "term": "chatzot laylah",
+      "kind": "concept",
+      "aramaic": "חצות לילה",
+      "meaning_here": "Midnight, when David rose to give thanks, unlike kings who sleep until the third hour of the day.",
+      "move_ids": [
+        "M2"
+      ]
+    },
+    {
+      "term": "letaher ishah leva'alah",
+      "kind": "concept",
+      "aramaic": "לטהר אשה לבעלה",
+      "meaning_here": "Ruling a woman ritually pure so that she is permitted to her husband. This is the purpose of David's work examining blood, fetuses and placentas.",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "term": "dam, shefir, shilya",
+      "kind": "concept",
+      "aramaic": "בדם ובשפיר ובשליא",
+      "meaning_here": "Blood, a miscarried fetus and a placenta: the kinds of questions about women's ritual impurity that David examined himself.",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "term": "chad amar … ve'idakh",
+      "kind": "formula",
+      "aramaic": "חד אמר",
+      "meaning_here": "Introduces two views held by a pair of sages (Levi and Rabbi Yitzhak) without saying which sage holds which view.",
+      "move_ids": [
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "term": "mai kra",
+      "kind": "formula",
+      "aramaic": "מאי קרא",
+      "meaning_here": "'What is the verse?': asks for the scriptural source of a statement. Here it brings Psalms 119:46 to support the claim that David was not ashamed.",
+      "move_ids": [
+        "M4"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M2",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "One of Levi and Rabbi Yitzhak explains David's claim of piety in Psalms 86:2 (M1) with another of David's verses, \"At midnight I rise to give thanks\" (Psalms 119:62). He contrasts this with kings who sleep until the third hour. The piety is going beyond what a king usually does. Reading one psalm through another is ordinary aggadic exegesis, and the passage does not challenge it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "The other sage explains the same verse (M1) differently. David's piety was that he did not hold to royal dignity. He handled questions of blood, fetuses and placentas to make women pure for their husbands, and he asked Mefivoshet about his rulings without embarrassment. This sage cites no proof text of his own. The point rests on reasoning: setting aside a king's honour for Torah is piety. The text records the two views side by side as an aggadic difference and does not decide between them. Neither view is refuted.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M3"
+      ],
+      "explanation": "Rav Yehoshua, son of Rav Idi, asks \"what verse\" supports this and cites Psalms 119:46: \"And I speak Your testimonies before kings and I will not be ashamed.\" The phrase \"I will not be ashamed\" matches M3's \"I was not embarrassed.\" This gives the second view a verse after the fact. It supports M3's claim and does not set it up as a new law.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M3"
+      ],
+      "explanation": "A tannaitic teaching (tana) explains the name. Mefivoshet's real name was Ish Boshet, and he was called Mefivoshet because he would embarrass (mevayesh) David in matters of halakha. This is name exegesis by wordplay, and it builds on M3's picture of David consulting Mefivoshet. As a baraita it has tannaitic authority, and nothing in the passage questions it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M3",
+        "M5"
+      ],
+      "explanation": "The word \"therefore\" (lefikhakh) links a cause to a reward. Because David accepted being embarrassed and corrected in halakha (M3, M5), he merited that Kilav would descend from him. The reasoning is reward measure for measure: the humble father gets a wise son. It is stated without challenge.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M5",
+        "M6"
+      ],
+      "explanation": "Rabbi Yohanan explains the name the same way M5 does. Kilav's real name was Daniel, and he was called Kilav because he would embarrass (makhlim) Mefivoshet in matters of halakha. This fills out M6: the son paid back the embarrassment the father suffered. The proverbs that follow (M8, M9: Proverbs 23:15 and 27:11) are verses applied to this conclusion, so they are not inferences in their own right. The passage ends with them and does not dispute M7.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "The passage asks how David could call himself pious in Psalms 86:2 (\"Keep my soul, for I am pious\"). Levi and Rabbi Yitzhak each give an answer, and the text does not say which sage holds which. One says David's piety was rising at midnight to give thanks (Psalms 119:62), while the kings of the East and the West sleep until the third hour. The other says it was setting royal dignity aside: David handled questions of blood, fetuses and placentas so that women could be declared pure for their husbands, and he asked Mefivoshet about every ruling without embarrassment. Rav Yehoshua, son of Rav Idi, then supports this with Psalms 119:46 (\"I will not be ashamed\"). The passage keeps both views under the formula \"one said… and the other\" and does not decide between them. It goes on to develop only the second view. A tannaitic teaching explains Mefivoshet's name: his real name was Ish Boshet, and he was called Mefivoshet because he embarrassed David in halakha. As a reward for this humility, David merited Kilav. Rabbi Yohanan says Kilav's real name was Daniel and that he embarrassed Mefivoshet in halakha. The passage closes by applying two of Solomon's proverbs about a wise son gladdening his father (Proverbs 23:15 and 27:11) to Kilav.",
+    "open_questions": [
+      "Which of Levi and Rabbi Yitzhak holds which view? The formula 'one said… and the other' leaves this open, and the passage never settles it.",
+      "Does the Gemara favour the second view because it develops only that one (a supporting verse, the name explanations, the reward of Kilav)? Or is that development just an aggadic tangent that leaves the two views equal?",
+      "Where does the tannaitic teaching (tana) end? Is 'therefore David merited that Kilav would descend from him' part of the baraita, or is it the Gemara's own addition? And is Rabbi Yohanan's statement ('and Rabbi Yohanan said') a separate amoraic layer attached to it?",
+      "In Proverbs 27:11 ('that I may respond to those who taunt me'), is the taunter Mefivoshet specifically? Applying it to him is the analysis's reading, not something the passage says outright.",
+      "How does the second view's line about other kings 'sitting in honor' relate to the first view's kings 'sleeping until the third hour'? Do both views define piety in the same way, as going beyond what is normal for a king?"
+    ],
+    "reading_notes": [
+      "For M2 and M3, the Aramaic quote is the opening formula both sages share ('Master of the Universe, am I not pious'), so it does not tell the two positions apart. M2's quote_en ('As all of the kings of the East and the West sleep until the third hour') comes from a different part of the segment than its Aramaic quote, so the two do not match.",
+      "The phrase 'לא חסיד אני' can be read as a rhetorical question ('am I not pious?') or as a statement ('I am not pious'). The translation affects how David's claim comes across: as confident self-assertion, or as framed humility.",
+      "The analysis says David consulted 'his teacher Mefivoshet' and reads this as humility before a teacher. It does not record whether 'my teacher' is the text's own wording or comes from the explanatory gloss, so the label 'teacher' should be treated with caution.",
+      "The name explanations depend on Hebrew wordplay that English cannot carry: Mefivoshet read as mevayesh ('he embarrassed') and boshet ('shame'), and Kilav read as makhlim ('he embarrassed'). These are explanations of names by sound, not claims about history.",
+      "M6's summary calls Kilav David's 'son', and the quote_en says Kilav 'would descend from him'. The passage's own wording ('descended from him') is the safer basis. The proverbs about 'my son' imply a father-son relationship, but the analysis takes the identification from those verses together with the reward framing.",
+      "M3 is classed as sevara, because the second sage gives no proof text of his own. The scriptural support comes only afterward, from Rav Yehoshua, son of Rav Idi (M4), so the verse supports the view after the fact and is not its source.",
+      "M6 and M7 are labelled as moves of the anonymous tannaitic layer (era: tanna) or as Rabbi Yohanan's statement. The line between the baraita and the Gemara's own voice is not certain (see open questions).",
+      "Both views are recorded as standing. Nothing is refuted, and no distinction is drawn that would reconcile them. They are aggadic explanations side by side, not a halakhic dispute, so there is nothing to codify."
+    ]
+  },
+  "verification": {
+    "moves": 9,
+    "verified": 9,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 5291,
+        "output": 2926,
+        "calls": 1,
+        "seconds": 24.2
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 7428,
+        "output": 1323,
+        "calls": 1,
+        "seconds": 13.7
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 6898,
+        "output": 1840,
+        "calls": 1,
+        "seconds": 18.0
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 5378,
+        "output": 2186,
+        "calls": 1,
+        "seconds": 22.1
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 9,
+    "verified_moves": 9,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 1,
+    "inferences": 6,
+    "tokens_in": 24995,
+    "tokens_out": 8275,
+    "calls": 4,
+    "seconds": 64.3
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

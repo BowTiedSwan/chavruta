@@ -1,0 +1,813 @@
+{
+  "ref": "Berakhot 13a:25-35",
+  "segments": [
+    "Berakhot 13a:25",
+    "Berakhot 13a:26",
+    "Berakhot 13a:27",
+    "Berakhot 13a:28",
+    "Berakhot 13a:29",
+    "Berakhot 13a:30",
+    "Berakhot 13a:31",
+    "Berakhot 13a:32",
+    "Berakhot 13a:33",
+    "Berakhot 13a:34",
+    "Berakhot 13a:35"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:30:47+00:00",
+  "topic": "Whether Shema must be recited in Hebrew or may be said in any language: the scriptural sources for each side, and whether this reflects a view on the whole Torah",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 13a:25",
+      "kind": "baraita",
+      "speaker": "Rabbi",
+      "speaker_era": "tanna",
+      "quote_aramaic": "תנו רבנן קריאת שמע ככתבה דברי רבי",
+      "quote_en": "Shema as it is written, statement of Rabbi",
+      "summary": "A baraita gives Rabbi's view that Shema must be recited as written, i.e. in its original language.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 13a:25",
+      "kind": "baraita",
+      "speaker": "the Rabbis",
+      "speaker_era": "tanna",
+      "quote_aramaic": "וחכמים אומרים בכל לשון",
+      "quote_en": "And the Rabbis say: in any language.",
+      "summary": "The Rabbis disagree and allow Shema to be recited in any language.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 13a:26",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "מאי טעמא דרבי",
+      "quote_en": "What is the reason for Rabbi",
+      "summary": "The Gemara asks what Rabbi's source is.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 13a:26",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אמר קרא והיו בהוייתן יהו",
+      "quote_en": "as they are, so shall they be;",
+      "summary": "Rabbi reads the word 'and they will be' to mean the words must stay as they are, unchanged.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [
+        "\"And they will be\" (verse)"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 13a:27",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ורבנן מאי טעמייהו",
+      "quote_en": "And what is the reason for the Rabbis’",
+      "summary": "The Gemara asks what the Rabbis' source is.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 13a:27",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "אמר קרא שמע בכל לשון שאתה שומע",
+      "quote_en": "Hear, in any language that you hear",
+      "summary": "The Rabbis read 'Hear' to mean in any language that you hear and understand.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [
+        "\"Hear\" (verse)"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 13a:28",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ולרבי נמי הא כתיב שמע",
+      "quote_en": "isn’t it also stated",
+      "summary": "The Gemara challenges Rabbi: 'Hear' is written for him too, so how does he deal with it?",
+      "responds_to": [
+        "M4",
+        "M6"
+      ],
+      "cites": [
+        "\"Hear\" (verse)"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 13a:28",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ההוא מבעי ליה השמע לאזניך מה שאתה מוציא מפיך",
+      "quote_en": "Make your ears hear what your mouth utters",
+      "summary": "Rabbi uses 'Hear' for a different law: one must recite loudly enough for one's own ears to hear.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 13a:29",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ורבנן סברי להו כמאן דאמר לא השמיע לאזנו יצא",
+      "quote_en": "they hold in accordance with the one who said",
+      "summary": "The Rabbis hold that someone who recited without hearing it himself has still fulfilled the obligation, so 'Hear' is free for their reading about language.",
+      "responds_to": [
+        "M8"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 13a:30",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ולרבנן נמי הא כתיב והיו",
+      "quote_en": "isn’t it also written",
+      "summary": "The Gemara challenges the Rabbis: 'and they will be' is written for them too, so how do they deal with it?",
+      "responds_to": [
+        "M6",
+        "M4"
+      ],
+      "cites": [
+        "\"And they will be\" (verse)"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 13a:30",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ההוא מבעי להו שלא יקרא למפרע",
+      "quote_en": "that one may not recite out of order",
+      "summary": "The Rabbis use 'and they will be' to teach that Shema may not be recited out of order.",
+      "responds_to": [
+        "M10"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M12",
+      "segment_ref": "Berakhot 13a:31",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ורבי שלא יקרא למפרע מנא ליה",
+      "quote_en": "And from where does Rabbi",
+      "summary": "The Gemara asks where Rabbi learns the rule against reciting out of order, since he uses 'and they will be' for language.",
+      "responds_to": [
+        "M11",
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M13",
+      "segment_ref": "Berakhot 13a:31",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "נפקא ליה מדברים הדברים",
+      "quote_en": "derives it Words [devarim], the words [hadevarim],",
+      "summary": "Rabbi learns it from the extra definite article: the verse says 'the words' where 'words' would have been enough.",
+      "responds_to": [
+        "M12"
+      ],
+      "cites": [
+        "\"the words\" (verse)"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M14",
+      "segment_ref": "Berakhot 13a:31",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ורבנן דברים הדברים לא דרשי",
+      "quote_en": "do not derive the words, words,",
+      "summary": "The Rabbis do not draw a teaching from the difference between 'words' and 'the words'.",
+      "responds_to": [
+        "M13"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M15",
+      "segment_ref": "Berakhot 13a:32",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "למימרא דסבר רבי דכל התורה כולה בכל לשון נאמרה",
+      "quote_en": "Is that to say that Rabbi holds that the entire Torah,",
+      "summary": "The Gemara suggests that Rabbi must hold the rest of the Torah may be recited in any language; otherwise 'and they will be' would be unnecessary for Shema.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M16",
+      "segment_ref": "Berakhot 13a:33",
+      "kind": "refutation",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "איצטריך משום דכתיב שמע",
+      "quote_en": "is necessary because Shema, is written.",
+      "summary": "The Gemara rejects the inference: 'and they will be' is still needed, because without it 'Hear' might have been read as allowing any language.",
+      "responds_to": [
+        "M15"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M17",
+      "segment_ref": "Berakhot 13a:34",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "למימרא דסברי רבנן דכל התורה כולה בלשון הקודש נאמרה",
+      "quote_en": "Is that to say that the Rabbis hold that the entire Torah may only be recited in the holy tongue",
+      "summary": "The Gemara suggests that the Rabbis must hold the rest of the Torah may be recited only in Hebrew; otherwise 'Hear' would be unnecessary.",
+      "responds_to": [
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M18",
+      "segment_ref": "Berakhot 13a:35",
+      "kind": "refutation",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "איצטריך משום דכתיב והיו:",
+      "quote_en": "is necessary because and they will be, is written.",
+      "summary": "The Gemara rejects the inference: 'Hear' is still needed, because without it 'and they will be' might have been read as requiring Hebrew.",
+      "responds_to": [
+        "M17"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "In what language must Shema be recited, and what is the scriptural source for each side?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "How does each side deal with the verse the other side relies on?",
+      "move_ids": [
+        "M7",
+        "M8",
+        "M9",
+        "M10",
+        "M11",
+        "M12",
+        "M13",
+        "M14"
+      ]
+    },
+    {
+      "id": "T3",
+      "question": "Does the dispute over Shema show what each side holds about reciting the whole Torah in other languages?",
+      "move_ids": [
+        "M15",
+        "M16",
+        "M17",
+        "M18"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "Must Shema be recited in its original language, or may it be recited in any language?",
+      "positions": [
+        {
+          "holder": "Rabbi",
+          "holder_era": "tanna",
+          "view": "Shema must be recited as written, in its original language. The Gemara gives his source as 'and they will be' (vehayu), read as 'as they are, so shall they be.'",
+          "move_ids": [
+            "M1",
+            "M3",
+            "M4"
+          ]
+        },
+        {
+          "holder": "the Rabbis",
+          "holder_era": "tanna",
+          "view": "Shema may be recited in any language. The Gemara gives their source as 'Hear' (shema), read as 'in any language that you hear.'",
+          "move_ids": [
+            "M2",
+            "M5",
+            "M6"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The passage gives each side's source and explains how each side reads the other's verse. It does not decide between them.",
+      "resolution_move_ids": [
+        "M7",
+        "M8",
+        "M9",
+        "M10",
+        "M11"
+      ],
+      "distinction": ""
+    },
+    {
+      "id": "D2",
+      "question": "Does one fulfil the obligation if one recites Shema without hearing it oneself?",
+      "positions": [
+        {
+          "holder": "Rabbi",
+          "holder_era": "tanna",
+          "view": "According to the Gemara, Rabbi uses 'Hear' to teach that one must make one's ears hear what one's mouth utters, so one's own hearing is required.",
+          "move_ids": [
+            "M7",
+            "M8"
+          ]
+        },
+        {
+          "holder": "the Rabbis",
+          "holder_era": "tanna",
+          "view": "According to the Gemara, they follow the opinion that one who did not hear his own recitation has still fulfilled the obligation, so 'Hear' is left free to teach the rule about language.",
+          "move_ids": [
+            "M9"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The Gemara assigns these views to explain how each side uses the verse 'Hear'. It does not decide between them.",
+      "resolution_move_ids": [
+        "M8",
+        "M9"
+      ],
+      "distinction": ""
+    },
+    {
+      "id": "D3",
+      "question": "Is a teaching derived from the definite article in 'the words' (hadevarim), where 'words' (devarim) would have been enough?",
+      "positions": [
+        {
+          "holder": "Rabbi",
+          "holder_era": "tanna",
+          "view": "He expounds 'the words' (hadevarim) where 'words' (devarim) would have been enough, and learns from it that Shema may not be recited out of order. He needs this source because he uses 'and they will be' for the rule about language.",
+          "move_ids": [
+            "M12",
+            "M13"
+          ]
+        },
+        {
+          "holder": "the Rabbis",
+          "holder_era": "tanna",
+          "view": "They draw no teaching from 'words' versus 'the words'. They learn the rule against reciting out of order from 'and they will be' instead.",
+          "move_ids": [
+            "M10",
+            "M11",
+            "M14"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The passage presents the difference in how the two sides read the verse. It does not decide between them.",
+      "resolution_move_ids": [
+        "M13",
+        "M14"
+      ],
+      "distinction": ""
+    },
+    {
+      "id": "D4",
+      "question": "Does the dispute over Shema show what each side holds about reciting the whole Torah in other languages?",
+      "positions": [
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "Proposed inference: Rabbi must hold the whole Torah may be recited in any language, otherwise 'and they will be' would be superfluous. Likewise, the Rabbis must hold it may be recited only in the holy tongue, otherwise 'Hear' would be superfluous.",
+          "move_ids": [
+            "M15",
+            "M17"
+          ]
+        },
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "Rejection: each verse is needed anyway, because the other verse is also written and could otherwise have been read the opposite way.",
+          "move_ids": [
+            "M16",
+            "M18"
+          ]
+        }
+      ],
+      "status": "resolved",
+      "resolution": "The Gemara rejects both inferences with 'it is necessary' (itztrikh). The Shema dispute does not show either side's view on the rest of the Torah.",
+      "resolution_move_ids": [
+        "M16",
+        "M18"
+      ],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "kriat shema",
+      "kind": "concept",
+      "aramaic": "קריאת שמע",
+      "meaning_here": "The recitation of Shema, whose required language is the subject of the dispute.",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "term": "bekhol lashon",
+      "kind": "concept",
+      "aramaic": "בכל לשון",
+      "meaning_here": "In any language. This is the Rabbis' view on Shema, and the Gemara also asks whether it applies to the whole Torah.",
+      "move_ids": [
+        "M2",
+        "M6",
+        "M15",
+        "M17"
+      ]
+    },
+    {
+      "term": "behavayatan yehu",
+      "kind": "concept",
+      "aramaic": "בהוייתן יהו",
+      "meaning_here": "'As they are, so shall they be': Rabbi's reading of 'and they will be', requiring the original language.",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "term": "hashma le'oznekha",
+      "kind": "concept",
+      "aramaic": "השמע לאזניך מה שאתה מוציא מפיך",
+      "meaning_here": "The requirement to recite loudly enough that one's own ears hear the words, which the Gemara derives from 'Hear' according to Rabbi.",
+      "move_ids": [
+        "M8",
+        "M9"
+      ]
+    },
+    {
+      "term": "lemafrea",
+      "kind": "concept",
+      "aramaic": "שלא יקרא למפרע",
+      "meaning_here": "Reciting out of order. Both sides prohibit it but derive the rule from different verses.",
+      "move_ids": [
+        "M11",
+        "M12"
+      ]
+    },
+    {
+      "term": "lashon hakodesh",
+      "kind": "concept",
+      "aramaic": "בלשון הקודש",
+      "meaning_here": "The holy tongue (Hebrew), raised in the question of whether the whole Torah may be recited only in Hebrew.",
+      "move_ids": [
+        "M15",
+        "M17"
+      ]
+    },
+    {
+      "term": "devarim hadevarim",
+      "kind": "concept",
+      "aramaic": "דברים הדברים",
+      "meaning_here": "A derivation from the definite article ('the words' where 'words' would suffice). Rabbi makes this derivation and the Rabbis reject it.",
+      "move_ids": [
+        "M13",
+        "M14"
+      ]
+    },
+    {
+      "term": "hahu mibaei leih",
+      "kind": "formula",
+      "aramaic": "ההוא מבעי ליה",
+      "meaning_here": "'He needs that verse for something else': the formula used to explain how each side reads the verse the other side relies on.",
+      "move_ids": [
+        "M8",
+        "M11"
+      ]
+    },
+    {
+      "term": "lemeimra",
+      "kind": "formula",
+      "aramaic": "למימרא",
+      "meaning_here": "'Is that to say...?': introduces a proposed inference about each side's wider view on the Torah.",
+      "move_ids": [
+        "M15",
+        "M17"
+      ]
+    },
+    {
+      "term": "itztrikh",
+      "kind": "formula",
+      "aramaic": "איצטריך",
+      "meaning_here": "'It is necessary': rejects the inference by showing that each verse is still needed because of the other verse.",
+      "move_ids": [
+        "M16",
+        "M18"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M4",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M1",
+        "M3"
+      ],
+      "explanation": "Rabbi's view (M1) gets its source from reading the word 've-hayu' ('and they will be') as 'as they are, so shall they be' (bahavayatan yehu). The words must stay in their original form, so Shema must be in its original language. This is a direct reading of a single word in the verse.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2",
+        "M5"
+      ],
+      "explanation": "The Rabbis' view (M2) gets its source from the word 'Shema' ('Hear'), read as 'in any language that you hear'. Understanding the words is what matters, so any language is allowed. This is a direct reading of a single word.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "other",
+      "premise_move_ids": [
+        "M4",
+        "M6"
+      ],
+      "explanation": "This is a challenge based on the verse: 'Shema' is in Rabbi's text too, so he has to say what it teaches. It relies on the principle that every word of the verse must teach something. The challenge is answered in M8.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M8",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M7"
+      ],
+      "explanation": "Rabbi takes the word 'Shema' for a different law: 'make your ears hear what your mouth utters', so Shema must be recited audibly. Because the word is already used for that, it is not available for the Rabbis' rule about language. This answers M7.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "other",
+      "premise_move_ids": [
+        "M8",
+        "M6"
+      ],
+      "explanation": "The Gemara shows the Rabbis are consistent by lining them up with an existing opinion ('the one who said') that someone who recited without hearing it himself has still fulfilled the obligation. They therefore do not need 'Shema' for the audibility rule, and the word stays free for their reading about language. The source of that opinion is only referred to here, not quoted.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M10",
+      "kind": "other",
+      "premise_move_ids": [
+        "M4",
+        "M6"
+      ],
+      "explanation": "The matching challenge in the other direction: 've-hayu' is in the Rabbis' text too, so they have to say what it teaches. It relies on the same principle that no word of the verse is wasted. The challenge is answered in M11.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M11",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M10"
+      ],
+      "explanation": "The Rabbis take 've-hayu' to mean that Shema may not be recited out of order. This gives the word a use that does not touch the question of language, and it answers M10.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M13",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M12",
+        "M4"
+      ],
+      "explanation": "Rabbi has used 've-hayu' for language, so he learns the ban on reciting out of order from the extra definite article. The verse says 'ha-devarim' ('the words') where 'devarim' ('words') would have been enough, and the extra letter is read as a teaching. This answers M12.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M14",
+      "kind": "other",
+      "premise_move_ids": [
+        "M13",
+        "M11"
+      ],
+      "explanation": "The Gemara notes a disagreement about method: the Rabbis do not draw a teaching from 'devarim' versus 'ha-devarim'. This explains why they need 've-hayu' for the order rule. It does not reject Rabbi's derivation in M13. It records that the two sides read verses differently, and the passage leaves it at that.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M16",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M15",
+        "M6"
+      ],
+      "explanation": "M15 argued that Rabbi would not need 've-hayu' if the whole Torah had to be in Hebrew anyway. M16 rejects this with a reason: the verse also says 'Shema', which might have been read as allowing any language, so 've-hayu' is needed to block that reading. The verse's necessity is explained without any assumption about the rest of the Torah, so the attempted inference about Rabbi's general view fails.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M18",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M17",
+        "M4"
+      ],
+      "explanation": "M17 argued that the Rabbis would not need 'Shema' if the whole Torah could be in any language anyway. M18 rejects this with the matching reason: the verse also says 've-hayu', which might have been read as requiring Hebrew, so 'Shema' is needed to block that reading. The attempted inference about the Rabbis' general view on the whole Torah fails.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 13a:25",
+      "target_ref": "Mishneh Torah, Reading the Shema 2:10",
+      "target_work": "Mishneh Torah, Reading the Shema",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 13a:25",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 18",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 13a:25",
+      "target_ref": "Shulchan Arukh, Orach Chayim 62:2",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 13a:25",
+      "target_ref": "Tur, Orach Chayim 62",
+      "target_work": "Tur",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "The passage asks whether Shema must be recited in Hebrew or may be said in any language. A baraita records that Rabbi requires Shema \"as it is written,\" and that the Rabbis allow it \"in any language.\" The Gemara finds a source for each side. Rabbi reads \"and they will be\" (vehayu) as \"as they are, so shall they be.\" The Rabbis read \"Hear\" (shema) as \"in any language that you hear.\" Each side then explains the other's verse. For Rabbi, \"Hear\" teaches that one must hear what one says aloud. The Rabbis follow the view that a person who did not hear his own recitation has still fulfilled the obligation, and they use \"and they will be\" to forbid reciting out of order. Rabbi learns the ban on reciting out of order from \"the words\" (hadevarim), a reading the Rabbis do not accept. The Gemara then asks whether each side's position on Shema shows its view on reciting the whole Torah in other languages. It rejects both inferences with \"it is necessary\" (itztrikh): each verse is needed because the other verse alone could have been read the opposite way. The main dispute is left open, and the Gemara does not decide whose view on the whole Torah is right.",
+    "open_questions": [
+      "The baraita gives Rabbi's view as \"as it is written\" (kikhtavah). Reading this as a rule about language depends on placing it opposite the Rabbis' \"in any language.\" Could \"as written\" also cover word order or exact wording? The Gemara later uses \"and they will be\" for order only on the Rabbis' side.",
+      "M9 relies on an unnamed \"one who said\" that a person who did not hear his own recitation has still fulfilled the obligation. The passage does not say who holds this opinion or where it comes from.",
+      "D2 links the hearing question to Rabbi and the Rabbis only through the Gemara's account of how each side uses the verse. The passage does not show whether the tannaim themselves held these views independently.",
+      "After both inferences are rejected (M16, M18), the passage leaves each side's view on reciting the rest of the Torah in other languages unknown. It does not say what either side actually holds.",
+      "M14 says only that the Rabbis \"do not derive\" a teaching from devarim/hadevarim. It is not clear whether this is a general rule of method or limited to this verse."
+    ],
+    "reading_notes": []
+  },
+  "verification": {
+    "moves": 18,
+    "verified": 18,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 5502,
+        "output": 4583,
+        "calls": 1,
+        "seconds": 34.0
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 8952,
+        "output": 2819,
+        "calls": 1,
+        "seconds": 24.7
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 8422,
+        "output": 2270,
+        "calls": 1,
+        "seconds": 26.4
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 8493,
+        "output": 1544,
+        "calls": 1,
+        "seconds": 16.1
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 18,
+    "verified_moves": 18,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 4,
+    "inferences": 11,
+    "tokens_in": 31369,
+    "tokens_out": 11216,
+    "calls": 4,
+    "seconds": 76.5
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

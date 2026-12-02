@@ -1,0 +1,216 @@
+{
+  "ref": "Berakhot 9b:8",
+  "segments": [
+    "Berakhot 9b:8"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:18:29+00:00",
+  "topic": "Rabbi Abbahu explains why Elijah said \"answer me\" twice on Mount Carmel.",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 9b:8",
+      "kind": "verse",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "ענני ה׳ ענני",
+      "quote_en": "Answer me, Lord, answer me",
+      "summary": "The Gemara quotes Elijah's prayer, which repeats \"answer me\", and treats it as the verse it will explain.",
+      "responds_to": [],
+      "cites": [
+        "Elijah's prayer, \"Answer me, Lord, answer me\""
+      ],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 9b:8",
+      "kind": "question",
+      "speaker": "Rabbi Abbahu",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רבי אבהו למה אמר אליהו ענני שתי פעמים",
+      "quote_en": "Rabbi Abbahu said: Why did Elijah say answer me twice?",
+      "summary": "Rabbi Abbahu asks why Elijah said \"answer me\" twice.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 9b:8",
+      "kind": "answer",
+      "speaker": "Rabbi Abbahu",
+      "speaker_era": "amora",
+      "quote_aramaic": "מלמד שאמר אליהו לפני הקדוש ברוך הוא רבונו של עולם ענני שתרד אש מן השמים",
+      "quote_en": "teaches that Elijah said before the Holy One, Blessed be He",
+      "summary": "Each \"answer me\" is a separate request: first that fire come down and consume the offering, and second that God turn the people's minds so they would not call it sorcery.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 9b:8",
+      "kind": "support",
+      "speaker": "Rabbi Abbahu",
+      "speaker_era": "amora",
+      "quote_aramaic": "שנאמר ואתה הסבת את לבם אחורנית",
+      "quote_en": "And You have turned their hearts backward",
+      "summary": "The verse about God turning the people's hearts supports the second request, that God direct their thinking.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [
+        "\"And You have turned their hearts backward\""
+      ],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Why did Elijah say \"answer me\" twice?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4"
+      ]
+    }
+  ],
+  "disputes": [],
+  "terms": [
+    {
+      "term": "ma'aseh keshafim",
+      "kind": "concept",
+      "aramaic": "מעשה כשפים",
+      "meaning_here": "Sorcery: the other explanation Elijah feared the people would give for the fire. His second \"answer me\" asks God to keep them from saying this.",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "term": "melamed",
+      "kind": "formula",
+      "aramaic": "מלמד",
+      "meaning_here": "\"This teaches\": introduces the lesson drawn from the repeated word in the verse, here that each \"answer me\" is a separate request.",
+      "move_ids": [
+        "M3"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M3",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M1",
+        "M2"
+      ],
+      "explanation": "Rabbi Abbahu reads the repeated word in the verse (M1) closely. He assumes the repetition is not redundant: each \"answer me\" stands for its own request. The first asks that fire come down and consume what is on the altar. The second asks that God divert the people's minds so they would not call the fire sorcery. This answers the question in M2. Treating a repeated word in a verse as carrying extra meaning is a standard method of exegesis, and no move in the passage objects to it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M1",
+        "M3"
+      ],
+      "explanation": "Rabbi Abbahu supports the second request with the words \"And You have turned their hearts backward\" (introduced by \"as it is stated\"). He reads them as showing that Elijah's prayer was about God acting on the people's minds, which fits a request that God divert their thinking. In the passage these words come from the same prayer whose doubled \"answer me\" is being explained. So the support comes from the verse's own context, not from a second source. The text does not say exactly how the words prove the point; the explanation of \"restoring them to the proper path\" is Steinsaltz's gloss, not Rabbi Abbahu's words. No move in the passage challenges this support.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "The passage asks why Elijah said \"answer me\" twice in his prayer on Mount Carmel (\"Answer me, Lord, answer me\"). Rabbi Abbahu raises the question and answers it himself. He reads the repeated word as two separate requests. The first is that fire come down from heaven and consume the offering. The second is that God turn the people's minds so they would not say the fire was sorcery. He supports the second request with the words \"And You have turned their hearts backward,\" which he reads as a prayer about God acting on the people's minds. No other view appears and nobody objects, so the passage ends with Rabbi Abbahu's reading standing alone. This is aggadic exegesis and has no halakhic ruling.",
+    "open_questions": [
+      "The passage does not explain how \"turned their hearts backward\" proves a request that the people not call the fire sorcery. On its face, \"backward\" could suggest turning away rather than being brought back to the right path.",
+      "Is the second request a separate miracle, or is it a condition for the first one working, since the fire would mean nothing if people called it sorcery? Rabbi Abbahu's wording as given does not decide this.",
+      "Why does the support verse back only the second request, while the first (fire from heaven) gets no proof-text of its own?"
+    ],
+    "reading_notes": [
+      "The upstream analysis gives M1, the quotation of the verse, to the anonymous Gemara (stam). It may instead be part of Rabbi Abbahu's own statement. The attribution doesn't change the reading, but it is a structural judgment.",
+      "The verified Aramaic quote for M3 covers only the opening of Rabbi Abbahu's answer and the first request (that fire come down). The content of the second request, that the people not call it sorcery, comes from the move summary and is not in the quoted span.",
+      "The explanation that \"turned their hearts backward\" means bringing the people back to the proper path is Steinsaltz's gloss. It should not be credited to Rabbi Abbahu, whose words only cite the verse with \"as it is stated.\"",
+      "Calling this a derasha that treats repetition as meaningful is an analytic label. The passage itself names no method of interpretation.",
+      "The upstream analysis says the support verse comes from the same prayer as \"answer me, Lord, answer me.\" The passage itself does not say where the verse comes from, so that claim depends on the analysis, not on the text."
+    ]
+  },
+  "verification": {
+    "moves": 4,
+    "verified": 4,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 3170,
+        "output": 1454,
+        "calls": 1,
+        "seconds": 13.1
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 4034,
+        "output": 338,
+        "calls": 1,
+        "seconds": 4.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 3504,
+        "output": 735,
+        "calls": 1,
+        "seconds": 9.7
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 2896,
+        "output": 1204,
+        "calls": 1,
+        "seconds": 12.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 4,
+    "verified_moves": 4,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 0,
+    "inferences": 2,
+    "tokens_in": 13604,
+    "tokens_out": 3731,
+    "calls": 4,
+    "seconds": 35.2
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

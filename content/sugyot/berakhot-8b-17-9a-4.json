@@ -1,0 +1,842 @@
+{
+  "ref": "Berakhot 8b:17-9a:4",
+  "segments": [
+    "Berakhot 8b:17",
+    "Berakhot 8b:18",
+    "Berakhot 8b:19",
+    "Berakhot 8b:20",
+    "Berakhot 8b:21",
+    "Berakhot 8b:22",
+    "Berakhot 8b:23",
+    "Berakhot 9a:1",
+    "Berakhot 9a:2",
+    "Berakhot 9a:3",
+    "Berakhot 9a:4"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:17:54+00:00",
+  "topic": "Rabban Gamliel's ruling that Shema may be recited until dawn: the baraitot of Rabbi Shimon ben Yoḥai on reciting Shema twice around dawn or sunrise, and how far Rabbi Yehoshua ben Levi's ruling following him reaches",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 8b:17",
+      "kind": "mishnah",
+      "speaker": "Rabban Gamliel",
+      "speaker_era": "tanna",
+      "quote_aramaic": "רבן גמליאל אומר וכו׳",
+      "quote_en": "Rabban Gamliel says:",
+      "summary": "The Gemara quotes the start of Rabban Gamliel's view in the Mishnah so it can discuss it.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 8b:17",
+      "kind": "statement",
+      "speaker": "Rav Yehuda",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רב יהודה אמר שמואל הלכה כרבן גמליאל",
+      "quote_en": "Rav Yehuda said Shmuel said: The halakha is in accordance with Rabban Gamliel.",
+      "summary": "Rav Yehuda reports in Shmuel's name that the halakha follows Rabban Gamliel.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 8b:18",
+      "kind": "baraita",
+      "speaker": "Rabbi Shimon ben Yoḥai",
+      "speaker_era": "tanna",
+      "quote_aramaic": "רבי שמעון בן יוחי אומר פעמים שאדם קורא קריאת שמע שתי פעמים בלילה",
+      "quote_en": "Rabbi Shimon ben Yoḥai said: At times, one recites Shema twice at night,",
+      "summary": "A baraita: Rabbi Shimon ben Yoḥai says that one may recite Shema twice 'at night', once before dawn and once after, and so fulfill both the day and the night obligations.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 8b:19",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "הא גופא קשיא אמרת פעמים שאדם קורא קריאת שמע שתי פעמים בלילה",
+      "quote_en": "This is self-contradictory.",
+      "summary": "The Gemara says the baraita contradicts itself: 'twice at night' makes the time after dawn night, but counting it for the day obligation makes it day.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 8b:20",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "לא לעולם ליליא הוא והא דקרי ליה יום דאיכא אינשי דקיימי בההיא שעתא",
+      "quote_en": "No, Actually, is night and the fact that it is referred to day there are people who rise at that time",
+      "summary": "The answer: the time after dawn really is night, and it is called 'day' only because some people get up then.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 8b:21",
+      "kind": "statement",
+      "speaker": "Rav Aḥa bar Ḥanina",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רב אחא בר חנינא אמר רבי יהושע בן לוי הלכה כרבי שמעון בן יוחי",
+      "quote_en": "Rav Aḥa bar Ḥanina said Rabbi Yehoshua ben Levi said:",
+      "summary": "Rav Aḥa bar Ḥanina reports in Rabbi Yehoshua ben Levi's name that the halakha follows Rabbi Shimon ben Yoḥai.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 8b:22",
+      "kind": "other",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "איכא דמתני להא דרב אחא בר חנינא אהא דתניא",
+      "quote_en": "Some teach this of Rav Aḥa bar Ḥanina, with regard to this",
+      "summary": "The Gemara notes another version in which Rav Aḥa bar Ḥanina's ruling refers to a different baraita.",
+      "responds_to": [
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 8b:22",
+      "kind": "baraita",
+      "speaker": "Rabbi Shimon ben Yoḥai",
+      "speaker_era": "tanna",
+      "quote_aramaic": "רבי שמעון בן יוחי אומר משום רבי עקיבא פעמים שאדם קורא קריאת שמע שתי פעמים ביום",
+      "quote_en": "Rabbi Shimon ben Yoḥai said in the name of Rabbi Akiva: At times, one recites Shema twice during the day,",
+      "summary": "A baraita: Rabbi Shimon ben Yoḥai, citing Rabbi Akiva, says that one may recite Shema twice 'during the day', once before sunrise and once after, and so fulfill both the day and the night obligations.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 8b:23",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "הא גופא קשיא אמרת פעמים שאדם קורא קריאת שמע שתי פעמים ביום",
+      "quote_en": "This is self-contradictory.",
+      "summary": "The Gemara says this baraita also contradicts itself: 'twice during the day' makes the time before sunrise day, but counting it for the night obligation makes it night.",
+      "responds_to": [
+        "M8"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 9a:1",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "quote_aramaic": "לא לעולם יממא הוא והאי דקרו ליה ליליא דאיכא אינשי דגנו בההיא שעתא",
+      "quote_en": "No, Actually, is day and the fact that it is referred to night there are people who asleep at that time",
+      "summary": "The answer: the time before sunrise really is day, and it is called 'night' only because some people are still asleep then.",
+      "responds_to": [
+        "M9"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 9a:2",
+      "kind": "statement",
+      "speaker": "Rabbi Aḥa, son of Rabbi Ḥanina",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רבי אחא ברבי חנינא אמר רבי יהושע בן לוי הלכה כרבי שמעון שאמר משום רבי עקיבא",
+      "quote_en": "Rabbi Aḥa, son of Rabbi Ḥanina, said Rabbi Yehoshua ben Levi said: The halakha is in accordance with Rabbi Shimon who said in the name of Rabbi Akiva.",
+      "summary": "In this second version, Rabbi Yehoshua ben Levi rules that the halakha follows Rabbi Shimon's statement in Rabbi Akiva's name.",
+      "responds_to": [
+        "M7",
+        "M8"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M12",
+      "segment_ref": "Berakhot 9a:2",
+      "kind": "statement",
+      "speaker": "Rabbi Zeira",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר רבי זירא ובלבד שלא יאמר השכיבנו",
+      "quote_en": "Rabbi Zeira said: As long as he will not recite: Help us lie down [hashkivenu]",
+      "summary": "Rabbi Zeira limits the ruling: the person may do this only if he does not say the blessing hashkivenu.",
+      "responds_to": [
+        "M11"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M13",
+      "segment_ref": "Berakhot 9a:3",
+      "kind": "statement",
+      "speaker": "Rav Yitzḥak bar Yosef",
+      "speaker_era": "amora",
+      "quote_aramaic": "הא דרבי אחא ברבי חנינא אמר רבי יהושע בן לוי לאו בפירוש איתמר אלא מכללא איתמר",
+      "quote_en": "Rather, it was stated based on inference.",
+      "summary": "Rav Yitzḥak bar Yosef reports that Rabbi Yehoshua ben Levi never stated this ruling outright; it was inferred from something he did.",
+      "responds_to": [
+        "M11"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M14",
+      "segment_ref": "Berakhot 9a:4",
+      "kind": "story",
+      "speaker": "Rabbi Yehoshua ben Levi",
+      "speaker_era": "amora",
+      "quote_aramaic": "אמר כדאי הוא רבי שמעון לסמוך עליו בשעת הדחק",
+      "quote_en": "He said Rabbi Shimon is worthy to rely upon in exigent circumstances.",
+      "summary": "The story behind the inference: two Sages got drunk at the wedding of Rabbi Yehoshua ben Levi's son and came to him, and he told them Rabbi Shimon may be relied on in exigent circumstances.",
+      "responds_to": [
+        "M13"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Does the halakha follow Rabban Gamliel, that Shema may be recited until dawn?",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "In Rabbi Shimon ben Yoḥai's baraita about dawn, is the time just after dawn day or night?",
+      "move_ids": [
+        "M3",
+        "M4",
+        "M5"
+      ]
+    },
+    {
+      "id": "T3",
+      "question": "In the baraita Rabbi Shimon ben Yoḥai cites from Rabbi Akiva about sunrise, is the time just before sunrise day or night?",
+      "move_ids": [
+        "M8",
+        "M9",
+        "M10"
+      ]
+    },
+    {
+      "id": "T4",
+      "question": "Which baraita does Rabbi Yehoshua ben Levi's ruling follow, with what limit, and was it stated outright or only inferred?",
+      "move_ids": [
+        "M6",
+        "M7",
+        "M11",
+        "M12",
+        "M13",
+        "M14"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "Which baraita of Rabbi Shimon ben Yoḥai does Rabbi Yehoshua ben Levi's ruling ('the halakha follows Rabbi Shimon') refer to: the one about dawn, or the one about sunrise that he cites from Rabbi Akiva?",
+      "positions": [
+        {
+          "holder": "Rav Aḥa bar Ḥanina",
+          "holder_era": "amora",
+          "view": "In the first version, Rabbi Yehoshua ben Levi's ruling follows Rabbi Shimon ben Yoḥai's baraita about dawn: one may recite Shema just before and just after dawn and fulfill both the night and the day obligations.",
+          "move_ids": [
+            "M6",
+            "M3"
+          ]
+        },
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "Some teach the ruling as applying to the other baraita, which Rabbi Shimon ben Yoḥai cites from Rabbi Akiva: one may recite Shema just before and just after sunrise and fulfill both obligations. In this version, Rabbi Aḥa son of Rabbi Ḥanina reports Rabbi Yehoshua ben Levi as following Rabbi Shimon in Rabbi Akiva's name.",
+          "move_ids": [
+            "M7",
+            "M8",
+            "M11"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The passage records both versions and does not choose between them. It goes on to discuss the second version, adding Rabbi Zeira's limit and Rav Yitzḥak bar Yosef's report.",
+      "resolution_move_ids": [
+        "M7",
+        "M11"
+      ],
+      "distinction": ""
+    },
+    {
+      "id": "D2",
+      "question": "Did Rabbi Yehoshua ben Levi state outright that the halakha follows Rabbi Shimon (in Rabbi Akiva's name), or was this only inferred from something he did?",
+      "positions": [
+        {
+          "holder": "Rabbi Aḥa, son of Rabbi Ḥanina",
+          "holder_era": "amora",
+          "view": "He reports it as a direct ruling from Rabbi Yehoshua ben Levi: the halakha follows Rabbi Shimon, who spoke in Rabbi Akiva's name.",
+          "move_ids": [
+            "M11"
+          ]
+        },
+        {
+          "holder": "Rav Yitzḥak bar Yosef",
+          "holder_era": "amora",
+          "view": "Rabbi Yehoshua ben Levi never said this outright. It was inferred from an incident: when two drunk Sages came to him, he said Rabbi Shimon may be relied on in exigent circumstances (sha'at hadechak).",
+          "move_ids": [
+            "M13",
+            "M14"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The passage ends with Rav Yitzḥak bar Yosef's account and the story that supports it, and no one challenges it. In that account, Rabbi Yehoshua ben Levi's words are that 'Rabbi Shimon is worthy to rely upon in exigent circumstances.' The passage does not openly reject Rabbi Aḥa's version.",
+      "resolution_move_ids": [
+        "M13",
+        "M14"
+      ],
+      "distinction": ""
+    },
+    {
+      "id": "D3",
+      "question": "In Rabbi Shimon ben Yoḥai's baraita about dawn, is the time just after dawn night (it says 'twice at night') or day (it counts for the day obligation)?",
+      "positions": [
+        {
+          "holder": "Rabbi Shimon ben Yoḥai",
+          "holder_era": "tanna",
+          "view": "Shema recited twice 'at night', once before and once after dawn, fulfills both the day and the night obligations.",
+          "move_ids": [
+            "M3"
+          ]
+        },
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "The baraita contradicts itself: 'at night' makes the time after dawn night, but counting it for the day obligation makes it day.",
+          "move_ids": [
+            "M4"
+          ]
+        }
+      ],
+      "status": "reconciled_by_distinction",
+      "resolution": "The Gemara answers that the time is actually night and is called day because some people rise then. That removes the contradiction.",
+      "resolution_move_ids": [
+        "M5"
+      ],
+      "distinction": "The time after dawn really is night. The baraita calls it 'day' only because some people get up at that hour."
+    },
+    {
+      "id": "D4",
+      "question": "In the baraita Rabbi Shimon ben Yoḥai cites from Rabbi Akiva about sunrise, is the time just before sunrise day (it says 'twice during the day') or night (it counts for the night obligation)?",
+      "positions": [
+        {
+          "holder": "Rabbi Shimon ben Yoḥai",
+          "holder_era": "tanna",
+          "view": "Citing Rabbi Akiva: Shema recited twice 'during the day', once before and once after sunrise, fulfills both the day and the night obligations.",
+          "move_ids": [
+            "M8"
+          ]
+        },
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "The baraita contradicts itself: 'during the day' makes the time before sunrise day, but counting it for the night obligation makes it night.",
+          "move_ids": [
+            "M9"
+          ]
+        }
+      ],
+      "status": "reconciled_by_distinction",
+      "resolution": "The Gemara answers that the time is actually day and is called night because some people are still asleep then. That removes the contradiction.",
+      "resolution_move_ids": [
+        "M10"
+      ],
+      "distinction": "The time before sunrise really is day. The baraita calls it 'night' only because some people are still asleep at that hour."
+    }
+  ],
+  "terms": [
+    {
+      "term": "amud hashachar",
+      "kind": "concept",
+      "aramaic": "עמוד השחר",
+      "meaning_here": "Dawn (first light). In Rabbi Shimon ben Yoḥai's first baraita it is the line between the two recitations, and Rabban Gamliel's 'until dawn' depends on it.",
+      "move_ids": [
+        "M3",
+        "M4"
+      ]
+    },
+    {
+      "term": "hanetz hachamah",
+      "kind": "concept",
+      "aramaic": "הנץ החמה",
+      "meaning_here": "Sunrise. In the baraita Rabbi Shimon ben Yoḥai cites from Rabbi Akiva, it is the line between the two recitations.",
+      "move_ids": [
+        "M8",
+        "M9"
+      ]
+    },
+    {
+      "term": "yotzei yedei chovato",
+      "kind": "concept",
+      "aramaic": "ויוצא בהן ידי חובתו",
+      "meaning_here": "He fulfills his obligation. Here, the two recitations cover both the day and the night obligations to recite Shema.",
+      "move_ids": [
+        "M3",
+        "M8"
+      ]
+    },
+    {
+      "term": "hashkivenu",
+      "kind": "concept",
+      "aramaic": "השכיבנו",
+      "meaning_here": "The evening blessing 'Help us lie down'. Rabbi Zeira says it must not be recited when the evening Shema is said in the time before sunrise.",
+      "move_ids": [
+        "M12"
+      ]
+    },
+    {
+      "term": "sha'at hadechak",
+      "kind": "concept",
+      "aramaic": "בשעת הדחק",
+      "meaning_here": "Exigent circumstances. Rabbi Yehoshua ben Levi allows relying on Rabbi Shimon only in such circumstances.",
+      "move_ids": [
+        "M14"
+      ]
+    },
+    {
+      "term": "halakha ke-",
+      "kind": "formula",
+      "aramaic": "הלכה כרבן גמליאל",
+      "meaning_here": "A formula stating that the halakha follows a particular Tanna, here Rabban Gamliel.",
+      "move_ids": [
+        "M2"
+      ]
+    },
+    {
+      "term": "ha gufa kashya",
+      "kind": "formula",
+      "aramaic": "הא גופא קשיא",
+      "meaning_here": "'This itself is difficult'. The Gemara uses it to point out a contradiction inside a single baraita.",
+      "move_ids": [
+        "M4",
+        "M9"
+      ]
+    },
+    {
+      "term": "ika dematni",
+      "kind": "formula",
+      "aramaic": "איכא דמתני",
+      "meaning_here": "'Some teach': introduces another version that attaches Rav Aḥa bar Ḥanina's ruling to a different baraita.",
+      "move_ids": [
+        "M7"
+      ]
+    },
+    {
+      "term": "lav befeirush itmar ela mikelala itmar",
+      "kind": "formula",
+      "aramaic": "לאו בפירוש איתמר אלא מכללא איתמר",
+      "meaning_here": "'It was not stated explicitly but by inference'. Rav Yitzḥak bar Yosef uses it to say that Rabbi Yehoshua ben Levi's ruling was inferred from his conduct, not stated outright.",
+      "move_ids": [
+        "M13"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M2",
+      "kind": "other",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "A ruling on whose view the halakha follows, passed down in a chain (Rav Yehuda in Shmuel's name). It decides the Mishnah's dispute by adopting Rabban Gamliel's position. It does not derive anything from a verse or argue from reasoning, and nothing in the passage challenges it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "contradiction_between_sources",
+      "premise_move_ids": [
+        "M3"
+      ],
+      "explanation": "The baraita appears to contradict itself. 'Twice at night' (בלילה) implies the time after dawn is night. Counting that recitation for the day obligation (אחת של יום) implies it is day. Setting one clause of a source against another clause of the same source is a standard Talmudic challenge. M5 answers it, so it does not leave the inference contested.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M4",
+        "M3"
+      ],
+      "explanation": "The answer settles the clash by explaining the terms rather than restricting the case. The time after dawn really is night ('לעולם ליליא הוא'), and the baraita calls it 'day' only because some people get up then ('דאיכא אינשי דקיימי בההיא שעתא'). So the two terms work at different levels (actual time versus when people rise), and the self-contradiction disappears.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "other",
+      "premise_move_ids": [
+        "M3"
+      ],
+      "explanation": "A ruling, in Rabbi Yehoshua ben Levi's name, that the halakha follows Rabbi Shimon ben Yoḥai's baraita about dawn. It decides between views rather than deriving one. M7 then reports another version that attaches this same ruling to a different baraita (M8). The passage does not choose between the two versions, so which source the ruling applies to stays open.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "contradiction_between_sources",
+      "premise_move_ids": [
+        "M8"
+      ],
+      "explanation": "The same internal-contradiction challenge, applied to the baraita in Rabbi Akiva's name. 'Twice during the day' (ביום) implies the time before sunrise is day. Counting it for the night obligation (אחת של לילה) implies it is night. M10 answers it, so it is not contested.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M10",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M9",
+        "M8"
+      ],
+      "explanation": "This mirrors M5. The time before sunrise really is day ('לעולם יממא הוא'), and the baraita calls it 'night' because some people are still asleep then ('דאיכא אינשי דגנו בההיא שעתא'). The term 'night' reflects whether people are asleep, not the actual time, so the contradiction is resolved.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M11",
+      "kind": "other",
+      "premise_move_ids": [
+        "M7",
+        "M8"
+      ],
+      "explanation": "In the second version, a ruling in Rabbi Yehoshua ben Levi's name that the halakha follows Rabbi Shimon's statement in Rabbi Akiva's name. M13 questions how this ruling was passed down: it says the ruling was not stated outright but inferred, and M14 shows the inference came from a case of exigent circumstances. The passage leaves M13's report standing, so this unqualified ruling is contested as passed down.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M12",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M11"
+      ],
+      "explanation": "Rabbi Zeira puts a condition on the ruling: one may do this only if one does not recite hashkivenu. The text does not give a reason. The best reading is that he reasons a blessing about lying down does not fit a recitation that, by the baraita's own terms, takes place in daytime. That reason is our reconstruction, not the text's words. No move in the passage challenges this limit.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M13",
+      "kind": "other",
+      "premise_move_ids": [
+        "M11",
+        "M14"
+      ],
+      "explanation": "Rav Yitzḥak bar Yosef says the ruling was 'not said explicitly; rather, it was stated based on inference' (לאו בפירוש איתמר אלא מכללא איתמר). It was drawn from Rabbi Yehoshua ben Levi's answer in a particular case (M14), where he said Rabbi Shimon is worthy to rely on in exigent circumstances. This reframes M11: what had circulated as a general ruling was an inference from a ruling given under exigent circumstances. Nothing in the passage challenges this report.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 8b:18",
+      "target_ref": "Mishneh Torah, Reading the Shema 1:10",
+      "target_work": "Mishneh Torah, Reading the Shema",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8b:18",
+      "target_ref": "Mishneh Torah, Reading the Shema 1:12",
+      "target_work": "Mishneh Torah, Reading the Shema",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8b:18",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 18",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8b:18",
+      "target_ref": "Shulchan Arukh, Orach Chayim 235:4",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8b:18",
+      "target_ref": "Shulchan Arukh, Orach Chayim 58:3",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8b:18",
+      "target_ref": "Shulchan Arukh, Orach Chayim 58:4",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8b:18",
+      "target_ref": "Shulchan Arukh, Orach Chayim 58:5",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8b:18",
+      "target_ref": "Tur, Orach Chayim 235",
+      "target_work": "Tur",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8b:18",
+      "target_ref": "Tur, Orach Chayim 58",
+      "target_work": "Tur",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8b:19",
+      "target_ref": "Mishneh Torah, Reading the Shema 1:10",
+      "target_work": "Mishneh Torah, Reading the Shema",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8b:19",
+      "target_ref": "Mishneh Torah, Reading the Shema 1:12",
+      "target_work": "Mishneh Torah, Reading the Shema",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8b:19",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 18",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8b:19",
+      "target_ref": "Shulchan Arukh, Orach Chayim 235:4",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8b:19",
+      "target_ref": "Shulchan Arukh, Orach Chayim 58:3",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8b:19",
+      "target_ref": "Shulchan Arukh, Orach Chayim 58:4",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8b:19",
+      "target_ref": "Shulchan Arukh, Orach Chayim 58:5",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8b:19",
+      "target_ref": "Tur, Orach Chayim 235",
+      "target_work": "Tur",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8b:19",
+      "target_ref": "Tur, Orach Chayim 58",
+      "target_work": "Tur",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 9a:2",
+      "target_ref": "Mishneh Torah, Reading the Shema 1:10",
+      "target_work": "Mishneh Torah, Reading the Shema",
+      "move_ids": [
+        "M11",
+        "M12"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 9a:2",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 18",
+      "target_work": "Sefer Mitzvot Gadol",
+      "move_ids": [
+        "M11",
+        "M12"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 9a:2",
+      "target_ref": "Shulchan Arukh, Orach Chayim 235:4",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "move_ids": [
+        "M11",
+        "M12"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 9a:2",
+      "target_ref": "Tur, Orach Chayim 235",
+      "target_work": "Tur",
+      "move_ids": [
+        "M11",
+        "M12"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "The passage starts from Rabban Gamliel's view in the Mishnah that Shema may be recited until dawn. Rav Yehuda, in Shmuel's name, reports that the halakha follows him. It then brings two baraitot of Rabbi Shimon ben Yoḥai. In the first, one may recite Shema 'twice at night', just before and just after dawn. In the second, cited from Rabbi Akiva, one may recite it 'twice during the day', just before and just after sunrise. In both cases the two recitations cover the night and the day obligations. The Gemara says each baraita contradicts itself and answers both the same way: the time is really night (after dawn) or really day (before sunrise), and the other label reflects people who are already up or still asleep at that hour. Two versions disagree on which baraita Rabbi Yehoshua ben Levi's ruling 'the halakha follows Rabbi Shimon' refers to, and the passage keeps both. On the second version, Rabbi Zeira adds that one must not say hashkivenu. Rav Yitzḥak bar Yosef then says the ruling was never stated outright. It was inferred from Rabbi Yehoshua ben Levi's remark that Rabbi Shimon 'is worthy to rely upon in exigent circumstances'. The passage ends on that report and does not challenge it.",
+    "open_questions": [
+      "Does Rav Yitzḥak bar Yosef's report (it was inferred, not stated outright) also affect the first version, where the ruling is attached to the dawn baraita? Or does it only qualify the second version, Rabbi Aḥa son of Rabbi Ḥanina's ruling following Rabbi Shimon in Rabbi Akiva's name? The passage does not say.",
+      "Rabbi Zeira's condition that one not say hashkivenu is attached to the second version. Does it also apply to the dawn baraita in the first version? The passage does not address this.",
+      "Once the ruling is described as inferred from a case of exigent circumstances, does it still hold beyond such cases, or is it limited to them? The passage reports the inference but does not say how far it reaches.",
+      "Does the passage regard the two versions of Rabbi Yehoshua ben Levi's ruling as contradicting each other, or as both possibly true? It records both without comment.",
+      "How does Rabban Gamliel's 'until dawn', which the halakha is reported to follow, fit with a ruling following the dawn baraita, which counts the time after dawn as night? The passage does not connect the two directly."
+    ],
+    "reading_notes": [
+      "The name appears as 'Rav Aḥa bar Ḥanina' in the first version and 'Rabbi Aḥa, son of Rabbi Ḥanina' in the second. The analysis treats these as two tradents named in two versions. Whether they are one person with a title difference is a question of translation and transmission, and nothing here depends on it.",
+      "D1 is presented as a dispute between Rav Aḥa bar Ḥanina and the stam. More accurately, the stam reports two versions of where one tradent's ruling belongs. The stam does not take a position of its own.",
+      "In D3 and D4 the stam is listed as a 'position' only in the sense that it raises the internal-contradiction challenge. Each of these is reconciled by a distinction (actual time versus when people get up or are still asleep). Neither is a standing dispute.",
+      "The answers in M5 and M10 depend on how 'דקיימי' ('rise', people who are already up) and 'דגנו' ('asleep') are rendered. Reading them as describing human activity rather than the astronomical time is what produces the distinction.",
+      "The reason given for Rabbi Zeira's hashkivenu condition (a blessing about lying down does not fit a daytime recitation) is our reconstruction. The text gives no reason.",
+      "The narrative details in M14 (two Sages, drunk, at the wedding of Rabbi Yehoshua ben Levi's son) are taken from the move summary. The quoted words are only his statement, 'Rabbi Shimon is worthy to rely upon in exigent circumstances.' Any further detail should be checked against the literal translation, not the explanatory gloss.",
+      "'Exigent circumstances' translates sha'at hadechak. How narrowly or broadly that phrase is read determines how much Rav Yitzḥak bar Yosef's report narrows the ruling as it was passed down.",
+      "Marking M6 and M11 as 'contested' describes how the passage transmits them: the attribution is split between two versions, and M11 is reframed as an inference. It is not a judgment on the halakha.",
+      "The codification links come from a mechanical mapping of segments to later works. They include links from a challenge move (M4). They show where the segments are cited and are not evidence for how the passage itself concludes."
+    ]
+  },
+  "verification": {
+    "moves": 14,
+    "verified": 14,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 6357,
+        "output": 4355,
+        "calls": 1,
+        "seconds": 31.8
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 9944,
+        "output": 3686,
+        "calls": 1,
+        "seconds": 31.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 9414,
+        "output": 2739,
+        "calls": 1,
+        "seconds": 26.2
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 10541,
+        "output": 2177,
+        "calls": 1,
+        "seconds": 21.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 14,
+    "verified_moves": 14,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 4,
+    "inferences": 9,
+    "tokens_in": 36256,
+    "tokens_out": 12957,
+    "calls": 4,
+    "seconds": 85.6
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}

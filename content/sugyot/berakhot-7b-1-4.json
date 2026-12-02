@@ -1,0 +1,341 @@
+{
+  "ref": "Berakhot 7b:1-4",
+  "segments": [
+    "Berakhot 7b:1",
+    "Berakhot 7b:2",
+    "Berakhot 7b:3",
+    "Berakhot 7b:4"
+  ],
+  "model": "claude-opus-5-5",
+  "pipeline_version": "0.3.0",
+  "created_at": "2026-10-14T17:12:45+00:00",
+  "topic": "Abraham as the first to call God \"Lord\" and Daniel's prayer being answered for Abraham's sake, followed by Rabbi Shimon ben Yoḥai's teaching that one should not placate a person while he is angry",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 7b:1",
+      "kind": "statement",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "מיום שברא הקדוש ברוך הוא את העולם לא היה אדם שקראו להקדוש ברוך הוא אדון",
+      "quote_en": "From the day that the Holy One, Blessed be He, created the world there was no person who called him “Lord” until Abraham came and called him Lord.",
+      "summary": "Rabbi Yoḥanan, citing Rabbi Shimon ben Yoḥai, says Abraham was the first person to call God \"Lord.\"",
+      "responds_to": [],
+      "cites": [
+        "Rabbi Shimon ben Yoḥai"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 7b:1",
+      "kind": "verse",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "ויאמר אדני אלהים במה אדע כי אירשנה",
+      "quote_en": "“And he said, ‘My Lord, God, by what shall I know that I will inherit it?’”",
+      "summary": "A verse in which Abraham addresses God as \"my Lord\" supports the claim that he was first to use that title.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [
+        "“And he said, ‘My Lord, God, by what shall I know that I will inherit it?’”"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 7b:2",
+      "kind": "statement",
+      "speaker": "Rav",
+      "speaker_era": "amora",
+      "quote_aramaic": "אף דניאל לא נענה אלא בשביל אברהם",
+      "quote_en": "Even Daniel’s prayers were only answered on account of Abraham",
+      "summary": "Rav adds that even Daniel's prayers were answered only because of Abraham's merit.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 7b:2",
+      "kind": "verse",
+      "speaker": "Rav",
+      "speaker_era": "amora",
+      "quote_aramaic": "ועתה שמע אלהינו אל תפלת עבדך ואל תחנוניו והאר פניך על מקדשך השמם למען אדני",
+      "quote_en": "“And now listen, God, to the prayer of Your servant and to his supplication; and cause Your face to shine upon Your desolate Temple, for the sake of the Lord”",
+      "summary": "Rav cites Daniel's prayer, which ends \"for the sake of the Lord,\" as the source for his claim.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [
+        "“And now listen, God, to the prayer of Your servant and to his supplication; and cause Your face to shine upon Your desolate Temple, for the sake of the Lord”"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 7b:2",
+      "kind": "question",
+      "speaker": "Rav",
+      "speaker_era": "amora",
+      "quote_aramaic": "למענך מבעי ליה",
+      "quote_en": "should have said: for Your sake,",
+      "summary": "The exposition notes a problem in the wording: because Daniel is speaking to God, the verse should have said \"for Your sake.\"",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 7b:3",
+      "kind": "answer",
+      "speaker": "Rav",
+      "speaker_era": "amora",
+      "quote_aramaic": "אלא למען אברהם שקראך אדון:",
+      "quote_en": "Rather, for the sake of Abraham, who called You, Lord.",
+      "summary": "The answer reads \"for the sake of the Lord\" as \"for the sake of Abraham, who called You Lord,\" which ties Daniel's prayer to Abraham's merit.",
+      "responds_to": [
+        "M5",
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 7b:4",
+      "kind": "statement",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "מנין שאין מרצין לו לאדם בשעת כעסו",
+      "quote_en": "From where that one must not placate a person while his anger?",
+      "summary": "Rabbi Yoḥanan, again citing Rabbi Shimon ben Yoḥai, teaches that one should not try to placate a person while he is angry and asks what the source is.",
+      "responds_to": [],
+      "cites": [
+        "Rabbi Shimon ben Yoḥai"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 7b:4",
+      "kind": "verse",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "quote_aramaic": "פני ילכו והנחותי לך:",
+      "quote_en": "“My face will go, and I will give you rest”",
+      "summary": "He cites the verse \"My face will go, and I will give you rest\" as the source for the teaching.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [
+        "“My face will go, and I will give you rest”"
+      ],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Who first called God \"Lord,\" and how did that merit affect later prayers such as Daniel's?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "What is the source for not placating a person while he is angry?",
+      "move_ids": [
+        "M7",
+        "M8"
+      ]
+    }
+  ],
+  "disputes": [],
+  "terms": [
+    {
+      "term": "adon",
+      "kind": "concept",
+      "aramaic": "אדון",
+      "meaning_here": "\"Lord\" or \"Master\" as a way to address God. The passage says Abraham was the first to use it, and that use became a source of merit.",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M6"
+      ]
+    },
+    {
+      "term": "bishvil Avraham",
+      "kind": "concept",
+      "aramaic": "בשביל אברהם",
+      "meaning_here": "\"On account of Abraham\": Abraham's merit, which Rav says is why Daniel's prayer was answered.",
+      "move_ids": [
+        "M3",
+        "M6"
+      ]
+    },
+    {
+      "term": "lema'ankha mibbaei leih",
+      "kind": "formula",
+      "aramaic": "למענך מבעי ליה",
+      "meaning_here": "\"It should have said 'for Your sake'\": a question about the verse's wording that leads to the exposition about Abraham.",
+      "move_ids": [
+        "M5"
+      ]
+    },
+    {
+      "term": "ein meratzin lo la-adam bish'at ka'aso",
+      "kind": "concept",
+      "aramaic": "אין מרצין לו לאדם בשעת כעסו",
+      "meaning_here": "One should not try to placate someone while he is still angry. The passage derives this from \"My face will go, and I will give you rest.\"",
+      "move_ids": [
+        "M7",
+        "M8"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "Rabbi Yoḥanan, citing Rabbi Shimon ben Yoḥai, supports his claim with Genesis 15:8 (M2), where Abraham addresses God as \"My Lord.\" The verse shows directly that Abraham used the title. The claim that no one used it before him is not stated in the verse. It comes from the absence of any earlier person in Scripture addressing God this way, an inference from silence that the passage does not spell out. The passage raises no objection to the derivation.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M4",
+        "M5",
+        "M6",
+        "M1"
+      ],
+      "explanation": "Rav's claim that Daniel was answered only on account of Abraham is not stated outright in Daniel 9:17 (M4). It rests on reading the verse closely. A problem is noted in the wording: Daniel is speaking to God, so the verse should say \"for Your sake\" (M5). The answer (M6) reads \"for the sake of the Lord\" as \"for the sake of Abraham, who called You Lord.\" That reading depends on Rabbi Yoḥanan's earlier teaching that Abraham was the first to call God \"Lord\" (M1). The derivation is completed in the passage and nothing in the passage rejects it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M4",
+        "M5",
+        "M1"
+      ],
+      "explanation": "This answer resolves the wording problem raised in M5. In Daniel 9:17 (M4), the phrase \"for the sake of the Lord\" seems to repeat what \"for Your sake\" would already say. The answer reads it as a reference to Abraham, the person who called God \"Lord\" (M1). Reading an odd wording in a verse as an allusion is standard exegesis. The answer settles the problem, and the passage presents no further challenge.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M8"
+      ],
+      "explanation": "Rabbi Yoḥanan, citing Rabbi Shimon ben Yoḥai, derives the rule against placating a person while he is angry from Exodus 33:14, \"My face will go, and I will give you rest\" (M8). The supplied segments end with the verse and never explain how the rule follows from it. The passage presents the verse as the source and raises no objection. Because the reasoning itself is not given in the supplied text, the validity of the derivation cannot be judged from this passage alone.",
+      "valid_by_its_own_rules": "unclear",
+      "dayo_applies": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "The passage gives two teachings that Rabbi Yoḥanan cites in the name of Rabbi Shimon ben Yoḥai. The first is that from the day the world was created, no one called God \"Lord\" until Abraham did. The proof is Genesis 15:8, where Abraham says \"My Lord, God, by what shall I know.\" Rav then adds that \"even Daniel\" was answered only on account of Abraham. He reads Daniel 9:17. Daniel addresses God directly, so the verse should have said \"for Your sake,\" yet it says \"for the sake of the Lord.\" The difficulty is resolved by reading the phrase as \"for the sake of Abraham, who called You Lord,\" which ties Rav's teaching to Rabbi Yoḥanan's. The second teaching, from the same chain of transmission, is that one must not placate a person while he is angry, with \"My face will go, and I will give you rest\" (Exodus 33:14) as the source. Nobody objects to either teaching, and the passage records no dispute.",
+    "open_questions": [
+      "How does the rule against placating someone while he is angry follow from \"My face will go, and I will give you rest\"? The supplied text cites the verse but does not explain the link, so the derivation cannot be checked from this passage alone.",
+      "The passage does not explain how Rabbi Yoḥanan's claim that no one before Abraham called God \"Lord\" was established. The upstream analysis says it rests on the absence of earlier examples in Scripture. That is a reconstruction; the text does not argue it.",
+      "Why is Daniel singled out (\"even Daniel\")? Does the word \"even\" imply a wider claim that other people's prayers are also answered through Abraham's merit? The passage does not say.",
+      "Why are the two teachings of Rabbi Shimon ben Yoḥai placed side by side? Is there a thematic link, or are they simply grouped because they come through the same transmitter? The supplied segments do not say."
+    ],
+    "reading_notes": [
+      "The upstream analysis assigns the question \"should have said: for Your sake\" (M5) and its answer \"Rather, for the sake of Abraham, who called You, Lord\" (M6) to Rav. They may instead be the Gemara's anonymous voice (stam) explaining Rav's proof-text. The wording of the segments alone does not decide who is speaking.",
+      "The upstream explanation of M6 says the phrase \"seems to repeat\" what \"for Your sake\" would say. That is imprecise. As the moves present it, the difficulty is that Daniel speaks to God in the second person, so the third-person \"for the sake of the Lord\" seems out of place; the issue is not repetition.",
+      "The Daniel teaching depends on how the Hebrew word אדני (\"Lord\") is read. It must be taken as the title Abraham first used, and so as an allusion to him, rather than simply as a way of naming God. The English \"for the sake of the Lord\" carries this double meaning only partly.",
+      "Rav's statement is connected to Rabbi Yoḥanan's teaching (M3 responds to M1) only through the word \"even\" and the answer in M6. Treating the two as one thread is a structural reading.",
+      "The literal translation of M7 (\"From where that one must not placate a person while his anger?\") is awkward. The sense, that one should not try to appease a person at the moment he is angry, comes from that literal rendering. Any expanded version of the rule would come from the explanatory gloss and should not be attributed to Rabbi Yoḥanan or Rabbi Shimon ben Yoḥai.",
+      "The upstream analysis marks the derivation in M7 as \"unclear\" only because the supplied segments give no reasoning for it. This is not a finding that the derivation is weak."
+    ]
+  },
+  "verification": {
+    "moves": 8,
+    "verified": 8,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 3860,
+        "output": 2677,
+        "calls": 1,
+        "seconds": 21.2
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 5782,
+        "output": 694,
+        "calls": 1,
+        "seconds": 7.8
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 5252,
+        "output": 1425,
+        "calls": 1,
+        "seconds": 14.2
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 4460,
+        "output": 1703,
+        "calls": 1,
+        "seconds": 17.9
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 8,
+    "verified_moves": 8,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 0,
+    "inferences": 4,
+    "tokens_in": 19354,
+    "tokens_out": 6499,
+    "calls": 4,
+    "seconds": 53.3
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  }
+}
