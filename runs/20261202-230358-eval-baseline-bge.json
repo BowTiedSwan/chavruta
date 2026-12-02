@@ -1,0 +1,298 @@
+{
+  "manifest": {
+    "kind": "eval",
+    "at": "2026-12-02T23:03:58+0200",
+    "git": {
+      "commit": "1f44a836cecdc94c9c8107161b2442df0127ad7f",
+      "dirty": true
+    },
+    "python": "3.11.15",
+    "platform": "macOS-26.5.2-arm64-arm-64bit",
+    "packages": {
+      "psycopg": "3.3.6",
+      "httpx": "0.28.1",
+      "pydantic": "2.14.1",
+      "numpy": "2.4.6",
+      "onnxruntime": "1.31.0",
+      "tokenizers": "0.23.3",
+      "huggingface_hub": "2.2.0",
+      "mcp": "1.30.0"
+    },
+    "dataset": {
+      "id": 2,
+      "loaded_at": "2026-10-14 15:07:41.719460+00:00",
+      "subset": "berakhot",
+      "license_policy": "demo",
+      "loader_version": "0.1.0",
+      "export_updated": "2026-10-01T03:43:58.193Z",
+      "row_counts": {
+        "edges": 52491,
+        "nodes": 42306,
+        "works": 242,
+        "claims": 0,
+        "segments": 39734,
+        "versions": 485,
+        "node_aliases": 3657
+      }
+    },
+    "embedding_models": [
+      {
+        "model": "text-embedding-bge-m3",
+        "alias": "bge",
+        "backend": "http",
+        "provider": "api.mordiem.com",
+        "revision": null,
+        "dims": 1024,
+        "max_input": "6000 chars",
+        "chunking": "truncate",
+        "role": "passage",
+        "license": "MIT (BAAI/bge-m3)",
+        "config": {
+          "file": null,
+          "extra": {
+            "base_url": "https://api.mordiem.com/api/v1"
+          },
+          "max_chars": 6000,
+          "max_chunks": 16,
+          "max_tokens": null
+        }
+      }
+    ],
+    "files": {
+      "ein_mishpat.jsonl": {
+        "md5": "d490e5bffc65554d2939a30663748eb4",
+        "lines": 749
+      },
+      "mesorat_hashas.jsonl": {
+        "md5": "ffa5b2f845c8a8434db8491d6c60aa05",
+        "lines": 798
+      }
+    },
+    "params": {
+      "database_url": null,
+      "set": null,
+      "methods": "vector",
+      "vectors": [
+        "vector[en>en]",
+        "vector[he_plain>he_plain]"
+      ],
+      "field": null,
+      "rrf_k": 60,
+      "fts_weight": 1.0,
+      "fuse": [
+        "vector[en>en]",
+        "vector[he_plain>he_plain]"
+      ],
+      "fts_terms": 16,
+      "limit": null,
+      "data": "/Users/swan/Documents/chavruta/eval/data",
+      "label": "baseline-bge",
+      "runs_dir": null
+    }
+  },
+  "label": "baseline-bge",
+  "results": {
+    "ein_mishpat": {
+      "vector[en>en]": {
+        "queries": 749,
+        "hit@1": 0.497,
+        "recall@1": 0.122,
+        "hit@5": 0.722,
+        "recall@5": 0.267,
+        "hit@10": 0.792,
+        "recall@10": 0.321,
+        "hit@20": 0.837,
+        "recall@20": 0.36,
+        "mrr@10": 0.593,
+        "recall@10_by_work": {
+          "Tur": 0.032,
+          "Shulchan Arukh, Orach Chayim": 0.49,
+          "Sefer Mitzvot Gadol": 0.0,
+          "Mishneh Torah, Blessings": 0.651,
+          "Mishneh Torah, Prayer and the Priestly Blessing": 0.645,
+          "Mishneh Torah, Reading the Shema": 0.717,
+          "Shulchan Arukh, Yoreh De'ah": 0.324,
+          "Mishneh Torah, Sabbath": 0.576
+        }
+      },
+      "vector[he_plain>he_plain]": {
+        "queries": 749,
+        "hit@1": 0.441,
+        "recall@1": 0.109,
+        "hit@5": 0.638,
+        "recall@5": 0.285,
+        "hit@10": 0.693,
+        "recall@10": 0.35,
+        "hit@20": 0.748,
+        "recall@20": 0.413,
+        "mrr@10": 0.521,
+        "recall@10_by_work": {
+          "Tur": 0.307,
+          "Shulchan Arukh, Orach Chayim": 0.435,
+          "Sefer Mitzvot Gadol": 0.06,
+          "Mishneh Torah, Blessings": 0.48,
+          "Mishneh Torah, Prayer and the Priestly Blessing": 0.493,
+          "Mishneh Torah, Reading the Shema": 0.528,
+          "Shulchan Arukh, Yoreh De'ah": 0.392,
+          "Mishneh Torah, Sabbath": 0.394
+        }
+      },
+      "fuse[en>en | he_plain>he_plain]": {
+        "queries": 749,
+        "hit@1": 0.505,
+        "recall@1": 0.124,
+        "hit@5": 0.726,
+        "recall@5": 0.278,
+        "hit@10": 0.817,
+        "recall@10": 0.362,
+        "hit@20": 0.873,
+        "recall@20": 0.468,
+        "mrr@10": 0.603,
+        "recall@10_by_work": {
+          "Tur": 0.101,
+          "Shulchan Arukh, Orach Chayim": 0.53,
+          "Sefer Mitzvot Gadol": 0.012,
+          "Mishneh Torah, Blessings": 0.655,
+          "Mishneh Torah, Prayer and the Priestly Blessing": 0.7,
+          "Mishneh Torah, Reading the Shema": 0.736,
+          "Shulchan Arukh, Yoreh De'ah": 0.419,
+          "Mishneh Torah, Sabbath": 0.576
+        }
+      },
+      "fuse_norm[en>en | he_plain>he_plain]": {
+        "queries": 749,
+        "hit@1": 0.502,
+        "recall@1": 0.124,
+        "hit@5": 0.698,
+        "recall@5": 0.328,
+        "hit@10": 0.768,
+        "recall@10": 0.405,
+        "hit@20": 0.852,
+        "recall@20": 0.499,
+        "mrr@10": 0.591,
+        "recall@10_by_work": {
+          "Tur": 0.381,
+          "Shulchan Arukh, Orach Chayim": 0.488,
+          "Sefer Mitzvot Gadol": 0.094,
+          "Mishneh Torah, Blessings": 0.531,
+          "Mishneh Torah, Prayer and the Priestly Blessing": 0.552,
+          "Mishneh Torah, Reading the Shema": 0.585,
+          "Shulchan Arukh, Yoreh De'ah": 0.473,
+          "Mishneh Torah, Sabbath": 0.424
+        }
+      },
+      "_seconds": 77.8,
+      "_coverage": {
+        "vector[en>en]": {
+          "query_vectors": 749,
+          "candidate_vectors": 4284
+        },
+        "vector[he_plain>he_plain]": {
+          "query_vectors": 749,
+          "candidate_vectors": 5363
+        }
+      }
+    },
+    "mesorat_hashas": {
+      "vector[en>en]": {
+        "queries": 798,
+        "hit@1": 0.305,
+        "recall@1": 0.166,
+        "hit@5": 0.534,
+        "recall@5": 0.389,
+        "hit@10": 0.594,
+        "recall@10": 0.471,
+        "hit@20": 0.653,
+        "recall@20": 0.534,
+        "mrr@10": 0.4,
+        "recall@10_by_work": {
+          "Otzar Midrashim": 0.009,
+          "Berakhot": 0.686,
+          "Pesachim": 0.518,
+          "Tosefta Berakhot": 0.59,
+          "Eruvin": 0.438,
+          "Sanhedrin": 0.586,
+          "Shabbat": 0.556,
+          "Megillah": 0.604
+        }
+      },
+      "vector[he_plain>he_plain]": {
+        "queries": 798,
+        "hit@1": 0.058,
+        "recall@1": 0.031,
+        "hit@5": 0.085,
+        "recall@5": 0.051,
+        "hit@10": 0.091,
+        "recall@10": 0.054,
+        "hit@20": 0.094,
+        "recall@20": 0.055,
+        "mrr@10": 0.069,
+        "recall@10_by_work": {
+          "Otzar Midrashim": 0.0,
+          "Berakhot": 0.775,
+          "Pesachim": 0.0,
+          "Tosefta Berakhot": 0.0,
+          "Eruvin": 0.0,
+          "Sanhedrin": 0.0,
+          "Shabbat": 0.0,
+          "Megillah": 0.0
+        }
+      },
+      "fuse[en>en | he_plain>he_plain]": {
+        "queries": 798,
+        "hit@1": 0.066,
+        "recall@1": 0.036,
+        "hit@5": 0.305,
+        "recall@5": 0.189,
+        "hit@10": 0.477,
+        "recall@10": 0.339,
+        "hit@20": 0.598,
+        "recall@20": 0.471,
+        "mrr@10": 0.167,
+        "recall@10_by_work": {
+          "Otzar Midrashim": 0.0,
+          "Berakhot": 0.804,
+          "Pesachim": 0.388,
+          "Tosefta Berakhot": 0.265,
+          "Eruvin": 0.281,
+          "Sanhedrin": 0.517,
+          "Shabbat": 0.426,
+          "Megillah": 0.472
+        }
+      },
+      "fuse_norm[en>en | he_plain>he_plain]": {
+        "queries": 798,
+        "hit@1": 0.317,
+        "recall@1": 0.173,
+        "hit@5": 0.558,
+        "recall@5": 0.405,
+        "hit@10": 0.622,
+        "recall@10": 0.489,
+        "hit@20": 0.667,
+        "recall@20": 0.548,
+        "mrr@10": 0.419,
+        "recall@10_by_work": {
+          "Otzar Midrashim": 0.009,
+          "Berakhot": 0.686,
+          "Pesachim": 0.565,
+          "Tosefta Berakhot": 0.627,
+          "Eruvin": 0.453,
+          "Sanhedrin": 0.586,
+          "Shabbat": 0.611,
+          "Megillah": 0.66
+        }
+      },
+      "_seconds": 169.8,
+      "_coverage": {
+        "vector[en>en]": {
+          "query_vectors": 798,
+          "candidate_vectors": 16301
+        },
+        "vector[he_plain>he_plain]": {
+          "query_vectors": 798,
+          "candidate_vectors": 2749
+        }
+      }
+    }
+  }
+}

@@ -189,15 +189,23 @@ def passage_graph(conn, ref: str, depth: int = 2, max_nodes: int = 60, predicate
 
 
 @tool
-def sugya_map(conn, ref: str, include_unverified: bool = False) -> dict:
+def sugya_map(conn, ref: str, include_unverified: bool = False, lens: str | None = None) -> dict:
     """The chavruta analysis of a passage, where one has been run: its argumentative moves
     (mishnah, baraita, statement, question, challenge, answer, support, refutation, resolution,
     teiku…) with speaker, exact Aramaic quote and what each move responds to; threads; disputes
     with each position and how the passage concludes; how each step derives its point (kal
     vachomer, ukimta, proof from a source…); terms; ein mishpat codification per move; reading
     notes. Quotes were checked by code against the text; moves that failed are left out unless
-    include_unverified. Machine output unless reviewed=true."""
-    return q.sugya_map(conn, ref, include_unverified)
+    include_unverified. Pass `lens` (e.g. 'gemara', 'rashi', 'tosafot') to filter to one reading.
+    Machine output unless reviewed=true."""
+    return q.sugya_map(conn, ref, include_unverified, lens)
+
+
+@tool
+def compare_lenses(conn, ref: str) -> dict:
+    """Compare different readings (lenses: gemara, rashi, tosafot, rambam…) stored for `ref`:
+    summaries, disputes, inferences, and shared concepts whose definitions differ across readings."""
+    return q.compare_lenses(conn, ref)
 
 
 @tool

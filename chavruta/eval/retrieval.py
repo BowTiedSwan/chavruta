@@ -125,12 +125,21 @@ def is_hit(ref: str, section: str, target: dict) -> bool:
     return ref == target["id"] if target["level"] == "segment" else section == target["id"]
 
 
-def rrf(lists: list[list[tuple[str, str]]], k: int, weights: list[float] | None = None) -> list[tuple[str, str]]:
+def rrf(lists: list[list[tuple[str, str]]], k: int, weights: list[float] | None = None,
+        eligible: list[set[str]] | None = None) -> list[tuple[str, str]]:
+    """Reciprocal-rank fusion. When `eligible` is given (one set of candidate refs per list),
+    each item's fused score is divided by the total weight of the lists it could appear in, so
+    single-language works (e.g. Hebrew-only Tur) are not diluted against bilingual works."""
     score: dict[tuple[str, str], float] = defaultdict(float)
-    for i, lst in enumerate(lists):
-        w = weights[i] if weights else 1.0
+    ws = weights if weights is not None else [1.0] * len(lists)
+    for w, lst in zip(ws, lists):
         for rank, item in enumerate(lst, 1):
             score[item] += w / (k + rank)
+    if eligible is not None:
+        for item in list(score):
+            denom = sum(w for w, el in zip(ws, eligible) if item[0] in el)
+            if denom > 0:
+                score[item] /= denom
     return sorted(score, key=lambda x: (-score[x], x[0]))[:POOL]
 
 
@@ -215,6 +224,15 @@ def run(conn, name: str, queries: list[dict], methods: list[str], vectors: list[
     rrf_label = f"rrf[fts x{fts_weight:g} + {vector_label(first_vec)}]" if want_rrf else ""
     fuse_ok = [f for f in fuse if f in usable]
     fuse_label = "fuse[" + " | ".join(f.inner for f in fuse_ok) + "]" if len(fuse_ok) >= 2 else ""
+    fuse_norm_label = "fuse_norm[" + " | ".join(f.inner for f in fuse_ok) + "]" if len(fuse_ok) >= 2 else ""
+    fuse_eligible: dict[VecCfg, set[str]] = {}
+    if fuse_norm_label:
+        for cfg in fuse_ok:
+            fuse_eligible[cfg] = {r[0] for r in conn.execute(
+                """select distinct e.ref from kg.embeddings e join kg.segments s on s.ref = e.ref
+                   join kg.works w on w.title = s.work
+                   where e.model = %s and e.field = any(%s) and """ + scope,
+                [cfg.cmodel, list(cfg.cfields)]).fetchall()}
 
     per_method: dict[str, list] = defaultdict(list)
     t0 = time.time()
@@ -247,6 +265,8 @@ def run(conn, name: str, queries: list[dict], methods: list[str], vectors: list[
                 lists = [ranked[f] for f in fuse_ok if f in ranked]
                 if len(lists) == len(fuse_ok):
                     per_method[fuse_label].append((q, rrf(lists, rrf_k)))
+                    per_method[fuse_norm_label].append(
+                        (q, rrf(lists, rrf_k, eligible=[fuse_eligible[f] for f in fuse_ok])))
     out = {m: metrics(r) for m, r in per_method.items()}
     out["_seconds"] = round(time.time() - t0, 1)
     out["_coverage"] = coverage

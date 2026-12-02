@@ -46,3 +46,16 @@ def test_work_nodes_are_hubs_and_structure_ranks_last():
     g = build_graph(edges, {"A": 2, "W": 3, "C": 1}, {"A": "segment", "W": "work", "C": "segment"},
                     GraphOptions(root="A", depth=2, max_nodes=2))
     assert g["nodes"] == ["A", "C"]
+
+
+def test_chavruta_argument_edges_outrank_untyped_links_under_truncation():
+    edges = [
+        e("A", "link", "L1", "sefaria"),
+        e("A", "commentary", "C1", "sefaria"),
+        e("A", "challenges", "ARG1", "chavruta"),
+        e("A", "reconciled_by_distinction", "ARG2", "chavruta"),
+    ]
+    deg = {"A": 4, "L1": 1, "C1": 1, "ARG1": 1, "ARG2": 1}
+    types = {n: "segment" for n in deg}
+    g = build_graph(edges, deg, types, GraphOptions(root="A", depth=1, max_nodes=3))
+    assert set(g["nodes"]) == {"A", "ARG1", "ARG2"}

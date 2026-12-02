@@ -183,16 +183,18 @@ with a correct target in the top 10. MRR@10: how high the first correct target r
 | vector, English → English | 0.50 | 0.79 | 0.32 | 0.59 | 0.03 |
 | keyword ×0.3 + vector (RRF) | 0.46 | 0.81 | 0.33 | 0.57 | 0.04 |
 | vector, English → English + Hebrew | 0.50 | 0.79 | 0.33 | 0.59 | 0.05 |
-| vector, Aramaic → Hebrew | 0.44 | 0.69 | 0.35 | 0.52 | **0.31** |
-| **both languages, rankings fused (RRF)** | **0.51** | **0.82** | **0.36** | **0.60** | 0.10 |
+| vector, Aramaic → Hebrew | 0.44 | 0.69 | 0.35 | 0.52 | 0.31 |
+| both languages, rankings fused (RRF) | **0.51** | **0.82** | 0.36 | **0.60** | 0.10 |
+| **both languages, eligibility-normalized RRF (`fuse_norm`)** | 0.50 | 0.77 | **0.41** | 0.59 | **0.38** |
 
 **mesorat hashas** (798 Gemara segments → parallels; candidates: Talmud, Mishnah, Tosefta, Midrash)
 
 | method | hit@1 | hit@10 | recall@10 | MRR@10 |
 |---|---|---|---|---|
 | keyword | 0.04 | 0.26 | 0.19 | 0.10 |
-| vector, English → English | **0.31** | **0.59** | **0.47** | **0.40** |
+| vector, English → English | 0.31 | 0.59 | 0.47 | 0.40 |
 | keyword + vector (RRF) | 0.26 | 0.59 | 0.45 | 0.37 |
+| **both languages, eligibility-normalized RRF (`fuse_norm`)** | **0.32** | **0.62** | **0.49** | **0.42** |
 
 What this decided:
 - Vector search is the default. Keyword fusion never improved MRR (same finding as the
@@ -200,14 +202,17 @@ What this decided:
 - bge-m3 barely matches English queries to rabbinic Hebrew (Tur 3% → 5%), but Aramaic →
   Hebrew reaches Tur at 31%. The two languages are complementary, so similarity search runs
   one ranking per language and merges them (`--fuse` in the eval, `similar_passages` in
-  the server) instead of relying on one cross-lingual index. Fused is best on every
-  top-line metric (recall@20 0.47 against 0.36 English-only).
-- Fusion dilutes Hebrew-only works (Tur 0.31 → 0.10): a Tur siman has no English vector,
-  so it can only score from one of the two lists. Normalising each candidate's score by the
-  number of lists it can appear in is the next fusion experiment.
-- Sefer Mitzvot Gadol stays near 6%: its segments average 6,400 characters and are cut at
-  6,000 before embedding. Chunking long segments (the morpheus-comms 90-word finding) is the
-  next retrieval fix.
+  the server) instead of relying on one cross-lingual index.
+- Plain RRF dilutes single-language works: on *ein mishpat*, Tur dropped from `0.31` to `0.10`
+  (no English vector); on *mesorat hashas*, tractates without Hebrew vectors collapsed plain
+  fusion to MRR `0.17`. Dividing each candidate's fused score by the number of lists it has an
+  embedding for (`fuse_norm`, also used in `similar_passages`) fixes both: Tur jumps to `0.38`
+  (ein mishpat overall `recall@20`: `0.47` → `0.50`) and *mesorat hashas* beats English-only on
+  every metric (`hit@10`: `0.59` → `0.62`, `MRR@10`: `0.40` → `0.42`), with a small hit@10/MRR
+  tradeoff on bilingual codes (`0.82` → `0.77` / `0.60` → `0.59`).
+- Sefer Mitzvot Gadol stays low (`0.09` with `fuse_norm`): its segments average 6,400 characters
+  and are cut at 6,000 before embedding. Chunking long segments (the morpheus-comms 90-word
+  finding) is the next retrieval fix.
 
 ## Experiment: Meivin-Embed-0.1 for Hebrew/Aramaic
 
@@ -313,11 +318,20 @@ passage ─▶ sugya-mapper ─▶ verify (code) ─▶ dispute-mapper ┐
   Steinsaltz gloss is rejected as gloss. Failures go back to the model once with the exact
   errors; moves that still fail are kept, marked `verified: false`, and later stages may cite
   only verified moves.
-- **Checks that go back to the model** besides quotes: speakers and position holders must be
-  transliterated (authority ids are built from them); inferences may only be attached to moves
-  that derive a point (statement, baraita, challenge, answer, support, refutation, resolution).
-- **Codification** is not asked of the model: Sefaria's ein mishpat links are attached to the
-  moves in the linked segments.
+- **Checks that go back to the model** besides quotes: speakers, position holders and term
+  definers must be transliterated (authority ids are built from them); inferences may only be
+  attached to moves that derive a point (statement, baraita, challenge, answer, support,
+  refutation, resolution) and are checked symbolically in code (`verify_inferences`): `kal_vachomer`
+  requires structured `minor_case`/`major_case`/`minor_ruling`/`derived_ruling`/`exceeds_source`
+  slots and enforces the *dayo* limit; `gezeirah_shavah` requires a `shared_word` grounded in the
+  passage; `binyan_av` requires `common_feature`; `ukimta` requires `distinction`.
+- **Codification** is not asked of the model: Sefaria's ein mishpat links (enriched with
+  codifier text snippets from `kg.segments`) are attached to the moves in the linked segments
+  and passed to `synthesis` so it can summarize how each codifier rules without issuing *psak*.
+- **Lenses (`--lens`)**: default is `gemara`. Passing `--lens rashi`, `--lens tosafot`, or
+  `--lens rambam` feeds the linked commentary/code segments alongside the Gemara, verifies quotes
+  against both, and writes `<slug>.<lens>.json` so multiple readings of the same sugya coexist
+  in the graph and can be diffed.
 
 ```bash
 # .env: LLM_BASE_URL, LLM_MODEL, LLM_API_KEY (any OpenAI-compatible endpoint with tool calls)
@@ -326,6 +340,7 @@ passage ─▶ sugya-mapper ─▶ verify (code) ─▶ dispute-mapper ┐
 .venv/bin/python -m chavruta.agent "Berakhot 2a-13a" --split-only  # split, save the plan, stop
 .venv/bin/python -m chavruta.agent "Berakhot 2a-13a" --jobs 3   # one trace per sugya (reuses the plan)
 .venv/bin/python -m chavruta.agent "Berakhot 2a-13a" --dry-run  # saved sugyot and sizes, no model calls
+.venv/bin/python -m chavruta.agent "Berakhot 2a:1-5" --whole --lens rashi  # commentary reading lens
 .venv/bin/python -m chavruta.agent "Berakhot 2a" --by-amud --out content/runs/x   # per amud, for comparisons
 ```
 
@@ -365,12 +380,13 @@ contradictions); pipeline 0.4 rejects them at generation.
 |---|---|
 | the passage | `sugya:<slug>` node holding the full map; `covers` edges to its segments |
 | move that challenges / answers / supports / refutes / resolves an earlier move | claim between the two speakers' `authority:` nodes (stam-to-stam left out) |
-| dispute with ≥2 positions on verified moves | `dispute:<slug>-dN` node, `in_sugya` edge, a `holds` claim per position |
-| inference | `ref:<segment> -derived_via-> term:<method>` (kal-vachomer, ukimta, sevara…) |
-| term of kind concept | `sugya -uses_term-> term:<slug>`, via `content/terms.json` (variants merged, non-concepts dropped); argument formulas stay in the sugya node |
+| dispute with ≥2 positions on verified moves | `dispute:<slug>-dN` node, `in_sugya` edge, a `holds` claim per position, plus `disputes_genuinely` or `reconciled_by_distinction` edges between holding authorities |
+| inference | `ref:<segment> -derived_via-> term:<method>` (kal-vachomer, ukimta, sevara…) with structured middot fields in `attrs` |
+| term of kind concept | `sugya -uses_term-> term:<slug>`, via `content/terms.json` (variants merged, non-concepts dropped); plus `authority -defines-> term:<slug>` when attributed (`defined_by` or non-gemara lens); argument formulas stay in the sugya node |
 
-Claim ids are deterministic (`claim:berakhot-2a-6-14-m3-challenges-m1`). Each segment may
-belong to one trace only; overlapping traces fail the load. Quotes are re-checked
+Claim ids are deterministic (`claim:berakhot-2a-6-14-m3-challenges-m1`; non-gemara lenses add
+`-lens-<lens>`). Each segment may belong to at most one trace per lens; overlapping traces in the
+same lens fail the load. Quotes are re-checked
 against the loaded text: a move marked verified that no longer matches fails the load; moves
 that never verified are skipped. `python -m chavruta.load_kg` builds the same layer, so a full
 reload keeps it.
@@ -380,9 +396,11 @@ Review by editing the JSON: `"review": {"status": "reviewed", "reviewer": "…",
 append-only from then on, and the agent will not overwrite the file); `"status": "rejected"`
 leaves it out; `"rejected": true` on a move leaves that move out.
 
-MCP tools added: `sugya_map(ref)` (the analysis covering a passage) and `node_claims(node_id)`
-(what an authority, term or dispute takes part in across sugyot). `search_nodes` finds them,
-and `passage_graph` accepts `sugya:`, `dispute:` and `term:` roots.
+MCP tools added: `sugya_map(ref, lens=…)` (the analysis covering a passage, optionally filtered by
+lens), `compare_lenses(ref)` (diff summaries, disputes, inferences, and concept definitions across
+readings), and `node_claims(node_id)` (what an authority, term or dispute takes part in across
+sugyot, including per-authority term definitions). `search_nodes` finds them, and `passage_graph`
+accepts `sugya:`, `dispute:` and `term:` roots (and expands hubs across all node prefixes).
 
 ## Next
 

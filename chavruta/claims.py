@@ -84,6 +84,7 @@ SPEAKER_ALIASES = {
     "the rabbanan": "the Rabbis", "chakhamim": "the Rabbis", "ḥakhamim": "the Rabbis",
     "rebbi": "Rabbi Yehuda HaNasi", "rabbi yehuda ha-nasi": "Rabbi Yehuda HaNasi",
     "rabbi judah the prince": "Rabbi Yehuda HaNasi",
+    "rashi": "Rashi", "tosafot": "Tosafot", "rambam": "Rambam",
 }
 CHAIN = re.compile(r"\s*,?\s*\b(?:said\s+)?(?:in the name of|citing|quoting|reporting|said that)\b\s*", re.I)
 JOINT = re.compile(r"\s+and\s+|\s*&\s*", re.I)
@@ -175,7 +176,7 @@ def build_claims(traces: list[tuple[str, dict]], segments: dict[str, dict], exis
     aliases: set[tuple[str, str]] = set()
     term_by_he: dict[str, str] = {}
     sugya_ids: dict[str, str] = {}
-    owner: dict[str, str] = {}  # segment ref -> file: one analysis per segment in the graph
+    owner: dict[tuple[str, str], str] = {}  # (segment ref, lens) -> file: one analysis per segment per lens
 
     def node(id_: str, type_: str, label: str, attrs: dict) -> str:
         if id_ in existing or id_ in made:
@@ -235,21 +236,24 @@ def build_claims(traces: list[tuple[str, dict]], segments: dict[str, dict], exis
         if not ref:
             errors.append(f"{fname}: no ref")
             continue
+        lens = slug(t.get("lens") or "gemara") or "gemara"
         s = slug(ref)
-        sid = f"sugya:{s}"
+        base = s if lens == "gemara" else f"{s}-lens-{lens}"
+        sid = f"sugya:{base}"
         if sid in sugya_ids:
-            errors.append(f"{fname}: ref {ref!r} is also in {sugya_ids[sid]}")
+            errors.append(f"{fname}: ref {ref!r} (lens {lens!r}) is also in {sugya_ids[sid]}")
             continue
         sugya_ids[sid] = fname
-        missing = [r for r in t.get("segments", []) if r not in segments]
+        all_refs = list(dict.fromkeys([*t.get("segments", []), *t.get("lens_segments", [])]))
+        missing = [r for r in all_refs if r not in segments]
         if missing:
             errors.append(f"{fname}: segments not in the loaded corpus: {missing[:5]}")
             continue
-        clash = sorted({owner[r] for r in t["segments"] if r in owner})
+        clash = sorted({owner[(r, lens)] for r in t["segments"] if (r, lens) in owner})
         if clash:
             errors.append(f"{fname}: overlaps {', '.join(clash)} (move one of them out of content/sugyot)")
             continue
-        owner.update({r: fname for r in t["segments"]})
+        owner.update({(r, lens): fname for r in t["segments"]})
         reviewed = status in REVIEWED
         reviewed_by = reviewed_at = None
         if reviewed:
@@ -261,7 +265,7 @@ def build_claims(traces: list[tuple[str, dict]], segments: dict[str, dict], exis
         confidence = "high" if reviewed else "medium"
         extracted_by = f"{t.get('model', 'unknown')} chavruta-pipeline {t.get('pipeline_version', '?')}"
 
-        segs = {r: segments[r] for r in t["segments"]}
+        segs = {r: segments[r] for r in all_refs}
         moves = [dict(m) for m in t.get("moves", [])]
         rep = verify_moves(moves, segs)
         if "_map" in rep["problems"]:
@@ -286,29 +290,35 @@ def build_claims(traces: list[tuple[str, dict]], segments: dict[str, dict], exis
 
         def claim(suffix: str, subj: str, pred: str, obj: str, sources: list[str], quote: str | None,
                   notes: str | None, attrs: dict) -> None:
-            cid = f"claim:{s}-{suffix}"
+            cid = f"claim:{base}-{suffix}"
             ensure(subj)
             ensure(obj)
+            cattrs = {"sugya": sid, **({"lens": lens} if lens != "gemara" else {}), **attrs}
             cr.claims.append({"id": cid, "subject_id": subj, "predicate": pred, "object_id": obj,
                               "sources": list(dict.fromkeys(sources)), "quote": quote, "confidence": confidence,
                               "extracted_by": extracted_by, "reviewed_by": reviewed_by, "reviewed_at": reviewed_at,
-                              "notes": notes, "attrs": {"sugya": sid, **attrs}})
+                              "notes": notes, "attrs": cattrs})
             cr.edges.append({"subject_id": subj, "predicate": pred, "object_id": obj, "origin": origin,
                              "claim_id": cid, "attrs": {}})
             cr.stats[f"claims_{pred}"] += 1
 
-        def edge(subj: str, pred: str, obj: str) -> None:
+        def edge(subj: str, pred: str, obj: str, eattrs: dict | None = None) -> None:
             cr.edges.append({"subject_id": subj, "predicate": pred, "object_id": obj, "origin": origin,
-                             "claim_id": None, "attrs": {}})
+                             "claim_id": None, "attrs": eattrs or {}})
 
         # the sugya node carries the whole map for display
         attrs = {k: v for k, v in t.items() if k not in ("stages",)}
-        attrs.update(moves=moves, file=fname)
-        node(sid, "sugya", f"{ref}: {t.get('topic', '')}".strip(": "), attrs)
+        attrs.update(moves=moves, file=fname, lens=lens)
+        label = f"{ref}: {t.get('topic', '')}".strip(": ")
+        if lens != "gemara":
+            label = f"{label} [{lens}]"
+        node(sid, "sugya", label, attrs)
         for r in t["segments"]:
             edge(sid, "covers", f"ref:{r}")
         cr.stats["traces"] += 1
         cr.stats["traces_reviewed"] += int(reviewed)
+        if lens != "gemara":
+            cr.stats["traces_lens"] += 1
 
         # relations between speakers
         for m in keep.values():
@@ -346,8 +356,8 @@ def build_claims(traces: list[tuple[str, dict]], segments: dict[str, dict], exis
                                 f"{fname}: {d.get('id')}")
                 cr.stats["disputes_dropped_single_holder"] += 1
                 continue
-            did = node(f"dispute:{s}-{d['id'].lower()}", "dispute", d.get("question", d["id"]),
-                       {"sugya": sid, "status": d.get("status"), "resolution": d.get("resolution"),
+            did = node(f"dispute:{base}-{d['id'].lower()}", "dispute", d.get("question", d["id"]),
+                       {"sugya": sid, "lens": lens, "status": d.get("status"), "resolution": d.get("resolution"),
                         "distinction": d.get("distinction") or None,
                         "resolution_move_ids": [x for x in d.get("resolution_move_ids", []) if x in keep]})
             edge(did, "in_sugya", sid)
@@ -356,6 +366,24 @@ def build_claims(traces: list[tuple[str, dict]], segments: dict[str, dict], exis
                     claim(f"{d['id'].lower()}-p{i}" + (f"-{k}" if len(holders) > 1 else ""), h, "holds", did,
                           [keep[x]["segment_ref"] for x in mids], keep[mids[0]].get("quote_aramaic"), p.get("view"),
                           {"move_ids": mids, **({"in_the_name_of": cited} if cited else {})})
+            # Two explicit edge types between disputing authorities: genuine dispute vs. reconciled by distinction
+            dpred = "reconciled_by_distinction" if d.get("status") == "reconciled_by_distinction" else "disputes_genuinely"
+            seen_pairs: set[tuple[str, str]] = set()
+            for i in range(len(positions)):
+                for j in range(i + 1, len(positions)):
+                    for a in positions[i][2]:
+                        for b in positions[j][2]:
+                            if a == b or (a in STAMS and b in STAMS):
+                                continue
+                            pair = (a, b) if a < b else (b, a)
+                            if pair not in seen_pairs:
+                                seen_pairs.add(pair)
+                                ensure(pair[0])
+                                ensure(pair[1])
+                                edge(pair[0], dpred, pair[1],
+                                     {"dispute": did, "sugya": sid, "status": d.get("status"),
+                                      **({"distinction": d.get("distinction")} if d.get("distinction") else {})})
+                                cr.stats[f"edges_{dpred}"] += 1
 
         # inference methods
         seen_inf = set()
@@ -365,14 +393,19 @@ def build_claims(traces: list[tuple[str, dict]], segments: dict[str, dict], exis
             if not tid or (m["id"], tid) in seen_inf:
                 continue
             seen_inf.add((m["id"], tid))
+            iattrs = {
+                "move": m["id"], "kind": inf.get("kind"),
+                "valid_by_its_own_rules": inf.get("valid_by_its_own_rules"),
+                "dayo_applies": inf.get("dayo_applies"),
+                "premise_move_ids": [x for x in inf.get("premise_move_ids", []) if x in keep],
+                **{k: inf[k] for k in ("kal_vachomer", "shared_word", "common_feature", "distinction")
+                   if inf.get(k) is not None},
+            }
             claim(f"{m['id'].lower()}-derived-via-{tid.removeprefix('term:')}", f"ref:{m['segment_ref']}",
-                  "derived_via", tid, [m["segment_ref"]], m.get("quote_aramaic"), inf.get("explanation"),
-                  {"move": m["id"], "kind": inf.get("kind"), "valid_by_its_own_rules": inf.get("valid_by_its_own_rules"),
-                   "dayo_applies": inf.get("dayo_applies"),
-                   "premise_move_ids": [x for x in inf.get("premise_move_ids", []) if x in keep]})
+                  "derived_via", tid, [m["segment_ref"]], m.get("quote_aramaic"), inf.get("explanation"), iattrs)
 
         # terms the sugya uses
-        corpus = {r: norm_he(segs[r].get("he") or "") for r in t["segments"]}
+        corpus = {r: norm_he(segs[r].get("he") or "") for r in all_refs}
         seen_terms = set()
         for term in t.get("terms", []):
             if term.get("kind", "concept") != "concept":
@@ -405,6 +438,14 @@ def build_claims(traces: list[tuple[str, dict]], segments: dict[str, dict], exis
             sources = [keep[x]["segment_ref"] for x in mids] or where
             claim(f"uses-{tid.removeprefix('term:')}", sid, "uses_term", tid, sources, term.get("aramaic"),
                   term.get("meaning_here"), {"move_ids": mids})
+            # per-authority / commentary-lens definition of the term
+            definer = term.get("defined_by") or (lens if lens != "gemara" else None)
+            if definer:
+                def_ids, _ = authorities(definer, None)
+                for k, aid in enumerate(def_ids, 1):
+                    claim(f"defines-{tid.removeprefix('term:')}" + (f"-{k}" if len(def_ids) > 1 else ""),
+                          aid, "defines", tid, sources, term.get("aramaic"), term.get("meaning_here"),
+                          {"move_ids": mids})
 
     # concept hierarchy from terms.json: Hebrew headwords on concept nodes, topics, broader edges
     he_of, broader, topics = dict(tm.get("he", {})), tm.get("broader", {}), tm.get("topics", {})
@@ -502,7 +543,7 @@ def replace_layer(conn, cr: ClaimRows, allow_history_loss: bool = False) -> dict
 
 
 def from_database(conn, traces: list[tuple[str, dict]], term_map: dict | None = None) -> ClaimRows:
-    refs = sorted({r for _, t in traces for r in t.get("segments", [])})
+    refs = sorted({r for _, t in traces for r in [*t.get("segments", []), *t.get("lens_segments", [])]})
     cur = _cur(conn)
     segs = {r[0]: {"he": r[1], "en": r[2], "en_literal": r[3]} for r in cur.execute(
         "select ref, he, en, en_literal from kg.segments where ref = any(%s)", [refs]).fetchall()}

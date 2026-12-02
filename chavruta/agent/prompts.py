@@ -59,7 +59,8 @@ Rules for this stage:
   (teyuvta, ukimta, ka mashma lan); do not list routine connectives (dikhtiv, amar mar, im ken,
   mai shena, kedtanya). Prefer few, precise concepts over many formulas. A concept is named in a
   few words in its common transliteration (chatzot, ruach hakodesh, keriat shema), not a sentence
-  or a saying. `aramaic` must be copied exactly from the passage.
+  or a saying. `aramaic` must be copied exactly from the passage. Set `defined_by` (in English
+  transliteration) when the term's meaning here is specific to one sage or commentator's reading.
 - Reference only move ids that exist.""",
     "inference-auditor": """You are the Inference Auditor. Classify how each answer, challenge, support, refutation
 and resolution derives its point, and judge it by the tradition's own rules of inference.
@@ -67,11 +68,20 @@ Rules for this stage:
 - Classify only moves of kind statement, baraita, challenge, answer, support, refutation or
   resolution, and only where the move derives or establishes a point. Questions, stories, verses
   and Mishnah citations are the inputs to inferences, not inferences; list them as premises.
+- `premise_move_ids` must refer only to earlier moves.
 - kinds: kal_vachomer, gezeirah_shavah, binyan_av, hekesh, semukhim, derasha_other (other verse
   exegesis), sevara (reasoning), from_authoritative_source (a Mishnah or baraita settles it),
   contradiction_between_sources, ukimta (restricting a source to a case), other.
-- For kal_vachomer set dayo_applies when the dayo limit (the derived case is no stricter than the
-  source) constrains the conclusion.
+- Structured middot fields (checked by code):
+  - For `kal_vachomer`: always fill `dayo_applies` (true/false) AND `kal_vachomer` (minor_case,
+    major_case, minor_ruling, derived_ruling, exceeds_source, dayo_objection_raised). If
+    `exceeds_source` is true (derived_ruling is stricter than minor_ruling), the dayo limit
+    applies (`dayo_applies=true`) and `valid_by_its_own_rules` cannot be "yes" (use "no" or
+    "contested"). Leave `dayo_applies` and `kal_vachomer` null for all other kinds.
+  - For `gezeirah_shavah`: set `shared_word` to the exact Hebrew/Aramaic word linking the verses,
+    copied from the passage text. Null for other kinds.
+  - For `binyan_av`: set `common_feature` to the shared characteristic (tzad hashaveh). Null otherwise.
+  - For `ukimta`: set `distinction` to the case, scope or time restriction. Null otherwise.
 - `valid_by_its_own_rules` is about the method as the Talmud applies it, not modern logic. Use
   "contested" only when a move in this passage rejects or questions this inference and the
   passage leaves that objection standing; name that move in the explanation. An objection the
@@ -124,17 +134,44 @@ Every concept must appear exactly once in `concepts` in your answer.""",
     "synthesis": """You are writing the reading notes for this passage from the upstream artifacts (moves, threads,
 disputes, inferences, codification); the passage text itself is not included, by design, so do not
 remark on its absence and do not redo the analysis. Name sages in English transliteration. Summarise the question, the positions and how the passage resolves, in 3-6
-sentences, then list open questions and where the analysis depends on interpretation or on the
-translation. No halakhic ruling.""",
+sentences. When `codification` entries include codifier text (`en` or `he`), briefly note how the
+codifiers (e.g. Mishneh Torah, Shulchan Arukh, Tur) rule on the passage's question, citing their
+refs. Then list open questions and where the analysis depends on interpretation or on the
+translation. No halakhic ruling (psak).""",
 }
 
 
-def system_prompt(stage: str) -> str:
-    return "\n".join([
+def lens_instruction(lens: str) -> str:
+    if not lens or lens.lower() == "gemara":
+        return ""
+    return (
+        f"\nLens ({lens}):\n"
+        f"- Reconstruct this sugya specifically according to {lens}'s reading, using the supplied "
+        "`commentary` segments alongside the Gemara `segments`.\n"
+        f"- Where {lens} interprets a move's speaker, distinction (ukimta), dispute status, or term "
+        f"definition in a particular way, follow {lens}'s reading and set `defined_by` to {lens!r} on "
+        "terms whose definition comes from this reading.\n"
+        "- A move or quote grounded in a commentary segment must use that commentary segment's exact "
+        "`ref` as `segment_ref` and copy verbatim from its `aramaic` (Hebrew/Aramaic) or `en` text."
+    )
+
+
+def system_prompt(stage: str, lens: str = "gemara") -> str:
+    shared = SHARED if stage not in ("sugya-splitter", "term-canonicalizer", "concept-hierarchy") else ""
+    if shared and lens and lens.lower() != "gemara":
+        shared = shared.replace(
+            "Work only from the passage supplied. Do not bring in other sugyot, commentators or later codes\n"
+            "  unless the text itself cites them.",
+            f"Work only from the passage and {lens} commentary segments supplied. Do not bring in other "
+            "commentators or unquoted sugyot unless the supplied text cites them.",
+        )
+    parts = [
         ROLES[stage],
-        SHARED if stage not in ("sugya-splitter", "term-canonicalizer", "concept-hierarchy") else "",
+        shared,
+        lens_instruction(lens) if stage not in ("sugya-splitter", "term-canonicalizer", "concept-hierarchy") else "",
         "Return the result only by calling the submit_analysis tool exactly once. Do not write prose outside the tool call.",
-    ])
+    ]
+    return "\n".join(p for p in parts if p)
 
 
 def prompts_sha() -> str:

@@ -20,12 +20,12 @@ from typing import Callable
 
 from pydantic import BaseModel, ValidationError
 
-from chavruta.agent.contracts import INFERENCE_MOVE_KINDS, DisputeMap, InferenceAudit, Synthesis, SugyaMap
+from chavruta.agent.contracts import DisputeMap, InferenceAudit, Synthesis, SugyaMap
 from chavruta.agent.llm import LLM, Usage
 from chavruta.agent.prompts import prompts_sha, system_prompt
-from chavruta.agent.verify import verify_moves, verify_names, verify_references, verify_terms
+from chavruta.agent.verify import verify_inferences, verify_moves, verify_names, verify_references, verify_terms
 
-PIPELINE_VERSION = "0.4.0"
+PIPELINE_VERSION = "0.5.0"
 
 
 class StageError(RuntimeError):
@@ -33,7 +33,8 @@ class StageError(RuntimeError):
 
 
 def run_stage(llm: LLM, stage: str, schema: type[BaseModel], payload: dict,
-              check: Callable[[BaseModel], list[str]] | None = None) -> tuple[BaseModel, Usage, list[str], int]:
+              check: Callable[[BaseModel], list[str]] | None = None,
+              lens: str = "gemara") -> tuple[BaseModel, Usage, list[str], int]:
     """Call, validate, check; on failure retry once with the errors. Returns
     (result, usage, remaining problems, attempts)."""
     usage = Usage()
@@ -46,7 +47,7 @@ def run_stage(llm: LLM, stage: str, schema: type[BaseModel], payload: dict,
             correction,
             json.dumps(payload, ensure_ascii=False),
         ] if x)
-        reply = llm.submit(system_prompt(stage), user, schema.model_json_schema(),
+        reply = llm.submit(system_prompt(stage, lens=lens), user, schema.model_json_schema(),
                            f"Submit the complete structured result for the {stage} stage")
         usage = usage.add(reply.usage)
         if reply.arguments is None:
@@ -76,16 +77,30 @@ def passage_payload(segments: list[dict]) -> list[dict]:
              "en_full": s.get("en") or ""} for s in segments]
 
 
-def analyze(llm: LLM, ref: str, segments: list[dict], codification: list[dict], log=print) -> dict:
+def commentary_payload(segments: list[dict]) -> list[dict]:
+    return [{"ref": s["ref"], "base_ref": s.get("base_ref") or "", "work": s.get("work") or "",
+             "aramaic": s.get("he") or "", "en": s.get("en") or ""} for s in segments]
+
+
+def analyze(llm: LLM, ref: str, segments: list[dict], codification: list[dict], log=print,
+            lens: str = "gemara", lens_segments: list[dict] | None = None) -> dict:
     """segments: ordered dicts with ref, he, en, en_literal. codification: ein mishpat rows
-    {segment_ref, target_ref, target_work}. Returns the trace written to content/sugyot."""
+    {segment_ref, target_ref, target_work[, en, he]}. lens: 'gemara' or a commentator reading
+    ('rashi', 'tosafot', 'rambam'…); lens_segments: commentary segments attached to this passage.
+    Returns the trace written to content/sugyot."""
     t0 = time.time()
+    lens = (lens or "gemara").strip().lower()
+    lens_segs = list(lens_segments or [])
     by_ref = {s["ref"]: s for s in segments}
+    for s in lens_segs:
+        by_ref.setdefault(s["ref"], s)
     passage = passage_payload(segments)
+    commentary = commentary_payload(lens_segs)
     stages: dict[str, dict] = {}
 
     # 1-2. map + verify (verification failures drive the corrective retry)
-    log(f"  sugya-mapper ({len(segments)} segments)…")
+    log(f"  sugya-mapper ({len(segments)} segments"
+        + (f", lens={lens}, {len(lens_segs)} commentary" if lens != "gemara" else "") + ")…")
 
     def check_map(m: SugyaMap) -> list[str]:
         moves = [mv.model_dump() for mv in m.moves]
@@ -96,7 +111,11 @@ def analyze(llm: LLM, ref: str, segments: list[dict], codification: list[dict], 
         errs += verify_names(moves, "speaker", "move")
         return errs
 
-    smap, u, remaining, attempts = run_stage(llm, "sugya-mapper", SugyaMap, {"ref": ref, "segments": passage}, check_map)
+    map_input = {"ref": ref, "segments": passage}
+    if lens != "gemara":
+        map_input["lens"] = lens
+        map_input["commentary"] = commentary
+    smap, u, remaining, attempts = run_stage(llm, "sugya-mapper", SugyaMap, map_input, check_map, lens=lens)
     moves = [mv.model_dump() for mv in smap.moves]
     report = verify_moves(moves, by_ref)
     for mv in moves:
@@ -110,6 +129,9 @@ def analyze(llm: LLM, ref: str, segments: list[dict], codification: list[dict], 
     # 3-4. disputes and inferences, concurrently, over the verified moves
     upstream = {"ref": ref, "segments": passage, "moves": verified_moves,
                 "threads": [t.model_dump() for t in smap.threads]}
+    if lens != "gemara":
+        upstream["lens"] = lens
+        upstream["commentary"] = commentary
 
     def check_disputes(d: DisputeMap) -> list[str]:
         errs = verify_references(ids, [x.model_dump() for x in d.disputes], ("resolution_move_ids",))
@@ -128,19 +150,16 @@ def analyze(llm: LLM, ref: str, segments: list[dict], codification: list[dict], 
                  for t in d.terms if t.kind == "concept" and len(t.term.split()) > 5]
         return errs
 
-    kind_of = {m["id"]: m["kind"] for m in verified_moves}
-
     def check_inferences(a: InferenceAudit) -> list[str]:
-        errs = verify_references(ids, [i.model_dump() for i in a.inferences], ("move_id", "premise_move_ids"))
-        errs += [f"{i.move_id}: is a {kind_of[i.move_id]} move; classify only moves of kind "
-                 f"{', '.join(sorted(INFERENCE_MOVE_KINDS))} (questions, stories, verses and Mishnah citations are premises)"
-                 for i in a.inferences if kind_of.get(i.move_id) and kind_of[i.move_id] not in INFERENCE_MOVE_KINDS]
+        infs = [i.model_dump() for i in a.inferences]
+        errs = verify_references(ids, infs, ("move_id", "premise_move_ids"))
+        errs += verify_inferences(infs, verified_moves, by_ref)
         return errs
 
     log("  dispute-mapper + inference-auditor…")
     with ThreadPoolExecutor(2) as pool:
-        fd = pool.submit(run_stage, llm, "dispute-mapper", DisputeMap, upstream, check_disputes)
-        fi = pool.submit(run_stage, llm, "inference-auditor", InferenceAudit, upstream, check_inferences)
+        fd = pool.submit(run_stage, llm, "dispute-mapper", DisputeMap, upstream, check_disputes, lens)
+        fi = pool.submit(run_stage, llm, "inference-auditor", InferenceAudit, upstream, check_inferences, lens)
         dmap, ud, rd, ad = fd.result()
         audit, ui, ri, ai = fi.result()
     stages["dispute-mapper"] = {"usage": ud.__dict__, "attempts": ad, "unresolved": rd}
@@ -154,18 +173,24 @@ def analyze(llm: LLM, ref: str, segments: list[dict], codification: list[dict], 
 
     # 6. synthesis
     log("  synthesis…")
-    syn, us, rs, asyn = run_stage(llm, "synthesis", Synthesis, {
+    syn_input = {
         "ref": ref, "topic": smap.topic, "moves": verified_moves, "threads": upstream["threads"],
         "disputes": dmap.model_dump()["disputes"], "inferences": audit.model_dump()["inferences"],
-        "codification": codes})
+        "codification": codes,
+    }
+    if lens != "gemara":
+        syn_input["lens"] = lens
+    syn, us, rs, asyn = run_stage(llm, "synthesis", Synthesis, syn_input, lens=lens)
     stages["synthesis"] = {"usage": us.__dict__, "attempts": asyn, "unresolved": rs}
 
     total = Usage()
     for st in stages.values():
         total = total.add(Usage(**st["usage"]))
-    return {
+    trace = {
         "ref": ref,
+        "lens": lens,
         "segments": [s["ref"] for s in segments],
+        **({"lens_segments": [s["ref"] for s in lens_segs]} if lens_segs else {}),
         "model": llm.s.model,
         "pipeline_version": PIPELINE_VERSION,
         "created_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
@@ -189,6 +214,7 @@ def analyze(llm: LLM, ref: str, segments: list[dict], codification: list[dict], 
         "review": {"status": "unreviewed", "reviewer": None, "reviewed_at": None, "notes": ""},
         "run": run_info(llm),
     }
+    return trace
 
 
 def run_info(llm: LLM) -> dict:

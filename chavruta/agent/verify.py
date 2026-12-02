@@ -108,5 +108,96 @@ def verify_references(ids: set[str], items: list[dict], fields: tuple[str, ...])
 
 def verify_terms(terms: list[dict], segments: dict[str, dict]) -> list[str]:
     corpus = " ".join(norm_he(s.get("he") or "") for s in segments.values())
-    return [f"term {t['term']!r}: aramaic {t['aramaic']!r} not found in the passage"
+    errs = [f"term {t['term']!r}: aramaic {t['aramaic']!r} not found in the passage"
             for t in terms if not contains(corpus, norm_he(t.get("aramaic", "")))]
+    errs += verify_names([t for t in terms if t.get("defined_by")], "defined_by", "term")
+    return errs
+
+
+def verify_inferences(inferences: list[dict], moves: list[dict], segments: dict[str, dict]) -> list[str]:
+    """Deterministic symbolic checks on Talmudic inference rules (13 middot):
+    - move_id must be an inference-eligible move kind and cannot cite itself or later moves as premises;
+    - kal_vachomer requires KalVachomerForm + dayo_applies bool, distinct minor/major cases, and
+      consistency with the dayo limit (an inference whose derived ruling exceeds its source cannot
+      be marked valid_by_its_own_rules='yes' when dayo applies, nor set dayo_applies=False);
+    - gezeirah_shavah requires shared_word grounded in the passage text;
+    - binyan_av requires common_feature; ukimta requires distinction;
+    - contradiction_between_sources requires at least one premise move when earlier moves exist."""
+    from chavruta.agent.contracts import INFERENCE_MOVE_KINDS
+
+    pos = {m["id"]: i for i, m in enumerate(moves)}
+    kind_of = {m["id"]: m["kind"] for m in moves}
+    corpus = " ".join(norm_he(s.get("he") or "") for s in segments.values())
+    errs: list[str] = []
+
+    for inf in inferences:
+        mid = inf.get("move_id")
+        kind = inf.get("kind")
+        m_kind = kind_of.get(mid)
+        if m_kind and m_kind not in INFERENCE_MOVE_KINDS:
+            errs.append(f"{mid}: is a {m_kind} move; classify only moves of kind "
+                        f"{', '.join(sorted(INFERENCE_MOVE_KINDS))} (questions, stories, verses and Mishnah citations are premises)")
+        for pid in inf.get("premise_move_ids") or []:
+            if pid == mid:
+                errs.append(f"{mid}: premise_move_ids cannot reference itself")
+            elif mid in pos and pid in pos and pos[pid] >= pos[mid]:
+                errs.append(f"{mid}: premise {pid!r} is not an earlier move")
+
+        kv = inf.get("kal_vachomer")
+        dayo = inf.get("dayo_applies")
+        if kind == "kal_vachomer":
+            if dayo is None:
+                errs.append(f"{mid}: kal_vachomer requires dayo_applies to be true or false (not null)")
+            if not isinstance(kv, dict):
+                errs.append(f"{mid}: kal_vachomer requires the structured kal_vachomer form "
+                            "(minor_case, major_case, minor_ruling, derived_ruling, exceeds_source)")
+            else:
+                minor = (kv.get("minor_case") or "").strip()
+                major = (kv.get("major_case") or "").strip()
+                if not minor or not major:
+                    errs.append(f"{mid}: kal_vachomer requires non-empty minor_case and major_case")
+                elif norm_en(minor) == norm_en(major) and norm_he(minor) == norm_he(major):
+                    errs.append(f"{mid}: kal_vachomer minor_case and major_case must be distinct cases")
+                if not (kv.get("minor_ruling") or "").strip() or not (kv.get("derived_ruling") or "").strip():
+                    errs.append(f"{mid}: kal_vachomer requires non-empty minor_ruling and derived_ruling")
+                exceeds = bool(kv.get("exceeds_source"))
+                if exceeds and dayo is False:
+                    errs.append(f"{mid}: kal_vachomer derived_ruling exceeds minor_ruling (exceeds_source=true), "
+                                "so dayo_applies cannot be false")
+                if exceeds and dayo is True and inf.get("valid_by_its_own_rules") == "yes":
+                    errs.append(f"{mid}: kal_vachomer violates the dayo limit (exceeds_source=true and dayo_applies=true); "
+                                "valid_by_its_own_rules must be 'no' or 'contested', not 'yes'")
+                if kv.get("dayo_objection_raised") and dayo is True and inf.get("valid_by_its_own_rules") == "yes":
+                    errs.append(f"{mid}: a dayo objection is raised and dayo_applies=true; "
+                                "valid_by_its_own_rules cannot be 'yes'")
+        else:
+            if dayo is not None:
+                errs.append(f"{mid}: dayo_applies is only for kal_vachomer, must be null for {kind}")
+            if kv is not None:
+                errs.append(f"{mid}: kal_vachomer form is only for kal_vachomer, must be null for {kind}")
+
+        if kind == "gezeirah_shavah":
+            sw = (inf.get("shared_word") or "").strip()
+            if not sw:
+                errs.append(f"{mid}: gezeirah_shavah requires shared_word copied from the passage")
+            elif not contains(corpus, norm_he(sw)):
+                errs.append(f"{mid}: gezeirah_shavah shared_word {sw!r} not found in the passage text")
+        elif inf.get("shared_word"):
+            errs.append(f"{mid}: shared_word is only for gezeirah_shavah, must be null for {kind}")
+
+        if kind == "binyan_av":
+            if not (inf.get("common_feature") or "").strip():
+                errs.append(f"{mid}: binyan_av requires common_feature (the shared characteristic)")
+        elif inf.get("common_feature"):
+            errs.append(f"{mid}: common_feature is only for binyan_av, must be null for {kind}")
+
+        if kind == "ukimta":
+            if not (inf.get("distinction") or "").strip():
+                errs.append(f"{mid}: ukimta requires distinction (the case, scope or time restriction)")
+        elif inf.get("distinction"):
+            errs.append(f"{mid}: distinction is only for ukimta, must be null for {kind}")
+
+        if kind == "contradiction_between_sources" and mid in pos and pos[mid] > 0:
+            if not (inf.get("premise_move_ids") or []):
+                errs.append(f"{mid}: contradiction_between_sources must cite at least one earlier move in premise_move_ids")
+    return errs

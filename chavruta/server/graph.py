@@ -18,6 +18,10 @@ from dataclasses import dataclass, field
 
 PRIORITY = {
     "ein_mishpat": 0, "mesorat_hashas": 0, "mishnah_in_talmud": 0, "related_passage": 0, "quotation": 0,
+    # chavruta argument-graph edges stay ahead of untyped links and commentary under truncation
+    "holds": 0, "challenges": 0, "answers": 0, "supports": 0, "refutes": 0, "resolves": 0,
+    "derived_via": 0, "defines": 0, "disputes_genuinely": 0, "reconciled_by_distinction": 0,
+    "in_sugya": 0, "covers": 0, "uses_term": 0, "broader": 0,
     "commentary": 1, "link": 1, "related": 1,
 }
 HUB_TYPES = {"work"}

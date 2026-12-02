@@ -257,9 +257,24 @@ def similar_passages(conn, ref: str, category: list[str] | None = None, work: li
         for i, r in enumerate(lst, 1):
             score[r] += 1 / (RRF_K + i)
             best[r][field] = min(best[r].get(field, i), i)
+    used_fields = sorted({f for f, _ in lists})
+    if score and len(used_fields) > 1:
+        # divide by the number of source lists whose field each candidate actually has, so
+        # Hebrew-only works (Tur, SMaG) are not diluted against bilingual works
+        cand_fields: dict[str, set[str]] = defaultdict(set)
+        for r in conn.execute(
+            """select ref, field from kg.embeddings
+               where model = %s and field = any(%s) and ref = any(%s)""",
+            [model, used_fields, list(score)],
+        ).fetchall():
+            cand_fields[r["ref"]].add(r["field"])
+        for ref_id in list(score):
+            denom = sum(1 for f, _ in lists if f in cand_fields[ref_id])
+            if denom > 0:
+                score[ref_id] /= denom
     ranked = sorted(score.items(), key=lambda x: (-x[1], x[0]))[:limit]
     rows = segments_by_ref(conn, [r for r, _ in ranked])
-    return {"ref": ref, "source_segments": src, "fields": sorted({f for f, _ in lists}),
+    return {"ref": ref, "source_segments": src, "fields": used_fields,
             "results": [{**segment_card(rows[r]), "score": round(sc, 5), "rank_by_field": best[r]}
                         for r, sc in ranked if r in rows]}
 
@@ -339,26 +354,33 @@ def trace_halakha(conn, ref: str) -> dict:
 
 # ------------------------------------------------------------------ chavruta analyses
 
-MOVE_KEYS = ("id", "segment_ref", "kind", "speaker", "speaker_era", "quote_aramaic", "quote_en", "summary",
-             "responds_to", "cites", "verified")
+MOVE_KEYS = ("id", "segment_ref", "kind", "speaker", "speaker_era", "in_the_name_of", "quote_aramaic", "quote_en",
+             "summary", "responds_to", "cites", "verified")
+NODE_PREFIXES = ("ref:", "work:", "authority:", "sugya:", "dispute:", "term:")
 
 
-def sugya_map(conn, ref: str, include_unverified: bool = False) -> dict:
+def sugya_map(conn, ref: str, include_unverified: bool = False, lens: str | None = None) -> dict:
     """Chavruta pipeline output for the sugyot that cover any segment of `ref`."""
     ids, res = _segment_ids(conn, ref)
     if not ids:
         return res
     rows = conn.execute("""select distinct n.id, n.attrs, e.origin from kg.edges e join kg.nodes n on n.id = e.subject_id
                            where e.predicate = 'covers' and e.object_id = any(%s) order by n.id""", [ids]).fetchall()
+    if lens:
+        want = lens.strip().lower()
+        rows = [r for r in rows if (r["attrs"].get("lens") or "gemara").lower() == want]
     if not rows:
-        return {"ref": ref, "sugyot": [], "note": "no chavruta analysis loaded for this passage yet"}
+        note = (f"no chavruta analysis loaded for this passage under lens {lens!r} yet" if lens
+                else "no chavruta analysis loaded for this passage yet")
+        return {"ref": ref, "sugyot": [], "note": note}
     out = []
     for r in rows:
         a = r["attrs"]
         moves = [{k: m.get(k) for k in MOVE_KEYS} for m in a.get("moves", [])
                  if include_unverified or (m.get("verified") and not m.get("rejected"))]
         out.append({
-            "id": r["id"], "ref": a.get("ref"), "topic": a.get("topic"), "segments": a.get("segments"),
+            "id": r["id"], "ref": a.get("ref"), "lens": a.get("lens") or "gemara",
+            "topic": a.get("topic"), "segments": a.get("segments"),
             "review": a.get("review"), "reviewed": r["origin"] == "reviewed",
             "model": a.get("model"), "pipeline_version": a.get("pipeline_version"), "created_at": a.get("created_at"),
             "synthesis": a.get("synthesis"), "threads": a.get("threads"), "moves": moves,
@@ -369,6 +391,82 @@ def sugya_map(conn, ref: str, include_unverified: bool = False) -> dict:
         })
     return {"ref": ref, "sugyot": out, "count": len(out),
             "note": "Machine analysis checked by code against the text; unreviewed unless reviewed=true."}
+
+
+def compare_lenses(conn, ref: str) -> dict:
+    """Compare different readings (lenses: gemara, rashi, tosafot, rambam…) stored for `ref`:
+    summaries, disputes, inferences, and concepts whose definitions differ across readings."""
+    data = sugya_map(conn, ref)
+    if "error" in data:
+        return data
+    sugyot = data["sugyot"]
+    if not sugyot:
+        return {"ref": ref, "lenses": [], "note": "no chavruta analyses loaded for this passage yet"}
+
+    by_lens: dict[str, list[dict]] = defaultdict(list)
+    for s in sugyot:
+        by_lens[s["lens"]].append(s)
+
+    lenses = []
+    for lens_name, items in sorted(by_lens.items()):
+        lenses.append({
+            "lens": lens_name,
+            "sugya_ids": [i["id"] for i in items],
+            "topics": [i["topic"] for i in items if i.get("topic")],
+            "summaries": [(i.get("synthesis") or {}).get("summary") for i in items if (i.get("synthesis") or {}).get("summary")],
+            "moves": sum(len(i.get("moves") or []) for i in items),
+            "disputes": sum(len(i.get("disputes") or []) for i in items),
+            "inferences": sum(len(i.get("inferences") or []) for i in items),
+        })
+
+    disputes_by_lens = {
+        lens_name: [
+            {"question": d.get("question"), "status": d.get("status"), "resolution": d.get("resolution"),
+             "distinction": d.get("distinction") or None,
+             "holders": [p.get("holder") for p in d.get("positions") or []]}
+            for i in items for d in (i.get("disputes") or [])
+        ]
+        for lens_name, items in sorted(by_lens.items())
+    }
+
+    inferences_by_lens = {
+        lens_name: [
+            {"move_id": inf.get("move_id"), "kind": inf.get("kind"),
+             "valid_by_its_own_rules": inf.get("valid_by_its_own_rules"),
+             "dayo_applies": inf.get("dayo_applies")}
+            for i in items for inf in (i.get("inferences") or [])
+        ]
+        for lens_name, items in sorted(by_lens.items())
+    }
+
+    # concepts compared across lenses: flag where multiple lenses define the same term differently
+    term_readings: dict[str, dict[str, list[dict]]] = defaultdict(lambda: defaultdict(list))
+    for lens_name, items in sorted(by_lens.items()):
+        for i in items:
+            for t in i.get("terms") or []:
+                if t.get("kind", "concept") != "concept":
+                    continue
+                key = (t.get("term") or t.get("aramaic") or "").strip().lower()
+                if key:
+                    term_readings[key][lens_name].append({
+                        "term": t.get("term"), "aramaic": t.get("aramaic"),
+                        "defined_by": t.get("defined_by"), "meaning_here": t.get("meaning_here"),
+                    })
+    term_comparison = []
+    for key, per_lens in sorted(term_readings.items()):
+        if len(per_lens) < 2:
+            continue
+        meanings = {(r.get("meaning_here") or "").strip().lower() for rs in per_lens.values() for r in rs if r.get("meaning_here")}
+        term_comparison.append({"term": key, "readings": dict(per_lens), "differs": len(meanings) > 1})
+
+    return {
+        "ref": ref,
+        "lenses": lenses,
+        "disputes_by_lens": disputes_by_lens,
+        "inferences_by_lens": inferences_by_lens,
+        "shared_terms": term_comparison,
+        "note": None if len(by_lens) >= 2 else "only one lens loaded for this passage; run chavruta.agent --lens <name> to compare",
+    }
 
 
 def node_claims(conn, node_id: str, predicate: str | None = None, limit: int = 50) -> dict:
@@ -400,16 +498,24 @@ def node_claims(conn, node_id: str, predicate: str | None = None, limit: int = 5
                                from kg.edges e join kg.nodes n on n.id = e.subject_id
                                where e.object_id = %s and e.predicate = 'broader' order by sugyot desc, n.label""",
                             [node_id]).fetchall()
-        tree = {"broader": up, "narrower": down}
+        defs = [
+            {"authority": {"id": r["subject_id"], "label": r["subject_label"]},
+             "definition": r["notes"], "lens": r["attrs"].get("lens"), "sugya": r["attrs"].get("sugya"),
+             "sources": r["sources"]}
+            for r in rows if r["predicate"] == "defines"
+        ]
+        tree = {"broader": up, "narrower": down, **({"definitions": defs} if defs else {})}
     return {"node": {"id": node["id"], "type": node["type"], "label": node["label"],
-                     **{k: node["attrs"][k] for k in ("era", "he", "level", "gloss") if node["attrs"].get(k)}},
+                     **{k: node["attrs"][k] for k in ("era", "he", "level", "gloss", "lens") if node["attrs"].get(k)}},
             "by_predicate": {r["predicate"]: r["n"] for r in counts},
             **tree,
             "claims": [{**{k: r[k] for k in ("id", "predicate", "sources", "quote", "notes", "confidence", "reviewed")},
                         "subject": {"id": r["subject_id"], "label": r["subject_label"]},
                         "object": {"id": r["object_id"], "label": r["object_label"]},
                         "sugya": r["attrs"].get("sugya"),
-                        **{k: r["attrs"][k] for k in ("kind", "valid_by_its_own_rules") if r["attrs"].get(k)}}
+                        **{k: r["attrs"][k] for k in ("lens", "kind", "valid_by_its_own_rules", "dayo_applies",
+                                                      "kal_vachomer", "shared_word", "common_feature", "distinction")
+                           if r["attrs"].get(k) is not None}}
                        for r in rows]}
 
 
@@ -436,13 +542,13 @@ def _degrees(conn, ids: list[str], origins: list[str], predicates: list[str] | N
 def passage_graph(conn, ref: str, depth: int = 2, max_nodes: int = 60, predicates: list[str] | None = None,
                   hub_threshold: int = 25, expand_hubs: list[str] | None = None,
                   include_structure: bool = False) -> dict:
-    root = ref if ref.startswith(("ref:", "work:", "authority:", "sugya:", "dispute:", "term:")) else f"ref:{ref}"
+    root = ref if ref.startswith(NODE_PREFIXES) else f"ref:{ref}"
     node = conn.execute("select id, type from kg.nodes where id = %s", [root]).fetchone()
     if not node:
         return {"ref": ref, "error": "not a node in the graph (use a segment or section ref, e.g. 'Berakhot 2a:1')"}
     origins = ["sefaria", "chavruta", "reviewed"] + (["structure"] if include_structure else [])
     opts = GraphOptions(root=root, depth=max(1, min(depth, 3)), max_nodes=max(5, min(max_nodes, 300)),
-                        hub_threshold=hub_threshold, expand_hubs=[h if h.startswith(("ref:", "work:")) else f"ref:{h}"
+                        hub_threshold=hub_threshold, expand_hubs=[h if h.startswith(NODE_PREFIXES) else f"ref:{h}"
                                                                   for h in (expand_hubs or [])])
     types: dict[str, str] = {root: node["type"]}
     degree: dict[str, int] = {}

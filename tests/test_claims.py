@@ -190,6 +190,36 @@ def test_rejected_move_is_left_out():
     assert not any("challenges" in i or "d1" in i or "answers" in i for i in ids)
 
 
+def test_dispute_edges_distinguish_genuine_vs_reconciled_and_lenses_coexist():
+    gemara = copy.deepcopy(TRACE)
+    gemara["disputes"][0]["status"] = "reconciled_by_distinction"
+    gemara["disputes"][0]["distinction"] = "one speaks of Torah obligation, the other of rabbinic fence"
+
+    rashi = copy.deepcopy(TRACE)
+    rashi["lens"] = "rashi"
+    rashi["lens_segments"] = ["Rashi on Berakhot 2a:2:1"]
+    rashi["terms"][0]["defined_by"] = "Rashi"
+    rashi["terms"][0]["meaning_here"] = "rabbinic fence to prevent negligence"
+    segs = {**SEGS, "Rashi on Berakhot 2a:2:1": {"he": "עד חצות כדי להרחיק", "en": "until midnight", "en_literal": ""}}
+    existing = set(REFS) | {"ref:Rashi on Berakhot 2a:2:1"}
+
+    cr = build_claims([("berakhot-2a.json", gemara), ("berakhot-2a.rashi.json", rashi)], segs, existing)
+    assert all(re.fullmatch(r"claim:[a-z0-9]+(-[a-z0-9]+)*", c["id"]) for c in cr.claims)
+    node_ids = {n["id"] for n in cr.nodes}
+    assert {"sugya:berakhot-2a", "sugya:berakhot-2a-lens-rashi"} <= node_ids
+    preds = {e["predicate"] for e in cr.edges}
+    assert {"reconciled_by_distinction", "disputes_genuinely"} <= preds
+    defines = [c for c in cr.claims if c["predicate"] == "defines"]
+    assert len(defines) == 1 and defines[0]["subject_id"] == "authority:rashi" and defines[0]["object_id"] == "term:chatzot"
+
+    # Two traces with the SAME non-gemara lens overlapping a segment still fail the load
+    rashi2 = copy.deepcopy(rashi)
+    rashi2["ref"] = "Berakhot 2a:2"
+    rashi2["segments"] = ["Berakhot 2a:2"]
+    with pytest.raises(ClaimLoadError, match="overlaps berakhot-2a.rashi.json"):
+        build_claims([("berakhot-2a.rashi.json", rashi), ("berakhot-2a-2.rashi.json", rashi2)], segs, existing)
+
+
 # ---------------------------------------------------------------- database
 
 URL = os.environ.get("TEST_DATABASE_URL")
@@ -250,6 +280,41 @@ def test_replace_layer_and_server_queries(conn):
 
     from chavruta.server.queries import search_nodes
     assert search_nodes(conn, "קל וחומר")[0]["id"] == "term:kal-vachomer"
+
+
+@db
+def test_lenses_compare_and_expand_hubs_in_db(conn):
+    from chavruta.claims import from_database, replace_layer
+    from chavruta.server.queries import compare_lenses, node_claims, passage_graph, sugya_map
+
+    gemara = copy.deepcopy(TRACE)
+    gemara["moves"][2]["in_the_name_of"] = ["Rabbi Yehoshua"]
+    rashi = copy.deepcopy(TRACE)
+    rashi["lens"] = "rashi"
+    rashi["terms"][0]["defined_by"] = "Rashi"
+    rashi["terms"][0]["meaning_here"] = "midnight as a rabbinic fence"
+
+    cr = from_database(conn, [("berakhot-2a.json", gemara), ("berakhot-2a.rashi.json", rashi)])
+    replace_layer(conn, cr)
+    conn.commit()
+
+    only_rashi = sugya_map(conn, "Berakhot 2a:2", lens="rashi")
+    assert only_rashi["count"] == 1 and only_rashi["sugyot"][0]["lens"] == "rashi"
+    only_gemara = sugya_map(conn, "Berakhot 2a:2", lens="gemara")
+    m3 = next(m for m in only_gemara["sugyot"][0]["moves"] if m["id"] == "M3")
+    assert m3["in_the_name_of"] == ["Rabbi Yehoshua"]
+
+    cmp = compare_lenses(conn, "Berakhot 2a:2")
+    assert [x["lens"] for x in cmp["lenses"]] == ["gemara", "rashi"]
+    assert cmp["shared_terms"][0]["term"] == "chatzot" and cmp["shared_terms"][0]["differs"] is True
+
+    term_info = node_claims(conn, "term:chatzot")
+    assert term_info["definitions"][0]["authority"]["id"] == "authority:rashi"
+    assert term_info["definitions"][0]["lens"] == "rashi"
+
+    # expand_hubs preserves non-ref/work prefixes (term:, authority:, etc.)
+    g = passage_graph(conn, "sugya:berakhot-2a", depth=2, hub_threshold=1, expand_hubs=["term:chatzot"])
+    assert "sugya:berakhot-2a-lens-rashi" in {n["id"] for n in g["nodes"]}
 
 
 @db

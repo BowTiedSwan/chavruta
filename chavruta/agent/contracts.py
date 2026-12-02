@@ -84,6 +84,7 @@ class Term(Strict):
                     "ashmura); formula: the Talmud's argument formulas (ka mashma lan, i ba'it eima, teyuvta)")
     aramaic: str = Field(description="The term exactly as it appears in the Aramaic")
     meaning_here: str
+    defined_by: str | None = Field(default=None, description="Sage or commentator whose specific definition of this term is given here, in English transliteration, or null if shared/unattributed")
     move_ids: list[str]
 
 
@@ -101,13 +102,26 @@ InferenceKind = Literal[
 ]
 
 
+class KalVachomerForm(Strict):
+    minor_case: str = Field(description="The lenient / minor case (kal) from which the inference argues")
+    major_case: str = Field(description="The stringent / major case (chomer) to which the inference extends")
+    minor_ruling: str = Field(description="The rule known to hold in the minor case")
+    derived_ruling: str = Field(description="The rule inferred for the major case")
+    exceeds_source: bool = Field(description="True if derived_ruling is stricter than minor_ruling (triggers the dayo limit)")
+    dayo_objection_raised: bool = Field(default=False, description="True if a move in the passage explicitly invokes dayo against this inference")
+
+
 class Inference(Strict):
     move_id: str
     kind: InferenceKind
     premise_move_ids: list[str] = Field(default_factory=list)
     explanation: str
     valid_by_its_own_rules: Literal["yes", "no", "contested", "unclear"]
-    dayo_applies: bool | None = Field(default=None, description="For kal vachomer only: does the dayo limit constrain the conclusion")
+    dayo_applies: bool | None = Field(default=None, description="For kal_vachomer only: does the dayo limit constrain the conclusion; null for all other kinds")
+    kal_vachomer: KalVachomerForm | None = Field(default=None, description="Required when kind is kal_vachomer; null otherwise")
+    shared_word: str | None = Field(default=None, description="For gezeirah_shavah: exact shared Hebrew/Aramaic word linking the two verses, copied from the passage; null otherwise")
+    common_feature: str | None = Field(default=None, description="For binyan_av: the shared characteristic (tzad hashaveh) generalizing from the source case; null otherwise")
+    distinction: str | None = Field(default=None, description="For ukimta: the case, scope or time restriction resolving the conflict; null otherwise")
 
 
 class InferenceAudit(Strict):

@@ -228,9 +228,67 @@ def test_truncated_output_gets_a_shorter_retry():
 
 
 def test_inline_refs_removes_defs():
-    from chavruta.agent.contracts import DisputeMap
-    s = inline_refs(DisputeMap.model_json_schema())
-    assert "$defs" not in json.dumps(s) and "$ref" not in json.dumps(s)
+    from chavruta.agent.contracts import DisputeMap, InferenceAudit
+    for model in (DisputeMap, InferenceAudit):
+        s = inline_refs(model.model_json_schema())
+        assert "$defs" not in json.dumps(s) and "$ref" not in json.dumps(s)
+
+
+def test_symbolic_middot_checks_catch_dayo_and_grounding_violations():
+    from chavruta.agent.verify import verify_inferences
+    moves = GOOD_MAP["moves"]
+    kv_base = {"minor_case": "weekday", "major_case": "Shabbat", "minor_ruling": "permitted",
+               "derived_ruling": "stricter prohibition", "exceeds_source": True, "dayo_objection_raised": True}
+    # 1. exceeds_source=True + dayo_applies=True + valid='yes' violates dayo
+    errs = verify_inferences([{"move_id": "M2", "kind": "kal_vachomer", "premise_move_ids": ["M1"],
+                               "explanation": "e", "valid_by_its_own_rules": "yes", "dayo_applies": True,
+                               "kal_vachomer": kv_base}], moves, BY_REF)
+    assert any("violates the dayo limit" in e for e in errs)
+    # 2. exceeds_source=True + dayo_applies=False is contradictory
+    errs = verify_inferences([{"move_id": "M2", "kind": "kal_vachomer", "premise_move_ids": ["M1"],
+                               "explanation": "e", "valid_by_its_own_rules": "no", "dayo_applies": False,
+                               "kal_vachomer": kv_base}], moves, BY_REF)
+    assert any("dayo_applies cannot be false" in e for e in errs)
+    # 3. valid_by_its_own_rules='contested' with dayo_applies=True passes cleanly
+    assert verify_inferences([{"move_id": "M2", "kind": "kal_vachomer", "premise_move_ids": ["M1"],
+                               "explanation": "e", "valid_by_its_own_rules": "contested", "dayo_applies": True,
+                               "kal_vachomer": kv_base}], moves, BY_REF) == []
+    # 4. identical minor/major cases rejected
+    same = {**kv_base, "major_case": "Weekday", "exceeds_source": False}
+    errs = verify_inferences([{"move_id": "M2", "kind": "kal_vachomer", "premise_move_ids": ["M1"],
+                               "explanation": "e", "valid_by_its_own_rules": "yes", "dayo_applies": False,
+                               "kal_vachomer": same}], moves, BY_REF)
+    assert any("distinct cases" in e for e in errs)
+    # 5. gezeirah_shavah requires shared_word present in passage text
+    errs = verify_inferences([{"move_id": "M2", "kind": "gezeirah_shavah", "premise_move_ids": ["M1"],
+                               "explanation": "e", "valid_by_its_own_rules": "yes", "shared_word": "שבת"}], moves, BY_REF)
+    assert any("not found in the passage" in e for e in errs)
+    assert verify_inferences([{"move_id": "M2", "kind": "gezeirah_shavah", "premise_move_ids": ["M1"],
+                               "explanation": "e", "valid_by_its_own_rules": "yes", "shared_word": "חצות"}], moves, BY_REF) == []
+    # 6. binyan_av needs common_feature; ukimta needs distinction; dayo_applies rejected on non-kal_vachomer
+    errs = verify_inferences([
+        {"move_id": "M2", "kind": "binyan_av", "premise_move_ids": ["M1"], "explanation": "e", "valid_by_its_own_rules": "yes"},
+        {"move_id": "M2", "kind": "ukimta", "premise_move_ids": ["M1"], "explanation": "e", "valid_by_its_own_rules": "yes",
+         "dayo_applies": False},
+    ], moves, BY_REF)
+    assert any("common_feature" in e for e in errs) and any("distinction" in e for e in errs) and any("only for kal_vachomer" in e for e in errs)
+
+
+def test_lens_analysis_verifies_commentary_quotes_and_records_lens():
+    rashi_seg = {"ref": "Rashi on Berakhot 2a:2:1", "base_ref": "Berakhot 2a:2", "work": "Rashi on Berakhot",
+                 "he": "עד חצות — כדי להרחיק את האדם מן העבירה", "en": "Until midnight — to distance a person from transgression."}
+    rashi_map = json.loads(json.dumps(GOOD_MAP))
+    rashi_map["moves"].append(move("M3", "Rashi on Berakhot 2a:2:1", "answer", "Rashi", "כדי להרחיק את האדם", "", ["M2"]))
+    rashi_disputes = json.loads(json.dumps(DISPUTES))
+    rashi_disputes["terms"][0]["defined_by"] = "Rashi"
+    h = Scripted({**SCRIPT, "Sugya Mapper": [rashi_map], "Dispute Mapper": [rashi_disputes], "Inference Auditor": [GOOD_AUDIT]})
+    trace = analyze(make_llm(h), "Berakhot 2a:1-2", SEGMENTS, [], log=lambda *_: None,
+                    lens="rashi", lens_segments=[rashi_seg])
+    assert trace["lens"] == "rashi" and trace["lens_segments"] == ["Rashi on Berakhot 2a:2:1"]
+    assert all(m["verified"] for m in trace["moves"]) and len(trace["moves"]) == 3
+    mapper_req = next(r for r in h.requests if "Sugya Mapper" in r["messages"][0]["content"])
+    assert "Lens (rashi)" in mapper_req["messages"][0]["content"]
+    assert "Rashi on Berakhot 2a:2:1" in mapper_req["messages"][1]["content"]
 
 
 # ---------------------------------------------------------------- CLI against a scratch database

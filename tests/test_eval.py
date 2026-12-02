@@ -22,6 +22,22 @@ def test_weighted_rrf_prefers_the_heavier_list():
     assert rrf([a, b], 60, [0.3, 1.0])[0] == ("y", "s1")
 
 
+def test_eligibility_normalized_rrf_stops_diluting_single_language_works():
+    # Bilingual candidate 'mt' is rank 25 in both lists; Hebrew-only 'tur' is rank 1 in Hebrew only;
+    # bilingual 'sa' is rank 1 in Hebrew but absent from top-50 English despite having an English vector.
+    en_list = [(f"pad{i}", "p") for i in range(1, 25)] + [("mt", "mt")]
+    he_list = [("tur", "tur"), ("sa", "sa")] + [(f"hpad{i}", "p") for i in range(1, 23)] + [("mt", "mt")]
+    plain = rrf([en_list, he_list], 60)
+    assert plain[0] == ("mt", "mt")  # plain RRF lets rank 25+25 beat rank 1 Hebrew-only
+
+    en_elig = {r for r, _ in en_list} | {"sa"}  # tur is NOT eligible in English; sa IS
+    he_elig = {r for r, _ in he_list} | {r for r, _ in en_list}  # bilingual pads exist in Hebrew too
+    norm = rrf([en_list, he_list], 60, eligible=[en_elig, he_elig])
+    assert norm[0] == ("tur", "tur")  # rank 1 in its only eligible list wins
+    # sa was eligible in both lists but missed English, so mt (rank 25 in both) outranks sa (rank 2 in Hebrew only)
+    assert norm.index(("mt", "mt")) < norm.index(("sa", "sa"))
+
+
 def test_hits_and_metrics():
     seg = {"id": "SA 1:1", "level": "segment", "work": "SA"}
     sec = {"id": "Tur 90", "level": "section", "work": "Tur"}

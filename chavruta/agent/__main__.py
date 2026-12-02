@@ -60,12 +60,89 @@ def passages(conn, ref: str, whole: bool = False) -> list[tuple[str, list[dict]]
 
 
 def codification(conn, refs: list[str]) -> list[dict]:
-    rows = conn.execute("""select e.subject_id, e.object_id, n.work from kg.edges e
+    """Ein mishpat targets for `refs`, enriched with concise English/Hebrew text snippets
+    (segment text for segment-level targets; first segment for section-level targets like Tur/SMaG)
+    so the synthesis stage can summarize how each codifier rules."""
+    from chavruta.server.queries import clip
+    rows = conn.execute("""select e.subject_id, e.object_id, n.type, n.work from kg.edges e
                            join kg.nodes n on n.id = e.object_id
                            where e.predicate = 'ein_mishpat' and e.subject_id = any(%s)
                            order by e.subject_id, n.work, e.object_id""", [[f"ref:{r}" for r in refs]]).fetchall()
-    return [{"segment_ref": r["subject_id"].removeprefix("ref:"), "target_ref": r["object_id"].removeprefix("ref:"),
-             "target_work": r["work"]} for r in rows]
+    seg_targets = sorted({r["object_id"].removeprefix("ref:") for r in rows if r["type"] == "segment"})
+    sec_targets = sorted({r["object_id"].removeprefix("ref:") for r in rows if r["type"] == "section"})
+    seg_text = ({r["ref"]: r for r in conn.execute(
+        "select ref, en, he from kg.segments where ref = any(%s)", [seg_targets]).fetchall()} if seg_targets else {})
+    sec_text = ({r["section"]: r for r in conn.execute(
+        """select distinct on (section) section, en, he from kg.segments
+           where section = any(%s) order by section, ord""", [sec_targets]).fetchall()} if sec_targets else {})
+    out = []
+    for r in rows:
+        target = r["object_id"].removeprefix("ref:")
+        txt = seg_text.get(target) if r["type"] == "segment" else sec_text.get(target)
+        item = {"segment_ref": r["subject_id"].removeprefix("ref:"), "target_ref": target,
+                "target_work": r["work"]}
+        if txt:
+            if txt.get("en"):
+                item["en"] = clip(txt["en"], 360)
+            if txt.get("he"):
+                item["he"] = clip(txt["he"], 240)
+        out.append(item)
+    return out
+
+
+# Canonical lens aliases -> work title prefixes to match in Sefaria commentary / ein mishpat links
+LENS_WORK_PREFIXES = {
+    "rashi": ("Rashi on ",),
+    "tosafot": ("Tosafot on ",),
+    "rambam": ("Mishneh Torah", "Rambam on "),
+}
+
+
+def lens_commentary(conn, refs: list[str], lens: str) -> list[dict]:
+    """Fetch commentary / codification segments linked to `refs` matching `lens` (e.g. 'rashi',
+    'tosafot', 'rambam', or any authority/work prefix in the loaded corpus)."""
+    lens_key = (lens or "gemara").strip().lower()
+    if lens_key == "gemara" or not refs:
+        return []
+    ref_ids = [f"ref:{r}" for r in refs]
+    prefixes = LENS_WORK_PREFIXES.get(lens_key, (lens_key,))
+    rows = conn.execute("""
+        select case when e.subject_id = any(%(ids)s) then e.subject_id else e.object_id end as base_id,
+               case when e.subject_id = any(%(ids)s) then e.object_id else e.subject_id end as comm_id,
+               n.work
+        from kg.edges e
+        join kg.nodes n on n.id = (case when e.subject_id = any(%(ids)s) then e.object_id else e.subject_id end)
+        where (e.subject_id = any(%(ids)s) or e.object_id = any(%(ids)s))
+          and e.predicate in ('commentary', 'ein_mishpat')
+          and n.type = 'segment'
+        order by base_id, comm_id
+    """, {"ids": ref_ids}).fetchall()
+    # also allow matching by authored_by authority:<lens_key>
+    auth_works = {r["title"] for r in conn.execute("""
+        select distinct w.title from kg.works w
+        join kg.edges e on e.subject_id = 'work:' || w.title and e.predicate = 'authored_by'
+        where lower(e.object_id) = %s
+    """, [f"authority:{lens_key}"]).fetchall()}
+    matched: list[tuple[str, str]] = []
+    seen_comm: set[str] = set()
+    for r in rows:
+        work = r["work"] or ""
+        comm_ref = r["comm_id"].removeprefix("ref:")
+        if comm_ref in seen_comm:
+            continue
+        if work in auth_works or any(work.lower().startswith(p.lower()) for p in prefixes):
+            seen_comm.add(comm_ref)
+            matched.append((r["base_id"].removeprefix("ref:"), comm_ref))
+    if not matched:
+        return []
+    comm_refs = [c for _, c in matched]
+    by_ref = {r["ref"]: dict(r) for r in conn.execute(
+        "select ref, work, section, ord, he, en, en_literal from kg.segments where ref = any(%s)",
+        [comm_refs]).fetchall()}
+    base_of = {c: b for b, c in matched}
+    segs = [by_ref[c] | {"base_ref": base_of[c]} for c in comm_refs if c in by_ref]
+    segs.sort(key=lambda s: (refs.index(s["base_ref"]) if s["base_ref"] in refs else 9999, s["ord"]))
+    return segs
 
 
 def is_reviewed(path: Path) -> bool:
@@ -117,9 +194,11 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--max-segments", type=int, default=80, help="skip passages longer than this (default 80)")
     ap.add_argument("--dry-run", action="store_true", help="list passages and sizes; no model calls")
     ap.add_argument("--split-only", action="store_true", help="split into sugyot and save the plan, then stop")
+    ap.add_argument("--lens", default="gemara", help="reading lens: gemara (default), rashi, tosafot, rambam, or any authority/work prefix")
     ap.add_argument("--check", action="store_true", help="one tiny forced-tool call to test the endpoint")
     ap.add_argument("--database-url")
     a = ap.parse_args(argv)
+    lens = slug(a.lens or "gemara") or "gemara"
 
     from chavruta.agent.llm import LLM
     if a.check:
@@ -138,27 +217,31 @@ def main(argv: list[str] | None = None) -> int:
             shared["llm"] = LLM()
         return shared["llm"]
 
-    work: list[tuple[str, list[dict], list[dict], Path]] = []
+    work: list[tuple[str, list[dict], list[dict], list[dict], Path]] = []
     with psycopg.connect(config.database_url(a.database_url), row_factory=dict_row, autocommit=True) as conn:
         for ref in a.refs:
             units = (passages(conn, ref, a.whole) if a.whole or a.by_amud else
                      sugya_passages(conn, get_llm, ref, dry_run=a.dry_run, **({"plan_dir": a.plans} if a.plans else {})))
             for label, segs in units:
-                path = a.out / f"{slug(label)}.json"
+                fname = f"{slug(label)}.json" if lens == "gemara" else f"{slug(label)}.{lens}.json"
+                path = a.out / fname
                 chars = sum(len(s.get("he") or "") + len(s.get("en") or "") for s in segs)
                 status = ("reviewed, kept" if is_reviewed(path) else
                           "exists" if path.exists() and not a.force else
                           f"too long (> {a.max_segments} segments)" if len(segs) > a.max_segments else "run")
-                print(f"{label:28} {len(segs):4} segments {chars:7} chars  {status}")
+                print(f"{label:28} {len(segs):4} segments {chars:7} chars  {status}"
+                      + (f"  [lens={lens}]" if lens != "gemara" else ""))
                 if status == "run":
-                    work.append((label, segs, codification(conn, [s["ref"] for s in segs]), path))
+                    seg_refs = [s["ref"] for s in segs]
+                    work.append((label, segs, codification(conn, seg_refs), lens_commentary(conn, seg_refs, lens), path))
     if a.dry_run or a.split_only or not work:
         print(f"{len(work)} passage(s) to run" + (" (dry run)" if a.dry_run else " (split only)" if a.split_only else ""))
         return 0
 
     from chavruta.agent.pipeline import analyze
     llm = get_llm()
-    print(f"model {llm.s.model} at {llm.s.base}; {len(work)} passage(s), {a.jobs} at a time")
+    print(f"model {llm.s.model} at {llm.s.base}; {len(work)} passage(s), {a.jobs} at a time"
+          + (f", lens={lens}" if lens != "gemara" else ""))
     lock = threading.Lock()
 
     def log_for(label):
@@ -167,8 +250,8 @@ def main(argv: list[str] | None = None) -> int:
                 print(f"[{label}] {msg.strip()}", flush=True)
         return log
 
-    def one(label, segs, codes, path):
-        trace = analyze(llm, label, segs, codes, log_for(label))
+    def one(label, segs, codes, lsegs, path):
+        trace = analyze(llm, label, segs, codes, log_for(label), lens=lens, lens_segments=lsegs)
         write_json(path, trace)
         return trace
 
@@ -176,7 +259,7 @@ def main(argv: list[str] | None = None) -> int:
     with ThreadPoolExecutor(max(1, a.jobs)) as pool:
         futs = {pool.submit(one, *w): w for w in work}
         for f in as_completed(futs):
-            label, _, _, path = futs[f]
+            label, _, _, _, path = futs[f]
             try:
                 t = f.result()
             except Exception as e:  # keep going; report at the end
