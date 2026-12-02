@@ -1,16 +1,59 @@
 # chavruta
 
-A Sefaria corpus, knowledge graph and (later) argument-analysis agent. Step 1 is here: the
-graph schema and a loader that pulls a subset of the public Sefaria export into Postgres.
+A Talmudic reasoning knowledge graph, retrieval benchmark, and read-only MCP server built on
+the public Sefaria export.
+
+## What this is for
+
+Sefaria's export gives you a citation graph — it tells you that Rashi comments on a line of
+Gemara, or that *ein mishpat* links Berakhot 2a to Mishneh Torah — but not what anyone is
+arguing, which question a sage is answering, how a claim is derived, or where authorities
+disagree. **chavruta** adds that missing argument and ontological layer on top of Sefaria's
+texts and links:
+
+- **Typed sugya structure**: splits passages into sugyot and maps each move (Mishnah, baraita,
+  verse, statement, question, challenge, answer, support, refutation, resolution, *teiku*,
+  story) with speaker, era, transmission chain, and exact Aramaic / literal-English quotes
+  verified in code against the corpus before anything enters the graph.
+- **Disputes, derivations, and concepts**: tracks *machlokot* (genuine disputes vs.
+  reconciled by distinction / *ukimta*), hermeneutical derivations (*kal vachomer*, *gezeirah
+  shavah*, *binyan av*, *hekesh*, *sevara*, *ukimta*), and a normalized concept/topic
+  hierarchy across sugyot.
+- **Grounded retrieval and evals**: combines Postgres full-text/trigram search, bilingual
+  vector search (English and Hebrew/Aramaic ranked separately and fused), and reproducible
+  retrieval benchmarks against Sefaria's own *ein mishpat* and *mesorat hashas* links.
+
+## What it is useful for
+
+- **Sugya study and argument inspection**: inspect a passage's back-and-forth as a structured
+  graph — who challenges whom, why an answer is rejected or narrowed, and which codifications
+  attach to each move.
+- **Tracing Gemara to halakha**: follow a Talmudic passage to Mishneh Torah, Shulchan Arukh,
+  Tur, and SMaG via *ein mishpat* links and bilingual semantic similarity (for unlinked
+  parallels), while stopping short of issuing halakhic rulings (*psak*).
+- **Cross-sugya inquiry**: query an authority's positions across passages, find where a
+  halakhic concept or hermeneutical method recurs, and traverse multi-hop citation + argument
+  neighbourhoods.
+- **Verified context layer for AI agents**: expose texts, per-segment licenses, verified
+  quotes, typed claims, and disputes over MCP or REST so downstream agents reason over
+  grounded provenance rather than unverified summaries (a schema that also transfers to
+  legal precedent, policy, or scientific literature).
+- **Evaluating Judaic retrieval models**: benchmark general multilingual embeddings
+  (`bge-m3`) against Hebrew/Aramaic-specialized models (`Meivin-Embed-0.1`) on real rabbinic
+  cross-reference tasks.
+
+## Lineage
 
 Patterns are taken from three earlier repos:
 
 - **nnn-mcp**: the `kg.*` read model. Postgres is derived and disposable, the loader rebuilds
   it in one transaction, edges carry an `origin`, aliases + trigram search resolve names,
   and every load is recorded in `kg.dataset_versions`.
-- **morpheus-comms**: Postgres 16 + pg_trgm + pgvector in one compose file, migrations run
-  on first boot, generated `tsvector` columns, resumable embedding (next step).
-- **galt-agent-pi**: the typed extraction pipeline that will fill `kg.claims` (later step).
+- **morpheus-comms**: Postgres 16 + `pg_trgm` + `pgvector` in one compose file, migrations run
+  on first boot, generated `tsvector` columns, resumable embedding, and the MCP/REST server.
+- **[galt-agent-pi](https://github.com/BowTiedSwan/galt-agent-pi)**: the deterministic
+  multi-stage extraction pipeline with schema-validated `submit_analysis` calls and code-level
+  verification, adapted here for Talmudic reasoning (`chavruta.agent` → `kg.claims`).
 
 ## Quick start
 
@@ -98,7 +141,8 @@ chavruta/runs.py             run log: manifest + results per run in runs/, list 
 chavruta/eval/ground_truth.py   ein mishpat / mesorat hashas eval sets from the loaded edges
 chavruta/eval/retrieval.py   fts / vector / rrf scored on those sets
 chavruta/server/             MCP server: app (transport, auth, REST shim), queries, graph
-chavruta/agent/              chavruta pipeline: contracts, LLM client, prompts, verify, pipeline, CLI
+chavruta/agent/              chavruta pipeline: contracts, LLM client, prompts, split, verify, pipeline, CLI
+chavruta/terms.py            concept normalization and topic hierarchy -> content/terms.json
 chavruta/claims.py           content/sugyot -> sugya/dispute/term/authority nodes, claims, edges
 content/sugyot/              pipeline output, one JSON trace per passage, reviewed by hand
 tests/fake_embeddings.py     lexical stand-in for an /embeddings endpoint (tests only)
@@ -183,7 +227,8 @@ ONNX, and has no English, so it is tested on `he_plain` against bge-m3 on the sa
   checksums, embedding model specs and parameters. Compare runs with `python -m chavruta.runs
   compare`.
 - **License.** Meivin is under the Meivin Non-Commercial License 1.0: no use in a profit-seeking
-  system without the author's written permission. The William Davidson texts (CC-BY-NC) already
+  system without the author's written permission, with attribution required (Ariel Daniely —
+  Judaic Semantic Embedding project, Otzaria). The William Davidson texts (CC-BY-NC) already
   put the demo corpus under the same kind of restriction.
 
 ```bash
