@@ -1,0 +1,1102 @@
+{
+  "ref": "Berakhot 2a:1-11",
+  "lens": "rashi",
+  "segments": [
+    "Berakhot 2a:1",
+    "Berakhot 2a:2",
+    "Berakhot 2a:3",
+    "Berakhot 2a:4",
+    "Berakhot 2a:5",
+    "Berakhot 2a:6",
+    "Berakhot 2a:7",
+    "Berakhot 2a:8",
+    "Berakhot 2a:9",
+    "Berakhot 2a:10",
+    "Berakhot 2a:11"
+  ],
+  "lens_segments": [
+    "Rashi on Berakhot 2a:1:1",
+    "Rashi on Berakhot 2a:1:2",
+    "Rashi on Berakhot 2a:3:1",
+    "Rashi on Berakhot 2a:5:1",
+    "Rashi on Berakhot 2a:5:2",
+    "Rashi on Berakhot 2a:5:3",
+    "Rashi on Berakhot 2a:5:4",
+    "Rashi on Berakhot 2a:5:5",
+    "Rashi on Berakhot 2a:5:6",
+    "Rashi on Berakhot 2a:5:7",
+    "Rashi on Berakhot 2a:5:8",
+    "Rashi on Berakhot 2a:5:9",
+    "Rashi on Berakhot 2a:6:1",
+    "Rashi on Berakhot 2a:8:1",
+    "Rashi on Berakhot 2a:9:1",
+    "Rashi on Berakhot 2a:11:1"
+  ],
+  "model": "gpt-6-astra",
+  "pipeline_version": "0.5.0",
+  "created_at": "2026-12-02T21:11:01+00:00",
+  "topic": "The time limits for evening Shema, the protective midnight deadline, and the scriptural and editorial reasons for teaching evening before morning.",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 2a:1",
+      "kind": "mishnah",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "in_the_name_of": [],
+      "quote_aramaic": "מאימתי קורין את שמע בערבין משעה שהכהנים נכנסים לאכול בתרומתן",
+      "quote_en": "",
+      "summary": "The Mishnah asks when evening Shema begins and sets its opening at the priests’ entry to eat teruma.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 2a:1",
+      "kind": "mishnah",
+      "speaker": "Rabbi Eliezer",
+      "speaker_era": "tanna",
+      "in_the_name_of": [],
+      "quote_aramaic": "עד סוף האשמורה הראשונה דברי רבי אליעזר",
+      "quote_en": "",
+      "summary": "Rabbi Eliezer sets the endpoint at the end of the first watch.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 2a:2",
+      "kind": "mishnah",
+      "speaker": "the Rabbis",
+      "speaker_era": "tanna",
+      "in_the_name_of": [],
+      "quote_aramaic": "וחכמים אומרים עד חצות",
+      "quote_en": "",
+      "summary": "The Rabbis give midnight as the deadline for evening Shema.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 2a:3",
+      "kind": "mishnah",
+      "speaker": "Rabban Gamliel",
+      "speaker_era": "tanna",
+      "in_the_name_of": [],
+      "quote_aramaic": "רבן גמליאל אומר עד שיעלה עמוד השחר",
+      "quote_en": "",
+      "summary": "Rabban Gamliel allows evening Shema until dawn.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 2a:4",
+      "kind": "story",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "in_the_name_of": [],
+      "quote_aramaic": "מעשה ובאו בניו מבית המשתה אמרו לו לא קרינו את שמע",
+      "quote_en": "",
+      "summary": "Rabban Gamliel’s sons return from a wedding hall and report that they have not recited Shema.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 2a:4",
+      "kind": "answer",
+      "speaker": "Rabban Gamliel",
+      "speaker_era": "tanna",
+      "in_the_name_of": [],
+      "quote_aramaic": "אמר להם אם לא עלה עמוד השחר חייבין אתם לקרות",
+      "quote_en": "",
+      "summary": "Rabban Gamliel tells his sons that they remain obligated to recite if dawn has not arrived.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 2a:4",
+      "kind": "resolution",
+      "speaker": "Rabban Gamliel",
+      "speaker_era": "tanna",
+      "in_the_name_of": [],
+      "quote_aramaic": "ולא זו בלבד אמרו אלא כל מה שאמרו חכמים עד חצות מצותן עד שיעלה עמוד השחר",
+      "quote_en": "",
+      "summary": "Rabban Gamliel explains that the underlying time extends to dawn even where the Sages prescribe midnight.",
+      "responds_to": [
+        "M3",
+        "M4",
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 2a:5",
+      "kind": "support",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "in_the_name_of": [],
+      "quote_aramaic": "הקטר חלבים ואברים מצותן עד שיעלה עמוד השחר",
+      "quote_en": "",
+      "summary": "The Mishnah gives the burning of sacrificial fats and limbs as an instance of a mitzva whose time extends through the night.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 2a:5",
+      "kind": "support",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "in_the_name_of": [],
+      "quote_aramaic": "וכל הנאכלים ליום אחד מצותן עד שיעלה עמוד השחר",
+      "quote_en": "",
+      "summary": "Offerings allotted one day for consumption likewise have an underlying eating deadline of dawn.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 2a:5",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "in_the_name_of": [],
+      "quote_aramaic": "אם כן למה אמרו חכמים עד חצות",
+      "quote_en": "",
+      "summary": "The Mishnah asks why the Sages prescribed midnight when the underlying time lasts until dawn.",
+      "responds_to": [
+        "M7",
+        "M9"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 2a:5",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "in_the_name_of": [],
+      "quote_aramaic": "כדי להרחיק אדם מן העבירה:",
+      "quote_en": "",
+      "summary": "The midnight restriction is explained as a safeguard against transgression.",
+      "responds_to": [
+        "M10"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M12",
+      "segment_ref": "Rashi on Berakhot 2a:5:9",
+      "kind": "statement",
+      "speaker": "Rashi",
+      "speaker_era": "unknown",
+      "in_the_name_of": [],
+      "quote_aramaic": "והקטר חלבים דקתני הכא לא אמרו בו חכמים עד חצות כלל",
+      "quote_en": "",
+      "summary": "Rashi limits the midnight safeguard to Shema and eating sacred offerings, explaining that burning fats is included only to illustrate all-night validity.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M13",
+      "segment_ref": "Berakhot 2a:6",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "תנא היכא קאי דקתני מאימתי",
+      "quote_en": "",
+      "summary": "The Gemara asks where the tanna has established the obligation of Shema before asking about its time.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M14",
+      "segment_ref": "Berakhot 2a:7",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "ותו מאי שנא דתני בערבית ברישא לתני דשחרית ברישא",
+      "quote_en": "",
+      "summary": "The Gemara challenges the priority given to evening Shema and proposes teaching morning first.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M15",
+      "segment_ref": "Berakhot 2a:8",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "תנא אקרא קאי",
+      "quote_en": "",
+      "summary": "The Gemara answers that the tanna takes the obligation and ordering from Scripture.",
+      "responds_to": [
+        "M13",
+        "M14"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M16",
+      "segment_ref": "Berakhot 2a:8",
+      "kind": "verse",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "דכתיב בשכבך ובקומך",
+      "quote_en": "",
+      "summary": "The verse places lying down before rising, supplying the scriptural basis for the discussion.",
+      "responds_to": [],
+      "cites": [
+        "בשכבך ובקומך"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M17",
+      "segment_ref": "Berakhot 2a:8",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "והכי קתני זמן קריאת שמע דשכיבה אימת משעה שהכהנים נכנסין לאכול בתרומתן",
+      "quote_en": "",
+      "summary": "The Mishnah is recast as asking when the scripturally required Shema of lying down begins.",
+      "responds_to": [
+        "M13",
+        "M14"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M18",
+      "segment_ref": "Berakhot 2a:9",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "ואי בעית אימא יליף מברייתו של עולם",
+      "quote_en": "",
+      "summary": "An alternative explanation derives evening’s precedence specifically from the order of creation.",
+      "responds_to": [
+        "M14"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M19",
+      "segment_ref": "Berakhot 2a:9",
+      "kind": "verse",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "דכתיב ויהי ערב ויהי בקר יום אחד",
+      "quote_en": "",
+      "summary": "The creation verse supplies the sequence of evening followed by morning.",
+      "responds_to": [],
+      "cites": [
+        "ויהי ערב ויהי בקר יום אחד"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M20",
+      "segment_ref": "Berakhot 2a:10",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "אי הכי סיפא דקתני בשחר מברך שתים לפניה ואחת לאחריה בערב מברך שתים לפניה ושתים לאחריה לתני דערבית ברישא",
+      "quote_en": "",
+      "summary": "The Gemara challenges both explanations from the later Mishnah’s morning-first ordering of the blessings surrounding Shema.",
+      "responds_to": [
+        "M15",
+        "M17",
+        "M18"
+      ],
+      "cites": [
+        "the latter clause of the Mishnah"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M21",
+      "segment_ref": "Berakhot 2a:11",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "תנא פתח בערבית והדר תני בשחרית עד דקאי בשחרית פריש מילי דשחרית והדר פריש מילי דערבית:",
+      "quote_en": "",
+      "summary": "The Gemara concludes that the tanna begins with evening, proceeds to morning’s time, and then completes morning’s details before returning to evening’s details.",
+      "responds_to": [
+        "M20"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "When does evening Shema begin, and what endpoints do the named authorities give?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "How does the dawn endpoint relate to the Sages’ midnight safeguard, and which sacrificial acts illustrate each scope?",
+      "move_ids": [
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9",
+        "M10",
+        "M11",
+        "M12"
+      ]
+    },
+    {
+      "id": "T3",
+      "question": "What prior source establishes the obligation presupposed by the Mishnah’s opening question?",
+      "move_ids": [
+        "M13",
+        "M15",
+        "M16",
+        "M17"
+      ]
+    },
+    {
+      "id": "T4",
+      "question": "Why is evening taught first, and why does the later discussion of blessings instead begin with morning?",
+      "move_ids": [
+        "M14",
+        "M15",
+        "M16",
+        "M17",
+        "M18",
+        "M19",
+        "M20",
+        "M21"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "Does the underlying time for evening Shema end with the first watch or extend throughout the night?",
+      "positions": [
+        {
+          "holder": "Rabbi Eliezer",
+          "holder_era": "tanna",
+          "view": "The time ends at the end of the first watch. Rashi explains this as the first third of the night, after which it is no longer the time of lying down meant by beshokhbekha.",
+          "move_ids": [
+            "M2"
+          ]
+        },
+        {
+          "holder": "Rabban Gamliel",
+          "holder_era": "tanna",
+          "view": "The time extends until dawn. Rashi explains that the entire night is called the time of lying down.",
+          "move_ids": [
+            "M4",
+            "M6"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The passage does not decide between Rabbi Eliezer’s first-watch endpoint and Rabban Gamliel’s dawn endpoint. The explanation of midnight as a safeguard does not reconcile Rabbi Eliezer’s endpoint.",
+      "resolution_move_ids": [],
+      "distinction": ""
+    },
+    {
+      "id": "D2",
+      "question": "How does the Rabbis’ midnight deadline relate to Rabban Gamliel’s dawn deadline?",
+      "positions": [
+        {
+          "holder": "the Rabbis",
+          "holder_era": "tanna",
+          "view": "Evening Shema is to be recited until midnight.",
+          "move_ids": [
+            "M3"
+          ]
+        },
+        {
+          "holder": "Rabban Gamliel",
+          "holder_era": "tanna",
+          "view": "Evening Shema extends until dawn; even where the Sages say midnight, the underlying mitzva time extends until dawn.",
+          "move_ids": [
+            "M4",
+            "M6",
+            "M7"
+          ]
+        }
+      ],
+      "status": "reconciled_by_distinction",
+      "resolution": "Rabban Gamliel explains that the underlying mitzva time extends until dawn, and the Mishnah explains midnight as a safeguard against transgression. According to Rashi, this safeguard concerns Shema and eating sacred offerings, not burning fats and limbs. The passage thus reconciles the endpoints as to underlying validity without explicitly deciding any remaining difference over prescribing midnight.",
+      "resolution_move_ids": [
+        "M7",
+        "M10",
+        "M11",
+        "M12"
+      ],
+      "distinction": "Midnight is the protective deadline; dawn is the end of the underlying mitzva time. Burning fats and limbs illustrates all-night validity but, in Rashi’s reading, is not subject to the midnight safeguard."
+    }
+  ],
+  "terms": [
+    {
+      "term": "keriat shema",
+      "kind": "concept",
+      "aramaic": "קריאת שמע",
+      "meaning_here": "The recitation whose obligation is presupposed by the Mishnah and grounded in the scriptural command concerning lying down and rising; its evening timing is the central subject.",
+      "defined_by": null,
+      "move_ids": [
+        "M1",
+        "M15",
+        "M16",
+        "M17"
+      ]
+    },
+    {
+      "term": "teruma",
+      "kind": "concept",
+      "aramaic": "בתרומתן",
+      "meaning_here": "The priestly food whose permitted eating marks the opening time for evening Shema. Rashi identifies the priests as having become impure, immersed, and waited for the day to become night.",
+      "defined_by": "rashi",
+      "move_ids": [
+        "M1"
+      ]
+    },
+    {
+      "term": "ashmura rishona",
+      "kind": "concept",
+      "aramaic": "האשמורה הראשונה",
+      "meaning_here": "The first night watch, interpreted by Rashi as the first third of the night; its end is Rabbi Eliezer’s endpoint for evening Shema.",
+      "defined_by": "rashi",
+      "move_ids": [
+        "M2"
+      ]
+    },
+    {
+      "term": "zman shekhiva",
+      "kind": "concept",
+      "aramaic": "זמן שכיבה",
+      "meaning_here": "The time of lying down: Rashi explains Rabbi Eliezer as excluding the time after the first watch, whereas Rabban Gamliel regards the whole night as this time.",
+      "defined_by": "rashi",
+      "move_ids": [
+        "M2",
+        "M4",
+        "M16",
+        "M17"
+      ]
+    },
+    {
+      "term": "chatzot",
+      "kind": "concept",
+      "aramaic": "חצות",
+      "meaning_here": "Midnight, the Rabbis’ deadline, explained as a safeguard rather than the underlying end of the mitzva time.",
+      "defined_by": null,
+      "move_ids": [
+        "M3",
+        "M7",
+        "M10",
+        "M11"
+      ]
+    },
+    {
+      "term": "amud hashachar",
+      "kind": "concept",
+      "aramaic": "עמוד השחר",
+      "meaning_here": "Dawn, the endpoint given by Rabban Gamliel and the underlying endpoint for the nighttime mitzvot illustrated in the Mishnah.",
+      "defined_by": null,
+      "move_ids": [
+        "M4",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ]
+    },
+    {
+      "term": "harchakah min ha-aveirah",
+      "kind": "concept",
+      "aramaic": "להרחיק אדם מן העבירה",
+      "meaning_here": "The protective purpose of the midnight deadline. Rashi explains that it prevents eating sacred offerings after dawn and delaying Shema until its time has passed; it does not impose a midnight deadline on burning fats and limbs.",
+      "defined_by": "rashi",
+      "move_ids": [
+        "M10",
+        "M11",
+        "M12"
+      ]
+    },
+    {
+      "term": "hekter chalavim ve-evarim",
+      "kind": "concept",
+      "aramaic": "הקטר חלבים ואברים",
+      "meaning_here": "Burning sacrificial fats and limbs from offerings whose blood was sprinkled during the day. Rashi identifies fats from all offerings and limbs from burnt offerings, and treats this as an illustration of all-night validity, not of a midnight restriction.",
+      "defined_by": "rashi",
+      "move_ids": [
+        "M8",
+        "M12"
+      ]
+    },
+    {
+      "term": "i ba'it eima",
+      "kind": "formula",
+      "aramaic": "ואי בעית אימא",
+      "meaning_here": "Introduces creation’s evening-before-morning sequence as an alternative explanation specifically for teaching evening first, not an alternative source for the obligation to recite Shema.",
+      "defined_by": "rashi",
+      "move_ids": [
+        "M18",
+        "M19"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M6",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M4",
+        "M5"
+      ],
+      "explanation": "Rabban Gamliel applies his stated dawn endpoint to his sons' report: before dawn the obligation can still be fulfilled and remains binding.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "ukimta",
+      "premise_move_ids": [
+        "M3",
+        "M4",
+        "M6"
+      ],
+      "explanation": "The midnight prescription is distinguished from the underlying dawn endpoint. M11 explains its protective purpose; on Rashi's reading, M12 excludes burning fats from the midnight prescription.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": "Midnight is the protective deadline for Shema and eating sacred offerings, whereas their underlying time extends to dawn."
+    },
+    {
+      "move_id": "M8",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M7"
+      ],
+      "explanation": "The Mishnah establishes burning fats and limbs as an example of all-night validity. According to Rashi, this concerns offerings whose blood was sprinkled by day and does not establish that burning itself has a midnight safeguard.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M7"
+      ],
+      "explanation": "The Mishnah supplies offerings eaten for one day as another authoritative instance of an underlying dawn endpoint. Rashi explains that dawn brings leftover status, citing the thanksgiving offering and stating that the others are learned from it; the move itself presents the rule rather than spelling out that derivation.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M11",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M3",
+        "M7",
+        "M9",
+        "M10"
+      ],
+      "explanation": "The earlier deadline is justified as preventing transgression. Rashi explains the risks as eating sacred offerings after dawn and delaying Shema until its time has passed.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M12",
+      "kind": "ukimta",
+      "premise_move_ids": [
+        "M7",
+        "M8",
+        "M9",
+        "M10",
+        "M11"
+      ],
+      "explanation": "Rashi restricts the midnight safeguard to Shema and eating sacred offerings. Burning fats illustrates only all-night validity, not a midnight enactment; he also supports this with the Mishnah in Megillah quoted in the supplied commentary.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": "The midnight safeguard applies to Shema and eating sacred offerings, not burning fats and limbs, which remain valid throughout the night."
+    },
+    {
+      "move_id": "M14",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "The challenge demands a reason for placing evening before morning. It does not supply a scriptural counterproof or the explanation about daytime mitzvot found only in the gloss. M15 and M18 answer the demand.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M15",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M1",
+        "M13",
+        "M14"
+      ],
+      "explanation": "The answer locates the obligation presupposed by the Mishnah in Scripture, as Rashi explicitly explains. The verse quoted immediately afterward also supplies lying down before rising as the basis for the opening order; that later verse move is not listed as an earlier premise.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M17",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M1",
+        "M13",
+        "M14",
+        "M15",
+        "M16"
+      ],
+      "explanation": "The Mishnah's opening is read as asking the time of the already scripturally mandated recitation associated with lying down. This explains the presupposed obligation and evening-first presentation, without deriving the teruma timing from the verse itself.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M18",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M14"
+      ],
+      "explanation": "The alternative takes evening's precedence from the creation narrative's evening-before-morning sequence. Rashi limits this alternative to the ordering question, not the source of the obligation. M20's subsequent objection is answered by M21. The supporting verse appears in the later M19 and is therefore not listed as an earlier premise.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M20",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M15",
+        "M16",
+        "M17",
+        "M18",
+        "M19"
+      ],
+      "explanation": "The challenge tests the proposed evening-first rationale against the morning-first blessings clause quoted within this move. It argues that the rationale would appear to require evening first there too. M21 resolves the apparent inconsistency; this is not a standing contradiction between legal rulings.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M21",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M1",
+        "M20"
+      ],
+      "explanation": "The answer appeals to continuity of exposition: after beginning with evening and proceeding to the time of morning Shema, the tanna finishes morning's details before returning to evening. Rashi identifies the intervening morning topic specifically as its opening time. Thus the initial evening-first rationale need not govern every subsequent subsection.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 2a:1",
+      "target_ref": "Mishneh Torah, Reading the Shema 1:9",
+      "target_work": "Mishneh Torah, Reading the Shema",
+      "en": "When is the [proper] time for the recitation of Shema at night? The commandment [starts] from the time of the appearance of the stars [and continues] until midnight. A person who transgresses and delays fulfills his obligation if he recites [the Shema] before dawn. [The Sages established the limit] of midnight only in order to distance us from negligent wro…",
+      "he": "אֵיזֶה הוּא זְמַן קְרִיאַת שְׁמַע בַּלַּיְלָה. מִצְוָתָהּ מִשְּׁעַת יְצִיאַת הַכּוֹכָבִים עַד חֲצִי הַלַּיְלָה. וְאִם עָבַר וְאִחֵר וְקָרָא עַד שֶׁלֹּא עָלָה עַמּוּד הַשַּׁחַר יָצָא יְדֵי חוֹבָתוֹ שֶׁלֹּא אָמְרוּ עַד חֲצוֹת אֶלָּא כְּדֵי ל…",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 2a:1",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 18",
+      "target_work": "Sefer Mitzvot Gadol",
+      "he": "מצות עשה לקרות (א) ק״ש פעמים בכל יום שנ׳ ובשכבך ובקומך ודרשו ב״ה במסכת ברכות פ״ק [דף י״א] בשעה שבני אדם שוכבים וזהו בלילה ובשעה שבני אדם עומדים וזהו ביום ולאחר שגומר פסוק ראשון אומר ברוך שם כבוד מלכותו לעולם ועד ובפ׳ מקום שנהגו [דף ל״ו] מפ…",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 2a:1",
+      "target_ref": "Shulchan Arukh, Orach Chayim 235:1",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "he": "זְמַן קְרִיאַת שְׁמַע בַּלַּיְלָה מִשְּׁעַת יְצִיאַת שְׁלֹשָׁה כּוֹכָבִים קְטַנִּים, וְאִם הוּא יוֹם מְעֻנָּן יַמְתִּין עַד שֶׁיֵּצֵא הַסָפֵק מִלִּבּוֹ; וְאִם קְרָאָהּ קֹדֶם לָכֵן, חוֹזֵר וְקוֹרֵא אוֹתָהּ בְּלֹא בְּרָכוֹת; וְאִם הַצִּבּוּר…",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 2a:1",
+      "target_ref": "Tur, Orach Chayim 235",
+      "target_work": "Tur",
+      "en": "Laws of the Evening Prayer (Ma’ariv)",
+      "he": "הלכות תפלת ערבית וכשיגיע הלילה יתפלל תפלת ערבית ואינה חובה שלא נתקנה אלא כנגד איברים ופדרים של תמיד של בין הערבים שלא נתעכלו ביום שקרבין והולכין כל הלילה ומ\"מ מצוה איכא ואין לבטלה ורב אלפס כתב דהאידנא קבעוה חובה ואין לבטלה כלל וזמנה אחר ק\"…",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 2a:10",
+      "target_ref": "Mishneh Torah, Reading the Shema 1:5",
+      "target_work": "Mishneh Torah, Reading the Shema",
+      "en": "Blessings are recited before and after Kri'at Shema. In the day, one recites two blessings before it and one after it. At night, one recites two blessings before and two blessings after it.",
+      "he": "הַקּוֹרֵא קְרִיאַת שְׁמַע מְבָרֵךְ לְפָנֶיהָ וּלְאַחֲרֶיהָ. בַּיּוֹם מְבָרֵךְ שְׁתַּיִם לְפָנֶיהָ וְאַחַת לְאַחֲרֶיהָ. וּבַלַּיְלָה מְבָרֵךְ שְׁתַּיִם לְפָנֶיהָ וּשְׁתַּיִם לְאַחֲרֶיהָ:",
+      "move_ids": [
+        "M20"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 2a:10",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 19",
+      "target_work": "Sefer Mitzvot Gadol",
+      "he": "מצות עשה להתפלל (א) בכל יום שנ׳ ועבדתם את ה׳ אלקיכם ונאמר ולעבדו בכל לבבכם ובכל נפשכם ותניא בספרי [עקב] ובירושלמי דפרק תפלת השחר איזוהי עבודה שבלב הוי אומר זו תפלה ובפרק אין עומדין (ברכות דף ל״ג) אמר רבי אליעזר גדולה תפלה מכל הקרבנות שנא׳…",
+      "move_ids": [
+        "M20"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 2a:10",
+      "target_ref": "Shulchan Arukh, Orach Chayim 236:1",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "en": "In the evening, we make two blessings before the recitation of Shema, and two after it.",
+      "he": "בָּעֶרֶב מְבָרֵךְ שְׁתַּיִם לִפְנֵי קְרִיאַת שְׁמַע, וּשְׁתַּיִם לְאַחֲרֶיהָ.",
+      "move_ids": [
+        "M20"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 2a:10",
+      "target_ref": "Tur, Orach Chayim 236",
+      "target_work": "Tur",
+      "he": "בערב מברך שתים לפניה ושתים לאחריה ירושלמי רבי יוסי בר בון בשם ריב\"ל על שם שבע ביום הללתיך ר\"נ בשם רבי מנא אומר כל המקיים שבע ביום הללתיך כאילו קיים והגית בו יומם ולילה הראשונה אשר בדברו מעריב ערבים וכו' וחותמת ומבדיל בין יום ובין לילה בא\"י…",
+      "move_ids": [
+        "M20"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 2a:10",
+      "target_ref": "Tur, Orach Chayim 58",
+      "target_work": "Tur",
+      "he": "וקורין ק\"ש ומברכין שתים לפניה ואחת לאחריה ובערב שתים לפניה ושתים לאחריה וסמכום על פסוק (תהלים קי״ט) שבע ביום הללתיך על משפטי צדקך והוא שיגיע זמנה מאימתי זמנה משיראה חבירו הרגיל עמו קצת מרחוק ד\"א ויכירנו ונמשך עד סוף ג' שעות ומצוה מן המובחר…",
+      "move_ids": [
+        "M20"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 2a:10",
+      "target_ref": "Tur, Orach Chayim 9",
+      "target_work": "Tur",
+      "en": "9. All types of garments are under the obligation of tzitzit, and tzitzit of wool or flax fulfill (the obligation) for all types. But the rest of the types (of garments,) such as those of silk or cotton, do not fulfill the obligation unless the tzitzit will be of the tallit’s type. The Rambam wrote that it is required to make the tzitzit the color of the wo…",
+      "he": "כל מיני בגדים חייבין בציצית וציצית של צמר או של פשתים פוטר כל המינין אבל שאר מינין כגון של משי או צמר גפן אינן פוטרין אא\"כ יהא הציצית ממין הטלית: וכתב הרמב\"ם שצריך לעשות הציצית מצבע הטלית אם הוא אדום יעשה הציצית אדום ואם הוא ירוק יעשה הציצ…",
+      "move_ids": [
+        "M20"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 2a:2",
+      "target_ref": "Mishneh Torah, Reading the Shema 1:9",
+      "target_work": "Mishneh Torah, Reading the Shema",
+      "en": "When is the [proper] time for the recitation of Shema at night? The commandment [starts] from the time of the appearance of the stars [and continues] until midnight. A person who transgresses and delays fulfills his obligation if he recites [the Shema] before dawn. [The Sages established the limit] of midnight only in order to distance us from negligent wro…",
+      "he": "אֵיזֶה הוּא זְמַן קְרִיאַת שְׁמַע בַּלַּיְלָה. מִצְוָתָהּ מִשְּׁעַת יְצִיאַת הַכּוֹכָבִים עַד חֲצִי הַלַּיְלָה. וְאִם עָבַר וְאִחֵר וְקָרָא עַד שֶׁלֹּא עָלָה עַמּוּד הַשַּׁחַר יָצָא יְדֵי חוֹבָתוֹ שֶׁלֹּא אָמְרוּ עַד חֲצוֹת אֶלָּא כְּדֵי ל…",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 2a:2",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 18",
+      "target_work": "Sefer Mitzvot Gadol",
+      "he": "מצות עשה לקרות (א) ק״ש פעמים בכל יום שנ׳ ובשכבך ובקומך ודרשו ב״ה במסכת ברכות פ״ק [דף י״א] בשעה שבני אדם שוכבים וזהו בלילה ובשעה שבני אדם עומדים וזהו ביום ולאחר שגומר פסוק ראשון אומר ברוך שם כבוד מלכותו לעולם ועד ובפ׳ מקום שנהגו [דף ל״ו] מפ…",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 2a:2",
+      "target_ref": "Shulchan Arukh, Orach Chayim 235:3",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "he": "לְכַתְּחִלָּה צָרִיךְ לִקְרוֹת קְרִיאַת שְׁמַע מִיָּד בְּצֵאת הַכּוֹכָבִים, וּזְמַנָּהּ עַד חֲצִי הַלַּיְלָה; וְאִם עָבַר וְאִחֵר וְקָרָא עַד שֶׁלֹּא עָלָה עַמּוּד הַשַּׁחַר, יָצָא יְדֵי חוֹבָתוֹ.",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 2a:2",
+      "target_ref": "Tur, Orach Chayim 235",
+      "target_work": "Tur",
+      "en": "Laws of the Evening Prayer (Ma’ariv)",
+      "he": "הלכות תפלת ערבית וכשיגיע הלילה יתפלל תפלת ערבית ואינה חובה שלא נתקנה אלא כנגד איברים ופדרים של תמיד של בין הערבים שלא נתעכלו ביום שקרבין והולכין כל הלילה ומ\"מ מצוה איכא ואין לבטלה ורב אלפס כתב דהאידנא קבעוה חובה ואין לבטלה כלל וזמנה אחר ק\"…",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 2a:3",
+      "target_ref": "Mishneh Torah, Reading the Shema 1:9",
+      "target_work": "Mishneh Torah, Reading the Shema",
+      "en": "When is the [proper] time for the recitation of Shema at night? The commandment [starts] from the time of the appearance of the stars [and continues] until midnight. A person who transgresses and delays fulfills his obligation if he recites [the Shema] before dawn. [The Sages established the limit] of midnight only in order to distance us from negligent wro…",
+      "he": "אֵיזֶה הוּא זְמַן קְרִיאַת שְׁמַע בַּלַּיְלָה. מִצְוָתָהּ מִשְּׁעַת יְצִיאַת הַכּוֹכָבִים עַד חֲצִי הַלַּיְלָה. וְאִם עָבַר וְאִחֵר וְקָרָא עַד שֶׁלֹּא עָלָה עַמּוּד הַשַּׁחַר יָצָא יְדֵי חוֹבָתוֹ שֶׁלֹּא אָמְרוּ עַד חֲצוֹת אֶלָּא כְּדֵי ל…",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 2a:3",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 18",
+      "target_work": "Sefer Mitzvot Gadol",
+      "he": "מצות עשה לקרות (א) ק״ש פעמים בכל יום שנ׳ ובשכבך ובקומך ודרשו ב״ה במסכת ברכות פ״ק [דף י״א] בשעה שבני אדם שוכבים וזהו בלילה ובשעה שבני אדם עומדים וזהו ביום ולאחר שגומר פסוק ראשון אומר ברוך שם כבוד מלכותו לעולם ועד ובפ׳ מקום שנהגו [דף ל״ו] מפ…",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 2a:3",
+      "target_ref": "Shulchan Arukh, Orach Chayim 235:3",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "he": "לְכַתְּחִלָּה צָרִיךְ לִקְרוֹת קְרִיאַת שְׁמַע מִיָּד בְּצֵאת הַכּוֹכָבִים, וּזְמַנָּהּ עַד חֲצִי הַלַּיְלָה; וְאִם עָבַר וְאִחֵר וְקָרָא עַד שֶׁלֹּא עָלָה עַמּוּד הַשַּׁחַר, יָצָא יְדֵי חוֹבָתוֹ.",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 2a:3",
+      "target_ref": "Tur, Orach Chayim 235",
+      "target_work": "Tur",
+      "en": "Laws of the Evening Prayer (Ma’ariv)",
+      "he": "הלכות תפלת ערבית וכשיגיע הלילה יתפלל תפלת ערבית ואינה חובה שלא נתקנה אלא כנגד איברים ופדרים של תמיד של בין הערבים שלא נתעכלו ביום שקרבין והולכין כל הלילה ומ\"מ מצוה איכא ואין לבטלה ורב אלפס כתב דהאידנא קבעוה חובה ואין לבטלה כלל וזמנה אחר ק\"…",
+      "move_ids": [
+        "M4"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 2a:5",
+      "target_ref": "Mishneh Torah, Sacrificial Procedure 10:8",
+      "target_work": "Mishneh Torah, Sacrificial Procedure",
+      "en": "According to Scriptural Law, all of these [sacrifices] that may be eaten on the day [of their sacrifice] and the [following] night may be eaten until dawn. In order to separate a person from sin, our Sages said that they may only be eaten until midnight.",
+      "he": "כָּל אֵלּוּ הַנֶּאֱכָלִין לְיוֹם וְלַיְלָה דִּין תּוֹרָה שֶׁהֵן נֶאֱכָלִין עַד שֶׁיַּעֲלֶה עַמּוּד הַשַּׁחַר וּכְדֵי לְהַרְחִיק מִן הָעֲבֵרָה אָמְרוּ חֲכָמִים שֶׁאֵין נֶאֱכָלִין אֶלָּא עַד חֲצוֹת הַלַּיְלָה:",
+      "move_ids": [
+        "M8",
+        "M9",
+        "M10",
+        "M11"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 2a:5",
+      "target_ref": "Mishneh Torah, Sacrificial Procedure 4:2",
+      "target_work": "Mishneh Torah, Sacrificial Procedure",
+      "en": "As long as the elements that cause a sacrifice to be permitted were offered during the day, [the other elements of] the sacrifice may be offered on the altar throughout the night. What is implied? When the blood of sacrifices was sprinkled during the day, their eimorim may be offered on the fire of the altar at night until dawn. Similarly, the limbs of the…",
+      "he": "כָּל שֶׁקָּרְבוּ מַתִּירָיו בַּיּוֹם מַעֲלִין אוֹתוֹ עַל הַמִּזְבֵּחַ כָּל הַלַּיְלָה. כֵּיצַד. זְבָחִים שֶׁנִּזְרַק דָּמָם בַּיּוֹם מַקְטִירִין אֵימוּרֵיהֶן בַּלַּיְלָה עַד שֶׁיַּעֲלֶה עַמּוּד הַשַּׁחַר. וְכֵן אֵיבְרֵי הָעוֹלוֹת מַקְטִירִ…",
+      "move_ids": [
+        "M8",
+        "M9",
+        "M10",
+        "M11"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 2a:5",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 183",
+      "target_work": "Sefer Mitzvot Gadol",
+      "he": "מצות עשה לעשות (א) השלמים כמשפטן שנאמר בפרשה ויקרא ואם זבח שלמים קרבנו אם מן הבקר הוא מקריב אם זכר אם נקבה תמים יקריבנו לפני ה׳ וסמך ידו על ראש קרבנו ושחטו פתח אהל מועד וזרקו בני אהרן את הדם על המזבח סביב והקריב מזבח השלמים אשה לה׳ את החלב…",
+      "move_ids": [
+        "M8",
+        "M9",
+        "M10",
+        "M11"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "The passage asks when evening Shema begins and ends, and why the Mishnah teaches evening before morning: it begins when priests enter to eat teruma, while Rabbi Eliezer ends its time at the first watch, the Rabbis at midnight, and Rabban Gamliel at dawn. Rabban Gamliel’s response to his sons and the Mishnah’s safeguard explanation distinguish midnight’s protective deadline from underlying validity until dawn, without resolving Rabbi Eliezer’s competing endpoint. According to Rashi, that safeguard applies to Shema and eating sacred offerings, whereas burning fats and limbs illustrates all-night validity without a midnight restriction. The Gemara grounds the presupposed obligation and evening-first order in the verse’s sequence of lying down and rising, alternatively explains evening’s precedence through creation, and concludes that the later morning-first blessings discussion reflects continuity of exposition rather than an inconsistent ordering principle. The supplied codifier texts preserve the midnight/dawn distinction for Shema (Mishneh Torah, Reading the Shema 1:9; Shulchan Arukh, Orach Chayim 235:3), specify its beginning by stars appearing (Shulchan Arukh 235:1 specifies three small stars), and distinguish the protective eating deadline from all-night altar burning (Mishneh Torah, Sacrificial Procedure 10:8; 4:2). They also codify two blessings before and one after morning Shema, versus two before and two after evening Shema (Mishneh Torah, Reading the Shema 1:5; Tur, Orach Chayim 58), with the evening count also stated in Shulchan Arukh, Orach Chayim 236:1 and Tur, Orach Chayim 236.",
+    "open_questions": [
+      "The passage does not decide between Rabbi Eliezer’s first-watch endpoint and the underlying dawn endpoint: how is that disagreement ultimately resolved?",
+      "Once midnight and dawn are distinguished as safeguard and underlying endpoint, what remaining difference, if any, separates the Rabbis from Rabban Gamliel regarding prescribing midnight?",
+      "Why is the opening time expressed through priests eating teruma, and how precisely does that marker relate to the codifiers’ star-based formulations? The analyzed moves do not develop that connection."
+    ],
+    "reading_notes": [
+      "Rashi’s reading makes the first watch the first third of the night and relates the endpoint disagreement to the scope of the scriptural time of lying down: an initial period for Rabbi Eliezer versus the entire night for Rabban Gamliel. These are commentary-based explanations, not additional statements attributed to the sages.",
+      "The exclusion of burning fats and limbs from the midnight safeguard is specifically Rashi’s scope distinction (Rashi on Berakhot 2a:5:9). Their inclusion among all-night activities should not be read as establishing a midnight restriction on every listed activity.",
+      "According to Rashi, the creation-based alternative answers only why evening comes first; it does not replace the scriptural source of the Shema obligation. Neither explanation derives the priests’ teruma timing from the cited verse.",
+      "The final answer is editorial: after discussing evening and then morning’s opening time, the tanna finishes morning’s details before returning to evening. It reconciles the order of presentation rather than adjudicating the endpoint dispute.",
+      "The explanatory claim that daytime mitzvot would motivate teaching morning first belongs to the gloss, not to the Gemara’s stated challenge. Likewise, describing the sons’ gathering specifically as a wedding should not carry argumentative weight.",
+      "The codification excerpts are sometimes truncated or only tangentially relevant. Sefer Mitzvot Gadol, Positive Commandments 18 explicitly states twice-daily Shema, but its supplied excerpt does not settle the endpoints; the supplied Tur, Orach Chayim 235 excerpt concerns evening prayer rather than showing its Shema deadline ruling. Sefer Mitzvot Gadol 19 and 183 and Tur, Orach Chayim 9 do not provide explicit rulings on the passage’s timing or blessing-count questions in the excerpts supplied."
+    ]
+  },
+  "verification": {
+    "moves": 21,
+    "verified": 21,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": null,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 6311,
+        "output": 2117,
+        "calls": 1,
+        "seconds": 44.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 9228,
+        "output": 1209,
+        "calls": 1,
+        "seconds": 26.4
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 9452,
+        "output": 1102,
+        "calls": 1,
+        "seconds": 29.6
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 10973,
+        "output": 842,
+        "calls": 1,
+        "seconds": 26.7
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 21,
+    "verified_moves": 21,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": null,
+    "segment_coverage": 1.0,
+    "disputes": 2,
+    "inferences": 12,
+    "tokens_in": 35964,
+    "tokens_out": 5270,
+    "calls": 4,
+    "seconds": 100.8
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  },
+  "run": {
+    "llm": {
+      "base_url": "http://127.0.0.1:8317/v1",
+      "model": "gpt-6-astra",
+      "tool_choice": "forced",
+      "temperature": 0.0,
+      "max_tokens": 32000,
+      "max_tokens_field": "max_tokens"
+    },
+    "pipeline_version": "0.5.0",
+    "prompts_sha": "dc89ccde8b5089dc",
+    "git": {
+      "commit": "f73acd44ecc5ac95737291b33a3b3fbe02d1dc11",
+      "dirty": false
+    }
+  }
+}
