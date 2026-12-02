@@ -1,0 +1,92 @@
+{
+  "manifest": {
+    "kind": "agent",
+    "at": "2026-12-03T00:13:44+0200",
+    "git": {
+      "commit": "15ea978fd7b87c1d798b1978f9ac161befebbf06",
+      "dirty": true
+    },
+    "python": "3.11.15",
+    "platform": "macOS-26.5.2-arm64-arm-64bit",
+    "packages": {
+      "psycopg": "3.3.6",
+      "httpx": "0.28.1",
+      "pydantic": "2.14.1",
+      "numpy": "2.4.6",
+      "onnxruntime": "1.31.0",
+      "tokenizers": "0.23.3",
+      "huggingface_hub": "2.2.0",
+      "mcp": "1.30.0"
+    },
+    "dataset": {
+      "id": 2,
+      "loaded_at": "2026-10-14 15:07:41.719460+00:00",
+      "subset": "berakhot",
+      "license_policy": "demo",
+      "loader_version": "0.1.0",
+      "export_updated": "2026-10-01T03:43:58.193Z",
+      "row_counts": {
+        "edges": 52491,
+        "nodes": 42306,
+        "works": 242,
+        "claims": 0,
+        "segments": 39734,
+        "versions": 485,
+        "node_aliases": 3657
+      }
+    },
+    "embedding_models": [],
+    "llm": {
+      "base_url": "http://127.0.0.1:8317/v1",
+      "model": "gpt-6-astra",
+      "tool_choice": "forced",
+      "temperature": 0.0,
+      "max_tokens": 32000,
+      "max_tokens_field": "max_tokens"
+    },
+    "params": {
+      "refs": [
+        "Berakhot 2a:1-11"
+      ],
+      "out": "/Users/swan/Documents/chavruta/content/sugyot",
+      "force": false,
+      "whole": true,
+      "by_amud": false,
+      "plans": null,
+      "jobs": 1,
+      "max_segments": 80,
+      "dry_run": false,
+      "split_only": false,
+      "lens": "tosafot",
+      "check": false,
+      "database_url": null
+    }
+  },
+  "label": "gpt-6-astra",
+  "results": {
+    "passages": 1,
+    "failed": 0,
+    "moves": 44,
+    "verified_moves": 44,
+    "tokens_in": 56922,
+    "tokens_out": 10127,
+    "pipeline_version": "0.5.0",
+    "prompts_sha": "dc89ccde8b5089dc",
+    "passages_run": {
+      "Berakhot 2a:1-11": {
+        "moves": 44,
+        "verified_moves": 44,
+        "aramaic_quote_pass": 1.0,
+        "english_quote_pass": null,
+        "segment_coverage": 1.0,
+        "disputes": 5,
+        "inferences": 33,
+        "tokens_in": 56922,
+        "tokens_out": 10127,
+        "calls": 4,
+        "seconds": 188.0
+      }
+    },
+    "failed_passages": {}
+  }
+}
