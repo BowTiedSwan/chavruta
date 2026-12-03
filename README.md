@@ -140,6 +140,8 @@ chavruta/embedders.py        embedding models (bge-m3 over HTTP, Meivin over loc
 chavruta/runs.py             run log: manifest + results per run in runs/, list and compare
 chavruta/eval/ground_truth.py   ein mishpat / mesorat hashas eval sets from the loaded edges
 chavruta/eval/retrieval.py   fts / vector / rrf scored on those sets
+chavruta/eval/extraction.py  extraction eval against hand-mapped gold sugyot + inter-annotator agreement
+eval/gold/                   hand-mapped Berakhot Ch. 1 gold sugyot for extraction eval
 chavruta/server/             MCP server: app (transport, auth, REST shim), queries, graph
 chavruta/agent/              chavruta pipeline: contracts, LLM client, prompts, split, verify, pipeline, CLI
 chavruta/terms.py            concept normalization and topic hierarchy -> content/terms.json
@@ -402,8 +404,35 @@ readings), and `node_claims(node_id)` (what an authority, term or dispute takes 
 sugyot, including per-authority term definitions). `search_nodes` finds them, and `passage_graph`
 accepts `sugya:`, `dispute:` and `term:` roots (and expands hubs across all node prefixes).
 
+### Extraction eval
+
+Ten Berakhot Chapter 1 sugyot (69 segments, covering Mishnah disputes, *kal vachomer*, *gezeirah
+shavah*, *ukimta*, and zero-dispute/aggadic passages) live in `eval/gold/` (`status: "draft"`
+until human-reviewed). `chavruta.eval.extraction` scores trace directories against the gold set,
+re-runs symbolic `verify_inferences` checks, logs results to `runs/`, and supports pairwise
+inter-annotator agreement (`--iaa DIR_A DIR_B`).
+
+```bash
+.venv/bin/python -m chavruta.eval.extraction --check-gold
+.venv/bin/python -m chavruta.eval.extraction --label opus-v03-baseline
+.venv/bin/python -m chavruta.eval.extraction --traces content/runs/gold-v05 --label gpt6-v05
+.venv/bin/python -m chavruta.runs compare opus-v03-baseline gpt6-v05
+```
+
+| run | model / pipeline | quote | symbolic middot | move F1 (R) | speaker F1 (R) | dispute F1 (st) | formal middot R | concepts R | tokens (in / out) |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| `opus-v03-baseline` | `claude-opus-5-5` / `0.3.0` | 1.000 | 0.780 | 0.761 (0.814) | 0.674 (0.721) | 0.471 (1.000) | 0.800 | 0.640 | 248k / 81k |
+| `gpt6-v05` | `gpt-6-astra` / `0.5.0` | 1.000 | **1.000** | 0.563 (0.756) | 0.571 (**0.767**) | 0.429 (1.000) | 0.800 | **0.840** | 188k / 32k |
+
+Pipeline `0.5.0` lifts symbolic middot verification from 0.78 to 1.00, lifts concept recall from
+0.64 to 0.84, and eliminates false-positive single-holder disputes on all 4 zero-dispute sugyot;
+`gpt-6-astra` splits passages more finely (145 predicted moves vs. 86 gold / 98 Opus), lowering
+move precision while improving speaker and inference recall at 60% fewer output tokens.
+
 ## Next
 
-1. A gold set of hand-mapped sugyot and a scorer for the pipeline.
-2. Front end (trimmed mor-archive-fe): search, text reader with links, chavruta chat over
+1. Human-review the 10 draft gold sugyot in `eval/gold/` (and add a second annotator pass with
+   `--iaa`), then run the `Meivin-Embed-0.1` benchmark once access is approved.
+2. Sefaria curated topic ontology import (`is-a` / `displays-under` hierarchy + authority links).
+3. Front end (trimmed mor-archive-fe): search, text reader with links, chavruta chat over
    this MCP server.

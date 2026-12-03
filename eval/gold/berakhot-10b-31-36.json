@@ -1,0 +1,35 @@
+{
+  "ref": "Berakhot 10b:31-36",
+  "lens": "gemara",
+  "segments": [
+    "Berakhot 10b:31", "Berakhot 10b:32", "Berakhot 10b:33",
+    "Berakhot 10b:34", "Berakhot 10b:35", "Berakhot 10b:36"
+  ],
+  "annotator": "primary-text-v1",
+  "status": "draft",
+  "notes": "Reciting Shema after three hours: explicit teyuvta (refutation) of Rav Chisda's first version, alternative version supported by baraita, Rabbi Mani's inference.",
+  "expected_moves": [
+    {"segment_ref": "Berakhot 10b:31", "kind": "mishnah", "speaker": "Rabbi Yehoshua"},
+    {"segment_ref": "Berakhot 10b:31", "kind": "resolution", "speaker": "Rav Yehuda"},
+    {"segment_ref": "Berakhot 10b:32", "kind": "mishnah", "speaker": "stam"},
+    {"segment_ref": "Berakhot 10b:33", "kind": "statement", "speaker": "Rav Chisda"},
+    {"segment_ref": "Berakhot 10b:34", "kind": "challenge", "speaker": "stam"},
+    {"segment_ref": "Berakhot 10b:34", "kind": "refutation", "speaker": "stam"},
+    {"segment_ref": "Berakhot 10b:35", "kind": "statement", "speaker": "Rav Chisda"},
+    {"segment_ref": "Berakhot 10b:35", "kind": "support", "speaker": "stam"},
+    {"segment_ref": "Berakhot 10b:36", "kind": "statement", "speaker": "Rabbi Mani"}
+  ],
+  "expected_disputes": [
+    {
+      "holders": ["Rav Chisda", "stam"],
+      "status": "resolved",
+      "topic": "Whether one who recites morning Shema after three hours still recites its blessings"
+    }
+  ],
+  "expected_inferences": [
+    {"segment_ref": "Berakhot 10b:34", "kind": "contradiction_between_sources"},
+    {"segment_ref": "Berakhot 10b:35", "kind": "from_authoritative_source"},
+    {"segment_ref": "Berakhot 10b:36", "kind": "sevara"}
+  ],
+  "expected_concepts": ["yotzer or", "berakhot", "keriat shema"]
+}

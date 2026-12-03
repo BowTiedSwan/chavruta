@@ -1,0 +1,632 @@
+{
+  "ref": "Berakhot 10b:31-36",
+  "lens": "gemara",
+  "segments": [
+    "Berakhot 10b:31",
+    "Berakhot 10b:32",
+    "Berakhot 10b:33",
+    "Berakhot 10b:34",
+    "Berakhot 10b:35",
+    "Berakhot 10b:36"
+  ],
+  "model": "gpt-6-astra",
+  "pipeline_version": "0.5.0",
+  "created_at": "2026-12-02T22:24:00+00:00",
+  "topic": "The time limit for morning Shema, blessings after that time, and the superiority of reciting Shema at its proper time.",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 10b:31",
+      "kind": "mishnah",
+      "speaker": "Rabbi Yehoshua",
+      "speaker_era": "tanna",
+      "in_the_name_of": [],
+      "quote_aramaic": "רבי יהושע אומר עד שלש שעות",
+      "quote_en": "",
+      "summary": "Rabbi Yehoshua sets the time limit at three hours.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 10b:31",
+      "kind": "statement",
+      "speaker": "Rav Yehuda",
+      "speaker_era": "amora",
+      "in_the_name_of": [
+        "Shmuel"
+      ],
+      "quote_aramaic": "אמר רב יהודה אמר שמואל הלכה כרבי יהושע",
+      "quote_en": "",
+      "summary": "Rav Yehuda transmits Shmuel's ruling in accordance with Rabbi Yehoshua.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 10b:32",
+      "kind": "mishnah",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "in_the_name_of": [],
+      "quote_aramaic": "הקורא מכאן ואילך לא הפסיד:",
+      "quote_en": "",
+      "summary": "The Mishnah states that one who recites after this time loses nothing.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 10b:33",
+      "kind": "statement",
+      "speaker": "Rav Ḥisda",
+      "speaker_era": "amora",
+      "in_the_name_of": [
+        "Mar Ukva"
+      ],
+      "quote_aramaic": "אמר רב חסדא אמר מר עוקבא ובלבד שלא יאמר יוצר אור",
+      "quote_en": "",
+      "summary": "Rav Ḥisda transmits Mar Ukva's qualification that the late reciter must not say the blessing Who forms light.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 10b:34",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "מיתיבי הקורא מכאן ואילך לא הפסיד כאדם שהוא קורא בתורה אבל מברך הוא שתים לפניה ואחת לאחריה",
+      "quote_en": "",
+      "summary": "A baraita challenges the restriction by explicitly allowing the late reciter two blessings before Shema and one after it.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [
+        "baraita"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 10b:34",
+      "kind": "refutation",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "תיובתא דרב חסדא תיובתא",
+      "quote_en": "",
+      "summary": "The Gemara declares Rav Ḥisda's restrictive teaching refuted.",
+      "responds_to": [
+        "M4",
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 10b:35",
+      "kind": "question",
+      "speaker": "Rav Ḥisda",
+      "speaker_era": "amora",
+      "in_the_name_of": [
+        "Mar Ukva"
+      ],
+      "quote_aramaic": "איכא דאמרי אמר רב חסדא אמר מר עוקבא מאי לא הפסיד",
+      "quote_en": "",
+      "summary": "An alternative report of Rav Ḥisda's transmission asks what the Mishnah means by losing nothing.",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 10b:35",
+      "kind": "answer",
+      "speaker": "Rav Ḥisda",
+      "speaker_era": "amora",
+      "in_the_name_of": [
+        "Mar Ukva"
+      ],
+      "quote_aramaic": "שלא הפסיד ברכות",
+      "quote_en": "",
+      "summary": "In this alternative report, Mar Ukva explains that the late reciter retains the blessings.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 10b:35",
+      "kind": "support",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "תניא נמי הכי הקורא מכאן ואילך לא הפסיד כאדם שקורא בתורה אבל מברך הוא שתים לפניה ואחת לאחריה",
+      "quote_en": "",
+      "summary": "The baraita allowing two blessings before and one after Shema supports the alternative report.",
+      "responds_to": [
+        "M8"
+      ],
+      "cites": [
+        "baraita"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 10b:36",
+      "kind": "statement",
+      "speaker": "Rabbi Mani",
+      "speaker_era": "amora",
+      "in_the_name_of": [],
+      "quote_aramaic": "אמר רבי מני גדול הקורא קריאת שמע בעונתה יותר מהעוסק בתורה",
+      "quote_en": "",
+      "summary": "Rabbi Mani states that reciting Shema at its proper time is greater than engaging in Torah study.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 10b:36",
+      "kind": "support",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "מדקתני הקורא מכאן ואילך לא הפסיד כאדם הקורא בתורה מכלל דקורא בעונתה עדיף:",
+      "quote_en": "",
+      "summary": "The Mishnah's comparison of late recitation to Torah reading supplies an inference that timely recitation is superior.",
+      "responds_to": [
+        "M10"
+      ],
+      "cites": [
+        "the Mishnah"
+      ],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "What is the time limit for morning Shema?",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "Does reciting Shema after its time preserve the accompanying blessings?",
+      "move_ids": [
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ]
+    },
+    {
+      "id": "T3",
+      "question": "How does timely Shema compare with Torah study?",
+      "move_ids": [
+        "M10",
+        "M11"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "May one reciting Shema after the three-hour limit recite its accompanying blessings?",
+      "positions": [
+        {
+          "holder": "Rav Ḥisda",
+          "holder_era": "amora",
+          "view": "In the first report, transmitting Mar Ukva, the late reciter must not say Who forms light.",
+          "move_ids": [
+            "M4"
+          ]
+        },
+        {
+          "holder": "stam",
+          "holder_era": "tanna",
+          "view": "The baraita states that the late reciter recites two blessings beforehand and one thereafter.",
+          "move_ids": [
+            "M5",
+            "M9"
+          ]
+        }
+      ],
+      "status": "resolved",
+      "resolution": "The Gemara explicitly refutes Rav Ḥisda's restrictive report. It then gives an alternative report of his transmission from Mar Ukva that the late reciter does not lose the blessings, supported by the baraita. The two reports are not presented as different sages' positions.",
+      "resolution_move_ids": [
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "keriat shema",
+      "kind": "concept",
+      "aramaic": "קריאת שמע",
+      "meaning_here": "The recitation whose time limit is three hours according to Rabbi Yehoshua; Rabbi Mani ranks its timely performance above engaging in Torah study.",
+      "defined_by": null,
+      "move_ids": [
+        "M1",
+        "M2",
+        "M10",
+        "M11"
+      ]
+    },
+    {
+      "term": "yotzer or",
+      "kind": "concept",
+      "aramaic": "יוצר אור",
+      "meaning_here": "The blessing Who forms light, which the first report of Rav Ḥisda's transmission excludes from late recitation; that restriction is refuted.",
+      "defined_by": null,
+      "move_ids": [
+        "M4",
+        "M5",
+        "M6"
+      ]
+    },
+    {
+      "term": "berakhot",
+      "kind": "concept",
+      "aramaic": "ברכות",
+      "meaning_here": "The blessings accompanying Shema, specified by the baraita as two before and one after; the alternative report explains that these are not lost through late recitation.",
+      "defined_by": null,
+      "move_ids": [
+        "M5",
+        "M8",
+        "M9"
+      ]
+    },
+    {
+      "term": "teyuvta",
+      "kind": "formula",
+      "aramaic": "תיובתא",
+      "meaning_here": "The explicit refutation of Rav Ḥisda's restrictive report by the baraita.",
+      "defined_by": null,
+      "move_ids": [
+        "M6"
+      ]
+    },
+    {
+      "term": "ikka de'amrei",
+      "kind": "formula",
+      "aramaic": "איכא דאמרי",
+      "meaning_here": "Introduces an alternative report of Rav Ḥisda's transmission from Mar Ukva, preserving rather than excluding the blessings.",
+      "defined_by": null,
+      "move_ids": [
+        "M7",
+        "M8"
+      ]
+    },
+    {
+      "term": "tanya nami hakhi",
+      "kind": "formula",
+      "aramaic": "תניא נמי הכי",
+      "meaning_here": "Introduces the baraita as corroboration of the alternative report permitting the accompanying blessings.",
+      "defined_by": null,
+      "move_ids": [
+        "M9"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M2",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "Rav Yehuda transmits Shmuel's adoption of Rabbi Yehoshua's three-hour limit. This establishes the position by transmitted authority, without supplying an independent derivation.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "ukimta",
+      "premise_move_ids": [
+        "M3"
+      ],
+      "explanation": "Rav Ḥisda, transmitting Mar Ukva, restricts the Mishnah's assurance to recitation without Who forms light. M5 objects from a baraita expressly retaining the blessings, and M6 conclusively rejects this restriction. The alternative report does not rescue this version.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": "The Mishnah's late reciter loses nothing only provided he does not recite Who forms light."
+    },
+    {
+      "move_id": "M5",
+      "kind": "contradiction_between_sources",
+      "premise_move_ids": [
+        "M4"
+      ],
+      "explanation": "The cited baraita explicitly permits two blessings before late Shema and one afterward, contradicting the restriction transmitted by Rav Ḥisda. M6 accepts this objection.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M4",
+        "M5"
+      ],
+      "explanation": "The Gemara treats the baraita supplied in M5 as a conclusive refutation of Rav Ḥisda's restrictive report; no case distinction is offered to preserve that report.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M8",
+      "kind": "other",
+      "premise_move_ids": [
+        "M3",
+        "M7"
+      ],
+      "explanation": "In the alternative transmission, Rav Ḥisda explains 'loses nothing' as retaining the blessings. This is an interpretation of the Mishnah's wording, not a restriction reconciling the rejected version with the baraita. M9 expressly supports it.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M8"
+      ],
+      "explanation": "The baraita quoted within this move explicitly retains two blessings before late Shema and one afterward, corroborating the alternative interpretation in M8.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M10",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M3",
+        "M5"
+      ],
+      "explanation": "Rabbi Mani states the superiority of timely Shema over Torah study. Its textual rationale is supplied in M11: the comparison of late Shema with Torah reading implies an advantage for timely recitation. The comparison already appears in the baraita quoted in M5; M11 explicitly grounds the inference in the Mishnah. This is an inference from contrast, not a kal vaḥomer.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M11",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M3",
+        "M10"
+      ],
+      "explanation": "The move quotes the Mishnah's comparison of late recitation to Torah reading and infers that recitation at its appointed time is superior. The inference depends on the contrast between timely and late recitation, rather than an explicit statement of superiority in the source. The passage accepts it without objection.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 10b:31",
+      "target_ref": "Mishneh Torah, Reading the Shema 1:11",
+      "target_work": "Mishneh Torah, Reading the Shema",
+      "en": "When is the proper time [for the recitation of the Shema] during the day? The commandment is that one should start to read before sunrise in order to conclude and recite the last blessing with the sunrise. This measure [of time] is one-tenth of an hour before the sun rises. A person who delays and reads the Shema after the sun rises fulfills his obligation,…",
+      "he": "וְאֵי זֶה הוּא זְמַנָּה בַּיּוֹם. מִצְוָתָהּ שֶׁיַּתְחִיל לִקְרוֹת קֹדֶם הָנֵץ הַחַמָּה כְּדֵי שֶׁיִּגְמֹר לִקְרוֹת וּלְבָרֵךְ בְּרָכָה אַחֲרוֹנָה עִם הָנֵץ הַחַמָּה. וְשִׁעוּר זֶה כְּמוֹ [עִשּׂוּר] שָׁעָה קֹדֶם שֶׁתַּעֲלֶה הַשֶּׁמֶשׁ. וְא…",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 10b:31",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 18",
+      "target_work": "Sefer Mitzvot Gadol",
+      "he": "מצות עשה לקרות (א) ק״ש פעמים בכל יום שנ׳ ובשכבך ובקומך ודרשו ב״ה במסכת ברכות פ״ק [דף י״א] בשעה שבני אדם שוכבים וזהו בלילה ובשעה שבני אדם עומדים וזהו ביום ולאחר שגומר פסוק ראשון אומר ברוך שם כבוד מלכותו לעולם ועד ובפ׳ מקום שנהגו [דף ל״ו] מפ…",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 10b:31",
+      "target_ref": "Shulchan Arukh, Orach Chayim 58:1",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "en": "The time of reciting the morning Shema is from when one can see a slightly familiar friend at a distance of four amos and can recognize him. It continues until the end of three [halachic] hours, which is a fourth of the day[light]. The most ideal fulfillment of the mitzvah is to read it like the \"vatikim\" (students; and Rashi: people who are humble and love…",
+      "he": "זְמַן קְרִיאַת שְׁמַע שֶׁל שַׁחֲרִית, מִשֶּׁיִּרְאֶה אֶת חֲבֵרוֹ הָרָגִיל עִמּוֹ קְצָת בְּרִחוּק ד' אַמּוֹת, וְיַכִּירֶנּוּ, וְנִמְשָׁךְ זְמַנָּהּ עַד סוֹף ג' שָׁעוֹת שֶׁהוּא רְבִיעַ הַיּוֹם. וּמִצְוָה מִן הַמֻּבְחָר לִקְרוֹתָהּ כְּוָתִיקִ…",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 10b:31",
+      "target_ref": "Tur, Orach Chayim 58",
+      "target_work": "Tur",
+      "he": "וקורין ק\"ש ומברכין שתים לפניה ואחת לאחריה ובערב שתים לפניה ושתים לאחריה וסמכום על פסוק (תהלים קי״ט) שבע ביום הללתיך על משפטי צדקך והוא שיגיע זמנה מאימתי זמנה משיראה חבירו הרגיל עמו קצת מרחוק ד\"א ויכירנו ונמשך עד סוף ג' שעות ומצוה מן המובחר…",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 10b:34",
+      "target_ref": "Mishneh Torah, Reading the Shema 1:13",
+      "target_work": "Mishneh Torah, Reading the Shema",
+      "en": "One who recited [the Shema] after [the end of] the third hour, even if he was unavoidably detained, does not fulfill his obligation to recite the Shema at its proper time. He can be compared to one who studies Torah. He should recite the blessings preceding it and after it all day, even if he delays and recited it after [the end of] the third hour.",
+      "he": "הַקּוֹרֵא אַחַר שָׁלֹשׁ שָׁעוֹת בַּיּוֹם אֲפִלּוּ הָיָה אָנוּס לֹא יָצָא יְדֵי חוֹבַת קְרִיאַת שְׁמַע בְּעוֹנָתוֹ. אֶלָּא הֲרֵי הוּא כְּקוֹרֵא בַּתּוֹרָה. וּמְבָרֵךְ לְפָנֶיהָ וּלְאַחֲרֶיהָ כָּל הַיּוֹם אֲפִלּוּ אִחֵר וְקָרָא אַחַר שָׁלֹשׁ…",
+      "move_ids": [
+        "M5",
+        "M6"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 10b:34",
+      "target_ref": "Shulchan Arukh, Orach Chayim 58:6",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "en": "Even though its [proper] time continues until the end of the third hour, if the third hour passed and one did not read it, one may read it with its berakhot all the fourth hour, since it's [within] a third of the day. And [if one does this] one doesn't have a reward like one who reads in its [proper] time. And if the fourth hour passed and he didn't read it…",
+      "he": "אַף עַל פִּי שֶׁזְּמַנָּהּ נִמְשָׁךְ עַד סוֹף הַשָּׁעָה הַג', אִם עָבְרָה שָׁעָה ג' וְלֹא קְרָאָהּ, קוֹרֵא אוֹתָהּ בְּבִרְכוֹתֶיהָ כָּל שָׁעָה ד' שֶׁהוּא שְׁלִישׁ הַיּוֹם, וְאֵין לוֹ שָׂכָר כְּקוֹרֵא בִּזְמַנָּהּ. וְאִם עָבְרָה שָׁעָה ד' ו…",
+      "move_ids": [
+        "M5",
+        "M6"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 10b:34",
+      "target_ref": "Tur, Orach Chayim 58",
+      "target_work": "Tur",
+      "he": "וקורין ק\"ש ומברכין שתים לפניה ואחת לאחריה ובערב שתים לפניה ושתים לאחריה וסמכום על פסוק (תהלים קי״ט) שבע ביום הללתיך על משפטי צדקך והוא שיגיע זמנה מאימתי זמנה משיראה חבירו הרגיל עמו קצת מרחוק ד\"א ויכירנו ונמשך עד סוף ג' שעות ומצוה מן המובחר…",
+      "move_ids": [
+        "M5",
+        "M6"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "The passage asks when morning Shema’s time ends, whether its blessings remain available afterward, and how timely recitation compares with Torah study. Rabbi Yehoshua gives a three-hour limit, and Rav Yehuda transmits Shmuel’s ruling in his favor. The first report of Rav Ḥisda’s transmission from Mar Ukva excludes the blessing Who forms light after that time, but the Gemara refutes it with a baraita retaining two blessings before Shema and one afterward; an alternative report of the same transmission preserves the blessings and receives the baraita’s support. The passage concludes with Rabbi Mani’s statement that timely Shema is greater than Torah study, supported by an inference from the comparison of late recitation to Torah reading. In the supplied codifier excerpts, Shulchan Arukh, Orach Chayim 58:1 and Tur, Orach Chayim 58 adopt the three-hour endpoint, while Mishneh Torah, Reading the Shema 1:13 describes late recitation as Torah reading and retains its blessings all day, and Shulchan Arukh, Orach Chayim 58:6 explicitly permits them throughout the fourth hour without the reward of timely recitation.",
+    "open_questions": [
+      "How far beyond the three-hour endpoint does the passage itself preserve the blessings? It supplies no explicit further endpoint, while the supplied codifier excerpts specify different temporal scopes.",
+      "What precisely constitutes the superiority of timely Shema over Torah study? The concluding statement establishes a ranking without elaborating its measure."
+    ],
+    "reading_notes": [
+      "The two reports of Rav Ḥisda in the name of Mar Ukva are alternative transmissions, not a standing dispute between different sages or a reconciliation by distinguishing cases. The restrictive report is explicitly refuted.",
+      "The Mishnah’s assurance that the late reciter loses nothing is not an assertion that late and timely recitation are equivalent: the alternative report interprets it as retaining the blessings, while the concluding comparison preserves timely recitation’s advantage.",
+      "The support for Rabbi Mani is an inference from contrast: late recitation is compared to Torah reading, from which the Gemara infers the superiority of timely recitation. That superiority is not an explicit statement in the cited comparison itself.",
+      "The supplied Mishneh Torah, Reading the Shema 1:11 excerpt prescribes beginning before sunrise to finish the final blessing at sunrise and recognizes fulfillment after sunrise, but it is truncated before specifying an endpoint. The supplied Sefer Mitzvot Gadol, Positive Commandments 18 excerpt states the twice-daily obligation but does not reach the disputed timing or late-blessing question.",
+      "The supplied Shulchan Arukh, Orach Chayim 58:6 excerpt breaks off as it introduces the case after the fourth hour, so its treatment of that case cannot be reported from this excerpt. Likewise, the supplied Tur excerpt establishes the three-hour limit and the ordinary blessing arrangement, but does not show its treatment of late blessings.",
+      "The description of three hours as a quarter of daylight is explicit in the supplied Shulchan Arukh excerpt; it should not be attributed to Rabbi Yehoshua’s brief statement as though he supplies that explanation here."
+    ]
+  },
+  "verification": {
+    "moves": 11,
+    "verified": 11,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": null,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 2756,
+        "output": 1185,
+        "calls": 1,
+        "seconds": 25.8
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 4341,
+        "output": 603,
+        "calls": 1,
+        "seconds": 14.2
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 4565,
+        "output": 714,
+        "calls": 1,
+        "seconds": 17.3
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 5829,
+        "output": 658,
+        "calls": 1,
+        "seconds": 20.2
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 11,
+    "verified_moves": 11,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": null,
+    "segment_coverage": 1.0,
+    "disputes": 1,
+    "inferences": 8,
+    "tokens_in": 17491,
+    "tokens_out": 3160,
+    "calls": 4,
+    "seconds": 63.4
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  },
+  "run": {
+    "llm": {
+      "base_url": "http://127.0.0.1:8317/v1",
+      "model": "gpt-6-astra",
+      "tool_choice": "forced",
+      "temperature": 0.0,
+      "max_tokens": 32000,
+      "max_tokens_field": "max_tokens"
+    },
+    "pipeline_version": "0.5.0",
+    "prompts_sha": "dc89ccde8b5089dc",
+    "git": {
+      "commit": "2650c3adc81dc956f0dc09839dcc213e9ff19745",
+      "dirty": true
+    }
+  }
+}

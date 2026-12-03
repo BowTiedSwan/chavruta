@@ -166,8 +166,50 @@ def load(ref: str, runs_dir: Path | None = None) -> tuple[str, dict]:
 COLS = ("hit@1", "hit@10", "recall@10", "recall@20", "mrr@10")
 
 
+def _compare_extraction(docs: list[tuple[str, dict]]) -> str:
+    out = []
+    for i, (name, d) in enumerate(docs):
+        man = d["manifest"]
+        agg = d["results"].get("aggregate", {})
+        out.append(f"[{i}] {name}  commit {(man.get('git') or {}).get('commit', '')[:9] or '-'}"
+                   f"{' (uncommitted changes)' if (man.get('git') or {}).get('dirty') else ''}  "
+                   f"models: {', '.join(agg.get('models') or ['-'])}  "
+                   f"pipeline: {', '.join(agg.get('pipeline_versions') or ['-'])}")
+
+    def flat(agg: dict) -> dict[str, float | None]:
+        return {
+            "quote": agg.get("quote_pass"),
+            "middot": agg.get("middot_pass"),
+            "move_f1": (agg.get("move_kind") or {}).get("f1"),
+            "spk_f1": (agg.get("speaker") or {}).get("f1"),
+            "disp_f1": (agg.get("dispute") or {}).get("f1"),
+            "disp_st": (agg.get("dispute") or {}).get("status_accuracy"),
+            "inf_f1": (agg.get("inference") or {}).get("f1"),
+            "formal_r": (agg.get("formal_middot") or {}).get("recall"),
+            "conc_r": (agg.get("concepts") or {}).get("recall"),
+        }
+
+    cols = ("quote", "middot", "move_f1", "spk_f1", "disp_f1", "disp_st", "inf_f1", "formal_r", "conc_r")
+    out.append("\nextraction")
+    out.append("| run | label | sugyot | " + " | ".join(cols) + " |")
+    out.append("|---" * (len(cols) + 3) + "|")
+    base = flat(docs[0][1]["results"].get("aggregate", {}))
+    for i, (_, d) in enumerate(docs):
+        agg = d["results"].get("aggregate", {})
+        row = flat(agg)
+        cells = []
+        for c in cols:
+            v, ref = row.get(c), base.get(c)
+            cells.append("-" if v is None else f"{v}" + (f" ({v - ref:+.3f})" if ref is not None and i else ""))
+        out.append(f"| [{i}] | {d.get('label') or '-'} | {agg.get('sugyot')} | " + " | ".join(cells) + " |")
+    out.append("\nDeltas are against run [0].")
+    return "\n".join(out)
+
+
 def compare(refs: list[str], runs_dir: Path | None = None, cols=COLS) -> str:
     docs = [load(r, runs_dir) for r in refs]
+    if all((d["manifest"].get("kind") == "extraction") for _, d in docs):
+        return _compare_extraction(docs)
     out = []
     for i, (name, d) in enumerate(docs):
         man = d["manifest"]

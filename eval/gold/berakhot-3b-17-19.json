@@ -1,0 +1,19 @@
+{
+  "ref": "Berakhot 3b:17-19",
+  "lens": "gemara",
+  "segments": ["Berakhot 3b:17", "Berakhot 3b:18", "Berakhot 3b:19"],
+  "annotator": "primary-text-v1",
+  "status": "draft",
+  "notes": "Speaking in the presence of the dead: two reported versions (ika de'amrei) of Rabbi Abba bar Kahana — ukimta vs kal vachomer.",
+  "expected_moves": [
+    {"segment_ref": "Berakhot 3b:17", "kind": "statement", "speaker": "Rabbi Zerika"},
+    {"segment_ref": "Berakhot 3b:18", "kind": "statement", "speaker": "Rabbi Abba bar Kahana"},
+    {"segment_ref": "Berakhot 3b:19", "kind": "statement", "speaker": "Rabbi Abba bar Kahana"}
+  ],
+  "expected_disputes": [],
+  "expected_inferences": [
+    {"segment_ref": "Berakhot 3b:18", "kind": "ukimta"},
+    {"segment_ref": "Berakhot 3b:19", "kind": "kal_vachomer"}
+  ],
+  "expected_concepts": ["divrei torah", "milei de-alma"]
+}

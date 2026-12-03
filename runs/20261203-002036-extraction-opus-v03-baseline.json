@@ -1,0 +1,877 @@
+{
+  "manifest": {
+    "kind": "extraction",
+    "at": "2026-12-03T00:20:36+0200",
+    "git": {
+      "commit": "2650c3adc81dc956f0dc09839dcc213e9ff19745",
+      "dirty": true
+    },
+    "python": "3.11.15",
+    "platform": "macOS-26.5.2-arm64-arm-64bit",
+    "packages": {
+      "psycopg": "3.3.6",
+      "httpx": "0.28.1",
+      "pydantic": "2.14.1",
+      "numpy": "2.4.6",
+      "onnxruntime": "1.31.0",
+      "tokenizers": "0.23.3",
+      "huggingface_hub": "2.2.0",
+      "mcp": "1.30.0"
+    },
+    "dataset": {
+      "id": 2,
+      "loaded_at": "2026-10-14 15:07:41.719460+00:00",
+      "subset": "berakhot",
+      "license_policy": "demo",
+      "loader_version": "0.1.0",
+      "export_updated": "2026-10-01T03:43:58.193Z",
+      "row_counts": {
+        "edges": 52491,
+        "nodes": 42306,
+        "works": 242,
+        "claims": 0,
+        "segments": 39734,
+        "versions": 485,
+        "node_aliases": 3657
+      }
+    },
+    "embedding_models": [],
+    "files": {
+      "berakhot-10b-31-36.json": {
+        "md5": "f9fcf0b74441f1894a62cb120e928ef2",
+        "lines": 35
+      },
+      "berakhot-12a-4-9.json": {
+        "md5": "8f9332aa2dc01fc9db04bcecf358479d",
+        "lines": 41
+      },
+      "berakhot-2a-1-11.json": {
+        "md5": "a6f6bdd8cf934243091974d7c98ea842",
+        "lines": 43
+      },
+      "berakhot-3b-17-19.json": {
+        "md5": "68c9e1a3ca6f8f75676b7f80a03fa438",
+        "lines": 19
+      },
+      "berakhot-3b-27-4a-7.json": {
+        "md5": "76ccca29d9a26bf0a5ac8533c879419a",
+        "lines": 45
+      },
+      "berakhot-4b-23-26.json": {
+        "md5": "7ae3fda9d013c1d7fe6a948990df410f",
+        "lines": 20
+      },
+      "berakhot-5a-24-5b-9.json": {
+        "md5": "caff71cd0315c4f31a6999c30ac25d78",
+        "lines": 40
+      },
+      "berakhot-5b-10-16.json": {
+        "md5": "6c2274267dcd38b70b0f859c61f98236",
+        "lines": 25
+      },
+      "berakhot-5b-21-24.json": {
+        "md5": "21071794c5da7211b83b22123bc80426",
+        "lines": 31
+      },
+      "berakhot-8a-25-29.json": {
+        "md5": "eda049a0de6bb83fb685c184564fe267",
+        "lines": 20
+      }
+    },
+    "params": {
+      "gold": "/Users/swan/Documents/chavruta/eval/gold",
+      "traces": "/Users/swan/Documents/chavruta/content/sugyot"
+    }
+  },
+  "label": "opus-v03-baseline",
+  "results": {
+    "aggregate": {
+      "sugyot": 10,
+      "models": [
+        "claude-opus-5-5"
+      ],
+      "pipeline_versions": [
+        "0.3.0"
+      ],
+      "quote_pass": 1.0,
+      "segment_coverage": 1.0,
+      "middot_pass": 0.78,
+      "unresolved_checks": 0,
+      "move_kind": {
+        "tp": 70,
+        "pred": 98,
+        "gold": 86,
+        "precision": 0.714,
+        "recall": 0.814,
+        "f1": 0.761
+      },
+      "speaker": {
+        "tp": 62,
+        "pred": 98,
+        "gold": 86,
+        "precision": 0.633,
+        "recall": 0.721,
+        "f1": 0.674
+      },
+      "dispute": {
+        "tp": 4,
+        "pred": 10,
+        "gold": 7,
+        "precision": 0.4,
+        "recall": 0.571,
+        "f1": 0.471,
+        "status_matches": 4,
+        "status_accuracy": 1.0
+      },
+      "inference": {
+        "tp": 25,
+        "pred": 59,
+        "gold": 31,
+        "precision": 0.424,
+        "recall": 0.806,
+        "f1": 0.556
+      },
+      "formal_middot": {
+        "tp": 12,
+        "pred": 15,
+        "gold": 15,
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1": 0.8
+      },
+      "concepts": {
+        "hits": 16,
+        "gold": 25,
+        "recall": 0.64
+      },
+      "cost": {
+        "tokens_in": 247956,
+        "tokens_out": 80891,
+        "seconds": 595.8,
+        "avg_seconds": 59.6
+      }
+    },
+    "per_sugya": [
+      {
+        "ref": "Berakhot 10b:31-36",
+        "lens": "gemara",
+        "model": "claude-opus-5-5",
+        "pipeline_version": "0.3.0",
+        "grounding": {
+          "moves": 10,
+          "verified_moves": 10,
+          "quote_pass": 1.0,
+          "segment_coverage": 1.0,
+          "inferences": 8,
+          "middot_ok": 7,
+          "middot_pass": 0.875,
+          "middot_errors": [
+            "M4: ukimta requires distinction (the case, scope or time restriction)"
+          ],
+          "unresolved_checks": 0
+        },
+        "move_kind": {
+          "tp": 8,
+          "pred": 10,
+          "gold": 9,
+          "precision": 0.8,
+          "recall": 0.889,
+          "f1": 0.842
+        },
+        "speaker": {
+          "tp": 7,
+          "pred": 10,
+          "gold": 9,
+          "precision": 0.7,
+          "recall": 0.778,
+          "f1": 0.737
+        },
+        "dispute": {
+          "tp": 0,
+          "pred": 1,
+          "gold": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "status_matches": 0,
+          "status_accuracy": null
+        },
+        "inference": {
+          "tp": 3,
+          "pred": 8,
+          "gold": 3,
+          "precision": 0.375,
+          "recall": 1.0,
+          "f1": 0.545
+        },
+        "formal_middot": {
+          "tp": 1,
+          "pred": 2,
+          "gold": 1,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.667
+        },
+        "concepts": {
+          "hits": 1,
+          "gold": 3,
+          "recall": 0.333
+        },
+        "cost": {
+          "tokens_in": 23744,
+          "tokens_out": 9160,
+          "calls": 4,
+          "seconds": 64.2
+        }
+      },
+      {
+        "ref": "Berakhot 12a:4-9",
+        "lens": "gemara",
+        "model": "claude-opus-5-5",
+        "pipeline_version": "0.3.0",
+        "grounding": {
+          "moves": 10,
+          "verified_moves": 10,
+          "quote_pass": 1.0,
+          "segment_coverage": 1.0,
+          "inferences": 5,
+          "middot_ok": 5,
+          "middot_pass": 1.0,
+          "middot_errors": [],
+          "unresolved_checks": 0
+        },
+        "move_kind": {
+          "tp": 10,
+          "pred": 10,
+          "gold": 10,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "speaker": {
+          "tp": 6,
+          "pred": 10,
+          "gold": 10,
+          "precision": 0.6,
+          "recall": 0.6,
+          "f1": 0.6
+        },
+        "dispute": {
+          "tp": 1,
+          "pred": 2,
+          "gold": 2,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5,
+          "status_matches": 1,
+          "status_accuracy": 1.0
+        },
+        "inference": {
+          "tp": 1,
+          "pred": 5,
+          "gold": 3,
+          "precision": 0.2,
+          "recall": 0.333,
+          "f1": 0.25
+        },
+        "formal_middot": {
+          "tp": 0,
+          "pred": 0,
+          "gold": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "concepts": {
+          "hits": 1,
+          "gold": 3,
+          "recall": 0.333
+        },
+        "cost": {
+          "tokens_in": 28861,
+          "tokens_out": 8727,
+          "calls": 5,
+          "seconds": 68.1
+        }
+      },
+      {
+        "ref": "Berakhot 2a:1-11",
+        "lens": "gemara",
+        "model": "claude-opus-5-5",
+        "pipeline_version": "0.3.0",
+        "grounding": {
+          "moves": 16,
+          "verified_moves": 16,
+          "quote_pass": 1.0,
+          "segment_coverage": 1.0,
+          "inferences": 8,
+          "middot_ok": 8,
+          "middot_pass": 1.0,
+          "middot_errors": [],
+          "unresolved_checks": 0
+        },
+        "move_kind": {
+          "tp": 10,
+          "pred": 16,
+          "gold": 15,
+          "precision": 0.625,
+          "recall": 0.667,
+          "f1": 0.645
+        },
+        "speaker": {
+          "tp": 13,
+          "pred": 16,
+          "gold": 15,
+          "precision": 0.812,
+          "recall": 0.867,
+          "f1": 0.839
+        },
+        "dispute": {
+          "tp": 1,
+          "pred": 1,
+          "gold": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "status_matches": 1,
+          "status_accuracy": 1.0
+        },
+        "inference": {
+          "tp": 4,
+          "pred": 8,
+          "gold": 4,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.667
+        },
+        "formal_middot": {
+          "tp": 1,
+          "pred": 1,
+          "gold": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "concepts": {
+          "hits": 5,
+          "gold": 5,
+          "recall": 1.0
+        },
+        "cost": {
+          "tokens_in": 33443,
+          "tokens_out": 10941,
+          "calls": 4,
+          "seconds": 77.8
+        }
+      },
+      {
+        "ref": "Berakhot 3b:17-19",
+        "lens": "gemara",
+        "model": "claude-opus-5-5",
+        "pipeline_version": "0.3.0",
+        "grounding": {
+          "moves": 3,
+          "verified_moves": 3,
+          "quote_pass": 1.0,
+          "segment_coverage": 1.0,
+          "inferences": 3,
+          "middot_ok": 1,
+          "middot_pass": 0.333,
+          "middot_errors": [
+            "M2: ukimta requires distinction (the case, scope or time restriction)",
+            "M3: kal_vachomer requires the structured kal_vachomer form (minor_case, major_case, minor_ruling, derived_ruling, exceeds_source)"
+          ],
+          "unresolved_checks": 0
+        },
+        "move_kind": {
+          "tp": 3,
+          "pred": 3,
+          "gold": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "speaker": {
+          "tp": 2,
+          "pred": 3,
+          "gold": 3,
+          "precision": 0.667,
+          "recall": 0.667,
+          "f1": 0.667
+        },
+        "dispute": {
+          "tp": 0,
+          "pred": 1,
+          "gold": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "status_matches": 0,
+          "status_accuracy": null
+        },
+        "inference": {
+          "tp": 2,
+          "pred": 3,
+          "gold": 2,
+          "precision": 0.667,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "formal_middot": {
+          "tp": 2,
+          "pred": 2,
+          "gold": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "concepts": {
+          "hits": 2,
+          "gold": 2,
+          "recall": 1.0
+        },
+        "cost": {
+          "tokens_in": 14838,
+          "tokens_out": 5474,
+          "calls": 4,
+          "seconds": 41.4
+        }
+      },
+      {
+        "ref": "Berakhot 3b:27-4a:7",
+        "lens": "gemara",
+        "model": "claude-opus-5-5",
+        "pipeline_version": "0.3.0",
+        "grounding": {
+          "moves": 20,
+          "verified_moves": 20,
+          "quote_pass": 1.0,
+          "segment_coverage": 1.0,
+          "inferences": 16,
+          "middot_ok": 14,
+          "middot_pass": 0.875,
+          "middot_errors": [
+            "M1: premise 'M2' is not an earlier move",
+            "M4: kal_vachomer requires the structured kal_vachomer form (minor_case, major_case, minor_ruling, derived_ruling, exceeds_source)"
+          ],
+          "unresolved_checks": 0
+        },
+        "move_kind": {
+          "tp": 9,
+          "pred": 20,
+          "gold": 15,
+          "precision": 0.45,
+          "recall": 0.6,
+          "f1": 0.514
+        },
+        "speaker": {
+          "tp": 9,
+          "pred": 20,
+          "gold": 15,
+          "precision": 0.45,
+          "recall": 0.6,
+          "f1": 0.514
+        },
+        "dispute": {
+          "tp": 1,
+          "pred": 1,
+          "gold": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "status_matches": 1,
+          "status_accuracy": 1.0
+        },
+        "inference": {
+          "tp": 3,
+          "pred": 16,
+          "gold": 5,
+          "precision": 0.188,
+          "recall": 0.6,
+          "f1": 0.286
+        },
+        "formal_middot": {
+          "tp": 0,
+          "pred": 1,
+          "gold": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "concepts": {
+          "hits": 2,
+          "gold": 3,
+          "recall": 0.667
+        },
+        "cost": {
+          "tokens_in": 38919,
+          "tokens_out": 12078,
+          "calls": 4,
+          "seconds": 83.9
+        }
+      },
+      {
+        "ref": "Berakhot 4b:23-26",
+        "lens": "gemara",
+        "model": "claude-opus-5-5",
+        "pipeline_version": "0.3.0",
+        "grounding": {
+          "moves": 5,
+          "verified_moves": 5,
+          "quote_pass": 1.0,
+          "segment_coverage": 1.0,
+          "inferences": 3,
+          "middot_ok": 1,
+          "middot_pass": 0.333,
+          "middot_errors": [
+            "M1: premise 'M2' is not an earlier move",
+            "M4: gezeirah_shavah requires shared_word copied from the passage"
+          ],
+          "unresolved_checks": 0
+        },
+        "move_kind": {
+          "tp": 4,
+          "pred": 5,
+          "gold": 4,
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1": 0.889
+        },
+        "speaker": {
+          "tp": 3,
+          "pred": 5,
+          "gold": 4,
+          "precision": 0.6,
+          "recall": 0.75,
+          "f1": 0.667
+        },
+        "dispute": {
+          "tp": 0,
+          "pred": 0,
+          "gold": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "status_matches": 0,
+          "status_accuracy": null
+        },
+        "inference": {
+          "tp": 2,
+          "pred": 3,
+          "gold": 2,
+          "precision": 0.667,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "formal_middot": {
+          "tp": 1,
+          "pred": 1,
+          "gold": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "concepts": {
+          "hits": 0,
+          "gold": 2,
+          "recall": 0.0
+        },
+        "cost": {
+          "tokens_in": 17492,
+          "tokens_out": 4529,
+          "calls": 4,
+          "seconds": 37.7
+        }
+      },
+      {
+        "ref": "Berakhot 5a:24-5b:9",
+        "lens": "gemara",
+        "model": "claude-opus-5-5",
+        "pipeline_version": "0.3.0",
+        "grounding": {
+          "moves": 12,
+          "verified_moves": 12,
+          "quote_pass": 1.0,
+          "segment_coverage": 1.0,
+          "inferences": 8,
+          "middot_ok": 4,
+          "middot_pass": 0.5,
+          "middot_errors": [
+            "M5: gezeirah_shavah requires shared_word copied from the passage",
+            "M9: ukimta requires distinction (the case, scope or time restriction)",
+            "M10: ukimta requires distinction (the case, scope or time restriction)",
+            "M12: ukimta requires distinction (the case, scope or time restriction)"
+          ],
+          "unresolved_checks": 0
+        },
+        "move_kind": {
+          "tp": 10,
+          "pred": 12,
+          "gold": 11,
+          "precision": 0.833,
+          "recall": 0.909,
+          "f1": 0.87
+        },
+        "speaker": {
+          "tp": 8,
+          "pred": 12,
+          "gold": 11,
+          "precision": 0.667,
+          "recall": 0.727,
+          "f1": 0.696
+        },
+        "dispute": {
+          "tp": 0,
+          "pred": 1,
+          "gold": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "status_matches": 0,
+          "status_accuracy": null
+        },
+        "inference": {
+          "tp": 5,
+          "pred": 8,
+          "gold": 6,
+          "precision": 0.625,
+          "recall": 0.833,
+          "f1": 0.714
+        },
+        "formal_middot": {
+          "tp": 5,
+          "pred": 6,
+          "gold": 6,
+          "precision": 0.833,
+          "recall": 0.833,
+          "f1": 0.833
+        },
+        "concepts": {
+          "hits": 4,
+          "gold": 4,
+          "recall": 1.0
+        },
+        "cost": {
+          "tokens_in": 27166,
+          "tokens_out": 9756,
+          "calls": 4,
+          "seconds": 67.6
+        }
+      },
+      {
+        "ref": "Berakhot 5b:10-16",
+        "lens": "gemara",
+        "model": "claude-opus-5-5",
+        "pipeline_version": "0.3.0",
+        "grounding": {
+          "moves": 8,
+          "verified_moves": 8,
+          "quote_pass": 1.0,
+          "segment_coverage": 1.0,
+          "inferences": 2,
+          "middot_ok": 2,
+          "middot_pass": 1.0,
+          "middot_errors": [],
+          "unresolved_checks": 0
+        },
+        "move_kind": {
+          "tp": 7,
+          "pred": 8,
+          "gold": 7,
+          "precision": 0.875,
+          "recall": 1.0,
+          "f1": 0.933
+        },
+        "speaker": {
+          "tp": 6,
+          "pred": 8,
+          "gold": 7,
+          "precision": 0.75,
+          "recall": 0.857,
+          "f1": 0.8
+        },
+        "dispute": {
+          "tp": 0,
+          "pred": 0,
+          "gold": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "status_matches": 0,
+          "status_accuracy": null
+        },
+        "inference": {
+          "tp": 1,
+          "pred": 2,
+          "gold": 1,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.667
+        },
+        "formal_middot": {
+          "tp": 0,
+          "pred": 0,
+          "gold": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "concepts": {
+          "hits": 1,
+          "gold": 1,
+          "recall": 1.0
+        },
+        "cost": {
+          "tokens_in": 22789,
+          "tokens_out": 6197,
+          "calls": 4,
+          "seconds": 48.9
+        }
+      },
+      {
+        "ref": "Berakhot 5b:21-24",
+        "lens": "gemara",
+        "model": "claude-opus-5-5",
+        "pipeline_version": "0.3.0",
+        "grounding": {
+          "moves": 8,
+          "verified_moves": 8,
+          "quote_pass": 1.0,
+          "segment_coverage": 1.0,
+          "inferences": 5,
+          "middot_ok": 3,
+          "middot_pass": 0.6,
+          "middot_errors": [
+            "M3: premise 'M4' is not an earlier move",
+            "M8: gezeirah_shavah requires shared_word copied from the passage"
+          ],
+          "unresolved_checks": 0
+        },
+        "move_kind": {
+          "tp": 4,
+          "pred": 8,
+          "gold": 7,
+          "precision": 0.5,
+          "recall": 0.571,
+          "f1": 0.533
+        },
+        "speaker": {
+          "tp": 4,
+          "pred": 8,
+          "gold": 7,
+          "precision": 0.5,
+          "recall": 0.571,
+          "f1": 0.533
+        },
+        "dispute": {
+          "tp": 1,
+          "pred": 1,
+          "gold": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "status_matches": 1,
+          "status_accuracy": 1.0
+        },
+        "inference": {
+          "tp": 3,
+          "pred": 5,
+          "gold": 4,
+          "precision": 0.6,
+          "recall": 0.75,
+          "f1": 0.667
+        },
+        "formal_middot": {
+          "tp": 2,
+          "pred": 2,
+          "gold": 3,
+          "precision": 1.0,
+          "recall": 0.667,
+          "f1": 0.8
+        },
+        "concepts": {
+          "hits": 0,
+          "gold": 1,
+          "recall": 0.0
+        },
+        "cost": {
+          "tokens_in": 23325,
+          "tokens_out": 8553,
+          "calls": 4,
+          "seconds": 62.8
+        }
+      },
+      {
+        "ref": "Berakhot 8a:25-29",
+        "lens": "gemara",
+        "model": "claude-opus-5-5",
+        "pipeline_version": "0.3.0",
+        "grounding": {
+          "moves": 6,
+          "verified_moves": 6,
+          "quote_pass": 1.0,
+          "segment_coverage": 1.0,
+          "inferences": 1,
+          "middot_ok": 1,
+          "middot_pass": 1.0,
+          "middot_errors": [],
+          "unresolved_checks": 0
+        },
+        "move_kind": {
+          "tp": 5,
+          "pred": 6,
+          "gold": 5,
+          "precision": 0.833,
+          "recall": 1.0,
+          "f1": 0.909
+        },
+        "speaker": {
+          "tp": 4,
+          "pred": 6,
+          "gold": 5,
+          "precision": 0.667,
+          "recall": 0.8,
+          "f1": 0.727
+        },
+        "dispute": {
+          "tp": 0,
+          "pred": 2,
+          "gold": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "status_matches": 0,
+          "status_accuracy": null
+        },
+        "inference": {
+          "tp": 1,
+          "pred": 1,
+          "gold": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "formal_middot": {
+          "tp": 0,
+          "pred": 0,
+          "gold": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "concepts": {
+          "hits": 0,
+          "gold": 1,
+          "recall": 0.0
+        },
+        "cost": {
+          "tokens_in": 17379,
+          "tokens_out": 5476,
+          "calls": 4,
+          "seconds": 43.4
+        }
+      }
+    ],
+    "missing": []
+  }
+}

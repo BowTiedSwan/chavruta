@@ -1,0 +1,858 @@
+{
+  "manifest": {
+    "kind": "extraction",
+    "at": "2026-12-03T00:25:39+0200",
+    "git": {
+      "commit": "2650c3adc81dc956f0dc09839dcc213e9ff19745",
+      "dirty": true
+    },
+    "python": "3.11.15",
+    "platform": "macOS-26.5.2-arm64-arm-64bit",
+    "packages": {
+      "psycopg": "3.3.6",
+      "httpx": "0.28.1",
+      "pydantic": "2.14.1",
+      "numpy": "2.4.6",
+      "onnxruntime": "1.31.0",
+      "tokenizers": "0.23.3",
+      "huggingface_hub": "2.2.0",
+      "mcp": "1.30.0"
+    },
+    "dataset": {
+      "id": 2,
+      "loaded_at": "2026-10-14 15:07:41.719460+00:00",
+      "subset": "berakhot",
+      "license_policy": "demo",
+      "loader_version": "0.1.0",
+      "export_updated": "2026-10-01T03:43:58.193Z",
+      "row_counts": {
+        "edges": 52491,
+        "nodes": 42306,
+        "works": 242,
+        "claims": 0,
+        "segments": 39734,
+        "versions": 485,
+        "node_aliases": 3657
+      }
+    },
+    "embedding_models": [],
+    "files": {
+      "berakhot-10b-31-36.json": {
+        "md5": "f9fcf0b74441f1894a62cb120e928ef2",
+        "lines": 35
+      },
+      "berakhot-12a-4-9.json": {
+        "md5": "8f9332aa2dc01fc9db04bcecf358479d",
+        "lines": 41
+      },
+      "berakhot-2a-1-11.json": {
+        "md5": "a6f6bdd8cf934243091974d7c98ea842",
+        "lines": 43
+      },
+      "berakhot-3b-17-19.json": {
+        "md5": "68c9e1a3ca6f8f75676b7f80a03fa438",
+        "lines": 19
+      },
+      "berakhot-3b-27-4a-7.json": {
+        "md5": "76ccca29d9a26bf0a5ac8533c879419a",
+        "lines": 45
+      },
+      "berakhot-4b-23-26.json": {
+        "md5": "7ae3fda9d013c1d7fe6a948990df410f",
+        "lines": 20
+      },
+      "berakhot-5a-24-5b-9.json": {
+        "md5": "caff71cd0315c4f31a6999c30ac25d78",
+        "lines": 40
+      },
+      "berakhot-5b-10-16.json": {
+        "md5": "6c2274267dcd38b70b0f859c61f98236",
+        "lines": 25
+      },
+      "berakhot-5b-21-24.json": {
+        "md5": "21071794c5da7211b83b22123bc80426",
+        "lines": 31
+      },
+      "berakhot-8a-25-29.json": {
+        "md5": "eda049a0de6bb83fb685c184564fe267",
+        "lines": 20
+      }
+    },
+    "params": {
+      "gold": "/Users/swan/Documents/chavruta/eval/gold",
+      "traces": "content/runs/gold-v05"
+    }
+  },
+  "label": "gpt6-v05",
+  "results": {
+    "aggregate": {
+      "sugyot": 10,
+      "models": [
+        "gpt-6-astra"
+      ],
+      "pipeline_versions": [
+        "0.5.0"
+      ],
+      "quote_pass": 1.0,
+      "segment_coverage": 1.0,
+      "middot_pass": 1.0,
+      "unresolved_checks": 0,
+      "move_kind": {
+        "tp": 65,
+        "pred": 145,
+        "gold": 86,
+        "precision": 0.448,
+        "recall": 0.756,
+        "f1": 0.563
+      },
+      "speaker": {
+        "tp": 66,
+        "pred": 145,
+        "gold": 86,
+        "precision": 0.455,
+        "recall": 0.767,
+        "f1": 0.571
+      },
+      "dispute": {
+        "tp": 3,
+        "pred": 7,
+        "gold": 7,
+        "precision": 0.429,
+        "recall": 0.429,
+        "f1": 0.429,
+        "status_matches": 3,
+        "status_accuracy": 1.0
+      },
+      "inference": {
+        "tp": 26,
+        "pred": 70,
+        "gold": 31,
+        "precision": 0.371,
+        "recall": 0.839,
+        "f1": 0.515
+      },
+      "formal_middot": {
+        "tp": 12,
+        "pred": 17,
+        "gold": 15,
+        "precision": 0.706,
+        "recall": 0.8,
+        "f1": 0.75
+      },
+      "concepts": {
+        "hits": 21,
+        "gold": 25,
+        "recall": 0.84
+      },
+      "cost": {
+        "tokens_in": 188017,
+        "tokens_out": 32416,
+        "seconds": 695.9,
+        "avg_seconds": 69.6
+      }
+    },
+    "per_sugya": [
+      {
+        "ref": "Berakhot 10b:31-36",
+        "lens": "gemara",
+        "model": "gpt-6-astra",
+        "pipeline_version": "0.5.0",
+        "grounding": {
+          "moves": 11,
+          "verified_moves": 11,
+          "quote_pass": 1.0,
+          "segment_coverage": 1.0,
+          "inferences": 8,
+          "middot_ok": 8,
+          "middot_pass": 1.0,
+          "middot_errors": [],
+          "unresolved_checks": 0
+        },
+        "move_kind": {
+          "tp": 7,
+          "pred": 11,
+          "gold": 9,
+          "precision": 0.636,
+          "recall": 0.778,
+          "f1": 0.7
+        },
+        "speaker": {
+          "tp": 7,
+          "pred": 11,
+          "gold": 9,
+          "precision": 0.636,
+          "recall": 0.778,
+          "f1": 0.7
+        },
+        "dispute": {
+          "tp": 0,
+          "pred": 1,
+          "gold": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "status_matches": 0,
+          "status_accuracy": null
+        },
+        "inference": {
+          "tp": 3,
+          "pred": 8,
+          "gold": 3,
+          "precision": 0.375,
+          "recall": 1.0,
+          "f1": 0.545
+        },
+        "formal_middot": {
+          "tp": 1,
+          "pred": 2,
+          "gold": 1,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.667
+        },
+        "concepts": {
+          "hits": 3,
+          "gold": 3,
+          "recall": 1.0
+        },
+        "cost": {
+          "tokens_in": 17491,
+          "tokens_out": 3160,
+          "calls": 4,
+          "seconds": 63.4
+        }
+      },
+      {
+        "ref": "Berakhot 12a:4-9",
+        "lens": "gemara",
+        "model": "gpt-6-astra",
+        "pipeline_version": "0.5.0",
+        "grounding": {
+          "moves": 10,
+          "verified_moves": 10,
+          "quote_pass": 1.0,
+          "segment_coverage": 1.0,
+          "inferences": 5,
+          "middot_ok": 5,
+          "middot_pass": 1.0,
+          "middot_errors": [],
+          "unresolved_checks": 0
+        },
+        "move_kind": {
+          "tp": 8,
+          "pred": 10,
+          "gold": 10,
+          "precision": 0.8,
+          "recall": 0.8,
+          "f1": 0.8
+        },
+        "speaker": {
+          "tp": 6,
+          "pred": 10,
+          "gold": 10,
+          "precision": 0.6,
+          "recall": 0.6,
+          "f1": 0.6
+        },
+        "dispute": {
+          "tp": 1,
+          "pred": 2,
+          "gold": 2,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5,
+          "status_matches": 1,
+          "status_accuracy": 1.0
+        },
+        "inference": {
+          "tp": 3,
+          "pred": 5,
+          "gold": 3,
+          "precision": 0.6,
+          "recall": 1.0,
+          "f1": 0.75
+        },
+        "formal_middot": {
+          "tp": 0,
+          "pred": 0,
+          "gold": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "concepts": {
+          "hits": 2,
+          "gold": 3,
+          "recall": 0.667
+        },
+        "cost": {
+          "tokens_in": 15003,
+          "tokens_out": 2671,
+          "calls": 4,
+          "seconds": 54.8
+        }
+      },
+      {
+        "ref": "Berakhot 2a:1-11",
+        "lens": "gemara",
+        "model": "gpt-6-astra",
+        "pipeline_version": "0.5.0",
+        "grounding": {
+          "moves": 21,
+          "verified_moves": 21,
+          "quote_pass": 1.0,
+          "segment_coverage": 1.0,
+          "inferences": 11,
+          "middot_ok": 11,
+          "middot_pass": 1.0,
+          "middot_errors": [],
+          "unresolved_checks": 0
+        },
+        "move_kind": {
+          "tp": 13,
+          "pred": 21,
+          "gold": 15,
+          "precision": 0.619,
+          "recall": 0.867,
+          "f1": 0.722
+        },
+        "speaker": {
+          "tp": 14,
+          "pred": 21,
+          "gold": 15,
+          "precision": 0.667,
+          "recall": 0.933,
+          "f1": 0.778
+        },
+        "dispute": {
+          "tp": 1,
+          "pred": 2,
+          "gold": 1,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.667,
+          "status_matches": 1,
+          "status_accuracy": 1.0
+        },
+        "inference": {
+          "tp": 3,
+          "pred": 11,
+          "gold": 4,
+          "precision": 0.273,
+          "recall": 0.75,
+          "f1": 0.4
+        },
+        "formal_middot": {
+          "tp": 0,
+          "pred": 1,
+          "gold": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "concepts": {
+          "hits": 4,
+          "gold": 5,
+          "recall": 0.8
+        },
+        "cost": {
+          "tokens_in": 28262,
+          "tokens_out": 4581,
+          "calls": 4,
+          "seconds": 90.3
+        }
+      },
+      {
+        "ref": "Berakhot 3b:17-19",
+        "lens": "gemara",
+        "model": "gpt-6-astra",
+        "pipeline_version": "0.5.0",
+        "grounding": {
+          "moves": 3,
+          "verified_moves": 3,
+          "quote_pass": 1.0,
+          "segment_coverage": 1.0,
+          "inferences": 3,
+          "middot_ok": 3,
+          "middot_pass": 1.0,
+          "middot_errors": [],
+          "unresolved_checks": 0
+        },
+        "move_kind": {
+          "tp": 3,
+          "pred": 3,
+          "gold": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "speaker": {
+          "tp": 3,
+          "pred": 3,
+          "gold": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "dispute": {
+          "tp": 0,
+          "pred": 0,
+          "gold": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "status_matches": 0,
+          "status_accuracy": null
+        },
+        "inference": {
+          "tp": 2,
+          "pred": 3,
+          "gold": 2,
+          "precision": 0.667,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "formal_middot": {
+          "tp": 2,
+          "pred": 2,
+          "gold": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "concepts": {
+          "hits": 2,
+          "gold": 2,
+          "recall": 1.0
+        },
+        "cost": {
+          "tokens_in": 10540,
+          "tokens_out": 1769,
+          "calls": 4,
+          "seconds": 44.8
+        }
+      },
+      {
+        "ref": "Berakhot 3b:27-4a:7",
+        "lens": "gemara",
+        "model": "gpt-6-astra",
+        "pipeline_version": "0.5.0",
+        "grounding": {
+          "moves": 32,
+          "verified_moves": 32,
+          "quote_pass": 1.0,
+          "segment_coverage": 1.0,
+          "inferences": 17,
+          "middot_ok": 17,
+          "middot_pass": 1.0,
+          "middot_errors": [],
+          "unresolved_checks": 0
+        },
+        "move_kind": {
+          "tp": 5,
+          "pred": 32,
+          "gold": 15,
+          "precision": 0.156,
+          "recall": 0.333,
+          "f1": 0.213
+        },
+        "speaker": {
+          "tp": 9,
+          "pred": 32,
+          "gold": 15,
+          "precision": 0.281,
+          "recall": 0.6,
+          "f1": 0.383
+        },
+        "dispute": {
+          "tp": 1,
+          "pred": 1,
+          "gold": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "status_matches": 1,
+          "status_accuracy": 1.0
+        },
+        "inference": {
+          "tp": 3,
+          "pred": 17,
+          "gold": 5,
+          "precision": 0.176,
+          "recall": 0.6,
+          "f1": 0.273
+        },
+        "formal_middot": {
+          "tp": 1,
+          "pred": 3,
+          "gold": 1,
+          "precision": 0.333,
+          "recall": 1.0,
+          "f1": 0.5
+        },
+        "concepts": {
+          "hits": 3,
+          "gold": 3,
+          "recall": 1.0
+        },
+        "cost": {
+          "tokens_in": 30145,
+          "tokens_out": 5793,
+          "calls": 4,
+          "seconds": 121.8
+        }
+      },
+      {
+        "ref": "Berakhot 4b:23-26",
+        "lens": "gemara",
+        "model": "gpt-6-astra",
+        "pipeline_version": "0.5.0",
+        "grounding": {
+          "moves": 8,
+          "verified_moves": 8,
+          "quote_pass": 1.0,
+          "segment_coverage": 1.0,
+          "inferences": 3,
+          "middot_ok": 3,
+          "middot_pass": 1.0,
+          "middot_errors": [],
+          "unresolved_checks": 0
+        },
+        "move_kind": {
+          "tp": 4,
+          "pred": 8,
+          "gold": 4,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.667
+        },
+        "speaker": {
+          "tp": 3,
+          "pred": 8,
+          "gold": 4,
+          "precision": 0.375,
+          "recall": 0.75,
+          "f1": 0.5
+        },
+        "dispute": {
+          "tp": 0,
+          "pred": 0,
+          "gold": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "status_matches": 0,
+          "status_accuracy": null
+        },
+        "inference": {
+          "tp": 2,
+          "pred": 3,
+          "gold": 2,
+          "precision": 0.667,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "formal_middot": {
+          "tp": 1,
+          "pred": 1,
+          "gold": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "concepts": {
+          "hits": 1,
+          "gold": 2,
+          "recall": 0.5
+        },
+        "cost": {
+          "tokens_in": 13343,
+          "tokens_out": 1964,
+          "calls": 4,
+          "seconds": 45.0
+        }
+      },
+      {
+        "ref": "Berakhot 5a:24-5b:9",
+        "lens": "gemara",
+        "model": "gpt-6-astra",
+        "pipeline_version": "0.5.0",
+        "grounding": {
+          "moves": 20,
+          "verified_moves": 20,
+          "quote_pass": 1.0,
+          "segment_coverage": 1.0,
+          "inferences": 10,
+          "middot_ok": 10,
+          "middot_pass": 1.0,
+          "middot_errors": [],
+          "unresolved_checks": 0
+        },
+        "move_kind": {
+          "tp": 10,
+          "pred": 20,
+          "gold": 11,
+          "precision": 0.5,
+          "recall": 0.909,
+          "f1": 0.645
+        },
+        "speaker": {
+          "tp": 9,
+          "pred": 20,
+          "gold": 11,
+          "precision": 0.45,
+          "recall": 0.818,
+          "f1": 0.581
+        },
+        "dispute": {
+          "tp": 0,
+          "pred": 1,
+          "gold": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "status_matches": 0,
+          "status_accuracy": null
+        },
+        "inference": {
+          "tp": 5,
+          "pred": 10,
+          "gold": 6,
+          "precision": 0.5,
+          "recall": 0.833,
+          "f1": 0.625
+        },
+        "formal_middot": {
+          "tp": 5,
+          "pred": 6,
+          "gold": 6,
+          "precision": 0.833,
+          "recall": 0.833,
+          "f1": 0.833
+        },
+        "concepts": {
+          "hits": 4,
+          "gold": 4,
+          "recall": 1.0
+        },
+        "cost": {
+          "tokens_in": 21280,
+          "tokens_out": 4298,
+          "calls": 4,
+          "seconds": 82.9
+        }
+      },
+      {
+        "ref": "Berakhot 5b:10-16",
+        "lens": "gemara",
+        "model": "gpt-6-astra",
+        "pipeline_version": "0.5.0",
+        "grounding": {
+          "moves": 21,
+          "verified_moves": 21,
+          "quote_pass": 1.0,
+          "segment_coverage": 1.0,
+          "inferences": 6,
+          "middot_ok": 6,
+          "middot_pass": 1.0,
+          "middot_errors": [],
+          "unresolved_checks": 0
+        },
+        "move_kind": {
+          "tp": 6,
+          "pred": 21,
+          "gold": 7,
+          "precision": 0.286,
+          "recall": 0.857,
+          "f1": 0.429
+        },
+        "speaker": {
+          "tp": 7,
+          "pred": 21,
+          "gold": 7,
+          "precision": 0.333,
+          "recall": 1.0,
+          "f1": 0.5
+        },
+        "dispute": {
+          "tp": 0,
+          "pred": 0,
+          "gold": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "status_matches": 0,
+          "status_accuracy": null
+        },
+        "inference": {
+          "tp": 1,
+          "pred": 6,
+          "gold": 1,
+          "precision": 0.167,
+          "recall": 1.0,
+          "f1": 0.286
+        },
+        "formal_middot": {
+          "tp": 0,
+          "pred": 0,
+          "gold": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "concepts": {
+          "hits": 1,
+          "gold": 1,
+          "recall": 1.0
+        },
+        "cost": {
+          "tokens_in": 19609,
+          "tokens_out": 3171,
+          "calls": 4,
+          "seconds": 71.9
+        }
+      },
+      {
+        "ref": "Berakhot 5b:21-24",
+        "lens": "gemara",
+        "model": "gpt-6-astra",
+        "pipeline_version": "0.5.0",
+        "grounding": {
+          "moves": 12,
+          "verified_moves": 12,
+          "quote_pass": 1.0,
+          "segment_coverage": 1.0,
+          "inferences": 5,
+          "middot_ok": 5,
+          "middot_pass": 1.0,
+          "middot_errors": [],
+          "unresolved_checks": 0
+        },
+        "move_kind": {
+          "tp": 5,
+          "pred": 12,
+          "gold": 7,
+          "precision": 0.417,
+          "recall": 0.714,
+          "f1": 0.526
+        },
+        "speaker": {
+          "tp": 4,
+          "pred": 12,
+          "gold": 7,
+          "precision": 0.333,
+          "recall": 0.571,
+          "f1": 0.421
+        },
+        "dispute": {
+          "tp": 0,
+          "pred": 0,
+          "gold": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "status_matches": 0,
+          "status_accuracy": null
+        },
+        "inference": {
+          "tp": 3,
+          "pred": 5,
+          "gold": 4,
+          "precision": 0.6,
+          "recall": 0.75,
+          "f1": 0.667
+        },
+        "formal_middot": {
+          "tp": 2,
+          "pred": 2,
+          "gold": 3,
+          "precision": 1.0,
+          "recall": 0.667,
+          "f1": 0.8
+        },
+        "concepts": {
+          "hits": 0,
+          "gold": 1,
+          "recall": 0.0
+        },
+        "cost": {
+          "tokens_in": 19197,
+          "tokens_out": 3079,
+          "calls": 4,
+          "seconds": 77.9
+        }
+      },
+      {
+        "ref": "Berakhot 8a:25-29",
+        "lens": "gemara",
+        "model": "gpt-6-astra",
+        "pipeline_version": "0.5.0",
+        "grounding": {
+          "moves": 7,
+          "verified_moves": 7,
+          "quote_pass": 1.0,
+          "segment_coverage": 1.0,
+          "inferences": 2,
+          "middot_ok": 2,
+          "middot_pass": 1.0,
+          "middot_errors": [],
+          "unresolved_checks": 0
+        },
+        "move_kind": {
+          "tp": 4,
+          "pred": 7,
+          "gold": 5,
+          "precision": 0.571,
+          "recall": 0.8,
+          "f1": 0.667
+        },
+        "speaker": {
+          "tp": 4,
+          "pred": 7,
+          "gold": 5,
+          "precision": 0.571,
+          "recall": 0.8,
+          "f1": 0.667
+        },
+        "dispute": {
+          "tp": 0,
+          "pred": 0,
+          "gold": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "status_matches": 0,
+          "status_accuracy": null
+        },
+        "inference": {
+          "tp": 1,
+          "pred": 2,
+          "gold": 1,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.667
+        },
+        "formal_middot": {
+          "tp": 0,
+          "pred": 0,
+          "gold": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "concepts": {
+          "hits": 1,
+          "gold": 1,
+          "recall": 1.0
+        },
+        "cost": {
+          "tokens_in": 13147,
+          "tokens_out": 1930,
+          "calls": 4,
+          "seconds": 43.1
+        }
+      }
+    ],
+    "missing": []
+  }
+}

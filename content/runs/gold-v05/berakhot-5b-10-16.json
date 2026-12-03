@@ -1,0 +1,616 @@
+{
+  "ref": "Berakhot 5b:10-16",
+  "lens": "gemara",
+  "segments": [
+    "Berakhot 5b:10",
+    "Berakhot 5b:11",
+    "Berakhot 5b:12",
+    "Berakhot 5b:13",
+    "Berakhot 5b:14",
+    "Berakhot 5b:15",
+    "Berakhot 5b:16"
+  ],
+  "model": "gpt-6-astra",
+  "pipeline_version": "0.5.0",
+  "created_at": "2026-12-02T22:22:45+00:00",
+  "topic": "Visits to sick sages, rejection of suffering and its reward, the need for another's help, and grief over mortal beauty.",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 5b:10",
+      "kind": "story",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "רבי חייא בר אבא חלש על לגביה רבי יוחנן",
+      "quote_en": "",
+      "summary": "Rabbi Ḥiyya bar Abba falls ill and Rabbi Yoḥanan visits him.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 5b:10",
+      "kind": "question",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "in_the_name_of": [],
+      "quote_aramaic": "אמר ליה חביבין עליך יסורין",
+      "quote_en": "",
+      "summary": "Rabbi Yoḥanan asks whether Rabbi Ḥiyya bar Abba cherishes his suffering.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 5b:10",
+      "kind": "answer",
+      "speaker": "Rabbi Ḥiyya bar Abba",
+      "speaker_era": "amora",
+      "in_the_name_of": [],
+      "quote_aramaic": "אמר ליה לא הן ולא שכרן",
+      "quote_en": "",
+      "summary": "Rabbi Ḥiyya bar Abba rejects both suffering and its reward.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 5b:10",
+      "kind": "story",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "אמר ליה הב לי ידך יהב ליה ידיה ואוקמיה",
+      "quote_en": "",
+      "summary": "Rabbi Yoḥanan asks for his hand and stands him up.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 5b:11",
+      "kind": "story",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "רבי יוחנן חלש על לגביה רבי חנינא",
+      "quote_en": "",
+      "summary": "Rabbi Yoḥanan falls ill and Rabbi Ḥanina visits him.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 5b:11",
+      "kind": "question",
+      "speaker": "Rabbi Ḥanina",
+      "speaker_era": "amora",
+      "in_the_name_of": [],
+      "quote_aramaic": "אמר ליה חביבין עליך יסורין",
+      "quote_en": "",
+      "summary": "Rabbi Ḥanina asks whether Rabbi Yoḥanan cherishes his suffering.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 5b:11",
+      "kind": "answer",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "in_the_name_of": [],
+      "quote_aramaic": "אמר ליה לא הן ולא שכרן",
+      "quote_en": "",
+      "summary": "Rabbi Yoḥanan rejects both suffering and its reward.",
+      "responds_to": [
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 5b:11",
+      "kind": "story",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "אמר ליה הב לי ידך יהב ליה ידיה ואוקמיה",
+      "quote_en": "",
+      "summary": "Rabbi Ḥanina takes Rabbi Yoḥanan's offered hand and stands him up.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 5b:12",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "אמאי לוקים רבי יוחנן לנפשיה",
+      "quote_en": "",
+      "summary": "The Gemara challenges why Rabbi Yoḥanan did not stand himself up, having done so for another.",
+      "responds_to": [
+        "M4",
+        "M8"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 5b:13",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "אמרי אין חבוש מתיר עצמו מבית האסורים",
+      "quote_en": "",
+      "summary": "The Gemara explains the need for another's help through the analogy of a prisoner unable to release himself.",
+      "responds_to": [
+        "M9"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 5b:14",
+      "kind": "story",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "רבי אלעזר חלש על לגביה רבי יוחנן חזא דהוה קא גני בבית אפל גלייה לדרעיה ונפל נהורא",
+      "quote_en": "",
+      "summary": "Rabbi Yoḥanan visits the ill Rabbi Elazar in a dark room and exposes his arm, bringing light.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M12",
+      "segment_ref": "Berakhot 5b:14",
+      "kind": "question",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "in_the_name_of": [],
+      "quote_aramaic": "חזייה דהוה קא בכי רבי אלעזר אמר ליה אמאי קא בכית",
+      "quote_en": "",
+      "summary": "Seeing Rabbi Elazar crying, Rabbi Yoḥanan asks the reason.",
+      "responds_to": [
+        "M11"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M13",
+      "segment_ref": "Berakhot 5b:14",
+      "kind": "support",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "in_the_name_of": [],
+      "quote_aramaic": "אי משום תורה דלא אפשת שנינו אחד המרבה ואחד הממעיט ובלבד שיכוין לבו לשמים",
+      "quote_en": "",
+      "summary": "Rabbi Yoḥanan offers consolation for possibly insufficient Torah study by citing the teaching that much and little alike depend on directing one's heart toward Heaven.",
+      "responds_to": [
+        "M12"
+      ],
+      "cites": [
+        "One who brings a substantial and one who brings a meager as long as he directs his heart toward Heaven"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M14",
+      "segment_ref": "Berakhot 5b:14",
+      "kind": "statement",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "in_the_name_of": [],
+      "quote_aramaic": "ואי משום מזוני לא כל אדם זוכה לשתי שלחנות",
+      "quote_en": "",
+      "summary": "Rabbi Yoḥanan offers consolation for possible distress over sustenance by saying that not everyone merits two tables.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M15",
+      "segment_ref": "Berakhot 5b:14",
+      "kind": "statement",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "in_the_name_of": [],
+      "quote_aramaic": "ואי משום בני דין גרמא דעשיראה ביר",
+      "quote_en": "",
+      "summary": "Rabbi Yoḥanan addresses possible grief over children by pointing to the bone of his tenth son.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M16",
+      "segment_ref": "Berakhot 5b:15",
+      "kind": "answer",
+      "speaker": "Rabbi Elazar",
+      "speaker_era": "amora",
+      "in_the_name_of": [],
+      "quote_aramaic": "אמר ליה להאי שופרא דבלי בעפרא קא בכינא",
+      "quote_en": "",
+      "summary": "Rabbi Elazar explains that he is crying over beauty destined to decay in the earth.",
+      "responds_to": [
+        "M12",
+        "M13",
+        "M14",
+        "M15"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M17",
+      "segment_ref": "Berakhot 5b:15",
+      "kind": "support",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "in_the_name_of": [],
+      "quote_aramaic": "אמר ליה על דא ודאי קא בכית",
+      "quote_en": "",
+      "summary": "Rabbi Yoḥanan acknowledges that this is indeed a reason to weep.",
+      "responds_to": [
+        "M16"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M18",
+      "segment_ref": "Berakhot 5b:15",
+      "kind": "story",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "ובכו תרוייהו",
+      "quote_en": "",
+      "summary": "Both sages weep together.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M19",
+      "segment_ref": "Berakhot 5b:16",
+      "kind": "question",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "in_the_name_of": [],
+      "quote_aramaic": "אדהכי והכי אמר ליה חביבין עליך יסורין",
+      "quote_en": "",
+      "summary": "Rabbi Yoḥanan asks Rabbi Elazar whether his suffering is dear to him.",
+      "responds_to": [
+        "M11"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M20",
+      "segment_ref": "Berakhot 5b:16",
+      "kind": "answer",
+      "speaker": "Rabbi Elazar",
+      "speaker_era": "amora",
+      "in_the_name_of": [],
+      "quote_aramaic": "אמר ליה לא הן ולא שכרן",
+      "quote_en": "",
+      "summary": "Rabbi Elazar rejects both suffering and its reward.",
+      "responds_to": [
+        "M19"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M21",
+      "segment_ref": "Berakhot 5b:16",
+      "kind": "story",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "אמר ליה הב לי ידך יהב ליה ידיה ואוקמיה",
+      "quote_en": "",
+      "summary": "The passage closes with Rabbi Yoḥanan requesting Rabbi Elazar's hand and standing him up.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "Do the sick sages cherish suffering and its reward, and how do their visitors help them?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M11",
+        "M19",
+        "M20",
+        "M21"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "Why does Rabbi Yoḥanan need another sage to stand him up?",
+      "move_ids": [
+        "M4",
+        "M8",
+        "M9",
+        "M10"
+      ]
+    },
+    {
+      "id": "T3",
+      "question": "Why is Rabbi Elazar crying, and what grief does Rabbi Yoḥanan recognize as justified?",
+      "move_ids": [
+        "M11",
+        "M12",
+        "M13",
+        "M14",
+        "M15",
+        "M16",
+        "M17",
+        "M18"
+      ]
+    }
+  ],
+  "disputes": [],
+  "terms": [
+    {
+      "term": "yisurin",
+      "kind": "concept",
+      "aramaic": "יסורין",
+      "meaning_here": "Suffering experienced in illness; each sick sage asked whether it is dear to him rejects both it and its reward.",
+      "defined_by": null,
+      "move_ids": [
+        "M2",
+        "M3",
+        "M6",
+        "M7",
+        "M19",
+        "M20"
+      ]
+    },
+    {
+      "term": "sakhar",
+      "kind": "concept",
+      "aramaic": "שכרן",
+      "meaning_here": "The reward associated with suffering, which the three sick sages decline along with the suffering itself.",
+      "defined_by": null,
+      "move_ids": [
+        "M3",
+        "M7",
+        "M20"
+      ]
+    },
+    {
+      "term": "kavvanat halev",
+      "kind": "concept",
+      "aramaic": "שיכוין לבו לשמים",
+      "meaning_here": "Directing one's heart toward Heaven, the condition in the cited teaching about one who brings much and one who brings little; Rabbi Yoḥanan invokes it as consolation for possibly insufficient Torah study.",
+      "defined_by": null,
+      "move_ids": [
+        "M13"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M9",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M4",
+        "M8"
+      ],
+      "explanation": "The challenge assumes that Rabbi Yoḥanan's ability to stand another sick person up should also enable him to stand himself up. M10 rejects that transfer from helping another to helping oneself; the challenge is not a formal kal vaḥomer.",
+      "valid_by_its_own_rules": "no",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M10",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M9"
+      ],
+      "explanation": "The prisoner analogy explains why the ability to help another does not entail the ability to release oneself from the same condition. This answers the challenge without denying either healing narrative.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M13",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M12"
+      ],
+      "explanation": "Rabbi Yoḥanan explicitly invokes a learned teaching about one who brings much and one who brings little, provided the heart is directed toward Heaven. He applies that teaching as consolation if Rabbi Elazar is crying over insufficient Torah study. The citation is embedded in this move, not supplied as a separate premise move.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M14",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M12"
+      ],
+      "explanation": "The observation that not everyone merits two tables supplies a reason for consolation if sustenance is the cause of the tears. This is a practical consolatory consideration, not a scriptural derivation or a cited authoritative ruling.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M15",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M12"
+      ],
+      "explanation": "Rabbi Yoḥanan points to the bone of his tenth son as consolation through his own comparable bereavement. The reasoning rests on shared experience; the original text does not here derive a classification of such suffering as afflictions of love.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M17",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M16"
+      ],
+      "explanation": "Rabbi Yoḥanan accepts the impending decay of beauty, the reason Rabbi Elazar has just supplied, as a fitting ground for weeping. This is an evaluative acknowledgment, with no formal middah or authoritative citation.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "The passage asks whether sick sages cherish suffering and its reward, why a healer needs another’s help, and what prompts Rabbi Elazar’s tears. Rabbi Ḥiyya bar Abba, Rabbi Yoḥanan, and Rabbi Elazar each reject both suffering and its reward, and each is raised by a visiting sage’s offered assistance. The Gemara resolves the apparent inconsistency between Rabbi Yoḥanan’s helping another and needing Rabbi Ḥanina’s help through the analogy of a prisoner who cannot release himself. Visiting Rabbi Elazar, Rabbi Yoḥanan offers possible consolations concerning limited Torah study, sustenance, and children, but Rabbi Elazar explains that he weeps over beauty destined to decay in the earth. Rabbi Yoḥanan acknowledges this grief and joins his weeping; the passage ends with Rabbi Elazar rejecting suffering and its reward and Rabbi Yoḥanan taking his hand and raising him.",
+    "open_questions": [
+      "What kind of reward for suffering do the sages decline? The repeated response does not specify it.",
+      "How does the act of taking a hand and raising the sick person bring relief? The narrative does not explain its mechanism.",
+      "How broadly should the prisoner analogy extend beyond the immediate question of Rabbi Yoḥanan’s need for assistance?"
+    ],
+    "reading_notes": [
+      "These episodes present shared responses rather than a standing dispute; the Gemara distinguishes helping another from helping oneself to resolve its challenge.",
+      "Rendering the repeated concluding action as healing or recovery goes beyond the narrower description of raising or standing someone up; the precise extent of recovery is not specified in the supplied moves.",
+      "Rabbi Yoḥanan’s suggestions about Torah study, sustenance, and children are hypothetical explanations for the tears, not established facts about Rabbi Elazar’s circumstances.",
+      "The meaning of the metaphor of two tables requires interpretation; the supplied wording does not itself spell out the two forms of good fortune.",
+      "Identifying the beauty destined for decay specifically with Rabbi Yoḥanan’s beauty is a contextual reading supported by the preceding scene of his exposed arm bringing light.",
+      "Rabbi Yoḥanan’s reference to his tenth son functions here as consolation through comparable bereavement; classifying that suffering as afflictions of love would add a claim not made in these moves."
+    ]
+  },
+  "verification": {
+    "moves": 21,
+    "verified": 21,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": null,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 3101,
+        "output": 1926,
+        "calls": 1,
+        "seconds": 40.3
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 5872,
+        "output": 225,
+        "calls": 1,
+        "seconds": 6.4
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 6096,
+        "output": 558,
+        "calls": 1,
+        "seconds": 15.4
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 4540,
+        "output": 462,
+        "calls": 1,
+        "seconds": 16.2
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 21,
+    "verified_moves": 21,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": null,
+    "segment_coverage": 1.0,
+    "disputes": 0,
+    "inferences": 6,
+    "tokens_in": 19609,
+    "tokens_out": 3171,
+    "calls": 4,
+    "seconds": 71.9
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  },
+  "run": {
+    "llm": {
+      "base_url": "http://127.0.0.1:8317/v1",
+      "model": "gpt-6-astra",
+      "tool_choice": "forced",
+      "temperature": 0.0,
+      "max_tokens": 32000,
+      "max_tokens_field": "max_tokens"
+    },
+    "pipeline_version": "0.5.0",
+    "prompts_sha": "dc89ccde8b5089dc",
+    "git": {
+      "commit": "2650c3adc81dc956f0dc09839dcc213e9ff19745",
+      "dirty": true
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "ref": "Berakhot 8a:25-29",
+  "lens": "gemara",
+  "segments": ["Berakhot 8a:25", "Berakhot 8a:26", "Berakhot 8a:27", "Berakhot 8a:28", "Berakhot 8a:29"],
+  "annotator": "primary-text-v1",
+  "status": "draft",
+  "notes": "Leaving during Torah reading: Rabbi Abbahu between aliyot, Rav Pappa's dilemma ending in teiku, Rav Sheshet turning away to study.",
+  "expected_moves": [
+    {"segment_ref": "Berakhot 8a:25", "kind": "statement", "speaker": "Rav Huna bar Yehuda"},
+    {"segment_ref": "Berakhot 8a:26", "kind": "story", "speaker": "Rabbi Abbahu"},
+    {"segment_ref": "Berakhot 8a:27", "kind": "question", "speaker": "Rav Pappa"},
+    {"segment_ref": "Berakhot 8a:28", "kind": "teiku", "speaker": "stam"},
+    {"segment_ref": "Berakhot 8a:29", "kind": "story", "speaker": "Rav Sheshet"}
+  ],
+  "expected_disputes": [],
+  "expected_inferences": [
+    {"segment_ref": "Berakhot 8a:25", "kind": "derasha_other"}
+  ],
+  "expected_concepts": ["sefer torah"]
+}

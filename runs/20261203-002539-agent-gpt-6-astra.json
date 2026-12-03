@@ -1,0 +1,218 @@
+{
+  "manifest": {
+    "kind": "agent",
+    "at": "2026-12-03T00:25:39+0200",
+    "git": {
+      "commit": "2650c3adc81dc956f0dc09839dcc213e9ff19745",
+      "dirty": true
+    },
+    "python": "3.11.15",
+    "platform": "macOS-26.5.2-arm64-arm-64bit",
+    "packages": {
+      "psycopg": "3.3.6",
+      "httpx": "0.28.1",
+      "pydantic": "2.14.1",
+      "numpy": "2.4.6",
+      "onnxruntime": "1.31.0",
+      "tokenizers": "0.23.3",
+      "huggingface_hub": "2.2.0",
+      "mcp": "1.30.0"
+    },
+    "dataset": {
+      "id": 2,
+      "loaded_at": "2026-10-14 15:07:41.719460+00:00",
+      "subset": "berakhot",
+      "license_policy": "demo",
+      "loader_version": "0.1.0",
+      "export_updated": "2026-10-01T03:43:58.193Z",
+      "row_counts": {
+        "edges": 52491,
+        "nodes": 42306,
+        "works": 242,
+        "claims": 0,
+        "segments": 39734,
+        "versions": 485,
+        "node_aliases": 3657
+      }
+    },
+    "embedding_models": [],
+    "llm": {
+      "base_url": "http://127.0.0.1:8317/v1",
+      "model": "gpt-6-astra",
+      "tool_choice": "forced",
+      "temperature": 0.0,
+      "max_tokens": 32000,
+      "max_tokens_field": "max_tokens"
+    },
+    "params": {
+      "refs": [
+        "Berakhot 2a:1-11",
+        "Berakhot 3b:17-19",
+        "Berakhot 4b:23-26",
+        "Berakhot 5a:24-5b:9",
+        "Berakhot 5b:10-16",
+        "Berakhot 5b:21-24",
+        "Berakhot 8a:25-29",
+        "Berakhot 10b:31-36",
+        "Berakhot 12a:4-9",
+        "Berakhot 3b:27-4a:7"
+      ],
+      "out": "content/runs/gold-v05",
+      "force": false,
+      "whole": true,
+      "by_amud": false,
+      "plans": null,
+      "jobs": 3,
+      "max_segments": 80,
+      "dry_run": false,
+      "split_only": false,
+      "lens": "gemara",
+      "check": false,
+      "database_url": null
+    }
+  },
+  "label": "gpt-6-astra",
+  "results": {
+    "passages": 10,
+    "failed": 0,
+    "moves": 145,
+    "verified_moves": 145,
+    "tokens_in": 188017,
+    "tokens_out": 32416,
+    "pipeline_version": "0.5.0",
+    "prompts_sha": "dc89ccde8b5089dc",
+    "passages_run": {
+      "Berakhot 3b:17-19": {
+        "moves": 3,
+        "verified_moves": 3,
+        "aramaic_quote_pass": 1.0,
+        "english_quote_pass": 1.0,
+        "segment_coverage": 1.0,
+        "disputes": 0,
+        "inferences": 3,
+        "tokens_in": 10540,
+        "tokens_out": 1769,
+        "calls": 4,
+        "seconds": 44.8
+      },
+      "Berakhot 4b:23-26": {
+        "moves": 8,
+        "verified_moves": 8,
+        "aramaic_quote_pass": 1.0,
+        "english_quote_pass": 1.0,
+        "segment_coverage": 1.0,
+        "disputes": 0,
+        "inferences": 3,
+        "tokens_in": 13343,
+        "tokens_out": 1964,
+        "calls": 4,
+        "seconds": 45.0
+      },
+      "Berakhot 2a:1-11": {
+        "moves": 21,
+        "verified_moves": 21,
+        "aramaic_quote_pass": 1.0,
+        "english_quote_pass": null,
+        "segment_coverage": 1.0,
+        "disputes": 2,
+        "inferences": 11,
+        "tokens_in": 28262,
+        "tokens_out": 4581,
+        "calls": 4,
+        "seconds": 90.3
+      },
+      "Berakhot 5b:10-16": {
+        "moves": 21,
+        "verified_moves": 21,
+        "aramaic_quote_pass": 1.0,
+        "english_quote_pass": null,
+        "segment_coverage": 1.0,
+        "disputes": 0,
+        "inferences": 6,
+        "tokens_in": 19609,
+        "tokens_out": 3171,
+        "calls": 4,
+        "seconds": 71.9
+      },
+      "Berakhot 5a:24-5b:9": {
+        "moves": 20,
+        "verified_moves": 20,
+        "aramaic_quote_pass": 1.0,
+        "english_quote_pass": null,
+        "segment_coverage": 1.0,
+        "disputes": 1,
+        "inferences": 10,
+        "tokens_in": 21280,
+        "tokens_out": 4298,
+        "calls": 4,
+        "seconds": 82.9
+      },
+      "Berakhot 8a:25-29": {
+        "moves": 7,
+        "verified_moves": 7,
+        "aramaic_quote_pass": 1.0,
+        "english_quote_pass": 1.0,
+        "segment_coverage": 1.0,
+        "disputes": 0,
+        "inferences": 2,
+        "tokens_in": 13147,
+        "tokens_out": 1930,
+        "calls": 4,
+        "seconds": 43.1
+      },
+      "Berakhot 5b:21-24": {
+        "moves": 12,
+        "verified_moves": 12,
+        "aramaic_quote_pass": 1.0,
+        "english_quote_pass": null,
+        "segment_coverage": 1.0,
+        "disputes": 0,
+        "inferences": 5,
+        "tokens_in": 19197,
+        "tokens_out": 3079,
+        "calls": 4,
+        "seconds": 77.9
+      },
+      "Berakhot 10b:31-36": {
+        "moves": 11,
+        "verified_moves": 11,
+        "aramaic_quote_pass": 1.0,
+        "english_quote_pass": null,
+        "segment_coverage": 1.0,
+        "disputes": 1,
+        "inferences": 8,
+        "tokens_in": 17491,
+        "tokens_out": 3160,
+        "calls": 4,
+        "seconds": 63.4
+      },
+      "Berakhot 12a:4-9": {
+        "moves": 10,
+        "verified_moves": 10,
+        "aramaic_quote_pass": 1.0,
+        "english_quote_pass": null,
+        "segment_coverage": 1.0,
+        "disputes": 2,
+        "inferences": 5,
+        "tokens_in": 15003,
+        "tokens_out": 2671,
+        "calls": 4,
+        "seconds": 54.8
+      },
+      "Berakhot 3b:27-4a:7": {
+        "moves": 32,
+        "verified_moves": 32,
+        "aramaic_quote_pass": 1.0,
+        "english_quote_pass": null,
+        "segment_coverage": 1.0,
+        "disputes": 1,
+        "inferences": 17,
+        "tokens_in": 30145,
+        "tokens_out": 5793,
+        "calls": 4,
+        "seconds": 121.8
+      }
+    },
+    "failed_passages": {}
+  }
+}

@@ -1,0 +1,1061 @@
+{
+  "ref": "Berakhot 3b:27-4a:7",
+  "lens": "gemara",
+  "segments": [
+    "Berakhot 3b:27",
+    "Berakhot 3b:28",
+    "Berakhot 3b:29",
+    "Berakhot 3b:30",
+    "Berakhot 3b:31",
+    "Berakhot 3b:32",
+    "Berakhot 4a:1",
+    "Berakhot 4a:2",
+    "Berakhot 4a:3",
+    "Berakhot 4a:4",
+    "Berakhot 4a:5",
+    "Berakhot 4a:6",
+    "Berakhot 4a:7"
+  ],
+  "model": "gpt-6-astra",
+  "pipeline_version": "0.5.0",
+  "created_at": "2026-12-02T22:25:39+00:00",
+  "topic": "David’s knowledge of midnight, the lyre that woke him, his wartime consultations, and explanations of Moses’ phrase “About midnight.”",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 3b:27",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "ודוד מי הוה ידע פלגא דליליא אימת",
+      "quote_en": "",
+      "summary": "The Gemara asks whether David knew when midnight occurred.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 3b:27",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "השתא משה רבינו לא הוה ידע",
+      "quote_en": "",
+      "summary": "Moses’ apparent inability to determine midnight challenges the suggestion that David could do so.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 3b:27",
+      "kind": "verse",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "דכתיב כחצות הלילה אני יוצא בתוך מצרים",
+      "quote_en": "",
+      "summary": "Moses’ announcement using “about midnight” is cited as evidence of uncertainty.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 3b:28",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "מאי כחצות",
+      "quote_en": "",
+      "summary": "The Gemara asks how to understand the wording “about midnight.”",
+      "responds_to": [
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 3b:28",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "אילימא דאמר ליה קודשא בריך הוא כחצות מי איכא ספיקא קמי שמיא",
+      "quote_en": "",
+      "summary": "Attributing the approximate wording to God is rejected because it would imply heavenly uncertainty.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 3b:28",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "אלא דאמר ליה (למחר) בחצות (כי השתא) ואתא איהו ואמר כחצות אלמא מספקא ליה",
+      "quote_en": "",
+      "summary": "The Gemara infers that God specified midnight but Moses used an approximation because he was uncertain.",
+      "responds_to": [
+        "M4",
+        "M5"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 3b:28",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "ודוד הוה ידע",
+      "quote_en": "",
+      "summary": "The Gemara renews its challenge that David could know what Moses apparently did not.",
+      "responds_to": [
+        "M1",
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 3b:29",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "דוד סימנא הוה ליה",
+      "quote_en": "",
+      "summary": "David could identify midnight because he had a sign.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 3b:29",
+      "kind": "support",
+      "speaker": "Rav Aḥa bar Bizna",
+      "speaker_era": "amora",
+      "in_the_name_of": [
+        "Rabbi Shimon Ḥasida"
+      ],
+      "quote_aramaic": "כנור היה תלוי למעלה ממטתו של דוד וכיון שהגיע חצות לילה בא רוח צפונית ונושבת בו ומנגן מאליו",
+      "quote_en": "",
+      "summary": "A transmitted account describes the northern wind sounding David’s lyre at midnight, whereupon he studied Torah until dawn.",
+      "responds_to": [
+        "M8"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 3b:29",
+      "kind": "story",
+      "speaker": "Rav Aḥa bar Bizna",
+      "speaker_era": "amora",
+      "in_the_name_of": [
+        "Rabbi Shimon Ḥasida"
+      ],
+      "quote_aramaic": "כיון שעלה עמוד השחר נכנסו חכמי ישראל אצלו אמרו לו אדונינו המלך עמך ישראל צריכין פרנסה",
+      "quote_en": "",
+      "summary": "The account continues with the Sages coming at dawn to tell David that the people needed sustenance.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 3b:29",
+      "kind": "story",
+      "speaker": "Rav Aḥa bar Bizna",
+      "speaker_era": "amora",
+      "in_the_name_of": [
+        "Rabbi Shimon Ḥasida"
+      ],
+      "quote_aramaic": "אמר להם לכו והתפרנסו זה מזה",
+      "quote_en": "",
+      "summary": "David initially directs the people to sustain one another.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M12",
+      "segment_ref": "Berakhot 3b:29",
+      "kind": "story",
+      "speaker": "Rav Aḥa bar Bizna",
+      "speaker_era": "amora",
+      "in_the_name_of": [
+        "Rabbi Shimon Ḥasida"
+      ],
+      "quote_aramaic": "אמרו לו אין הקומץ משביע את הארי ואין הבור מתמלא מחוליתו",
+      "quote_en": "",
+      "summary": "The Sages reply with analogies indicating that the available internal resources are insufficient.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M13",
+      "segment_ref": "Berakhot 3b:29",
+      "kind": "story",
+      "speaker": "Rav Aḥa bar Bizna",
+      "speaker_era": "amora",
+      "in_the_name_of": [
+        "Rabbi Shimon Ḥasida"
+      ],
+      "quote_aramaic": "אמר להם לכו ופשטו ידיכם בגדוד",
+      "quote_en": "",
+      "summary": "David then directs them to undertake a military expedition.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M14",
+      "segment_ref": "Berakhot 3b:30",
+      "kind": "story",
+      "speaker": "Rav Aḥa bar Bizna",
+      "speaker_era": "amora",
+      "in_the_name_of": [
+        "Rabbi Shimon Ḥasida"
+      ],
+      "quote_aramaic": "מיד יועצים באחיתופל ונמלכין בסנהדרין ושואלין באורים ותומים",
+      "quote_en": "",
+      "summary": "The narrative continues with consultation of Ahitophel, the Sanhedrin, and the Urim VeTummim.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M15",
+      "segment_ref": "Berakhot 3b:31",
+      "kind": "question",
+      "speaker": "Rav Yosef",
+      "speaker_era": "amora",
+      "in_the_name_of": [],
+      "quote_aramaic": "אמר רב יוסף מאי קרא",
+      "quote_en": "",
+      "summary": "Rav Yosef asks for a scriptural basis for this sequence of consultations.",
+      "responds_to": [
+        "M14"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M16",
+      "segment_ref": "Berakhot 3b:31",
+      "kind": "verse",
+      "speaker": "Rav Yosef",
+      "speaker_era": "amora",
+      "in_the_name_of": [],
+      "quote_aramaic": "דכתיב ואחרי אחיתפל בניהו בן יהוידע ואביתר ושר צבא למלך יואב",
+      "quote_en": "",
+      "summary": "Rav Yosef cites the verse listing Ahitophel, Benayahu, Evyatar, and Yoav.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M17",
+      "segment_ref": "Berakhot 3b:32",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "אחיתופל זה יועץ",
+      "quote_en": "",
+      "summary": "The Gemara identifies Ahitophel as the adviser in the consultation sequence.",
+      "responds_to": [
+        "M15",
+        "M16"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M18",
+      "segment_ref": "Berakhot 3b:32",
+      "kind": "verse",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "וכן הוא אומר ועצת אחיתפל אשר יעץ בימים ההם כאשר ישאל איש בדבר האלהים",
+      "quote_en": "",
+      "summary": "A verse describing Ahitophel’s counsel supports his identification as adviser.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M19",
+      "segment_ref": "Berakhot 4a:1",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "בניהו בן יהוידע זה סנהדרין ואביתר אלו אורים ותומים",
+      "quote_en": "",
+      "summary": "Benayahu corresponds to the Sanhedrin and Evyatar to the Urim VeTummim.",
+      "responds_to": [
+        "M15",
+        "M16"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M20",
+      "segment_ref": "Berakhot 4a:2",
+      "kind": "verse",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "וכן הוא אומר ובניהו בן יהוידע על הכרתי ועל הפלתי",
+      "quote_en": "",
+      "summary": "The verse placing Benayahu over the Kereti and Peleti is cited to substantiate his identification with the Sanhedrin.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M21",
+      "segment_ref": "Berakhot 4a:2",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "ולמה נקרא שמם כרתי ופלתי",
+      "quote_en": "",
+      "summary": "The Gemara asks why they are called Kereti and Peleti.",
+      "responds_to": [
+        "M19",
+        "M20"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M22",
+      "segment_ref": "Berakhot 4a:2",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "כרתי שכורתים דבריהם פלתי שמופלאים בדבריהם",
+      "quote_en": "",
+      "summary": "The names are explained by the decisiveness and wondrous character of their pronouncements.",
+      "responds_to": [
+        "M21"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M23",
+      "segment_ref": "Berakhot 4a:2",
+      "kind": "resolution",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "ואחר כך שר צבא למלך יואב",
+      "quote_en": "",
+      "summary": "The consultation sequence concludes with Yoav, the army commander, coming afterward.",
+      "responds_to": [
+        "M15",
+        "M16",
+        "M14"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M24",
+      "segment_ref": "Berakhot 4a:3",
+      "kind": "question",
+      "speaker": "Rav Yitzḥak bar Adda",
+      "speaker_era": "amora",
+      "in_the_name_of": [],
+      "quote_aramaic": "מאי קרא",
+      "quote_en": "",
+      "summary": "Rav Yitzḥak bar Adda, alternatively attributed as Rav Yitzḥak, son of Rav Idi, asks for the verse underlying the lyre account.",
+      "responds_to": [
+        "M9"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M25",
+      "segment_ref": "Berakhot 4a:3",
+      "kind": "verse",
+      "speaker": "Rav Yitzḥak bar Adda",
+      "speaker_era": "amora",
+      "in_the_name_of": [],
+      "quote_aramaic": "עורה כבודי עורה הנבל וכנור אעירה שחר",
+      "quote_en": "",
+      "summary": "The verse calling on harp and lyre to awaken and declaring the awakening of dawn is cited as the basis.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M26",
+      "segment_ref": "Berakhot 4a:4",
+      "kind": "answer",
+      "speaker": "Rabbi Zeira",
+      "speaker_era": "amora",
+      "in_the_name_of": [],
+      "quote_aramaic": "רבי זירא אמר משה לעולם הוה ידע ודוד נמי הוה ידע",
+      "quote_en": "",
+      "summary": "Rabbi Zeira offers a different answer: both Moses and David knew when midnight occurred.",
+      "responds_to": [
+        "M2",
+        "M6",
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M27",
+      "segment_ref": "Berakhot 4a:5",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "וכיון דדוד הוה ידע כנור למה ליה",
+      "quote_en": "",
+      "summary": "If David already knew midnight, the Gemara challenges the need for the lyre.",
+      "responds_to": [
+        "M26",
+        "M9"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M28",
+      "segment_ref": "Berakhot 4a:5",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "לאתעורי משנתיה",
+      "quote_en": "",
+      "summary": "The lyre was needed to awaken David rather than to supply knowledge of midnight.",
+      "responds_to": [
+        "M27"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M29",
+      "segment_ref": "Berakhot 4a:6",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "וכיון דמשה הוה ידע למה ליה למימר כחצות",
+      "quote_en": "",
+      "summary": "The Gemara challenges why Moses used approximate wording if he knew the exact time.",
+      "responds_to": [
+        "M26",
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M30",
+      "segment_ref": "Berakhot 4a:6",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "משה קסבר שמא יטעו אצטגניני פרעה ויאמרו משה בדאי הוא",
+      "quote_en": "",
+      "summary": "Moses feared that Pharaoh’s astrologers would miscalculate and accuse him of lying.",
+      "responds_to": [
+        "M29"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M31",
+      "segment_ref": "Berakhot 4a:6",
+      "kind": "support",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "דאמר מר למד לשונך לומר איני יודע שמא תתבדה ותאחז",
+      "quote_en": "",
+      "summary": "An anonymous Master’s maxim about admitting uncertainty supports Moses’ cautious wording.",
+      "responds_to": [
+        "M30"
+      ],
+      "cites": [
+        "the Master"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M32",
+      "segment_ref": "Berakhot 4a:7",
+      "kind": "answer",
+      "speaker": "Rav Ashi",
+      "speaker_era": "amora",
+      "in_the_name_of": [],
+      "quote_aramaic": "למחר כחצות הלילה כי האידנא אני יוצא בתוך מצרים:",
+      "quote_en": "",
+      "summary": "Rav Ashi explains that Moses spoke at midnight entering the fourteenth and compared the coming midnight to that exact present time, rather than approximating it.",
+      "responds_to": [
+        "M4",
+        "M6",
+        "M29"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "How could David know midnight if Moses apparently did not, and what was the function of David’s lyre?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9",
+        "M24",
+        "M25",
+        "M26",
+        "M27",
+        "M28",
+        "M29",
+        "M30",
+        "M31",
+        "M32"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "How did David respond to the people’s need for sustenance, and what scriptural basis supports the ensuing consultations?",
+      "move_ids": [
+        "M10",
+        "M11",
+        "M12",
+        "M13",
+        "M14",
+        "M15",
+        "M16",
+        "M17",
+        "M18",
+        "M19",
+        "M20",
+        "M21",
+        "M22",
+        "M23"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "Why did Moses say “כחצות,” and does that wording indicate uncertainty about the exact time of midnight?",
+      "positions": [
+        {
+          "holder": "stam",
+          "holder_era": "stam",
+          "view": "The initial explanation infers that God specified midnight, but Moses said “about midnight” because he was uncertain. David, by contrast, had a sign indicating midnight.",
+          "move_ids": [
+            "M6",
+            "M8"
+          ]
+        },
+        {
+          "holder": "Rabbi Zeira",
+          "holder_era": "amora",
+          "view": "Both Moses and David knew when midnight occurred. In the Gemara’s explanation of this answer, David’s lyre served to awaken him, and Moses used cautious wording lest Pharaoh’s astrologers err and accuse him of lying.",
+          "move_ids": [
+            "M26",
+            "M28",
+            "M30",
+            "M31"
+          ]
+        },
+        {
+          "holder": "Rav Ashi",
+          "holder_era": "amora",
+          "view": "Moses spoke at midnight of the thirteenth leading into the fourteenth and conveyed that God would go out tomorrow at a time like the present midnight. The wording compares times rather than expressing uncertainty.",
+          "move_ids": [
+            "M32"
+          ]
+        }
+      ],
+      "status": "stands",
+      "resolution": "The passage ends with Rav Ashi’s explanation of the wording as a comparison to the present midnight. It does not explicitly choose between the explanations.",
+      "resolution_move_ids": [
+        "M32"
+      ],
+      "distinction": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "chatzot",
+      "kind": "concept",
+      "aramaic": "חצות לילה",
+      "meaning_here": "Midnight, whose precise identification by Moses and David is the central question of the passage.",
+      "defined_by": null,
+      "move_ids": [
+        "M1",
+        "M6",
+        "M9",
+        "M26",
+        "M32"
+      ]
+    },
+    {
+      "term": "amud hashachar",
+      "kind": "concept",
+      "aramaic": "עמוד השחר",
+      "meaning_here": "Dawn, marking the end of David’s nighttime Torah study and the arrival of the Sages to discuss the people’s sustenance.",
+      "defined_by": null,
+      "move_ids": [
+        "M9",
+        "M10"
+      ]
+    },
+    {
+      "term": "Sanhedrin",
+      "kind": "concept",
+      "aramaic": "סנהדרין",
+      "meaning_here": "The body consulted after Ahitophel and before inquiry of the Urim VeTummim; the passage identifies Benayahu with it and explains the names Kereti and Peleti through the character of its pronouncements.",
+      "defined_by": null,
+      "move_ids": [
+        "M14",
+        "M19",
+        "M20",
+        "M22"
+      ]
+    },
+    {
+      "term": "Urim VeTummim",
+      "kind": "concept",
+      "aramaic": "אורים ותומים",
+      "meaning_here": "The means of inquiry consulted after the Sanhedrin in the military consultation sequence, identified with Evyatar in the verse’s list.",
+      "defined_by": null,
+      "move_ids": [
+        "M14",
+        "M19",
+        "M23"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M2",
+      "kind": "kal_vachomer",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "The challenge argues a fortiori that if even Moses did not know midnight, David should not be credited with knowing it. M8 answers by supplying David with a special sign; the comparison is therefore not a standing objection.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": false,
+      "kal_vachomer": {
+        "minor_case": "Moses, treated as the stronger candidate for knowing midnight",
+        "major_case": "David, treated as the weaker candidate for knowing midnight",
+        "minor_ruling": "Moses apparently could not identify midnight precisely.",
+        "derived_ruling": "David should likewise be unable to identify midnight precisely.",
+        "exceeds_source": false,
+        "dayo_objection_raised": false
+      },
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M3",
+        "M4"
+      ],
+      "explanation": "The theological premise that there is no uncertainty before heaven rules out attributing an expression of doubt to God.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M3",
+        "M5"
+      ],
+      "explanation": "The approximate wording is assigned to Moses rather than God and read as evidence of Moses' uncertainty. M26 denies that uncertainty, M30 gives the wording a precautionary purpose, and M32 offers a comparative rather than approximate reading. The necessity of this initial interpretation is thus contested in the passage.",
+      "valid_by_its_own_rules": "contested",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "kal_vachomer",
+      "premise_move_ids": [
+        "M2",
+        "M6"
+      ],
+      "explanation": "The initial a fortiori challenge is renewed after deriving Moses' uncertainty. M8 answers it by distinguishing David's access to a sign, rather than leaving the challenge unanswered.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": false,
+      "kal_vachomer": {
+        "minor_case": "Moses, presumed better placed to know midnight",
+        "major_case": "David, presumed less well placed to know midnight",
+        "minor_ruling": "Moses was apparently uncertain about midnight.",
+        "derived_ruling": "David should likewise not know midnight precisely.",
+        "exceeds_source": false,
+        "dayo_objection_raised": false
+      },
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M8",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M7"
+      ],
+      "explanation": "A special external sign supplies a reason David could know midnight regardless of the comparison with Moses. This distinguishes the means of knowing rather than denying the comparative premise outright.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M9",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M8"
+      ],
+      "explanation": "The transmitted account of the wind sounding the lyre at midnight supplies authoritative narrative support for David's possession of a sign. Rabbi Zeira's alternative later changes the lyre's purpose without denying the account.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M17",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M14",
+        "M16"
+      ],
+      "explanation": "Ahitophel in the scriptural list is interpreted as the adviser in the narrated consultation sequence. The corroborating verse follows this move and therefore is not listed as an earlier premise.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M19",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M14",
+        "M16"
+      ],
+      "explanation": "The names Benayahu and Evyatar in the verse are read as representing the Sanhedrin and the Urim VeTummim, aligning the list with the narrated consultations. This is identification within a verse, not a formal verbal analogy.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M22",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M19",
+        "M20",
+        "M21"
+      ],
+      "explanation": "The names Kereti and Peleti are expounded through their resemblance to expressions for decisive and wondrous pronouncements, supporting the identification with the Sanhedrin.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M23",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M14",
+        "M16",
+        "M17",
+        "M19",
+        "M22"
+      ],
+      "explanation": "The ordering of the names in the verse is read as a sequence: Yoav's military role follows the consultations. This is exposition of the list's order, not an inference from juxtaposed scriptural sections.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M26",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M2",
+        "M6",
+        "M7",
+        "M9"
+      ],
+      "explanation": "Rabbi Zeira rejects the initial assumption of Moses' ignorance and proposes that both Moses and David knew midnight. The ensuing challenges are answered in M28 and M30, making this a sustained alternative explanation rather than an unresolved contradiction.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M27",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M9",
+        "M26"
+      ],
+      "explanation": "If David already knew midnight, a device assumed to supply that knowledge appears redundant. M28 answers by distinguishing waking from knowing.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M28",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M9",
+        "M26",
+        "M27"
+      ],
+      "explanation": "The lyre serves to awaken David, a function compatible with his already knowing how to identify midnight. This resolves the apparent redundancy by distinguishing functions.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M29",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M3",
+        "M6",
+        "M26"
+      ],
+      "explanation": "The challenge tests Rabbi Zeira's claim against Moses' apparently approximate language: why speak approximately if one knows precisely? M30 supplies a reason, so the challenge is not left standing.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M30",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M3",
+        "M26",
+        "M29"
+      ],
+      "explanation": "Moses' wording is explained as caution about the astrologers' possible miscalculation and accusation, rather than uncertainty of his own. This reconciles exact knowledge with approximate speech.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M31",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M30"
+      ],
+      "explanation": "The cited Master's maxim endorsing cautious professions of uncertainty supports the prudential explanation of Moses' wording.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M32",
+      "kind": "ukimta",
+      "premise_move_ids": [
+        "M3",
+        "M4",
+        "M6",
+        "M29"
+      ],
+      "explanation": "Rav Ashi places Moses' announcement at midnight entering the fourteenth. The expression then compares the coming midnight to the present midnight rather than expressing uncertainty. The passage ends with this alternative contextual explanation, without a halakhic ruling.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": "Moses spoke at midnight of the thirteenth leading into the fourteenth; the announced midnight on the following night is compared with that exact present time."
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "The passage asks how David could identify midnight when Moses’ wording, “about midnight,” initially appears to indicate uncertainty. Its first answer distinguishes David’s access to a sign: Rav Aḥa bar Bizna, in the name of Rabbi Shimon Ḥasida, describes the northern wind sounding David’s lyre at midnight and his subsequent Torah study until dawn. The narrative then recounts David’s response to the people’s need for sustenance, moving from mutual support to a military expedition, with consultations of Ahitophel, the Sanhedrin, and the Urim VeTummim before Yoav’s involvement; scriptural exposition supports this sequence. Rabbi Zeira alternatively maintains that both Moses and David knew midnight, and the anonymous discussion explains that the lyre awakened David while Moses’ cautious wording guarded against accusations arising from Pharaoh’s astrologers’ miscalculation. The passage ends with Rav Ashi’s explanation that Moses spoke at midnight entering the fourteenth and compared the following night’s midnight with that present time, without explicitly choosing among the explanations.",
+    "open_questions": [
+      "Does Rav Ashi’s concluding explanation replace the precautionary explanation of Moses’ wording, or simply stand alongside it? The passage does not explicitly adjudicate between them.",
+      "How exactly does the cited verse about awakening the harp, lyre, and dawn substantiate the particular details of the midnight lyre account? The supplied analysis records the citation without a detailed explanation of that connection."
+    ],
+    "reading_notes": [
+      "The initial inference that Moses was uncertain is a provisional reading, not the passage’s uncontested conclusion. David’s special sign answers the initial comparison, while Rabbi Zeira rejects its premise that Moses lacked knowledge.",
+      "The distinction between knowing midnight and being awakened at midnight resolves the apparent redundancy of David’s lyre; it is not an unresolved contradiction about whether the lyre existed.",
+      "Rabbi Zeira explicitly asserts that both figures knew midnight. The explanations concerning awakening David and avoiding the astrologers’ accusations belong to the subsequent anonymous discussion, rather than to an explicitly quoted statement by Rabbi Zeira.",
+      "The translation “about midnight” captures the initial approximate reading but not Rav Ashi’s comparative reading, which depends on the time at which Moses spoke.",
+      "Reading the Sages’ lion and pit analogies as a claim about insufficient internal resources is an explanatory paraphrase. Likewise, the identifications of Benayahu with the Sanhedrin and Evyatar with the Urim VeTummim are scriptural exposition, and the Kereti–Peleti explanation depends on Hebrew wordplay.",
+      "The attribution of the verse supporting the lyre account is transmitted alternatively as Rav Yitzḥak bar Adda or Rav Yitzḥak, son of Rav Idi."
+    ]
+  },
+  "verification": {
+    "moves": 32,
+    "verified": 32,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": null,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 4549,
+        "output": 3008,
+        "calls": 1,
+        "seconds": 63.0
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 8785,
+        "output": 636,
+        "calls": 1,
+        "seconds": 15.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 9009,
+        "output": 1586,
+        "calls": 1,
+        "seconds": 39.0
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 7802,
+        "output": 563,
+        "calls": 1,
+        "seconds": 19.8
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 32,
+    "verified_moves": 32,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": null,
+    "segment_coverage": 1.0,
+    "disputes": 1,
+    "inferences": 17,
+    "tokens_in": 30145,
+    "tokens_out": 5793,
+    "calls": 4,
+    "seconds": 121.8
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  },
+  "run": {
+    "llm": {
+      "base_url": "http://127.0.0.1:8317/v1",
+      "model": "gpt-6-astra",
+      "tool_choice": "forced",
+      "temperature": 0.0,
+      "max_tokens": 32000,
+      "max_tokens_field": "max_tokens"
+    },
+    "pipeline_version": "0.5.0",
+    "prompts_sha": "dc89ccde8b5089dc",
+    "git": {
+      "commit": "2650c3adc81dc956f0dc09839dcc213e9ff19745",
+      "dirty": true
+    }
+  }
+}

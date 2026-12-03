@@ -1,0 +1,45 @@
+{
+  "ref": "Berakhot 3b:27-4a:7",
+  "lens": "gemara",
+  "segments": [
+    "Berakhot 3b:27", "Berakhot 3b:28", "Berakhot 3b:29", "Berakhot 3b:30",
+    "Berakhot 3b:31", "Berakhot 3b:32", "Berakhot 4a:1", "Berakhot 4a:2",
+    "Berakhot 4a:3", "Berakhot 4a:4", "Berakhot 4a:5", "Berakhot 4a:6",
+    "Berakhot 4a:7"
+  ],
+  "annotator": "primary-text-v1",
+  "status": "draft",
+  "notes": "Did David know exact midnight when Moses said 'ke-chatzot' (a fortiori challenge), David's lyre, Rabbi Zeira's counter-view that both knew, and Rav Ashi's temporal reading.",
+  "expected_moves": [
+    {"segment_ref": "Berakhot 3b:27", "kind": "challenge", "speaker": "stam"},
+    {"segment_ref": "Berakhot 3b:28", "kind": "challenge", "speaker": "stam"},
+    {"segment_ref": "Berakhot 3b:29", "kind": "answer", "speaker": "Rav Acha bar Bizna"},
+    {"segment_ref": "Berakhot 3b:30", "kind": "statement", "speaker": "stam"},
+    {"segment_ref": "Berakhot 3b:31", "kind": "support", "speaker": "Rav Yosef"},
+    {"segment_ref": "Berakhot 3b:32", "kind": "support", "speaker": "Rav Yosef"},
+    {"segment_ref": "Berakhot 4a:1", "kind": "support", "speaker": "Rav Yosef"},
+    {"segment_ref": "Berakhot 4a:2", "kind": "support", "speaker": "Rav Yosef"},
+    {"segment_ref": "Berakhot 4a:3", "kind": "support", "speaker": "Rav Yitzchak bar Adda"},
+    {"segment_ref": "Berakhot 4a:4", "kind": "statement", "speaker": "Rabbi Zeira"},
+    {"segment_ref": "Berakhot 4a:5", "kind": "question", "speaker": "stam"},
+    {"segment_ref": "Berakhot 4a:5", "kind": "answer", "speaker": "stam"},
+    {"segment_ref": "Berakhot 4a:6", "kind": "question", "speaker": "stam"},
+    {"segment_ref": "Berakhot 4a:6", "kind": "answer", "speaker": "stam"},
+    {"segment_ref": "Berakhot 4a:7", "kind": "statement", "speaker": "Rav Ashi"}
+  ],
+  "expected_disputes": [
+    {
+      "holders": ["Rabbi Zeira", "stam"],
+      "status": "stands",
+      "topic": "Whether Moses and David knew the exact moment of midnight"
+    }
+  ],
+  "expected_inferences": [
+    {"segment_ref": "Berakhot 3b:27", "kind": "kal_vachomer"},
+    {"segment_ref": "Berakhot 3b:28", "kind": "sevara"},
+    {"segment_ref": "Berakhot 3b:31", "kind": "derasha_other"},
+    {"segment_ref": "Berakhot 4a:3", "kind": "derasha_other"},
+    {"segment_ref": "Berakhot 4a:6", "kind": "sevara"}
+  ],
+  "expected_concepts": ["chatzot", "sanhedrin", "urim vetummim"]
+}

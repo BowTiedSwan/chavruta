@@ -1,0 +1,31 @@
+{
+  "ref": "Berakhot 5b:21-24",
+  "lens": "gemara",
+  "segments": ["Berakhot 5b:21", "Berakhot 5b:22", "Berakhot 5b:23", "Berakhot 5b:24"],
+  "annotator": "primary-text-v1",
+  "status": "draft",
+  "notes": "Abba Binyamin's two practices (prayer adjacent to bed, bed north-south); contradiction with Rav Yehuda/Rav resolved by ukimta; Rav Nachman bar Yitzchak's gezeirah shavah (temaleh/vayimle'u).",
+  "expected_moves": [
+    {"segment_ref": "Berakhot 5b:21", "kind": "baraita", "speaker": "Abba Binyamin"},
+    {"segment_ref": "Berakhot 5b:21", "kind": "question", "speaker": "stam"},
+    {"segment_ref": "Berakhot 5b:21", "kind": "challenge", "speaker": "Rav Yehuda"},
+    {"segment_ref": "Berakhot 5b:21", "kind": "answer", "speaker": "stam"},
+    {"segment_ref": "Berakhot 5b:22", "kind": "baraita", "speaker": "Abba Binyamin"},
+    {"segment_ref": "Berakhot 5b:23", "kind": "statement", "speaker": "Rabbi Chama bar Chanina"},
+    {"segment_ref": "Berakhot 5b:24", "kind": "statement", "speaker": "Rav Nachman bar Yitzchak"}
+  ],
+  "expected_disputes": [
+    {
+      "holders": ["Abba Binyamin", "Rav Yehuda"],
+      "status": "reconciled_by_distinction",
+      "topic": "Whether one's bed may interpose between a person praying and the wall"
+    }
+  ],
+  "expected_inferences": [
+    {"segment_ref": "Berakhot 5b:21", "kind": "contradiction_between_sources"},
+    {"segment_ref": "Berakhot 5b:21", "kind": "ukimta"},
+    {"segment_ref": "Berakhot 5b:23", "kind": "derasha_other"},
+    {"segment_ref": "Berakhot 5b:24", "kind": "gezeirah_shavah"}
+  ],
+  "expected_concepts": ["tefillah"]
+}

@@ -1,0 +1,43 @@
+{
+  "ref": "Berakhot 2a:1-11",
+  "lens": "gemara",
+  "segments": [
+    "Berakhot 2a:1", "Berakhot 2a:2", "Berakhot 2a:3", "Berakhot 2a:4", "Berakhot 2a:5",
+    "Berakhot 2a:6", "Berakhot 2a:7", "Berakhot 2a:8", "Berakhot 2a:9", "Berakhot 2a:10",
+    "Berakhot 2a:11"
+  ],
+  "annotator": "primary-text-v1",
+  "status": "draft",
+  "notes": "Opening Mishnah of Berakhot (3-way dispute on evening Shema end time) + first two Gemara threads (tanna heikha ka'i; evening before morning).",
+  "expected_moves": [
+    {"segment_ref": "Berakhot 2a:1", "kind": "mishnah", "speaker": "stam"},
+    {"segment_ref": "Berakhot 2a:1", "kind": "mishnah", "speaker": "Rabbi Eliezer"},
+    {"segment_ref": "Berakhot 2a:2", "kind": "mishnah", "speaker": "the Rabbis"},
+    {"segment_ref": "Berakhot 2a:3", "kind": "mishnah", "speaker": "Rabban Gamliel"},
+    {"segment_ref": "Berakhot 2a:4", "kind": "story", "speaker": "Rabban Gamliel"},
+    {"segment_ref": "Berakhot 2a:4", "kind": "statement", "speaker": "Rabban Gamliel"},
+    {"segment_ref": "Berakhot 2a:5", "kind": "statement", "speaker": "Rabban Gamliel"},
+    {"segment_ref": "Berakhot 2a:5", "kind": "question", "speaker": "stam"},
+    {"segment_ref": "Berakhot 2a:5", "kind": "answer", "speaker": "stam"},
+    {"segment_ref": "Berakhot 2a:6", "kind": "question", "speaker": "stam"},
+    {"segment_ref": "Berakhot 2a:7", "kind": "challenge", "speaker": "stam"},
+    {"segment_ref": "Berakhot 2a:8", "kind": "answer", "speaker": "stam"},
+    {"segment_ref": "Berakhot 2a:9", "kind": "answer", "speaker": "stam"},
+    {"segment_ref": "Berakhot 2a:10", "kind": "challenge", "speaker": "stam"},
+    {"segment_ref": "Berakhot 2a:11", "kind": "answer", "speaker": "stam"}
+  ],
+  "expected_disputes": [
+    {
+      "holders": ["Rabbi Eliezer", "the Rabbis", "Rabban Gamliel"],
+      "status": "stands",
+      "topic": "End time for reciting the evening Shema"
+    }
+  ],
+  "expected_inferences": [
+    {"segment_ref": "Berakhot 2a:8", "kind": "derasha_other"},
+    {"segment_ref": "Berakhot 2a:9", "kind": "derasha_other"},
+    {"segment_ref": "Berakhot 2a:10", "kind": "contradiction_between_sources"},
+    {"segment_ref": "Berakhot 2a:11", "kind": "sevara"}
+  ],
+  "expected_concepts": ["teruma", "ashmura rishona", "chatzot", "amud hashachar", "harchakah min ha-aveirah"]
+}

@@ -1,0 +1,406 @@
+{
+  "ref": "Berakhot 8a:25-29",
+  "lens": "gemara",
+  "segments": [
+    "Berakhot 8a:25",
+    "Berakhot 8a:26",
+    "Berakhot 8a:27",
+    "Berakhot 8a:28",
+    "Berakhot 8a:29"
+  ],
+  "model": "gpt-6-astra",
+  "pipeline_version": "0.5.0",
+  "created_at": "2026-12-02T22:23:29+00:00",
+  "topic": "Leaving during Torah reading and Rav Sheshet’s practice of studying while others listen.",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 8a:25",
+      "kind": "verse",
+      "speaker": "Rav Huna bar Yehuda",
+      "speaker_era": "amora",
+      "in_the_name_of": [
+        "Rabbi Menaḥem",
+        "Rabbi Ami"
+      ],
+      "quote_aramaic": "מאי דכתיב ועוזבי ה׳ יכלו",
+      "quote_en": "What is that which is written: “They who forsake the Lord will perish”",
+      "summary": "Rav Huna bar Yehuda transmits a citation about those who forsake the Lord as the basis for an interpretation.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 8a:25",
+      "kind": "answer",
+      "speaker": "Rav Huna bar Yehuda",
+      "speaker_era": "amora",
+      "in_the_name_of": [
+        "Rabbi Menaḥem",
+        "Rabbi Ami"
+      ],
+      "quote_aramaic": "זה המניח ספר תורה ויוצא",
+      "quote_en": "This refers to one who abandons the Torah and leaves",
+      "summary": "The transmitted interpretation identifies forsaking the Lord with leaving behind a Torah scroll and going out.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 8a:26",
+      "kind": "story",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "רבי אבהו נפיק בין גברא לגברא",
+      "quote_en": "Rabbi Abbahu would go out between person and the person",
+      "summary": "The passage reports that Rabbi Abbahu would leave between readers.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 8a:27",
+      "kind": "question",
+      "speaker": "Rav Pappa",
+      "speaker_era": "amora",
+      "in_the_name_of": [],
+      "quote_aramaic": "בעי רב פפא בין פסוקא לפסוקא מהו",
+      "quote_en": "Rav Pappa raised a dilemma: What is between verse and verse?",
+      "summary": "Rav Pappa asks whether one may leave between verses.",
+      "responds_to": [
+        "M2",
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 8a:28",
+      "kind": "teiku",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "תיקו",
+      "quote_en": "stands",
+      "summary": "The question about leaving between verses remains unresolved.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 8a:29",
+      "kind": "story",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "רב ששת מהדר אפיה וגריס",
+      "quote_en": "Rav Sheshet would turn his face and study.",
+      "summary": "The passage reports that Rav Sheshet would turn his face away and study.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 8a:29",
+      "kind": "statement",
+      "speaker": "Rav Sheshet",
+      "speaker_era": "amora",
+      "in_the_name_of": [],
+      "quote_aramaic": "אמר אנן בדידן ואינהו בדידהו",
+      "quote_en": "he said: We are in ours, and they are in theirs,",
+      "summary": "Rav Sheshet explains his practice by distinguishing his own activity from that of the others.",
+      "responds_to": [
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "What does forsaking the Lord mean in relation to leaving the Torah reading, and may one leave between readers or verses?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "How does Rav Sheshet explain turning away and studying while others attend to the reading?",
+      "move_ids": [
+        "M6",
+        "M7"
+      ]
+    }
+  ],
+  "disputes": [],
+  "terms": [
+    {
+      "term": "sefer Torah",
+      "kind": "concept",
+      "aramaic": "ספר תורה",
+      "meaning_here": "The Torah scroll that the transmitted interpretation describes someone abandoning when leaving.",
+      "defined_by": null,
+      "move_ids": [
+        "M2"
+      ]
+    },
+    {
+      "term": "bein gavra legavra",
+      "kind": "concept",
+      "aramaic": "בין גברא לגברא",
+      "meaning_here": "Between successive Torah readers, the interval in which Rabbi Abbahu is reported to have gone out.",
+      "defined_by": null,
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "term": "bein pesuka lepesuka",
+      "kind": "concept",
+      "aramaic": "בין פסוקא לפסוקא",
+      "meaning_here": "Between successive verses, the interval about which Rav Pappa asks whether one may leave; the question remains unresolved.",
+      "defined_by": null,
+      "move_ids": [
+        "M4",
+        "M5"
+      ]
+    },
+    {
+      "term": "teiku",
+      "kind": "formula",
+      "aramaic": "תיקו",
+      "meaning_here": "Leaves Rav Pappa's question about departing between verses unresolved; no competing positions are attributed to different holders.",
+      "defined_by": null,
+      "move_ids": [
+        "M5"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M2",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "The transmitted interpretation applies the verse about forsaking the Lord to one who leaves a Torah scroll and goes out. This is direct interpretive identification, not an inference through a shared word or an a fortiori argument. The passage does not reject the interpretation; the later question concerns its application between verses and remains unresolved.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M6"
+      ],
+      "explanation": "Rav Sheshet explains his reported practice by distinguishing his own activity from that of the others: each is occupied with his own pursuit. This supplies a rationale for his conduct, without an explicit verse derivation or a formal restriction of the earlier teaching. The original does not explicitly identify these activities as Oral and Written Torah; that elaboration belongs to the gloss. No objection to his rationale appears in the passage.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 8a:25",
+      "target_ref": "Mishneh Torah, Prayer and the Priestly Blessing 12:9",
+      "target_work": "Mishneh Torah, Prayer and the Priestly Blessing",
+      "en": "Once the reader begins reading the Torah, it is forbidden [for the congregants] to talk, even regarding matters of Torah law. Rather, everyone should listen, remain silent, and pay attention to what is being read, as [Nechemiah 8:3] states: \"The ears of all the people were [attentive] to the Torah scroll.\" It is forbidden to leave the synagogue while the re…",
+      "he": "כֵּיוָן שֶׁהִתְחִיל הַקּוֹרֵא לִקְרוֹת בַּתּוֹרָה אָסוּר לְסַפֵּר אֲפִלּוּ בִּדְבַר הֲלָכָה אֶלָּא הַכּל שׁוֹמְעִין וְשׁוֹתְקִין וּמְשִׂימִין לִבָּם לְמַה שֶּׁהוּא קוֹרֵא שֶׁנֶּאֱמַר (נחמיה ח ג) ״וְאָזְנֵי כָל הָעָם אֶל סֵפֶר הַתּוֹרָה״. ו…",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8a:25",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 19",
+      "target_work": "Sefer Mitzvot Gadol",
+      "he": "מצות עשה להתפלל (א) בכל יום שנ׳ ועבדתם את ה׳ אלקיכם ונאמר ולעבדו בכל לבבכם ובכל נפשכם ותניא בספרי [עקב] ובירושלמי דפרק תפלת השחר איזוהי עבודה שבלב הוי אומר זו תפלה ובפרק אין עומדין (ברכות דף ל״ג) אמר רבי אליעזר גדולה תפלה מכל הקרבנות שנא׳…",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8a:25",
+      "target_ref": "Shulchan Arukh, Orach Chayim 146:1",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "en": "To Not Speak at the Time of the Torah Reading. Containing 4 S'ifim: It is forbidden to exit [the synagogue] and leave the Torah while it is open. But between one person's [aliyah] and another, it is permitted.",
+      "he": "אָסוּר לָצֵאת וּלְהַנִּיחַ סֵפֶר תּוֹרָה כְּשֶׁהוּא פָּתוּחַ, אֲבָל בֵּין גַּבְרָא לְגַבְרָא, שַׁפִּיר דָּמֵי.",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8a:25",
+      "target_ref": "Tur, Orach Chayim 146",
+      "target_work": "Tur",
+      "he": "גרסינן בפ\"ק דברכות ועוזבי ה' יכלו זה המניח ספר תורה כשהוא פתוח ויוצא ואפילו בין פסוק לפסוק אסור לצאת אבל בין גברא לגברא שפיר דמי גרסינן בפרק ואלו נאמרין כיון שנפתח ס\"ת אסור לספר אפי' בד\"ת שנאמר וכפתחו עמדו כל העם ואין עמידה אלא שתיקה שנאמר…",
+      "move_ids": [
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8a:26",
+      "target_ref": "Mishneh Torah, Prayer and the Priestly Blessing 12:9",
+      "target_work": "Mishneh Torah, Prayer and the Priestly Blessing",
+      "en": "Once the reader begins reading the Torah, it is forbidden [for the congregants] to talk, even regarding matters of Torah law. Rather, everyone should listen, remain silent, and pay attention to what is being read, as [Nechemiah 8:3] states: \"The ears of all the people were [attentive] to the Torah scroll.\" It is forbidden to leave the synagogue while the re…",
+      "he": "כֵּיוָן שֶׁהִתְחִיל הַקּוֹרֵא לִקְרוֹת בַּתּוֹרָה אָסוּר לְסַפֵּר אֲפִלּוּ בִּדְבַר הֲלָכָה אֶלָּא הַכּל שׁוֹמְעִין וְשׁוֹתְקִין וּמְשִׂימִין לִבָּם לְמַה שֶּׁהוּא קוֹרֵא שֶׁנֶּאֱמַר (נחמיה ח ג) ״וְאָזְנֵי כָל הָעָם אֶל סֵפֶר הַתּוֹרָה״. ו…",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8a:26",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 19",
+      "target_work": "Sefer Mitzvot Gadol",
+      "he": "מצות עשה להתפלל (א) בכל יום שנ׳ ועבדתם את ה׳ אלקיכם ונאמר ולעבדו בכל לבבכם ובכל נפשכם ותניא בספרי [עקב] ובירושלמי דפרק תפלת השחר איזוהי עבודה שבלב הוי אומר זו תפלה ובפרק אין עומדין (ברכות דף ל״ג) אמר רבי אליעזר גדולה תפלה מכל הקרבנות שנא׳…",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8a:26",
+      "target_ref": "Shulchan Arukh, Orach Chayim 146:1",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "en": "To Not Speak at the Time of the Torah Reading. Containing 4 S'ifim: It is forbidden to exit [the synagogue] and leave the Torah while it is open. But between one person's [aliyah] and another, it is permitted.",
+      "he": "אָסוּר לָצֵאת וּלְהַנִּיחַ סֵפֶר תּוֹרָה כְּשֶׁהוּא פָּתוּחַ, אֲבָל בֵּין גַּבְרָא לְגַבְרָא, שַׁפִּיר דָּמֵי.",
+      "move_ids": [
+        "M3"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 8a:26",
+      "target_ref": "Tur, Orach Chayim 146",
+      "target_work": "Tur",
+      "he": "גרסינן בפ\"ק דברכות ועוזבי ה' יכלו זה המניח ספר תורה כשהוא פתוח ויוצא ואפילו בין פסוק לפסוק אסור לצאת אבל בין גברא לגברא שפיר דמי גרסינן בפרק ואלו נאמרין כיון שנפתח ס\"ת אסור לספר אפי' בד\"ת שנאמר וכפתחו עמדו כל העם ואין עמידה אלא שתיקה שנאמר…",
+      "move_ids": [
+        "M3"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "The passage considers when leaving a Torah reading constitutes forsaking the Lord and how Rav Sheshet explains studying while others attend to the reading. Rav Huna bar Yehuda, transmitting in the names of Rabbi Menaḥem and Rabbi Ami, applies the verse about forsaking the Lord to someone who leaves a Torah scroll and goes out; Rabbi Abbahu’s practice of leaving between readers supplies a distinction rather than a standing dispute. Rav Pappa asks about leaving between verses, and this question remains unresolved with teiku. The passage ends with Rav Sheshet turning his face and studying, explaining that he and the others are each occupied with their own activity, without an explicit reconciliation with the preceding teaching. In the supplied codifier excerpts, Shulchan Arukh, Orach Chayim 146:1 prohibits leaving an open Torah scroll but permits departure between readers, while Tur, Orach Chayim 146 also explicitly prohibits departure between verses. Mishneh Torah, Prayer and the Priestly Blessing 12:9 requires silence and attention once reading begins, even forbidding talk about Torah law, but its supplied excerpt cuts off during the departure prohibition; the excerpt from Sefer Mitzvot Gadol, Positive Commandments 19 does not disclose its treatment of this question.",
+    "open_questions": [
+      "May one leave between verses? Rav Pappa’s question is explicitly left unresolved in the passage.",
+      "What is the scope of Rav Sheshet’s practice, and how does studying while remaining present relate to the earlier condemnation of leaving? The passage does not explicitly explain this relationship."
+    ],
+    "reading_notes": [
+      "Reading Rabbi Abbahu’s conduct as distinguishing departure between readers from departure during reading follows the sequence of the discussion; the report itself describes conduct rather than formulating a general permission.",
+      "Rav Sheshet’s terse explanation distinguishes his activity from that of the others. Identifying these specifically as Oral Torah and Written Torah belongs to the explanatory gloss, not to his explicit statement.",
+      "The condemnation of leaving is presented as an interpretation of a verse, not as a formal inference by analogy or an a fortiori argument.",
+      "The Tur’s prohibition of departure between verses is a codificatory resolution, not the conclusion of the passage, which leaves that question open.",
+      "The supplied Mishneh Torah excerpt supports the requirement of attentive silence but is too truncated to establish its full distinctions concerning departure. The supplied Sefer Mitzvot Gadol excerpt concerns prayer and cannot substantiate a position on leaving or studying during Torah reading."
+    ]
+  },
+  "verification": {
+    "moves": 7,
+    "verified": 7,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 2203,
+        "output": 876,
+        "calls": 1,
+        "seconds": 19.4
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 3262,
+        "output": 242,
+        "calls": 1,
+        "seconds": 7.0
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 3486,
+        "output": 290,
+        "calls": 1,
+        "seconds": 8.2
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 4196,
+        "output": 522,
+        "calls": 1,
+        "seconds": 15.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 7,
+    "verified_moves": 7,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 0,
+    "inferences": 2,
+    "tokens_in": 13147,
+    "tokens_out": 1930,
+    "calls": 4,
+    "seconds": 43.1
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  },
+  "run": {
+    "llm": {
+      "base_url": "http://127.0.0.1:8317/v1",
+      "model": "gpt-6-astra",
+      "tool_choice": "forced",
+      "temperature": 0.0,
+      "max_tokens": 32000,
+      "max_tokens_field": "max_tokens"
+    },
+    "pipeline_version": "0.5.0",
+    "prompts_sha": "dc89ccde8b5089dc",
+    "git": {
+      "commit": "2650c3adc81dc956f0dc09839dcc213e9ff19745",
+      "dirty": true
+    }
+  }
+}

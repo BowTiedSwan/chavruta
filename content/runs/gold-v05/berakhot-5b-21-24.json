@@ -1,0 +1,636 @@
+{
+  "ref": "Berakhot 5b:21-24",
+  "lens": "gemara",
+  "segments": [
+    "Berakhot 5b:21",
+    "Berakhot 5b:22",
+    "Berakhot 5b:23",
+    "Berakhot 5b:24"
+  ],
+  "model": "gpt-6-astra",
+  "pipeline_version": "0.5.0",
+  "created_at": "2026-12-02T22:23:37+00:00",
+  "topic": "Abba Binyamin’s care concerning prayer before his bed and a north–south bed orientation, with explanations and scriptural supports.",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 5b:21",
+      "kind": "baraita",
+      "speaker": "Abba Binyamin",
+      "speaker_era": "tanna",
+      "in_the_name_of": [],
+      "quote_aramaic": "תניא אבא בנימין אומר על שני דברים הייתי מצטער כל ימי",
+      "quote_en": "",
+      "summary": "Abba Binyamin reports lifelong care that his prayer be before his bed and his bed face north to south.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 5b:21",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "על תפלתי שתהא לפני מטתי מאי לפני מטתי",
+      "quote_en": "",
+      "summary": "The Gemara asks what prayer before one's bed means.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 5b:21",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "אילימא לפני מטתי ממש והאמר רב יהודה אמר רב ואיתימא רבי יהושע בן לוי",
+      "quote_en": "",
+      "summary": "The Gemara challenges the literal spatial reading by invoking a teaching against an intervening object between one praying and the wall.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 5b:21",
+      "kind": "statement",
+      "speaker": "Rav Yehuda",
+      "speaker_era": "amora",
+      "in_the_name_of": [
+        "Rav"
+      ],
+      "quote_aramaic": "מנין למתפלל שלא יהא דבר חוצץ בינו לבין הקיר",
+      "quote_en": "",
+      "summary": "Rav Yehuda transmits Rav's teaching, alternatively attributed to Rabbi Yehoshua ben Levi, that nothing should separate one praying from the wall.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 5b:21",
+      "kind": "verse",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "שנאמר ויסב חזקיהו פניו אל הקיר ויתפלל",
+      "quote_en": "",
+      "summary": "Hezekiah's turning to the wall in prayer supplies the cited scriptural basis for the teaching.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [
+        "“And Hezekiah turned to face the wall and prayed”"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 5b:21",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "לא תימא לפני מטתי אלא אימא סמוך למטתי",
+      "quote_en": "",
+      "summary": "The Gemara replaces the wording 'before my bed' with 'adjacent to my bed' rather than retaining the challenged literal reading.",
+      "responds_to": [
+        "M2",
+        "M3"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 5b:22",
+      "kind": "other",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "ועל מטתי שתהא נתונה בין צפון לדרום",
+      "quote_en": "",
+      "summary": "The Gemara returns to Abba Binyamin's second concern, the north–south orientation of his bed.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 5b:23",
+      "kind": "support",
+      "speaker": "Rabbi Ḥama",
+      "speaker_era": "amora",
+      "in_the_name_of": [
+        "Rabbi Ḥanina",
+        "Rabbi Yitzḥak"
+      ],
+      "quote_aramaic": "דאמר רבי חמא ברבי חנינא אמר רבי יצחק כל הנותן מטתו בין צפון לדרום הויין ליה בנים זכרים",
+      "quote_en": "",
+      "summary": "Rabbi Ḥama transmits the teaching that placing one's bed north to south brings male children, supporting the concern with orientation.",
+      "responds_to": [
+        "M7"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 5b:23",
+      "kind": "verse",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "שנאמר וצפונך תמלא בטנם ישבעו בנים",
+      "quote_en": "",
+      "summary": "The verse about filling bellies with treasure and having sons is cited as the basis for the promised male children.",
+      "responds_to": [
+        "M8"
+      ],
+      "cites": [
+        "“And whose belly You fill with Your treasure [utzfunekha], who have sons in plenty”"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 5b:24",
+      "kind": "statement",
+      "speaker": "Rav Naḥman bar Yitzḥak",
+      "speaker_era": "amora",
+      "in_the_name_of": [],
+      "quote_aramaic": "רב נחמן בר יצחק אמר אף אין אשתו מפלת נפלים",
+      "quote_en": "",
+      "summary": "Rav Naḥman bar Yitzḥak adds that the wife of one who follows this orientation will not miscarry.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 5b:24",
+      "kind": "verse",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "כתיב הכא וצפונך תמלא בטנם",
+      "quote_en": "",
+      "summary": "The first half of the scriptural comparison cites the wording about filling the belly with treasure.",
+      "responds_to": [
+        "M10"
+      ],
+      "cites": [
+        "“And whose belly You fill [temaleh] with Your treasure”"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M12",
+      "segment_ref": "Berakhot 5b:24",
+      "kind": "verse",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "וכתיב התם וימלאו ימיה ללדת והנה תומים בבטנה:",
+      "quote_en": "",
+      "summary": "The comparison concludes with the verse about fulfilled days of pregnancy and twins in the belly, supporting the added assurance against miscarriage.",
+      "responds_to": [
+        "M10",
+        "M11"
+      ],
+      "cites": [
+        "“And her time to give birth was fulfilled [vayimle’u] and there were twins in her belly”"
+      ],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "What does Abba Binyamin mean by prayer before his bed?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "What supports placing a bed north to south, and what benefits are associated with it?",
+      "move_ids": [
+        "M1",
+        "M7",
+        "M8",
+        "M9",
+        "M10",
+        "M11",
+        "M12"
+      ]
+    }
+  ],
+  "disputes": [],
+  "terms": [
+    {
+      "term": "chatzitzah",
+      "kind": "concept",
+      "aramaic": "דבר חוצץ בינו לבין הקיר",
+      "meaning_here": "An object intervening between the person praying and the wall, which the transmitted teaching says should not be present.",
+      "defined_by": "Rav Yehuda",
+      "move_ids": [
+        "M3",
+        "M4",
+        "M5"
+      ]
+    },
+    {
+      "term": "bein tzafon ledarom",
+      "kind": "concept",
+      "aramaic": "בין צפון לדרום",
+      "meaning_here": "The north–south orientation of a bed that Abba Binyamin took care to maintain; subsequent teachings associate it with male children and the absence of miscarriage.",
+      "defined_by": null,
+      "move_ids": [
+        "M1",
+        "M7",
+        "M8",
+        "M10"
+      ]
+    },
+    {
+      "term": "lo teima ... ella eima",
+      "kind": "formula",
+      "aramaic": "לא תימא לפני מטתי אלא אימא סמוך למטתי",
+      "meaning_here": "Replaces 'before my bed' with 'adjacent to my bed,' answering the challenge to a literal spatial reading rather than establishing a disagreement between sages.",
+      "defined_by": null,
+      "move_ids": [
+        "M3",
+        "M6"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M3",
+      "kind": "contradiction_between_sources",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "The literal spatial reading of Abba Binyamin's practice is challenged by the transmitted teaching that nothing should intervene between the person praying and the wall. The teaching is quoted within this challenge and separately elaborated in the following moves. M6 resolves the difficulty by revising the reading, so the contradiction does not remain standing.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M4",
+      "kind": "derasha_other",
+      "premise_move_ids": [],
+      "explanation": "The teaching derives the absence of an intervening object from Hezekiah's turning his face toward the wall to pray. This is inference from a scriptural example, not a kal vaḥomer. Its scriptural premise is supplied immediately afterward, so no later move is listed as a premise.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M6",
+      "kind": "other",
+      "premise_move_ids": [
+        "M1",
+        "M3",
+        "M4",
+        "M5"
+      ],
+      "explanation": "The answer resolves the challenge through interpretive reformulation: read 'adjacent to my bed' rather than literally 'before my bed.' The original wording does not itself specify the detailed bedtime practice supplied in the explanatory gloss; the move is therefore recorded as textual reinterpretation rather than as an explicit temporal restriction.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M8",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M1",
+        "M7"
+      ],
+      "explanation": "The promised male children support the north–south orientation of the bed. The scriptural derivation associates north with the verse's wording וצפונך and its mention of sons. The verse follows this move and therefore cannot be included among its earlier premise IDs. No objection to the derivation appears in the passage.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M10",
+      "kind": "gezeirah_shavah",
+      "premise_move_ids": [
+        "M8",
+        "M9"
+      ],
+      "explanation": "Rav Naḥman bar Yitzḥak extends the benefit to absence of miscarriage through the ensuing 'written here ... written there' comparison. The linking expression תמלא is compared with the inflected cognate וימלאו in the verse describing completion of pregnancy; these are not identical surface forms. The comparison transfers the notion of completed gestation to the verse already associated with north–south orientation. The two explicit comparison citations follow this move and are not listed as earlier premises.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": "תמלא",
+      "common_feature": null,
+      "distinction": null
+    }
+  ],
+  "codification": [
+    {
+      "segment_ref": "Berakhot 5b:21",
+      "target_ref": "Mishneh Torah, Prayer and the Priestly Blessing 5:6",
+      "target_work": "Mishneh Torah, Prayer and the Priestly Blessing",
+      "en": "Proper place: What is implied? One should stand in a low place and turn his face towards the wall. Also, one should open windows or doors that face Jerusalem and pray opposite them, as [Daniel 6:11] states: \"...and he had windows open in his room facing Jerusalem.\" A person should establish a fixed place where he always prays. One should not pray in a destr…",
+      "he": "תִּקּוּן הַמָּקוֹם כֵּיצַד. יַעֲמֹד בְּמָקוֹם נָמוּךְ וְיַחֲזִיר פָּנָיו לַכֹּתֶל. וְצָרִיךְ לִפְתֹּחַ חַלּוֹנוֹת אוֹ פְּתָחִים כְּנֶגֶד יְרוּשָׁלַיִם כְּדֵי לְהִתְפַּלֵּל כְּנֶגְדָּן שֶׁנֶּאֱמַר (דניאל ו יא) ״וְכַוִּין פְּתִיחָן לֵהּ בְּע…",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 5b:21",
+      "target_ref": "Mishneh Torah, Prayer and the Priestly Blessing 6:4",
+      "target_work": "Mishneh Torah, Prayer and the Priestly Blessing",
+      "en": "A person is forbidden to taste anything or to do any work from dawn until after he has recited the Morning Prayer. He should also refrain from visiting the house of a friend to greet him before he has recited the Morning Prayer; nor should he set out on a journey before he has prayed. However, one may taste food or do work before reciting Musaf or Minchah,…",
+      "he": "אָסוּר לוֹ לְאָדָם שֶׁיִּטְעֹם כְּלוּם אוֹ שֶׁיַּעֲשֶׂה מְלָאכָה מֵאַחַר שֶׁיַּעֲלֶה עַמּוּד הַשַּׁחַר עַד שֶׁיִּתְפַּלֵּל תְּפִלַּת שַׁחֲרִית. וְכֵן לֹא יַשְׁכִּים לְפֶתַח חֲבֵרוֹ לִשְׁאל בִּשְׁלוֹמוֹ קֹדֶם שֶׁיִּתְפַּלֵּל תְּפִלַּת שַׁחֲ…",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 5b:21",
+      "target_ref": "Mishneh Torah, The Chosen Temple 7:9",
+      "target_work": "Mishneh Torah, The Chosen Temple",
+      "en": "At all times, a person may not defecate or sleep [with his body positioned] between the east and the west. It is superfluous to state that one should not place a toilet between the east and the west in any place [throughout the world,] for the Temple is in the west. Therefore, one should not defecate to the west nor to the east, for it is opposite the west.…",
+      "he": "אָסוּר לְאָדָם לְעוֹלָם שֶׁיִּפָּנֶה אוֹ שֶׁיִּישַׁן בֵּין מִזְרָח לַמַּעֲרָב. וְאֵין צָרִיךְ לוֹמַר שֶׁאֵין קוֹבְעִין בֵּית הַכִּסֵּא בֵּין מִזְרָח לַמַּעֲרָב בְּכָל מָקוֹם מִפְּנֵי שֶׁהַהֵיכָל בְּמַעֲרָב. לְפִיכָךְ לֹא יִפָּנֶה לְמַעֲרָב…",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 5b:21",
+      "target_ref": "Sefer Mitzvot Gadol, Positive Commandments 19",
+      "target_work": "Sefer Mitzvot Gadol",
+      "he": "מצות עשה להתפלל (א) בכל יום שנ׳ ועבדתם את ה׳ אלקיכם ונאמר ולעבדו בכל לבבכם ובכל נפשכם ותניא בספרי [עקב] ובירושלמי דפרק תפלת השחר איזוהי עבודה שבלב הוי אומר זו תפלה ובפרק אין עומדין (ברכות דף ל״ג) אמר רבי אליעזר גדולה תפלה מכל הקרבנות שנא׳…",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 5b:21",
+      "target_ref": "Shulchan Arukh, Orach Chayim 240:17",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "he": "מִטָּה שֶׁיָּשֵׁן בָּהּ עִם אִשְׁתּוֹ, צָרִיךְ שֶׁתְּהֵא רֹאשָׁהּ וּמַרְגְּלוֹתֶיהָ זֶה לְצָפוֹן וְזֶה לְדָרוֹם.",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 5b:21",
+      "target_ref": "Shulchan Arukh, Orach Chayim 3:6",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "en": "Likewise, it is forbidden to sleep from west to east, if one's wife is with him. And it is proper to be cautious even when one's wife is not with him.",
+      "he": "וְכֵן אָסוּר לִישַׁן בֵּין מִזְרָח לְמַעֲרָב אִם אִשְׁתּוֹ עִמּוֹ, וְנָכוֹן לְהִזָּהֵר אֲפִלּוּ כְּשֶׁאֵין אִשְׁתּוֹ עִמּוֹ.",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 5b:21",
+      "target_ref": "Shulchan Arukh, Orach Chayim 89:6",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "en": "Even to learn is forbidden once the time for prayer has arrived. And this is regarding one who normally prays in his house of study and does not normally go to synagogue, as there is reason to be concerned that he will become absorbed in his learning and the time of the Recitiation of Sh'ma and of prayer [i.e. the Amidah] will pass. But [for] one who normal…",
+      "he": "אֲפִלּוּ לִלְמֹד אָסוּר מִשֶּׁיַּגִּיעַ זְמַן תְּפִלָּה, וְהַיְנוּ מִי שֶׁרָגִיל לְהִתְפַּלֵּל בְּבֵית מִדְרָשׁוֹ, וְאֵינוֹ רָגִיל לֵילֵךְ לְבֵית הַכְּנֶסֶת, דְּאִכָּא לְמֵיחַשׁ דִּלְמָא מַטְרִיד בְּגִרְסֵיהּ וְיַעֲבֹר זְמַן קְרִיאַת שְׁמַ…",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 5b:21",
+      "target_ref": "Shulchan Arukh, Orach Chayim 90:21",
+      "target_work": "Shulchan Arukh, Orach Chayim",
+      "en": "There may not be anything interposing between one and the wall [while praying]. And a fixed thing such as an Ark or a leader's platform - they do not count as interpositions. And it is not considered an interposition unless it is a large thing which is higher than 10 [t'fachim (handbreadths)] and wider than 4 [t'fachim], but a small thing is not considered…",
+      "he": "צָרִיךְ שֶׁלֹּא יְהֵא דָּבָר חוֹצֵץ בֵּינוֹ וּבֵין הַקִּיר, וְדָבָר קָבוּעַ כְּגוֹן אָרוֹן וְתֵבָה, אֵינָם חוֹצְצִים. וְלֹא חָשִׁיב חֲצִיצָה רַק בְּדָבָר גָּדוֹל שֶׁגָּבְהוֹ י' וְרָחְבּוֹ ד', אֲבָל דָּבָר קָטָן לֹא חָשִׁיב הֶפְסֵק (אַבּוּד…",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 5b:21",
+      "target_ref": "Tur, Orach Chayim 240",
+      "target_work": "Tur",
+      "en": "And if he was married he should not be too regular (often) with his wife, and if as they say \"that talmidai chachomim should not be found by their wifes and roosters\" (this ment) not sposificly talmidai chachomim but the same law is also every man, they wrote \"talmidai chachomim\" since abstinent if found by them, ...",
+      "he": "ואם היה נשוי לא יהא רגיל ביותר עם אשתו כדאמרינן שלא יהיו ת\"ח מצויים אצל נשותיהם כתרנגולים ולאו דוקא ת\"ח אלא ה\"ה נמי כל אדם ונקט ת\"ח שהפרישות מצויה בהם אלא בעונה האמורה בתורה הטיילין שפרנסתן מצויה להם ואין פורעין מס עונתן בכל יום הפועלים שע…",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 5b:21",
+      "target_ref": "Tur, Orach Chayim 3",
+      "target_work": "Tur",
+      "en": "3. And upon his entrance to the bathroom he should say ‘May the honored and holy ones who accompany the most high be esteemed! Guard me, guard me, help me, help me, wait for me until I enter and exit, for such is the way of human beings,’ and so should he say every time that he enters. He should be modest in the bathroom and not uncover himself until he sit…",
+      "he": "ובכניסתו לבית הכסא יאמר התכבדו מכובדים קדושים משרתי עליון שמרוני שמרוני עזרוני עזרוני המתינו לי עד שאכנס ואצא שכן דרכן של בני אדם וכן יאמר בכל פעם שיכנס ויהא צנוע בבית הכסא ולא יגלה עצמו עד שישב וימשמש בפי טבעת ואח\"כ ישב ויגלה מלפניו טפחיי…",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 5b:21",
+      "target_ref": "Tur, Orach Chayim 89",
+      "target_work": "Tur",
+      "he": "זמן תפלת השחר מתחיל משעלה עמוד השחר והאיר פני המזרח שהיא כנגד תמיד השחר ומאותה שעה ואילך הוא זמנה ומ\"מ עיקר מצותה עם הנץ החמה אלא שאם התפלל משעלה עמוד השחר יצא ונמשך עד סוף ד' שעות ואם עבר (ס\"א ולא) והתפלל אחר ד' שעות (ס\"א יתפלל) עד חצות א…",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6"
+      ]
+    },
+    {
+      "segment_ref": "Berakhot 5b:21",
+      "target_ref": "Tur, Orach Chayim 90",
+      "target_work": "Tur",
+      "he": "המתפלל צריך שיכין מקום לתפלתו ושיכין לה בגדיו ומחשבתו וגופו: מקום כיצד דתניא לא יעמוד אדם לא ע\"ג מטה ולא ע\"ג כסא ולא ע\"ג ספסל ולא ע\"ג מקום גבוה ויתפלל אלא במקום נמוך שאין גבהות לפני המקום שנאמר ממעמקים קראתיך ה' וכתב הרמב\"ם ז\"ל שלא יהא גבו…",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6"
+      ]
+    }
+  ],
+  "synthesis": {
+    "summary": "The passage examines Abba Binyamin’s care that his prayer be before his bed and that his bed be oriented north–south. The Gemara challenges a literal spatial reading of the first practice using Rav Yehuda’s teaching in the name of Rav, alternatively attributed to Rabbi Yehoshua ben Levi, that nothing should intervene between the person praying and the wall, supported by Hezekiah’s prayer facing the wall; it resolves the difficulty by reformulating the expression as adjacent to his bed. Rabbi Ḥama, son of Rabbi Ḥanina, transmits Rabbi Yitzḥak’s teaching associating north–south orientation with male children, and the passage concludes with Rav Naḥman bar Yitzḥak’s additional assurance against miscarriage, supported by a comparison of scriptural expressions for filling and fulfilled pregnancy. In the supplied codifier excerpts, Mishneh Torah, Prayer and the Priestly Blessing 5:6, prescribes facing the wall, while Shulchan Arukh, Orach Chayim 90:21, states the non-interposition requirement with exceptions for fixed furnishings and small objects. Mishneh Torah, The Chosen Temple 7:9, prohibits east–west sleeping, whereas Shulchan Arukh, Orach Chayim 240:17 and 3:6, specifies north–south orientation for a bed shared with one’s wife and recommends caution even when sleeping without her. Related prayer-priority provisions appear in Mishneh Torah, Prayer and the Priestly Blessing 6:4, restricting eating, work, greeting visits, and travel before morning prayer, and Shulchan Arukh, Orach Chayim 89:6, restricting study once prayer time arrives in the circumstances described there.",
+    "open_questions": [
+      "Does adjacent to his bed indicate temporal proximity to rising, and precisely what intervening activities would that exclude? The reformulation alone does not settle those details.",
+      "Does the bed-orientation teaching itself distinguish sleeping alone from sleeping with one’s wife, or specify which end of the bed faces north? Those details are not established by the supplied passage analysis.",
+      "What exceptions to the prohibition on an intervening object are intended within this passage? The explicit qualifications in the supplied Shulchan Arukh excerpt are not articulated in the passage’s argument."
+    ],
+    "reading_notes": [
+      "The apparent conflict over prayer before the bed is resolved by reinterpretation; it is not a continuing dispute between Abba Binyamin and the teaching transmitted by Rav Yehuda.",
+      "The interpretation of adjacent to my bed as a detailed temporal practice belongs to explanation rather than to the explicit reformulation. Explanatory gloss should not be attributed to Abba Binyamin or to the Gemara as additional wording.",
+      "The original wording preserved in M8 identifies Rabbi Ḥama as the son of Rabbi Ḥanina, transmitting Rabbi Yitzḥak’s statement; Rabbi Ḥanina is not an additional link in the transmission, despite the upstream metadata.",
+      "The association of north with the verse’s expression for treasure is a scriptural word association, not the ordinary translated meaning of treasure. The promised reproductive benefits are reported as the passage’s claims, not as independent medical assertions.",
+      "The upstream classification of the concluding comparison as a gezeirah shavah is interpretive: the explicit argument compares related forms meaning fill and were fulfilled through a written-here/written-there formula.",
+      "The codifier excerpts are often truncated. The supplied portions of Sefer Mitzvot Gadol, Positive Commandments 19, and Tur, Orach Chayim 3, 89, 90, and 240, do not disclose their specific treatment of the passage’s bed-orientation or non-interposition questions, so no such rulings are inferred from the links alone.",
+      "Although all codification entries are mapped to the first segment, the bed-orientation provisions concern the second thread. Codifier qualifications and related prayer-priority rules should be distinguished from what the passage itself explicitly concludes."
+    ]
+  },
+  "verification": {
+    "moves": 12,
+    "verified": 12,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": null,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 2819,
+        "output": 1350,
+        "calls": 1,
+        "seconds": 29.2
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 4618,
+        "output": 257,
+        "calls": 1,
+        "seconds": 6.7
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 4842,
+        "output": 644,
+        "calls": 1,
+        "seconds": 21.4
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 6918,
+        "output": 828,
+        "calls": 1,
+        "seconds": 27.4
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 12,
+    "verified_moves": 12,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": null,
+    "segment_coverage": 1.0,
+    "disputes": 0,
+    "inferences": 5,
+    "tokens_in": 19197,
+    "tokens_out": 3079,
+    "calls": 4,
+    "seconds": 77.9
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  },
+  "run": {
+    "llm": {
+      "base_url": "http://127.0.0.1:8317/v1",
+      "model": "gpt-6-astra",
+      "tool_choice": "forced",
+      "temperature": 0.0,
+      "max_tokens": 32000,
+      "max_tokens_field": "max_tokens"
+    },
+    "pipeline_version": "0.5.0",
+    "prompts_sha": "dc89ccde8b5089dc",
+    "git": {
+      "commit": "2650c3adc81dc956f0dc09839dcc213e9ff19745",
+      "dirty": true
+    }
+  }
+}

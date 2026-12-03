@@ -1,0 +1,20 @@
+{
+  "ref": "Berakhot 4b:23-26",
+  "lens": "gemara",
+  "segments": ["Berakhot 4b:23", "Berakhot 4b:24", "Berakhot 4b:25", "Berakhot 4b:26"],
+  "annotator": "primary-text-v1",
+  "status": "draft",
+  "notes": "Michael vs Gabriel flight speed; Rabbi Yochanan's gezeirah shavah (echad/echad) + baraita; zero disputes.",
+  "expected_moves": [
+    {"segment_ref": "Berakhot 4b:23", "kind": "statement", "speaker": "Rabbi Elazar bar Avina"},
+    {"segment_ref": "Berakhot 4b:24", "kind": "question", "speaker": "stam"},
+    {"segment_ref": "Berakhot 4b:25", "kind": "answer", "speaker": "Rabbi Yochanan"},
+    {"segment_ref": "Berakhot 4b:26", "kind": "baraita", "speaker": "stam"}
+  ],
+  "expected_disputes": [],
+  "expected_inferences": [
+    {"segment_ref": "Berakhot 4b:23", "kind": "derasha_other"},
+    {"segment_ref": "Berakhot 4b:25", "kind": "gezeirah_shavah"}
+  ],
+  "expected_concepts": ["malach hamavet", "magefah"]
+}

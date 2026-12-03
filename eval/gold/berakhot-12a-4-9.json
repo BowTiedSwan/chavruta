@@ -1,0 +1,41 @@
+{
+  "ref": "Berakhot 12a:4-9",
+  "lens": "gemara",
+  "segments": [
+    "Berakhot 12a:4", "Berakhot 12a:5", "Berakhot 12a:6",
+    "Berakhot 12a:7", "Berakhot 12a:8", "Berakhot 12a:9"
+  ],
+  "annotator": "primary-text-v1",
+  "status": "draft",
+  "notes": "Reciting the Ten Commandments outside the Temple: two attempts (Sura and Nehardea) rejected due to tar'omet ha-minim; Shabbat watch blessing.",
+  "expected_moves": [
+    {"segment_ref": "Berakhot 12a:4", "kind": "mishnah", "speaker": "stam"},
+    {"segment_ref": "Berakhot 12a:5", "kind": "statement", "speaker": "Rav Yehuda"},
+    {"segment_ref": "Berakhot 12a:6", "kind": "support", "speaker": "Rabbi Natan"},
+    {"segment_ref": "Berakhot 12a:7", "kind": "story", "speaker": "Rabba bar bar Chana"},
+    {"segment_ref": "Berakhot 12a:7", "kind": "refutation", "speaker": "Rav Chisda"},
+    {"segment_ref": "Berakhot 12a:8", "kind": "story", "speaker": "Ameimar"},
+    {"segment_ref": "Berakhot 12a:8", "kind": "refutation", "speaker": "Rav Ashi"},
+    {"segment_ref": "Berakhot 12a:9", "kind": "mishnah", "speaker": "stam"},
+    {"segment_ref": "Berakhot 12a:9", "kind": "question", "speaker": "stam"},
+    {"segment_ref": "Berakhot 12a:9", "kind": "answer", "speaker": "Rabbi Chelbo"}
+  ],
+  "expected_disputes": [
+    {
+      "holders": ["Rabba bar bar Chana", "Rav Chisda"],
+      "status": "resolved",
+      "topic": "Whether to institute daily recitation of the Ten Commandments in Sura"
+    },
+    {
+      "holders": ["Ameimar", "Rav Ashi"],
+      "status": "resolved",
+      "topic": "Whether to institute daily recitation of the Ten Commandments in Nehardea"
+    }
+  ],
+  "expected_inferences": [
+    {"segment_ref": "Berakhot 12a:6", "kind": "from_authoritative_source"},
+    {"segment_ref": "Berakhot 12a:7", "kind": "from_authoritative_source"},
+    {"segment_ref": "Berakhot 12a:8", "kind": "from_authoritative_source"}
+  ],
+  "expected_concepts": ["aseret hadibrot", "tar'omet haminim", "mishmar"]
+}

@@ -1,0 +1,338 @@
+{
+  "ref": "Berakhot 4b:23-26",
+  "lens": "gemara",
+  "segments": [
+    "Berakhot 4b:23",
+    "Berakhot 4b:24",
+    "Berakhot 4b:25",
+    "Berakhot 4b:26"
+  ],
+  "model": "gpt-6-astra",
+  "pipeline_version": "0.5.0",
+  "created_at": "2026-12-02T22:21:33+00:00",
+  "topic": "Michael’s superiority to Gabriel in flight, the identification of Isaiah’s seraph as Michael, and a taught hierarchy of flight counts.",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 4b:23",
+      "kind": "statement",
+      "speaker": "Rabbi Elazar bar Avina",
+      "speaker_era": "amora",
+      "in_the_name_of": [],
+      "quote_aramaic": "אמר רבי אלעזר בר אבינא גדול מה שנאמר במיכאל יותר ממה שנאמר בגבריאל",
+      "quote_en": "Rabbi Elazar bar Avina said: What was said about Michael is greater than what was said about Gabriel.",
+      "summary": "Rabbi Elazar bar Avina asserts that what Scripture says about Michael is greater than what it says about Gabriel.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 4b:23",
+      "kind": "verse",
+      "speaker": "Rabbi Elazar bar Avina",
+      "speaker_era": "amora",
+      "in_the_name_of": [],
+      "quote_aramaic": "דאילו במיכאל כתיב ויעף אלי אחד מן השרפים",
+      "quote_en": "As about Michael, it is written: “And one of the seraphim flew to me”",
+      "summary": "He cites the seraph’s flight as the scriptural description of Michael underlying his comparison.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [
+        "Isaiah 6:6"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 4b:23",
+      "kind": "verse",
+      "speaker": "Rabbi Elazar bar Avina",
+      "speaker_era": "amora",
+      "in_the_name_of": [],
+      "quote_aramaic": "ואילו גבי גבריאל כתיב והאיש גבריאל אשר ראיתי בחזון בתחלה מעף ביעף וגו׳",
+      "quote_en": "regarding Gabriel, it is written: “The man, Gabriel, whom I had seen at the beginning, in a vision, being caused to fly swiftly,",
+      "summary": "He contrasts the description of Gabriel’s flight with the preceding description of the seraph.",
+      "responds_to": [
+        "M1",
+        "M2"
+      ],
+      "cites": [
+        "Daniel 9:21"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 4b:24",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "מאי משמע דהאי אחד מיכאל הוא",
+      "quote_en": "From where is it inferred that the one is Michael?",
+      "summary": "The Gemara asks how the seraph called 'one' is identified as Michael.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 4b:25",
+      "kind": "answer",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "in_the_name_of": [],
+      "quote_aramaic": "אמר רבי יוחנן אתיא אחד אחד",
+      "quote_en": "Rabbi Yoḥanan said: This is derived one and one.",
+      "summary": "Rabbi Yoḥanan answers that the identification derives from the shared word 'one'.",
+      "responds_to": [
+        "M4"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 4b:25",
+      "kind": "verse",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "in_the_name_of": [],
+      "quote_aramaic": "כתיב הכא ויעף אלי אחד מן השרפים",
+      "quote_en": "Here, it is written: “And one of the seraphim flew to me”",
+      "summary": "Rabbi Yoḥanan cites 'one' in the account of the seraph as the first side of the verbal comparison.",
+      "responds_to": [
+        "M5"
+      ],
+      "cites": [
+        "Isaiah 6:6"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 4b:25",
+      "kind": "verse",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "in_the_name_of": [],
+      "quote_aramaic": "וכתיב התם והנה מיכאל אחד (מן) השרים הראשונים בא לעזרני",
+      "quote_en": "and there, it is written: “And behold, Michael, one of the chief ministers of the king, came to my aid”",
+      "summary": "He supplies the matching description of Michael as 'one' to establish the identification.",
+      "responds_to": [
+        "M5",
+        "M6"
+      ],
+      "cites": [
+        "Daniel 10:13"
+      ],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 4b:26",
+      "kind": "baraita",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "in_the_name_of": [],
+      "quote_aramaic": "תנא מיכאל באחת גבריאל בשתים אליהו בארבע ומלאך המות בשמנה ובשעת המגפה באחת:",
+      "quote_en": "It was taught Michael, in one Gabriel, in two Elijah in four and the Angel of Death, in eight During a time of plague, in one",
+      "summary": "A teaching assigns one flight to Michael, two to Gabriel, four to Elijah, and eight to the Angel of Death, with one instead for the Angel of Death during a plague.",
+      "responds_to": [
+        "M1"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "How do the descriptions and flight counts of Michael, Gabriel, and other heavenly messengers compare?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M8"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "How is the seraph described as 'one' identified as Michael?",
+      "move_ids": [
+        "M4",
+        "M5",
+        "M6",
+        "M7"
+      ]
+    }
+  ],
+  "disputes": [],
+  "terms": [
+    {
+      "term": "atya echad echad",
+      "kind": "formula",
+      "aramaic": "אתיא אחד אחד",
+      "meaning_here": "Derivation through the shared word 'one': the seraph in Isaiah is identified as Michael by comparison with the verse that calls Michael 'one' of the chief ministers.",
+      "defined_by": "Rabbi Yoḥanan",
+      "move_ids": [
+        "M5",
+        "M6",
+        "M7"
+      ]
+    },
+    {
+      "term": "malakh hamavet",
+      "kind": "concept",
+      "aramaic": "מלאך המות",
+      "meaning_here": "The Angel of Death, assigned eight flights in the closing teaching, but one during a plague.",
+      "defined_by": null,
+      "move_ids": [
+        "M8"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M1",
+      "kind": "derasha_other",
+      "premise_move_ids": [],
+      "explanation": "The comparison is established by contrasting the scriptural descriptions of Michael's and Gabriel's flight. The supporting verse moves M2 and M3 follow the assertion and therefore cannot be listed as earlier premises. The reading of single versus doubled flight language is explanatory reconstruction, not an explicit flight-count explanation in this statement. The identification questioned in M4 is answered by M5, so no objection remains standing.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M5",
+      "kind": "gezeirah_shavah",
+      "premise_move_ids": [
+        "M2"
+      ],
+      "explanation": "Rabbi Yoḥanan identifies the seraph with Michael through the shared word אחד. M2 already supplies the seraph verse; the matching Michael verse is supplied subsequently in M7 and cannot be listed as an earlier premise. The passage accepts the verbal analogy as the answer to M4.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": "אחד",
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M8",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [],
+      "explanation": "The anonymous teaching establishes the flight counts by transmitted authority and corroborates the preceding comparison: Michael in one, Gabriel in two, Elijah in four, and the Angel of Death in eight. It explicitly gives a different count for the Angel of Death during plague, namely one. This is a qualification within the teaching, not a reconciliation of conflicting sources or a separately argued inference.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "The passage compares the scriptural descriptions of Michael’s and Gabriel’s flight and asks how Isaiah’s unnamed seraph is identified as Michael. Rabbi Elazar bar Avina says that what is said about Michael is greater than what is said about Gabriel, contrasting Isaiah 6:6 with Daniel 9:21. Rabbi Yoḥanan answers the identification question by linking the word “one” in Isaiah 6:6 to Michael’s description as “one” in Daniel 10:13. The passage concludes with an anonymous teaching assigning one flight to Michael, two to Gabriel, four to Elijah, and eight to the Angel of Death, reduced to one during a plague. No opposing position remains unresolved; the plague count is an explicit qualification of the teaching.",
+    "open_questions": [
+      "What precisely is counted by the teaching’s numerical expressions—flights, stages of flight, or another measure of travel?",
+      "Why are four and eight assigned to Elijah and the Angel of Death respectively? The supplied analysis records no explanation for these numbers."
+    ],
+    "reading_notes": [
+      "Reading the contrasting scriptural flight expressions as single versus doubled flight language is explanatory reconstruction, not an explicit explanation attributed to Rabbi Elazar bar Avina.",
+      "Rabbi Yoḥanan’s shared-word derivation is classified in the artifacts as a gezeirah shavah; the reported statement itself presents the linkage as “one” and “one.”",
+      "The concluding teaching’s literal translation is elliptical: supplying “flight” makes the numerical hierarchy intelligible but adds an interpretive noun.",
+      "The plague exception is understood as referring to the immediately preceding Angel of Death, not as revising every messenger’s count."
+    ]
+  },
+  "verification": {
+    "moves": 8,
+    "verified": 8,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 2488,
+        "output": 1125,
+        "calls": 1,
+        "seconds": 24.2
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 3883,
+        "output": 157,
+        "calls": 1,
+        "seconds": 5.2
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 4107,
+        "output": 336,
+        "calls": 1,
+        "seconds": 9.4
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 2865,
+        "output": 346,
+        "calls": 1,
+        "seconds": 11.3
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 8,
+    "verified_moves": 8,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": 1.0,
+    "segment_coverage": 1.0,
+    "disputes": 0,
+    "inferences": 3,
+    "tokens_in": 13343,
+    "tokens_out": 1964,
+    "calls": 4,
+    "seconds": 45.0
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  },
+  "run": {
+    "llm": {
+      "base_url": "http://127.0.0.1:8317/v1",
+      "model": "gpt-6-astra",
+      "tool_choice": "forced",
+      "temperature": 0.0,
+      "max_tokens": 32000,
+      "max_tokens_field": "max_tokens"
+    },
+    "pipeline_version": "0.5.0",
+    "prompts_sha": "dc89ccde8b5089dc",
+    "git": {
+      "commit": "2650c3adc81dc956f0dc09839dcc213e9ff19745",
+      "dirty": true
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "ref": "Berakhot 5b:10-16",
+  "lens": "gemara",
+  "segments": [
+    "Berakhot 5b:10", "Berakhot 5b:11", "Berakhot 5b:12", "Berakhot 5b:13",
+    "Berakhot 5b:14", "Berakhot 5b:15", "Berakhot 5b:16"
+  ],
+  "annotator": "primary-text-v1",
+  "status": "draft",
+  "notes": "Aggadic sequence on sages rejecting suffering ('lo hen velo sekhran') and 'ein chavush matir atzmo'; zero disputes.",
+  "expected_moves": [
+    {"segment_ref": "Berakhot 5b:10", "kind": "story", "speaker": "stam"},
+    {"segment_ref": "Berakhot 5b:11", "kind": "story", "speaker": "stam"},
+    {"segment_ref": "Berakhot 5b:12", "kind": "question", "speaker": "stam"},
+    {"segment_ref": "Berakhot 5b:13", "kind": "answer", "speaker": "stam"},
+    {"segment_ref": "Berakhot 5b:14", "kind": "story", "speaker": "stam"},
+    {"segment_ref": "Berakhot 5b:15", "kind": "story", "speaker": "stam"},
+    {"segment_ref": "Berakhot 5b:16", "kind": "story", "speaker": "stam"}
+  ],
+  "expected_disputes": [],
+  "expected_inferences": [
+    {"segment_ref": "Berakhot 5b:13", "kind": "sevara"}
+  ],
+  "expected_concepts": ["yissurin"]
+}

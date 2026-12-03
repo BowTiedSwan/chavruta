@@ -1,0 +1,737 @@
+{
+  "ref": "Berakhot 5a:24-5b:9",
+  "lens": "gemara",
+  "segments": [
+    "Berakhot 5a:24",
+    "Berakhot 5b:1",
+    "Berakhot 5b:2",
+    "Berakhot 5b:3",
+    "Berakhot 5b:4",
+    "Berakhot 5b:5",
+    "Berakhot 5b:6",
+    "Berakhot 5b:7",
+    "Berakhot 5b:8",
+    "Berakhot 5b:9"
+  ],
+  "model": "gpt-6-astra",
+  "pipeline_version": "0.5.0",
+  "created_at": "2026-12-02T22:22:56+00:00",
+  "topic": "Torah, charity, and bereavement as atonement, and whether leprosy and suffering concerning children are afflictions of love.",
+  "moves": [
+    {
+      "id": "M1",
+      "segment_ref": "Berakhot 5a:24",
+      "kind": "baraita",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "in_the_name_of": [],
+      "quote_aramaic": "תני תנא קמיה דרבי יוחנן כל העוסק בתורה ובגמילות חסדים",
+      "quote_en": "",
+      "summary": "A tanna begins a teaching before Rabbi Yoḥanan concerning one who engages in Torah and charity.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M2",
+      "segment_ref": "Berakhot 5b:1",
+      "kind": "baraita",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "in_the_name_of": [],
+      "quote_aramaic": "וקובר את בניו מוחלין לו על כל עונותיו",
+      "quote_en": "",
+      "summary": "The teaching continues by including burial of one's sons and promising forgiveness of all transgressions.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M3",
+      "segment_ref": "Berakhot 5b:2",
+      "kind": "support",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "in_the_name_of": [],
+      "quote_aramaic": "בשלמא תורה וגמילות חסדים דכתיב בחסד ואמת יכפר עון",
+      "quote_en": "",
+      "summary": "Rabbi Yoḥanan accepts the atoning role of Torah and charity on the basis of the verse linking mercy and truth to expiation.",
+      "responds_to": [
+        "M1",
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M4",
+      "segment_ref": "Berakhot 5b:2",
+      "kind": "verse",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "in_the_name_of": [],
+      "quote_aramaic": "חסד זו גמילות חסדים שנאמר רודף צדקה וחסד ימצא חיים צדקה וכבוד",
+      "quote_en": "",
+      "summary": "He identifies mercy with acts of charity through the verse about pursuing charity and mercy.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M5",
+      "segment_ref": "Berakhot 5b:2",
+      "kind": "verse",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "in_the_name_of": [],
+      "quote_aramaic": "אמת זו תורה שנאמר אמת קנה ואל תמכר",
+      "quote_en": "",
+      "summary": "He identifies truth with Torah by citing the injunction to buy truth and not sell it.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M6",
+      "segment_ref": "Berakhot 5b:2",
+      "kind": "question",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "in_the_name_of": [],
+      "quote_aramaic": "אלא קובר את בניו מנין",
+      "quote_en": "",
+      "summary": "He asks for the source that burying one's sons brings forgiveness.",
+      "responds_to": [
+        "M2"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M7",
+      "segment_ref": "Berakhot 5b:3",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "unknown",
+      "in_the_name_of": [
+        "Rabbi Shimon bar Yoḥai"
+      ],
+      "quote_aramaic": "תנא ליה ההוא סבא משום רבי שמעון בן יוחאי אתיא עון עון",
+      "quote_en": "",
+      "summary": "An unnamed elder transmits Rabbi Shimon bar Yoḥai's derivation through the shared word for iniquity.",
+      "responds_to": [
+        "M6"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M8",
+      "segment_ref": "Berakhot 5b:3",
+      "kind": "verse",
+      "speaker": "stam",
+      "speaker_era": "unknown",
+      "in_the_name_of": [
+        "Rabbi Shimon bar Yoḥai"
+      ],
+      "quote_aramaic": "כתיב הכא בחסד ואמת יכפר עון",
+      "quote_en": "",
+      "summary": "The elder cites the expiation verse as the first side of the verbal analogy.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M9",
+      "segment_ref": "Berakhot 5b:3",
+      "kind": "verse",
+      "speaker": "stam",
+      "speaker_era": "unknown",
+      "in_the_name_of": [
+        "Rabbi Shimon bar Yoḥai"
+      ],
+      "quote_aramaic": "וכתיב התם ומשלם עון אבות אל חיק בניהם",
+      "quote_en": "",
+      "summary": "The elder supplies the corresponding verse about repaying fathers' iniquity onto their children.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M10",
+      "segment_ref": "Berakhot 5b:4",
+      "kind": "statement",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "in_the_name_of": [],
+      "quote_aramaic": "אמר רבי יוחנן נגעים ובנים אינן יסורין של אהבה",
+      "quote_en": "",
+      "summary": "Rabbi Yoḥanan states that leprosy and suffering concerning children are not afflictions of love.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M11",
+      "segment_ref": "Berakhot 5b:5",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "ונגעים לא והתניא",
+      "quote_en": "",
+      "summary": "The Gemara challenges the exclusion of leprosy by appealing to a baraita.",
+      "responds_to": [
+        "M10"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M12",
+      "segment_ref": "Berakhot 5b:5",
+      "kind": "baraita",
+      "speaker": "stam",
+      "speaker_era": "tanna",
+      "in_the_name_of": [],
+      "quote_aramaic": "כל מי שיש בו אחד מארבעה מראות נגעים הללו אינן אלא מזבח כפרה",
+      "quote_en": "",
+      "summary": "The cited baraita describes any of the four signs of leprosy as an altar of atonement.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M13",
+      "segment_ref": "Berakhot 5b:6",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "מזבח כפרה הוו יסורין של אהבה לא הוו",
+      "quote_en": "",
+      "summary": "The Gemara distinguishes atoning afflictions from afflictions of love, allowing leprosy to be the former but not the latter.",
+      "responds_to": [
+        "M11",
+        "M12"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M14",
+      "segment_ref": "Berakhot 5b:7",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "ואי בעית אימא הא לן והא להו",
+      "quote_en": "",
+      "summary": "An alternative answer distinguishes what applies to us from what applies to them.",
+      "responds_to": [
+        "M11",
+        "M12"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M15",
+      "segment_ref": "Berakhot 5b:8",
+      "kind": "answer",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "ואי בעית אימא הא בצנעא הא בפרהסיא",
+      "quote_en": "",
+      "summary": "Another alternative reconciles the accounts by distinguishing concealed leprosy from visible leprosy.",
+      "responds_to": [
+        "M11",
+        "M12"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M16",
+      "segment_ref": "Berakhot 5b:9",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "ובנים לא",
+      "quote_en": "",
+      "summary": "The Gemara next challenges the exclusion of suffering concerning children from afflictions of love.",
+      "responds_to": [
+        "M10"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M17",
+      "segment_ref": "Berakhot 5b:9",
+      "kind": "question",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "היכי דמי",
+      "quote_en": "",
+      "summary": "The Gemara asks which circumstances concerning children Rabbi Yoḥanan means.",
+      "responds_to": [
+        "M10"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M18",
+      "segment_ref": "Berakhot 5b:9",
+      "kind": "challenge",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "אילימא דהוו להו ומתו והא אמר רבי יוחנן",
+      "quote_en": "",
+      "summary": "The Gemara objects to interpreting the statement as concerning children who died, invoking Rabbi Yoḥanan's own remark.",
+      "responds_to": [
+        "M10",
+        "M17"
+      ],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M19",
+      "segment_ref": "Berakhot 5b:9",
+      "kind": "statement",
+      "speaker": "Rabbi Yoḥanan",
+      "speaker_era": "amora",
+      "in_the_name_of": [],
+      "quote_aramaic": "דין גרמא דעשיראה ביר",
+      "quote_en": "",
+      "summary": "Rabbi Yoḥanan's cited remark identifies a bone as that of his tenth son.",
+      "responds_to": [],
+      "cites": [],
+      "verified": true
+    },
+    {
+      "id": "M20",
+      "segment_ref": "Berakhot 5b:9",
+      "kind": "resolution",
+      "speaker": "stam",
+      "speaker_era": "stam",
+      "in_the_name_of": [],
+      "quote_aramaic": "אלא הא דלא הוו ליה כלל והא דהוו ליה ומתו",
+      "quote_en": "",
+      "summary": "The passage resolves the difficulty by distinguishing never having children from having children who died, restricting the exclusion to the former.",
+      "responds_to": [
+        "M16",
+        "M17",
+        "M18",
+        "M19"
+      ],
+      "cites": [],
+      "verified": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "T1",
+      "question": "What supports the teaching that Torah, charity, and burying one's sons bring forgiveness?",
+      "move_ids": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ]
+    },
+    {
+      "id": "T2",
+      "question": "How can Rabbi Yoḥanan exclude leprosy from afflictions of love when a baraita calls it an altar of atonement?",
+      "move_ids": [
+        "M10",
+        "M11",
+        "M12",
+        "M13",
+        "M14",
+        "M15"
+      ]
+    },
+    {
+      "id": "T3",
+      "question": "Which suffering concerning children does Rabbi Yoḥanan exclude from afflictions of love?",
+      "move_ids": [
+        "M10",
+        "M16",
+        "M17",
+        "M18",
+        "M19",
+        "M20"
+      ]
+    }
+  ],
+  "disputes": [
+    {
+      "id": "D1",
+      "question": "Does leprosy's atoning character place it among afflictions of love, contrary to Rabbi Yoḥanan's exclusion?",
+      "positions": [
+        {
+          "holder": "Rabbi Yoḥanan",
+          "holder_era": "amora",
+          "view": "Leprosy is not an affliction of love.",
+          "move_ids": [
+            "M10"
+          ]
+        },
+        {
+          "holder": "stam",
+          "holder_era": "tanna",
+          "view": "Any of the four signs of leprosy is an altar of atonement. The Gemara challenges Rabbi Yoḥanan with this teaching, although the baraita does not explicitly call them afflictions of love.",
+          "move_ids": [
+            "M12",
+            "M11"
+          ]
+        }
+      ],
+      "status": "reconciled_by_distinction",
+      "resolution": "The Gemara first distinguishes atonement from afflictions of love. It then offers two alternative reconciliations: 'for us' versus 'for them,' and concealed versus visible leprosy. It does not choose between these answers.",
+      "resolution_move_ids": [
+        "M13",
+        "M14",
+        "M15"
+      ],
+      "distinction": "An altar of atonement need not be an affliction of love; alternatively, the statements concern different settings ('us' and 'them') or concealed versus visible lesions."
+    }
+  ],
+  "terms": [
+    {
+      "term": "gemilut chasadim",
+      "kind": "concept",
+      "aramaic": "גמילות חסדים",
+      "meaning_here": "Acts of charity, identified with the verse's 'mercy' as a source of expiation.",
+      "defined_by": "Rabbi Yoḥanan",
+      "move_ids": [
+        "M3",
+        "M4"
+      ]
+    },
+    {
+      "term": "yissurin shel ahavah",
+      "kind": "concept",
+      "aramaic": "יסורין של אהבה",
+      "meaning_here": "Afflictions of love, a category distinguished from suffering that merely brings atonement. The passage examines whether leprosy and suffering concerning children belong to it.",
+      "defined_by": null,
+      "move_ids": [
+        "M10",
+        "M13",
+        "M14",
+        "M15",
+        "M20"
+      ]
+    },
+    {
+      "term": "nega'im",
+      "kind": "concept",
+      "aramaic": "נגעים",
+      "meaning_here": "Leprosy lesions, whose four appearances are described as atoning and whose concealed or visible character figures in an alternative reconciliation.",
+      "defined_by": null,
+      "move_ids": [
+        "M10",
+        "M12",
+        "M15"
+      ]
+    },
+    {
+      "term": "mizbeach kapparah",
+      "kind": "concept",
+      "aramaic": "מזבח כפרה",
+      "meaning_here": "An altar of atonement: the baraita's description of leprosy as expiating transgressions, which the Gemara says need not imply afflictions of love.",
+      "defined_by": null,
+      "move_ids": [
+        "M12",
+        "M13"
+      ]
+    },
+    {
+      "term": "i ba'it eima",
+      "kind": "formula",
+      "aramaic": "ואי בעית אימא",
+      "meaning_here": "Introduces alternative reconciliations of Rabbi Yoḥanan's statement with the baraita, first by setting and then by whether the lesions are concealed or visible.",
+      "defined_by": null,
+      "move_ids": [
+        "M14",
+        "M15"
+      ]
+    },
+    {
+      "term": "atya avon avon",
+      "kind": "formula",
+      "aramaic": "אתיא עון עון",
+      "meaning_here": "Derives forgiveness for one who buries his sons by linking the shared word 'iniquity' in the verse about expiation and the verse about repaying fathers' iniquity onto their children.",
+      "defined_by": "Rabbi Shimon bar Yoḥai",
+      "move_ids": [
+        "M7",
+        "M8",
+        "M9"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "move_id": "M2",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [
+        "M1"
+      ],
+      "explanation": "The completed baraita establishes forgiveness for the person described as engaging in Torah and charity and burying his sons. Its scriptural basis is subsequently examined; the teaching itself is not rejected.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M3",
+      "kind": "derasha_other",
+      "premise_move_ids": [
+        "M1",
+        "M2"
+      ],
+      "explanation": "Rabbi Yoḥanan supports the Torah-and-charity portion of the teaching through the verse connecting mercy and truth with expiation, reading these as charity and Torah. The supporting verse identifications are recorded in M4 and M5, which follow this move and therefore cannot be listed as earlier premises.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M7",
+      "kind": "gezeirah_shavah",
+      "premise_move_ids": [
+        "M3",
+        "M6"
+      ],
+      "explanation": "The elder transmits a verbal analogy in the name of Rabbi Shimon bar Yoḥai linking iniquity expiated through mercy and truth with fathers' iniquity repaid onto their children. This supplies the requested basis for forgiveness through burying one's sons. The two verse citations are supplied in the following moves M8 and M9.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": "עון",
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M11",
+      "kind": "contradiction_between_sources",
+      "premise_move_ids": [
+        "M10"
+      ],
+      "explanation": "The Gemara raises a prima facie conflict between Rabbi Yoḥanan's exclusion of leprosy from afflictions of love and the baraita introduced here and quoted in M12, which calls it an altar of atonement. This is a legitimate source challenge, not an established equivalence between atonement and afflictions of love; M13 distinguishes those categories, and M14–M15 offer alternative reconciliations.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M12",
+      "kind": "from_authoritative_source",
+      "premise_move_ids": [],
+      "explanation": "The cited baraita establishes that the four signs of leprosy constitute an altar of atonement. It does not itself explicitly classify them as afflictions of love.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M13",
+      "kind": "sevara",
+      "premise_move_ids": [
+        "M10",
+        "M11",
+        "M12"
+      ],
+      "explanation": "The answer separates two predicates: an affliction may atone without being an affliction of love. This dissolves the apparent conflict without restricting either source to a different factual case.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M14",
+      "kind": "ukimta",
+      "premise_move_ids": [
+        "M10",
+        "M11",
+        "M12"
+      ],
+      "explanation": "An alternative reconciliation assigns the two teachings to different communities, expressed in the original simply as 'for us' and 'for them.' The detailed explanation involving impurity practices belongs to the supplied gloss, not to the Gemara's stated reasoning.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": "The baraita applies 'for us,' whereas Rabbi Yoḥanan's exclusion applies 'for them'; the sources have different communal or geographical scopes."
+    },
+    {
+      "move_id": "M15",
+      "kind": "ukimta",
+      "premise_move_ids": [
+        "M10",
+        "M11",
+        "M12"
+      ],
+      "explanation": "Another alternative reconciles the sources by distinguishing concealed leprosy from publicly visible leprosy.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": "The baraita concerns concealed leprosy; Rabbi Yoḥanan's exclusion concerns visible leprosy."
+    },
+    {
+      "move_id": "M18",
+      "kind": "contradiction_between_sources",
+      "premise_move_ids": [
+        "M10",
+        "M17"
+      ],
+      "explanation": "The Gemara tests the interpretation that Rabbi Yoḥanan excludes bereavement and challenges it with his own remark about the bone of his tenth son, quoted immediately afterward in M19. The passage treats this remark as counterevidence to that interpretation; the explanation about consoling others is supplied by the gloss rather than explicitly stated in the original. M20 resolves the challenge by restricting the earlier statement.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": null
+    },
+    {
+      "move_id": "M20",
+      "kind": "ukimta",
+      "premise_move_ids": [
+        "M10",
+        "M18",
+        "M19"
+      ],
+      "explanation": "The resolution distinguishes never having children from having children who subsequently died. It limits Rabbi Yoḥanan's exclusion to the former, leaving bereavement compatible with afflictions of love rather than leaving a contradiction standing.",
+      "valid_by_its_own_rules": "yes",
+      "dayo_applies": null,
+      "kal_vachomer": null,
+      "shared_word": null,
+      "common_feature": null,
+      "distinction": "Not having had children at all is excluded from afflictions of love; having children who died is distinguished from that exclusion."
+    }
+  ],
+  "codification": [],
+  "synthesis": {
+    "summary": "The passage examines the basis for a teaching promising forgiveness to one who engages in Torah and charity and buries his sons, then asks whether leprosy and suffering concerning children qualify as afflictions of love. Rabbi Yoḥanan supports Torah and charity through scriptural identifications of truth and mercy, while an elder transmitting Rabbi Shimon bar Yoḥai's teaching supplies a verbal analogy on the word for iniquity to support bereavement's atoning role. Rabbi Yoḥanan's exclusion of leprosy from afflictions of love is challenged by a baraita calling it an altar of atonement, but the Gemara distinguishes atonement from afflictions of love. It also offers alternative reconciliations based on different communities and on concealed versus visible lesions, without selecting among these answers. Finally, invoking Rabbi Yoḥanan's remark about the bone of his tenth son, the passage restricts his exclusion concerning children to never having had children, leaving bereavement compatible with afflictions of love.",
+    "open_questions": [
+      "Does the opening teaching require Torah, charity, and bereavement together for its promise of complete forgiveness, or does its subsequent examination treat each as independently atoning?",
+      "How are the communities designated as 'us' and 'them' identified, and what explains the difference between them?",
+      "Why does Rabbi Yoḥanan's remark about his tenth son's bone establish that bereavement can be an affliction of love? The argumentative connection is not explicit in the quoted remark."
+    ],
+    "reading_notes": [
+      "The leprosy discussion presents reconciliations, not a standing dispute: the baraita explicitly attributes atonement to the lesions but does not itself call them afflictions of love.",
+      "The communal answer is terse. Details about impurity practices come from the explanatory gloss and should not be attributed to the Gemara's stated reasoning.",
+      "The concealed-versus-visible interpretation expands the distinction between private and public; the supplied analysis assigns the baraita to concealed lesions and Rabbi Yoḥanan's exclusion to visible lesions.",
+      "The explanation that Rabbi Yoḥanan used the bone to console others belongs to the gloss, not to his quoted statement. The conclusion distinguishes bereavement from childlessness rather than declaring every bereavement an affliction of love.",
+      "'Leprosy' is the supplied translation for the lesions under discussion; it should not be taken here as an independently established modern medical diagnosis."
+    ]
+  },
+  "verification": {
+    "moves": 20,
+    "verified": 20,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": null,
+    "problems": {},
+    "uncovered_segments": []
+  },
+  "stages": {
+    "sugya-mapper": {
+      "usage": {
+        "input": 3409,
+        "output": 1955,
+        "calls": 1,
+        "seconds": 41.0
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "dispute-mapper": {
+      "usage": {
+        "input": 6109,
+        "output": 731,
+        "calls": 1,
+        "seconds": 16.4
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "inference-auditor": {
+      "usage": {
+        "input": 6333,
+        "output": 1108,
+        "calls": 1,
+        "seconds": 26.5
+      },
+      "attempts": 1,
+      "unresolved": []
+    },
+    "synthesis": {
+      "usage": {
+        "input": 5429,
+        "output": 504,
+        "calls": 1,
+        "seconds": 15.4
+      },
+      "attempts": 1,
+      "unresolved": []
+    }
+  },
+  "stats": {
+    "moves": 20,
+    "verified_moves": 20,
+    "aramaic_quote_pass": 1.0,
+    "english_quote_pass": null,
+    "segment_coverage": 1.0,
+    "disputes": 1,
+    "inferences": 10,
+    "tokens_in": 21280,
+    "tokens_out": 4298,
+    "calls": 4,
+    "seconds": 82.9
+  },
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": ""
+  },
+  "run": {
+    "llm": {
+      "base_url": "http://127.0.0.1:8317/v1",
+      "model": "gpt-6-astra",
+      "tool_choice": "forced",
+      "temperature": 0.0,
+      "max_tokens": 32000,
+      "max_tokens_field": "max_tokens"
+    },
+    "pipeline_version": "0.5.0",
+    "prompts_sha": "dc89ccde8b5089dc",
+    "git": {
+      "commit": "2650c3adc81dc956f0dc09839dcc213e9ff19745",
+      "dirty": true
+    }
+  }
+}
