@@ -301,7 +301,8 @@ def links(conn, ref: str, predicates: list[str] | None = None, limit: int = 100)
         pred = " and e.predicate = any(%(preds)s)"
         args["preds"] = predicates
     rows = conn.execute(f"""
-        select e.subject_id, e.predicate, e.object_id, e.origin, e.attrs->>'link_type' as link_type,
+        select e.subject_id, e.predicate, e.object_id, e.origin,
+               e.attrs->>'link_type' as link_type, e.attrs->>'data_source' as data_source,
                case when e.subject_id = any(%(ids)s) then e.object_id else e.subject_id end as other,
                case when e.subject_id = any(%(ids)s) then 'out' else 'in' end as direction
         from kg.edges e
@@ -317,7 +318,9 @@ def links(conn, ref: str, predicates: list[str] | None = None, limit: int = 100)
         grouped[r["predicate"]].append({
             "from": r["subject_id"].removeprefix("ref:") if r["direction"] == "out" else None,
             "ref": r["other"].removeprefix("ref:"), "type": o.get("type"), "work": o.get("work"),
+            **({"label": o["label"]} if o.get("label") and not s else {}),
             "direction": r["direction"], "origin": r["origin"],
+            **({"data_source": r["data_source"]} if r.get("data_source") else {}),
             "en": clip(s["en"], 200) if s else None, "he": clip(s["he"], 140) if s else None,
         })
     return {"ref": ref, "kind": res["kind"], "links": dict(grouped), "count": len(rows)}
@@ -356,7 +359,7 @@ def trace_halakha(conn, ref: str) -> dict:
 
 MOVE_KEYS = ("id", "segment_ref", "kind", "speaker", "speaker_era", "in_the_name_of", "quote_aramaic", "quote_en",
              "summary", "responds_to", "cites", "verified")
-NODE_PREFIXES = ("ref:", "work:", "authority:", "sugya:", "dispute:", "term:")
+NODE_PREFIXES = ("ref:", "work:", "authority:", "sugya:", "dispute:", "term:", "topic:")
 
 
 def sugya_map(conn, ref: str, include_unverified: bool = False, lens: str | None = None) -> dict:
@@ -504,9 +507,54 @@ def node_claims(conn, node_id: str, predicate: str | None = None, limit: int = 5
              "sources": r["sources"]}
             for r in rows if r["predicate"] == "defines"
         ]
-        tree = {"broader": up, "narrower": down, **({"definitions": defs} if defs else {})}
+        stopics = [
+            {"id": r["id"], "label": r["label"], "match_method": r["method"],
+             **{k: r["attrs"][k] for k in ("description_en", "sefaria_url") if r["attrs"].get(k)}}
+            for r in conn.execute("""select n.id, n.label, n.attrs, e.attrs->>'method' as method
+                                     from kg.edges e join kg.nodes n on n.id = e.object_id
+                                     where e.subject_id = %s and e.predicate = 'maps_to_topic'
+                                     order by n.label""", [node_id]).fetchall()
+        ]
+        tree = {"broader": up, "narrower": down,
+                **({"definitions": defs} if defs else {}),
+                **({"sefaria_topics": stopics} if stopics else {})}
+    elif node["type"] == "authority":
+        pt = conn.execute("""select n.id, n.label, n.attrs from kg.edges e join kg.nodes n on n.id = e.object_id
+                             where e.subject_id = %s and e.predicate = 'same_as' limit 1""", [node_id]).fetchone()
+        if pt:
+            tree = {"sefaria_topic": {
+                "id": pt["id"], "label": pt["label"],
+                **{k: pt["attrs"][k] for k in ("description_en", "description_he", "sefaria_url") if pt["attrs"].get(k)},
+            }}
+    elif node["type"] == "topic":
+        is_a = conn.execute("""select n.id, n.label from kg.edges e join kg.nodes n on n.id = e.object_id
+                               where e.subject_id = %s and e.predicate = 'is_a' order by n.label""", [node_id]).fetchall()
+        disp = conn.execute("""select n.id, n.label from kg.edges e join kg.nodes n on n.id = e.object_id
+                               where e.subject_id = %s and e.predicate = 'displays_under' order by n.label""", [node_id]).fetchall()
+        sub = conn.execute("""select n.id, n.label, e.predicate from kg.edges e join kg.nodes n on n.id = e.subject_id
+                              where e.object_id = %s and e.predicate in ('is_a', 'displays_under')
+                              order by n.label""", [node_id]).fetchall()
+        lterms = conn.execute("""select n.id, n.label, e.attrs->>'method' as method
+                                 from kg.edges e join kg.nodes n on n.id = e.subject_id
+                                 where e.object_id = %s and e.predicate = 'maps_to_topic'
+                                 order by n.label""", [node_id]).fetchall()
+        lauths = conn.execute("""select n.id, n.label from kg.edges e join kg.nodes n on n.id = e.subject_id
+                                 where e.object_id = %s and e.predicate = 'same_as' order by n.label""", [node_id]).fetchall()
+        seg_count = conn.execute("""select count(*) as n from kg.edges
+                                    where object_id = %s and predicate = 'about'""", [node_id]).fetchone()["n"]
+        segs = [{"ref": r["subject_id"].removeprefix("ref:"), "data_source": r["data_source"]}
+                for r in conn.execute("""select subject_id, attrs->>'data_source' as data_source
+                                         from kg.edges where object_id = %s and predicate = 'about'
+                                         order by subject_id limit %s""", [node_id, args["n"]]).fetchall()]
+        tree = {
+            "is_a": is_a, "displays_under": disp, "subtopics": sub,
+            "linked_terms": lterms, "linked_authorities": lauths,
+            "about_segment_count": seg_count, "about_segments": segs,
+        }
     return {"node": {"id": node["id"], "type": node["type"], "label": node["label"],
-                     **{k: node["attrs"][k] for k in ("era", "he", "level", "gloss", "lens") if node["attrs"].get(k)}},
+                     **{k: node["attrs"][k] for k in ("era", "he", "level", "gloss", "lens",
+                                                      "subclass", "description_en", "description_he", "sefaria_url")
+                        if node["attrs"].get(k)}},
             "by_predicate": {r["predicate"]: r["n"] for r in counts},
             **tree,
             "claims": [{**{k: r[k] for k in ("id", "predicate", "sources", "quote", "notes", "confidence", "reviewed")},
@@ -546,7 +594,7 @@ def passage_graph(conn, ref: str, depth: int = 2, max_nodes: int = 60, predicate
     node = conn.execute("select id, type from kg.nodes where id = %s", [root]).fetchone()
     if not node:
         return {"ref": ref, "error": "not a node in the graph (use a segment or section ref, e.g. 'Berakhot 2a:1')"}
-    origins = ["sefaria", "chavruta", "reviewed"] + (["structure"] if include_structure else [])
+    origins = ["sefaria", "sefaria_topics", "chavruta", "reviewed"] + (["structure"] if include_structure else [])
     opts = GraphOptions(root=root, depth=max(1, min(depth, 3)), max_nodes=max(5, min(max_nodes, 300)),
                         hub_threshold=hub_threshold, expand_hubs=[h if h.startswith(NODE_PREFIXES) else f"ref:{h}"
                                                                   for h in (expand_hubs or [])])

@@ -146,7 +146,9 @@ chavruta/server/             MCP server: app (transport, auth, REST shim), queri
 chavruta/agent/              chavruta pipeline: contracts, LLM client, prompts, split, verify, pipeline, CLI
 chavruta/terms.py            concept normalization and topic hierarchy -> content/terms.json
 chavruta/claims.py           content/sugyot -> sugya/dispute/term/authority nodes, claims, edges
+chavruta/topics.py           Sefaria curated topic ontology -> content/topics.json -> topic: nodes/edges
 content/sugyot/              pipeline output, one JSON trace per passage, reviewed by hand
+content/topics.json          curated Sefaria topics snapshot + term/authority mappings (reviewed by hand)
 tests/fake_embeddings.py     lexical stand-in for an /embeddings endpoint (tests only)
 ```
 
@@ -429,10 +431,29 @@ Pipeline `0.5.0` lifts symbolic middot verification from 0.78 to 1.00, lifts con
 `gpt-6-astra` splits passages more finely (145 predicted moves vs. 86 gold / 98 Opus), lowering
 move precision while improving speaker and inference recall at 60% fewer output tokens.
 
+### Sefaria curated topic ontology
+
+```bash
+.venv/bin/python -m chavruta.topics              # fetch (cached), write content/topics.json, load
+.venv/bin/python -m chavruta.topics --from-file  # offline reload from content/topics.json
+```
+
+Imports Sefaria's curated topic graph (Aspaklaria, Sefaria, Sefaria Learning Team, Sefer HaAggadah;
+user-sheet links `sefaria-users` / `is_sheet` excluded) as a separate `sefaria_topics` layer
+(migration `005_topics.sql`):
+
+- `ref:<segment> -about-> topic:<slug>` with `data_source` attribution (`2,209` edges across Berakhot Ch. 1).
+- `topic:<child> -is_a->` (`636`) and `-displays_under->` (`360`) hierarchy edges (`615` topic nodes, `3,066` aliases).
+- `term:<slug> -maps_to_topic-> topic:<slug>` (`79` matched concepts, disambiguated via sugya co-occurrence for homonyms like *avel* / mourning).
+- `authority:<slug> -same_as-> topic:<slug>` (`62` matched sages and commentators — including Rashi, Tosafot, Rambam, Tur, Shulchan Aruch, and Talmudic figures — carrying biographical descriptions and Sefaria URLs).
+
+`search_nodes(type="topic")`, `links()` (`about` with `data_source`), `node_claims()` (topic hierarchy, linked terms/authorities, authority biographies), and `passage_graph("topic:…")` all read this layer directly, and `chavruta.load_kg` reloads it offline from `content/topics.json`.
+
 ## Next
 
 1. Human-review the 10 draft gold sugyot in `eval/gold/` (and add a second annotator pass with
-   `--iaa`), then run the `Meivin-Embed-0.1` benchmark once access is approved.
-2. Sefaria curated topic ontology import (`is-a` / `displays-under` hierarchy + authority links).
-3. Front end (trimmed mor-archive-fe): search, text reader with links, chavruta chat over
-   this MCP server.
+   `--iaa`), plus review `ambiguous_terms` / `ambiguous_authorities` in `content/topics.json`.
+2. Run the `Meivin-Embed-0.1` Hebrew/Aramaic embedding benchmark once HuggingFace access is approved,
+   and chunk long `SMaG` segments (>6,000 chars) in `HttpEmbedder`.
+3. Front end (trimmed mor-archive-fe): search, text reader with links, sugya graph viewer, and
+   chavruta chat over this MCP server.

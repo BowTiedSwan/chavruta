@@ -105,6 +105,18 @@ def add_claims(rows: Rows, content: Path | None = None) -> None:
     rows.stats["chavruta"] = dict(cr.stats)
 
 
+def add_topics(rows: Rows, topics_file: Path | None = None) -> None:
+    """Append the Sefaria curated topic ontology layer from content/topics.json (offline)."""
+    from chavruta.topics import DEFAULT_TOPICS_FILE, build_topics, read_snapshot
+    snap = read_snapshot(topics_file or DEFAULT_TOPICS_FILE)
+    if not snap:
+        return
+    tr = build_topics(snap, {n["id"] for n in rows.nodes})
+    for t in ("nodes", "node_aliases", "edges"):
+        getattr(rows, t).extend(getattr(tr, t))
+    rows.stats["sefaria_topics"] = dict(tr.stats)
+
+
 def summarize(rows: Rows) -> str:
     s = rows.stats
     lines = ["", "rows: " + ", ".join(f"{k} {v}" for k, v in rows.counts().items())]
@@ -114,6 +126,8 @@ def summarize(rows: Rows) -> str:
     lines.append("links kept by rule: " + json.dumps(s.get("links_kept_by_rule", {})))
     if s.get("chavruta"):
         lines.append("chavruta claims: " + json.dumps(s["chavruta"]))
+    if s.get("sefaria_topics"):
+        lines.append("sefaria topics: " + json.dumps(s["sefaria_topics"]))
     lines.append("")
     lines.append("seed works:")
     seeds = {w["title"] for w in rows.works if w["is_seed"]}
@@ -145,6 +159,8 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--allow-history-loss", action="store_true")
     ap.add_argument("--content", type=Path, help="chavruta traces to load as claims (default content/sugyot)")
     ap.add_argument("--no-claims", action="store_true", help="load the Sefaria rows only")
+    ap.add_argument("--topics-file", type=Path, help="curated Sefaria topics snapshot (default content/topics.json)")
+    ap.add_argument("--no-topics", action="store_true", help="skip loading the Sefaria topic ontology layer")
     a = ap.parse_args(argv)
 
     t0 = time.time()
@@ -153,6 +169,8 @@ def main(argv: list[str] | None = None) -> int:
     rows = build(export, subset, a.license_policy)
     if not a.no_claims:
         add_claims(rows, a.content)
+    if not a.no_topics:
+        add_topics(rows, a.topics_file)
     print(summarize(rows))
     if a.report:
         Path(a.report).write_text(json.dumps(

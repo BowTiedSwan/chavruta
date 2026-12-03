@@ -171,9 +171,10 @@ def trace_halakha(conn, ref: str) -> dict:
 @tool
 def search_nodes(conn, query: str, type: str | None = None, limit: int = 10) -> dict:
     """Resolve a name to a graph node: works (Hebrew titles and spelling variants such as
-    'Brachot' or 'ברכות' work), authorities ('rambam', 'Rabbi Eliezer'), and from chavruta
-    analyses: terms ('kal vachomer', 'קל וחומר'), disputes and sugyot.
-    type: work | authority | term | dispute | sugya"""
+    'Brachot' or 'ברכות' work), authorities ('rambam', 'Rabbi Eliezer'), curated Sefaria topics
+    ('prayer', 'shema'), and from chavruta analyses: terms ('kal vachomer', 'קל וחומר'), disputes
+    and sugyot.
+    type: work | authority | term | topic | dispute | sugya"""
     return {"results": q.search_nodes(conn, query, type, max(1, min(limit, 50)))}
 
 
@@ -210,12 +211,13 @@ def compare_lenses(conn, ref: str) -> dict:
 
 @tool
 def node_claims(conn, node_id: str, predicate: str | None = None, limit: int = 50) -> dict:
-    """Claims from the chavruta analyses around one node, across sugyot. For an authority
-    ('authority:rava', 'authority:stam'): who they challenge, answer, support or refute, and the
-    disputes they hold a position in. For a term ('term:kal-vachomer'): where it is used, which
-    steps derive by it, and its broader topics and narrower concepts. For a dispute: the positions. Each claim has its sources and quote.
-    predicate: holds | challenges | answers | supports | refutes | resolves | derived_via | uses_term.
-    Find ids with search_nodes (type authority, term, dispute or sugya)."""
+    """Claims and ontology links around one node across sugyot. For an authority ('authority:rava'):
+    who they challenge, answer, support or refute, disputes held, and linked Sefaria person topic.
+    For a term ('term:kal-vachomer'): usage, derivations, broader/narrower hierarchy, per-authority
+    definitions, and mapped Sefaria topics. For a Sefaria topic ('topic:prayer'): is_a/displays_under
+    hierarchy, linked terms/authorities, and curated 'about' segments with source attribution.
+    predicate: holds | challenges | answers | supports | refutes | resolves | derived_via | uses_term | defines.
+    Find ids with search_nodes (type authority, term, topic, dispute or sugya)."""
     return q.node_claims(conn, node_id, predicate, limit)
 
 

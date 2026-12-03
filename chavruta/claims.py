@@ -525,6 +525,10 @@ def replace_layer(conn, cr: ClaimRows, allow_history_loss: bool = False) -> dict
             with cur.copy(f"copy kg.{table} ({', '.join(cols[table])}) from stdin") as cp:
                 for r in data:
                     cp.write_row([_value(c, r.get(c)) for c in cols[table]])
+        # drop any topic->chavruta cross-edges whose term/authority disappeared on reload
+        cur.execute("""delete from kg.edges where origin = 'sefaria_topics'
+                       and (subject_id not in (select id from kg.nodes)
+                            or object_id not in (select id from kg.nodes))""")
         cur.execute("set constraints all immediate")
 
         def one(sql: str) -> int:

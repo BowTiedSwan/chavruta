@@ -22,7 +22,8 @@ PRIORITY = {
     "holds": 0, "challenges": 0, "answers": 0, "supports": 0, "refutes": 0, "resolves": 0,
     "derived_via": 0, "defines": 0, "disputes_genuinely": 0, "reconciled_by_distinction": 0,
     "in_sugya": 0, "covers": 0, "uses_term": 0, "broader": 0,
-    "commentary": 1, "link": 1, "related": 1,
+    "same_as": 0, "maps_to_topic": 0,
+    "commentary": 1, "link": 1, "related": 1, "about": 1, "is_a": 1, "displays_under": 1,
 }
 HUB_TYPES = {"work"}
 DEFAULT_HUB_THRESHOLD = 25
